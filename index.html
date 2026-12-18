@@ -1862,12 +1862,69 @@ function o(e) {
   for (let n of String(e)) t = (t * 31 + n.charCodeAt(0)) | 0;
   return Math.abs(t);
 }
+function coverPick(n) {
+  let l = n.title || ``,
+    pg = Array.isArray(n.pages) ? n.pages : [],
+    tw = l.toLowerCase().match(/[a-z]+/g) || [],
+    bw = pg.slice(0, 4).join(` `).toLowerCase().match(/[a-z]+/g) || [],
+    cnt = {},
+    out = [],
+    seen = new Set();
+  for (let w of bw) PW[w] && (cnt[PW[w][0]] = (cnt[PW[w][0]] || 0) + 1);
+  for (let w of tw) {
+    let m = PW[w];
+    m && !seen.has(m[0]) && (seen.add(m[0]), out.push(m[0]));
+  }
+  let rest = Object.keys(cnt).filter((k) => !seen.has(k)).sort((a, b) => cnt[b] - cnt[a]);
+  let mk = n.motif in MOTIF_IC ? MOTIF_IC[n.motif] : IC[n.motif] ? n.motif : null;
+  !out.some((k) => !SKY_IC.has(k)) && mk && !seen.has(mk) && (seen.add(mk), out.push(mk));
+  for (let k of rest) out.length < 4 && !seen.has(k) && (seen.add(k), out.push(k));
+  !out.some((k) => !SKY_IC.has(k)) && bookNames(n).length && out.unshift(`kid`);
+  return {
+    gnd: out.filter((k) => !SKY_IC.has(k) && IC[k]).slice(0, 2),
+    sky: out.filter((k) => SKY_IC.has(k) && IC[k]).slice(0, 1),
+    scene: pageScene(new Set([...tw, ...bw])),
+  };
+}
 function s(n, r, i = !0) {
-  let s = a[n.motif] || a.book,
-    c = n.bg || t[o(n.id) % t.length],
+  let c = n.bg || t[o(n.id) % t.length],
     l = n.title || ``,
-    u = l.length > 26 ? 12 : l.length > 18 ? 14 : 17;
-  return `<svg viewBox="0 0 200 270" role="img" aria-label="${e(l)} 표지" style="display:block;width:100%;height:auto"><rect width="200" height="270" fill="${c}"/><svg width="200" height="210" viewBox="0 0 200 210" preserveAspectRatio="xMidYMax slice">${s(r)}</svg><rect y="210" width="200" height="60" fill="${r}"/>${i ? `<foreignObject x="8" y="212" width="184" height="56"><div xmlns="http://www.w3.org/1999/xhtml" style="height:56px;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;font:700 ${u}px/1.15 Andika,sans-serif">${e(l)}</div></foreignObject>` : ``}</svg>`;
+    P;
+  try {
+    P = coverPick(n);
+  } catch {
+    P = { gnd: [], sky: [], scene: `out` };
+  }
+  let sc = P.scene;
+  sc === `out` && n.motif === `rain` && (sc = `rain`);
+  sc === `out` && n.motif === `snow` && (sc = `snow`);
+  P.gnd.some((k) => WATER_IC.has(k)) && (sc === `out` || sc === `in`) && (sc = `pond`);
+  let sky = sc === `night` ? `#26305a` : sc === `snow` ? `#dce9f7` : sc === `rain` ? `#b9c4d6` : sc === `in` ? `color-mix(in srgb,${c} 55%,#fff)` : `#cfe8ff`,
+    ink = sc === `night` ? `#fff` : `#1d2433`,
+    L = l.length,
+    u = L <= 10 ? 27 : L <= 16 ? 23 : L <= 24 ? 19 : L <= 34 ? 16 : 14,
+    top = i ? 92 : 30,
+    h = o(n.id),
+    bg = sceneBg(sc, c),
+    art = ``,
+    base = 228;
+  if (!P.gnd.length && !P.sky.length) {
+    let A = a[n.motif] || a.book;
+    let fy = top + 6, fs = Math.min(140, 230 - fy);
+    art = `<rect x="${100 - fs / 2 - 6}" y="${fy - 6}" width="${fs + 12}" height="${fs + 12}" rx="10" fill="#fff" stroke="#0000001f"/><svg x="${100 - fs / 2}" y="${fy}" width="${fs}" height="${fs}" viewBox="0 0 200 210" preserveAspectRatio="xMidYMid slice">${A(r)}</svg>`;
+  } else {
+    P.sky.forEach((k) => {
+      art += `<g transform="translate(${h % 2 ? 128 : 22} ${top + 2}) scale(.8)">${IC[k](r)}</g>`;
+    });
+    let g = P.gnd,
+      one = (k, cx, sc2, by) => `<g transform="translate(${cx - 30 * sc2} ${by - 60 * sc2}) scale(${sc2})">${IC[k](r)}</g>`;
+    if (g.length === 1) art += one(g[0], 100, BIG_IC.has(g[0]) ? 2.3 : 2.1, base + (BIG_IC.has(g[0]) ? 6 : 0));
+    else if (g.length === 2) {
+      let [x1, x2] = h % 2 ? [78, 156] : [122, 46];
+      art += one(g[1], x2, BIG_IC.has(g[1]) ? 1.5 : 1.15, base - 4) + one(g[0], x1, BIG_IC.has(g[0]) ? 2 : 1.85, base + 4);
+    }
+  }
+  return `<svg viewBox="0 0 200 270" role="img" aria-label="${e(l)} 표지" style="display:block;width:100%;height:auto"><rect width="200" height="270" style="fill:${sky}"/><svg x="0" y="${top}" width="200" height="${270 - top}" viewBox="60 ${sc === `in` ? 20 : 30} 200 150" preserveAspectRatio="xMidYMax slice">${bg}</svg>${art}${i ? `<foreignObject x="10" y="6" width="180" height="84"><div xmlns="http://www.w3.org/1999/xhtml" style="height:84px;display:flex;align-items:center;justify-content:center;text-align:center;color:${ink};font:400 ${u}px/1.12 Jua,Andika,sans-serif;overflow:hidden;word-break:break-word;text-shadow:0 2px 0 ${sc === `night` ? `#0006` : `#fff9`}">${e(l)}</div></foreignObject>` : ``}<rect x="0.5" y="0.5" width="199" height="269" fill="none" stroke="#0000001a"/></svg>`;
 }
 function c(e) {
   return `<svg viewBox="0 0 200 270" aria-hidden="true" style="display:block;width:100%;height:auto"><rect width="200" height="270" style="fill:color-mix(in srgb,${e} 18%,#fff)"/>${[0, 1, 2, 3, 4].map((t) => `<rect x="${34 + t * 27}" y="${70 + (t % 3) * 14}" width="22" height="${170 - (t % 3) * 14}" rx="3" fill="${e}" opacity="${1 - t * 0.13}"/>`).join(``)}<rect y="240" width="200" height="30" fill="${e}"/></svg>`;
@@ -2604,7 +2661,7 @@ function bookNames(book) {
   }
   return (book._names = out);
 }
-function pagePic(book, idx, color) {
+function pagePic(book, idx, color, cv) {
   let text = book.pages[idx] || ``,
     order = text.toLowerCase().match(/[a-z]+/g) || [],
     words = new Set(order),
@@ -2628,12 +2685,13 @@ function pagePic(book, idx, color) {
       return `<svg viewBox="0 0 320 180" role="img" aria-label="${idx + 1}쪽 그림"><rect width="320" height="180" fill="${bgc}"/><g transform="${flip ? `translate(320 0) scale(-1 1)` : ``}"><svg x="${60 + (hash % 3) * 20}" y="0" width="180" height="180" viewBox="0 0 200 210" preserveAspectRatio="xMidYMid meet">${art}</svg></g></svg>`;
     }
   }
-  let sky = picked.filter(([k]) => SKY_IC.has(k)).slice(0, 2),
-    gnd = picked.filter(([k]) => !SKY_IC.has(k)).slice(0, 3),
+  let sky = picked.filter(([k]) => SKY_IC.has(k)).slice(0, cv ? 1 : 2),
+    gnd = picked.filter(([k]) => !SKY_IC.has(k)).slice(0, cv ? 2 : 3),
     scene = pageScene(words);
   scene === `out` && book.motif === `rain` && (scene = `rain`);
   scene === `out` && book.motif === `snow` && (scene = `snow`);
   (scene === `out` || scene === `night` || scene === `in`) && gnd.some(([k]) => WATER_IC.has(k)) && (scene = `pond`);
+  cv && (cv.scene = scene);
   let out = sceneBg(scene, bgc),
     base = scene === `sea` ? 166 : 164;
   sky.forEach(([k], i) => {
@@ -4239,7 +4297,7 @@ function x6Lib() {
 }
 function x6Card(x, i) {
   let l = O(x.level), st = I(x.id), n = Object.values(st).filter(Boolean).length;
-  return `<button class="dcard" data-info="${x.id}"><span class="dcov">${s(x, l?.color || `#888`, !1)}<span class="lvb">LEVEL ${x.level}</span>${n === de.length ? `<span class="dok" aria-label="모든 단계 끝">✓</span>` : ``}</span><span class="dt"><b>${i + 1}.</b> <span class="en">${b(x.title)}</span></span>${E.books[x.id] ? `<span class="dprog" aria-label="${n} / ${de.length}단계">${de.map(([k]) => `<i class="${st[k] ? `on` : ``}"></i>`).join(``)}</span>` : ``}</button>`;
+  return `<button class="dcard" data-info="${x.id}"><span class="dcov">${s(x, l?.color || `#888`)}<span class="lvb">LEVEL ${x.level}</span>${n === de.length ? `<span class="dok" aria-label="모든 단계 끝">✓</span>` : ``}</span><span class="dt"><b>${i + 1}.</b> <span class="en">${b(x.title)}</span></span>${E.books[x.id] ? `<span class="dprog" aria-label="${n} / ${de.length}단계">${de.map(([k]) => `<i class="${st[k] ? `on` : ``}"></i>`).join(``)}</span>` : ``}</button>`;
 }
 var x6Wc = (bk) => bk.words || bk.pages.join(` `).split(/\s+/).length;
 async function x6Info(id) {
