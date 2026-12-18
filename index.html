@@ -1720,8 +1720,8 @@ table.t th {
 .pmfg{animation-timing-function:ease-in-out;animation-iteration-count:infinite;will-change:transform}
 .pmsway{animation-name:pmsway}
 .pmbreathe{animation-name:pmbreathe}
-@keyframes pmsway{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg)}}
-@keyframes pmbreathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.012,1.035)}}
+@keyframes pmsway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes pmbreathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.025,1.07)}}
 @media (prefers-reduced-motion:reduce){.pmfg{animation:none}}
 </style>
 <script>
@@ -1941,7 +1941,7 @@ function pageMedia(book, idx, color, still) {
   if (!still && !m.mp4 && m.fg && m.bg && Array.isArray(mo)) {
     let h = o(book.id + `#` + idx),
       kind = mo[2] === `b` ? `pmbreathe` : mo[2] === `s` ? `pmsway` : [`pmsway`, `pmbreathe`, `pmsway`][h % 3],
-      dur = (2.8 + (h % 7) * 0.25).toFixed(2);
+      dur = (2.2 + (h % 7) * 0.2).toFixed(2);
     return `<div class="pmv" role="img" aria-label="${idx + 1}쪽 그림" style="${st};position:relative;overflow:hidden"><img src="${f}.bg.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><img src="${f}.fg.webp" alt="" class="pmfg ${kind}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:${+mo[0]}% ${+mo[1]}%;animation-duration:${dur}s;animation-delay:-${(h % 5) * 0.4}s"></div>`;
   }
   return m.mp4 && !still

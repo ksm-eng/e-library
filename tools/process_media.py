@@ -69,7 +69,7 @@ def motion_layers(src: Path, pg: Path, name: str, motion: dict) -> bool:
         return False
     rgb = np.array(im)
     Image.fromarray(np.dstack([rgb, (a * keep).astype(np.uint8)]), "RGBA").save(pg / f"{name}.fg.webp", "WEBP", quality=80, method=6)
-    hole = cv2.dilate(keep * 255, np.ones((15, 15), np.uint8))
+    hole = cv2.dilate(keep * 255, np.ones((27, 27), np.uint8))
     bg = cv2.inpaint(cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR), hole, 9, cv2.INPAINT_TELEA)
     Image.fromarray(cv2.cvtColor(bg, cv2.COLOR_BGR2RGB)).save(pg / f"{name}.bg.webp", "WEBP", quality=78, method=6)
     motion[name] = [round((x + w / 2) / 9.6, 1), round(min(y + h, 540) / 5.4, 1), "b" if y + h >= 497 else motion_kind(keep[y:y + h, x:x + w])]
