@@ -28,6 +28,10 @@
 2. 내지를 움직이게 하려면, 만든 그림을 다시 올리고 "움직임 요청문"을 붙여 넣어 짧은 영상을 만들어요.
 3. 파일 이름을 위 표처럼 바꿔 GitHub의 `upload` 폴더에 올려요 (**Add file → Upload files**).
 4. Claude에게 "upload 폴더 처리해 줘"라고 말해요. Claude는 `python3 tools/process_media.py .`를 실행해요.
+5. 처리 후 원본 그림은 저장소 기록에서도 지워요 (선생님이 허락함, 2026-12-18). 원본은 선생님 컴퓨터에 보관해요.
+   Claude가 할 일: 전체 기록을 받은 저장소에서
+   `git filter-repo --force --invert-paths --path-regex '^(upload/)?[^/]*[Ll][1-9][-_ ]?[0-9]{3}[^/]*\.([Pp][Nn][Gg]|[Jj][Pp][Ee]?[Gg]|[Mm][Oo][Vv]|[Mm][Pp]4|[Mm]4[Vv]|[Ww][Ee][Bb][Mm])$'`
+   를 실행한 뒤 `git push --force origin main`.
 
 그림이나 영상이 없는 책과 쪽은 앱이 그린 그림을 그대로 보여 줘요.
 영상이 있는 쪽은 그 쪽을 펼쳤을 때 소리 없이 반복 재생돼요. 퀴즈에서는 그림으로 보여 줘요.
