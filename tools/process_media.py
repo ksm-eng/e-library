@@ -8,6 +8,12 @@ Names (case does not matter, extra words are fine):
   L1-000-p01.mp4 / .mov     -> page 1  pages/L1-000-p01.mp4    (960x540, silent, max 8 s)
                                        + pages/L1-000-p01.webp poster if none exists
 Also accepted for pages: "L1-000 p1", "L1-000_page01", "L1-000-1".
+
+For each page picture it also tries to cut out the main character (rembg) so the app
+can sway it gently: pages/<name>.fg.webp (character on a transparent canvas),
+pages/<name>.bg.webp (picture with the character painted out) and its pivot point
+in pages/motion.json. Pictures where no clear character is found get no motion.
+Use --no-motion <name> (e.g. L1-000-p03) to remove the motion layers of a page.
 Rebuilds covers/index.json and pages/index.json. Converted originals are removed;
 files it cannot match or convert stay in upload/ and are listed.
 """
@@ -33,6 +39,43 @@ def save_img(src: Path, dst: Path, size) -> None:
         im.save(dst, "WEBP", quality=78, method=6)
 
 
+_SESSION = None
+
+
+def motion_layers(src: Path, pg: Path, name: str, motion: dict) -> bool:
+    """Cut out the main character. Returns False when rembg is missing or no clear subject."""
+    global _SESSION
+    try:
+        import cv2
+        import numpy as np
+        from rembg import new_session, remove
+    except ImportError:
+        return False
+    if _SESSION is None:
+        _SESSION = new_session("isnet-general-use")
+    with Image.open(src) as im:
+        im = ImageOps.fit(ImageOps.exif_transpose(im).convert("RGB"), (960, 540), Image.LANCZOS)
+    a = np.array(remove(im, session=_SESSION, only_mask=True).convert("L"))
+    m = (a > 128).astype(np.uint8)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(m)
+    if n <= 1:
+        return False
+    big = 1 + int(np.argmax(st[1:, cv2.CC_STAT_AREA]))
+    keep = (lab == big).astype(np.uint8)
+    x, y, w, h = (int(v) for v in st[big, :4])
+    frac = keep.sum() / keep.size
+    edges = (x <= 2) + (y <= 2) + (x + w >= 958) + (y + h >= 538)
+    if frac < 0.01 or frac > 0.5 or edges >= 3 or w > 900:
+        return False
+    rgb = np.array(im)
+    Image.fromarray(np.dstack([rgb, (a * keep).astype(np.uint8)]), "RGBA").save(pg / f"{name}.fg.webp", "WEBP", quality=80, method=6)
+    hole = cv2.dilate(keep * 255, np.ones((15, 15), np.uint8))
+    bg = cv2.inpaint(cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR), hole, 9, cv2.INPAINT_TELEA)
+    Image.fromarray(cv2.cvtColor(bg, cv2.COLOR_BGR2RGB)).save(pg / f"{name}.bg.webp", "WEBP", quality=78, method=6)
+    motion[name] = [round((x + w / 2) / 9.6, 1), round(min(y + h, 540) / 5.4, 1)]
+    return True
+
+
 def save_vid(src: Path, dst: Path, poster: Path) -> None:
     vf = "scale=960:540:force_original_aspect_ratio=increase,crop=960:540,fps=24"
     subprocess.run(
@@ -53,7 +96,13 @@ def main(site: Path) -> None:
     up, cov, pg = site / "upload", site / "covers", site / "pages"
     cov.mkdir(exist_ok=True)
     pg.mkdir(exist_ok=True)
-    done, skipped = [], []
+    done, skipped, moving = [], [], []
+    mfile = pg / "motion.json"
+    motion = json.loads(mfile.read_text()) if mfile.exists() else {}
+    for off in OFF:
+        motion.pop(off, None)
+        for suf in (".fg.webp", ".bg.webp"):
+            (pg / f"{off}{suf}").unlink(missing_ok=True)
     for f in sorted(up.glob("*")) if up.exists() else []:
         ext = f.suffix.lower()
         if ext not in IMG | VID:
@@ -65,6 +114,8 @@ def main(site: Path) -> None:
                 name = f"{m.group(1).upper()}-{m.group(2)}-p{int(m.group(3)):02d}"
                 if ext in IMG:
                     save_img(f, pg / f"{name}.webp", (960, 540))
+                    if name not in OFF and motion_layers(f, pg, name, motion):
+                        moving.append(name)
                 else:
                     save_vid(f, pg / f"{name}.mp4", pg / f"{name}.webp")
             else:
@@ -83,9 +134,18 @@ def main(site: Path) -> None:
     pages = sorted(p.name for p in pg.iterdir() if p.suffix in {".webp", ".mp4"})
     (cov / "index.json").write_text(json.dumps(covers), encoding="utf-8")
     (pg / "index.json").write_text(json.dumps(pages), encoding="utf-8")
-    print(json.dumps({"converted": done, "not_matched": skipped, "covers": len(covers),
-                      "page_files": len(pages)}, ensure_ascii=False))
+    motion = {k: v for k, v in motion.items() if (pg / f"{k}.fg.webp").exists()}
+    mfile.write_text(json.dumps(motion, sort_keys=True), encoding="utf-8")
+    print(json.dumps({"converted": done, "with_motion": moving, "not_matched": skipped, "covers": len(covers),
+                      "page_files": len(pages), "moving_pages": len(motion)}, ensure_ascii=False))
 
+
+OFF = set()
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]))
+    args = sys.argv[1:]
+    while "--no-motion" in args:
+        i = args.index("--no-motion")
+        OFF.add(args[i + 1].upper().replace("-P", "-p"))
+        del args[i:i + 2]
+    main(Path(args[0]))
