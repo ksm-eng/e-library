@@ -1898,6 +1898,36 @@ var COV = new Set();
       .catch(() => {});
   } catch {}
 })();
+var PGM = {};
+(function pgInit() {
+  try {
+    if (location.protocol === `file:`) return;
+    fetch(`pages/index.json`, { cache: `no-cache` })
+      .then((r) => (r.ok ? r.json() : []))
+      .then((a) => {
+        if (!Array.isArray(a) || !a.length) return;
+        for (let f of a) {
+          let m = /^(L\d-\d{3})-p(\d{2})\.(webp|mp4)$/.exec(String(f));
+          if (!m) continue;
+          let k = m[1] + `/` + (+m[2] - 1);
+          (PGM[k] = PGM[k] || {})[m[3]] = 1;
+        }
+        setTimeout(() => { try { P(); } catch {} }, 0);
+      })
+      .catch(() => {});
+  } catch {}
+})();
+function pageMedia(book, idx, color, still) {
+  let m = PGM[book.id + `/` + idx];
+  if (!m) return pagePic(book, idx, color);
+  let f = `pages/${e(book.id)}-p${String(idx + 1).padStart(2, `0`)}`,
+    st = `display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:#e8edf3`;
+  return m.mp4 && !still
+    ? `<video src="${f}.mp4"${m.webp ? ` poster="${f}.webp"` : ``} muted autoplay loop playsinline disablepictureinpicture preload="auto" aria-label="${idx + 1}쪽 그림" style="${st}"></video>`
+    : m.webp
+      ? `<img src="${f}.webp" alt="${idx + 1}쪽 그림" loading="lazy" style="${st}">`
+      : pagePic(book, idx, color);
+}
 function coverImg(n, i) {
   let l = n.title || ``,
     L = l.length,
@@ -3407,7 +3437,7 @@ function Be() {
     off = 0,
     leaves = sp.shown
       .map((pi) => {
-        let h = `<article class="leaf"><div class="pic">${pagePic(e, pi, t.color)}</div><p class="text">${Re(e.pages[pi], e, off)}</p><div class="pno">${pi + 1}</div></article>`;
+        let h = `<article class="leaf"><div class="pic">${pageMedia(e, pi, t.color)}</div><p class="text">${Re(e.pages[pi], e, off)}</p><div class="pno">${pi + 1}</div></article>`;
         return (off += senSplit(e.pages[pi]).length), h;
       })
       .join(``);
@@ -3739,7 +3769,7 @@ function Ge() {
   <div class="quiz">${qz
     .map((q, n) =>
       q.type === `word`
-        ? `<div class="q qw"><span class="note">${n + 1}. 그림을 보고 옳은 단어를 골라요 · <span class="en">Choose the right word.</span></span><div class="qwrow"><div class="qpic">${pagePic(bk, q.pi, col)}</div><p class="en qsent">${b(q.pre)}<span class="qch">(${q.options.map((_s, ri) => btn(q, n, ri)).join(`<span class="sl">/</span>`)})</span>${b(q.post)}</p></div></div>`
+        ? `<div class="q qw"><span class="note">${n + 1}. 그림을 보고 옳은 단어를 골라요 · <span class="en">Choose the right word.</span></span><div class="qwrow"><div class="qpic">${pageMedia(bk, q.pi, col, !0)}</div><p class="en qsent">${b(q.pre)}<span class="qch">(${q.options.map((_s, ri) => btn(q, n, ri)).join(`<span class="sl">/</span>`)})</span>${b(q.post)}</p></div></div>`
         : `<div class="q"><span class="note">${n + 1}. ${q.type === `comprehension` ? `내용 이해` : `어휘`}</span><p>${b(q.question)}</p><div class="opts">${q.options.map((_s, ri) => btn(q, n, ri)).join(``)}</div></div>`,
     )
     .join(``)}

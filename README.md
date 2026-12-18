@@ -5,17 +5,29 @@
 ## 폴더
 
 - `index.html`: 앱 전체(책 데이터 포함)
-- `covers/`: 웹에 보이는 표지 그림(`L1-000.webp` 모양)과 목록 `index.json`
-- `upload/`: 새 표지 그림을 올리는 곳
-- `cover-kit/cover-prompts.csv`: 책마다 ChatGPT에 붙여 넣을 표지 그림 요청문
-- `tools/process_covers.py`: `upload/`의 그림을 작은 WebP 표지로 바꾸고 목록을 다시 만드는 스크립트
+- `covers/`: 표지 그림(`L1-000.webp`)과 목록 `index.json`
+- `pages/`: 내지 그림(`L1-000-p01.webp`)과 짧은 영상(`L1-000-p01.mp4`), 목록 `index.json`
+- `upload/`: 새 그림과 영상을 올리는 곳
+- `cover-kit/cover-prompts.csv`: 책마다 표지 그림 요청문
+- `cover-kit/page-prompts-L1.csv` ~ `L7.csv`: 쪽마다 내지 그림 요청문과 움직임 요청문
+- `tools/process_media.py`: `upload/`의 파일을 웹용으로 줄이고 목록을 다시 만드는 스크립트
 
-## 표지 그림 넣는 순서
+## 파일 이름
 
-1. `cover-kit/cover-prompts.csv`에서 책의 요청문을 복사해 ChatGPT에 붙여 넣어요.
-2. 그림을 저장할 때 파일 이름을 책 번호로 해요. 예: `L1-000.png`
-3. GitHub에서 `upload` 폴더로 들어가 **Add file → Upload files**로 올려요.
-4. Claude에게 "upload 폴더 그림 처리해 줘"라고 말해요.
-   Claude는 `python3 tools/process_covers.py .`를 실행해서 `covers/`에 표지를 만들고, 원본은 지워요.
+| 무엇 | 이름 예 | 모양 |
+|---|---|---|
+| 표지 그림 | `L1-000.png` | 세로 2:3 |
+| 내지 그림 | `L1-000-p01.png` (1쪽) | 가로 16:9 |
+| 내지 영상 | `L1-000-p01.mp4` (1쪽) | 가로 16:9, 8초까지, 소리는 빠져요 |
 
-그림이 없는 책은 앱이 그린 표지를 그대로 보여 줘요.
+이름 뒤에 다른 말이 붙어도 괜찮아요. 예: `L1-000-p01 Sam.png`
+
+## 넣는 순서
+
+1. 요청문 목록에서 요청문을 복사해 ChatGPT나 Gemini에 붙여 넣어요.
+2. 내지를 움직이게 하려면, 만든 그림을 다시 올리고 "움직임 요청문"을 붙여 넣어 짧은 영상을 만들어요.
+3. 파일 이름을 위 표처럼 바꿔 GitHub의 `upload` 폴더에 올려요 (**Add file → Upload files**).
+4. Claude에게 "upload 폴더 처리해 줘"라고 말해요. Claude는 `python3 tools/process_media.py .`를 실행해요.
+
+그림이나 영상이 없는 책과 쪽은 앱이 그린 그림을 그대로 보여 줘요.
+영상이 있는 쪽은 그 쪽을 펼쳤을 때 소리 없이 반복 재생돼요. 퀴즈에서는 그림으로 보여 줘요.
