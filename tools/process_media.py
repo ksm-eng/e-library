@@ -68,12 +68,22 @@ def motion_layers(src: Path, pg: Path, name: str, motion: dict) -> bool:
     if frac < 0.01 or frac > 0.5 or edges >= 3 or w > 900:
         return False
     rgb = np.array(im)
-    Image.fromarray(np.dstack([rgb, solid_alpha(a, keep)]), "RGBA").save(pg / f"{name}.fg.webp", "WEBP", quality=80, method=6)
-    hole = cv2.dilate(keep * 255, np.ones((27, 27), np.uint8))
-    bg = cv2.inpaint(cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR), hole, 9, cv2.INPAINT_TELEA)
-    Image.fromarray(cv2.cvtColor(bg, cv2.COLOR_BGR2RGB)).save(pg / f"{name}.bg.webp", "WEBP", quality=78, method=6)
+    alpha = solid_alpha(a, keep)
+    Image.fromarray(np.dstack([rgb, alpha]), "RGBA").save(pg / f"{name}.fg.webp", "WEBP", quality=80, method=6)
+    make_bg(rgb, keep, alpha).save(pg / f"{name}.bg.webp", "WEBP", quality=78, method=6)
     motion[name] = [round((x + w / 2) / 9.6, 1), round(min(y + h, 540) / 5.4, 1), "b" if y + h >= 497 else motion_kind(keep[y:y + h, x:x + w])]
     return True
+
+
+def make_bg(rgb, keep, alpha):
+    """Background without the character: fill where it stood, keep the original picture around it."""
+    import cv2
+    import numpy as np
+    hole = cv2.dilate(keep * 255, np.ones((27, 27), np.uint8))
+    bg = cv2.cvtColor(cv2.inpaint(cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR), hole, 9, cv2.INPAINT_TELEA), cv2.COLOR_BGR2RGB)
+    body = cv2.dilate((alpha > 160).astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
+    bg[~body] = rgb[~body]
+    return Image.fromarray(bg)
 
 
 def solid_alpha(a, keep):
