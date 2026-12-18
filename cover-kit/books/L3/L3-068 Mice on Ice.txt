@@ -1,0 +1,55 @@
+Mice on Ice (L3-068) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-068.png
+Story: "Mice on Ice". Main characters: mice. Setting: on a frozen pond. Show this moment from the beginning of the story: The ice began to crack. Match these details from the first page: "It is winter. The pond is frozen." Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-068-p01.png   (쪽 글: It is winter. The pond is frozen.)
+Picture-book page illustration for "Mice on Ice", page 1. Characters in this book: mice. Setting: on a frozen pond. Illustrate exactly what this page says: "It is winter. The pond is frozen." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-068-p02.png   (쪽 글: "Let's slide on the ice!" say the mice. They put on tiny skates.)
+Picture-book page illustration for "Mice on Ice", page 2. Characters in this book: mice. Setting: on a frozen pond. Illustrate exactly what this page says: ""Let's slide on the ice!" say the mice. They put on tiny skates." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-068-p03.png   (쪽 글: The mice glide across the ice. They spin and twirl.)
+Picture-book page illustration for "Mice on Ice", page 3. Characters in this book: mice. Setting: on a frozen pond. Illustrate exactly what this page says: "The mice glide across the ice. They spin and twirl." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-068-p04.png   (쪽 글: They slide on their bellies. Whee!)
+Picture-book page illustration for "Mice on Ice", page 4. Characters in this book: mice. Setting: on a frozen pond. Illustrate exactly what this page says: "They slide on their bellies. Whee!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-068-p05.png   (쪽 글: Little Bryce goes to the far side of the pond. "The ice is nice and smooth here!" he calls.)
+Picture-book page illustration for "Mice on Ice", page 5. Characters in this book: mice. Setting: on a frozen pond. Illustrate exactly what this page says: "Little Bryce goes to the far side of the pond. "The ice is nice and smooth here!" he calls." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-068-p06.png   (쪽 글: Then there is a sound. Crack!)
+Picture-book page illustration for "Mice on Ice", page 6. Characters in this book: mice. Setting: on a frozen pond. Illustrate exactly what this page says: "Then there is a sound. Crack!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-068-p07.png   (쪽 글: A line runs across the ice under Bryce. The ice is thin there!)
+Picture-book page illustration for "Mice on Ice", page 7. Characters in this book: mice. Setting: on a frozen pond. Illustrate exactly what this page says: "A line runs across the ice under Bryce. The ice is thin there!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-068-p08.png   (쪽 글: "Do not move!" says Bryce's big sister, Iris. "Lie down flat.)
+Picture-book page illustration for "Mice on Ice", page 8. Characters in this book: mice. Setting: on a frozen pond. Illustrate exactly what this page says: ""Do not move!" says Bryce's big sister, Iris. "Lie down flat." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-068-p09.png   (쪽 글: We will get you.")
+Picture-book page illustration for "Mice on Ice", page 9. Characters in this book: mice. Setting: on a frozen pond. Illustrate exactly what this page says: "We will get you."" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-068-p10.png   (쪽 글: The mice make a chain. They lie on the ice and hold tails.)
+Picture-book page illustration for "Mice on Ice", page 10. Characters in this book: mice. Setting: on a frozen pond. Illustrate exactly what this page says: "The mice make a chain. They lie on the ice and hold tails." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-068-p11.png   (쪽 글: Iris is at the front. She reaches out to Bryce.)
+Picture-book page illustration for "Mice on Ice", page 11. Characters in this book: mice. Setting: on a frozen pond. Illustrate exactly what this page says: "Iris is at the front. She reaches out to Bryce." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-068-p12.png   (쪽 글: Bryce grabs her paw. The mice pull and pull.)
+Picture-book page illustration for "Mice on Ice", page 12. Characters in this book: mice. Setting: on a frozen pond. Illustrate exactly what this page says: "Bryce grabs her paw. The mice pull and pull." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-068-p13.png   (쪽 글: They slide Bryce off the thin ice to the safe side.)
+Picture-book page illustration for "Mice on Ice", page 13. Characters in this book: mice. Setting: on a frozen pond. Illustrate exactly what this page says: "They slide Bryce off the thin ice to the safe side." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-068-p14.png   (쪽 글: "That was close," says Bryce. "From now on, we stay where the ice is thick.")
+Picture-book page illustration for "Mice on Ice", page 14. Characters in this book: mice. Setting: on a frozen pond. Illustrate exactly what this page says: ""That was close," says Bryce. "From now on, we stay where the ice is thick."" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-068-p15.png   (쪽 글: All the mice agree.)
+Picture-book page illustration for "Mice on Ice", page 15. Characters in this book: mice. Setting: on a frozen pond. Illustrate exactly what this page says: "All the mice agree." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

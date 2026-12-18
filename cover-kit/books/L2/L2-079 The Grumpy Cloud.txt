@@ -1,0 +1,52 @@
+The Grumpy Cloud (L2-079) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-079.png
+Story: "The Grumpy Cloud". Main characters: a grumpy cloud, the kids. Setting: over a town. Show this moment from the beginning of the story: The cloud was grumpy and rained a lot. Match these details from the first page: "Grump is a cloud. He is a gray, grumpy cloud." Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-079-p01.png   (쪽 글: Grump is a cloud. He is a gray, grumpy cloud.)
+Picture-book page illustration for "The Grumpy Cloud", page 1. Characters in this book: a grumpy cloud, the kids. Setting: over a town. Illustrate exactly what this page says: "Grump is a cloud. He is a gray, grumpy cloud." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-079-p02.png   (쪽 글: He drifts over the town. "Hmph!")
+Picture-book page illustration for "The Grumpy Cloud", page 2. Characters in this book: a grumpy cloud, the kids. Setting: over a town. Illustrate exactly what this page says: "He drifts over the town. "Hmph!"" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-079-p03.png   (쪽 글: Grump is so grumpy that he dumps rain on the town. Splish!)
+Picture-book page illustration for "The Grumpy Cloud", page 3. Characters in this book: a grumpy cloud, the kids. Setting: over a town. Illustrate exactly what this page says: "Grump is so grumpy that he dumps rain on the town. Splish!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-079-p04.png   (쪽 글: "Now they will be grumpy, too!")
+Picture-book page illustration for "The Grumpy Cloud", page 4. Characters in this book: a grumpy cloud, the kids. Setting: over a town. Illustrate exactly what this page says: ""Now they will be grumpy, too!"" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-079-p05.png   (쪽 글: But the kids run out with boots and umbrellas. They stomp in the puddles.)
+Picture-book page illustration for "The Grumpy Cloud", page 5. Characters in this book: a grumpy cloud, the kids. Setting: over a town. Illustrate exactly what this page says: "But the kids run out with boots and umbrellas. They stomp in the puddles." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-079-p06.png   (쪽 글: They grin and spin.)
+Picture-book page illustration for "The Grumpy Cloud", page 6. Characters in this book: a grumpy cloud, the kids. Setting: over a town. Illustrate exactly what this page says: "They grin and spin." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-079-p07.png   (쪽 글: Grump dumps more rain. The kids float boats made of paper.)
+Picture-book page illustration for "The Grumpy Cloud", page 7. Characters in this book: a grumpy cloud, the kids. Setting: over a town. Illustrate exactly what this page says: "Grump dumps more rain. The kids float boats made of paper." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-079-p08.png   (쪽 글: A girl looks up. "Thank you, cloud!)
+Picture-book page illustration for "The Grumpy Cloud", page 8. Characters in this book: a grumpy cloud, the kids. Setting: over a town. Illustrate exactly what this page says: "A girl looks up. "Thank you, cloud!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-079-p09.png   (쪽 글: Rain days are the best!")
+Picture-book page illustration for "The Grumpy Cloud", page 9. Characters in this book: a grumpy cloud, the kids. Setting: over a town. Illustrate exactly what this page says: "Rain days are the best!"" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-079-p10.png   (쪽 글: Grump blinks. No one has ever thanked him.)
+Picture-book page illustration for "The Grumpy Cloud", page 10. Characters in this book: a grumpy cloud, the kids. Setting: over a town. Illustrate exactly what this page says: "Grump blinks. No one has ever thanked him." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-079-p11.png   (쪽 글: He feels a warm glow in his fluffy middle.)
+Picture-book page illustration for "The Grumpy Cloud", page 11. Characters in this book: a grumpy cloud, the kids. Setting: over a town. Illustrate exactly what this page says: "He feels a warm glow in his fluffy middle." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L2-079-p12.png   (쪽 글: The sun peeks out. Grump is not grumpy now.)
+Picture-book page illustration for "The Grumpy Cloud", page 12. Characters in this book: a grumpy cloud, the kids. Setting: over a town. Illustrate exactly what this page says: "The sun peeks out. Grump is not grumpy now." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L2-079-p13.png   (쪽 글: A rainbow stretches from him to the hill. The kids clap and point.)
+Picture-book page illustration for "The Grumpy Cloud", page 13. Characters in this book: a grumpy cloud, the kids. Setting: over a town. Illustrate exactly what this page says: "A rainbow stretches from him to the hill. The kids clap and point." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[14쪽] 파일 이름: L2-079-p14.png   (쪽 글: Grump grins a big, gray grin.)
+Picture-book page illustration for "The Grumpy Cloud", page 14. Characters in this book: a grumpy cloud, the kids. Setting: over a town. Illustrate exactly what this page says: "Grump grins a big, gray grin." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

@@ -1,0 +1,55 @@
+Mike's Bike Ride (L3-007) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-007.png
+Story: "Mike's Bike Ride". Main characters: Mike, Dad. Setting: on a hill. Show this moment from the beginning of the story: Mike was scared to ride down the hill. Match these details from the first page: "Mike has a new bike. It is white with a red stripe." Do not show the ending. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-007-p01.png   (쪽 글: Mike has a new bike. It is white with a red stripe.)
+Picture-book page illustration for "Mike's Bike Ride", page 1. Characters in this book: Mike, Dad. Setting: on a hill. Illustrate exactly what this page says: "Mike has a new bike. It is white with a red stripe." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-007-p02.png   (쪽 글: He wants to ride it to the park.)
+Picture-book page illustration for "Mike's Bike Ride", page 2. Characters in this book: Mike, Dad. Setting: on a hill. Illustrate exactly what this page says: "He wants to ride it to the park." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-007-p03.png   (쪽 글: Dad rides next to him. They ride past the shops and the big pine tree.)
+Picture-book page illustration for "Mike's Bike Ride", page 3. Characters in this book: Mike, Dad. Setting: on a hill. Illustrate exactly what this page says: "Dad rides next to him. They ride past the shops and the big pine tree." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-007-p04.png   (쪽 글: Then they come to a hill. It is a big, wide hill. Mike stops.)
+Picture-book page illustration for "Mike's Bike Ride", page 4. Characters in this book: Mike, Dad. Setting: on a hill. Illustrate exactly what this page says: "Then they come to a hill. It is a big, wide hill. Mike stops." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-007-p05.png   (쪽 글: "I am scared," he says.)
+Picture-book page illustration for "Mike's Bike Ride", page 5. Characters in this book: Mike, Dad. Setting: on a hill. Illustrate exactly what this page says: ""I am scared," he says." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-007-p06.png   (쪽 글: "Hold the brakes," says Dad. "Go slow.)
+Picture-book page illustration for "Mike's Bike Ride", page 6. Characters in this book: Mike, Dad. Setting: on a hill. Illustrate exactly what this page says: ""Hold the brakes," says Dad. "Go slow." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-007-p07.png   (쪽 글: I will ride right behind you.")
+Picture-book page illustration for "Mike's Bike Ride", page 7. Characters in this book: Mike, Dad. Setting: on a hill. Illustrate exactly what this page says: "I will ride right behind you."" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-007-p08.png   (쪽 글: Mike takes a deep breath. He pushes off.)
+Picture-book page illustration for "Mike's Bike Ride", page 8. Characters in this book: Mike, Dad. Setting: on a hill. Illustrate exactly what this page says: "Mike takes a deep breath. He pushes off." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-007-p09.png   (쪽 글: The bike rolls down the hill. He squeezes the brakes.)
+Picture-book page illustration for "Mike's Bike Ride", page 9. Characters in this book: Mike, Dad. Setting: on a hill. Illustrate exactly what this page says: "The bike rolls down the hill. He squeezes the brakes." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-007-p10.png   (쪽 글: The wind is in his face. He feels like he can fly.)
+Picture-book page illustration for "Mike's Bike Ride", page 10. Characters in this book: Mike, Dad. Setting: on a hill. Illustrate exactly what this page says: "The wind is in his face. He feels like he can fly." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-007-p11.png   (쪽 글: He does not want to hide now!)
+Picture-book page illustration for "Mike's Bike Ride", page 11. Characters in this book: Mike, Dad. Setting: on a hill. Illustrate exactly what this page says: "He does not want to hide now!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-007-p12.png   (쪽 글: At the bottom, Mike stops. He has a big smile.)
+Picture-book page illustration for "Mike's Bike Ride", page 12. Characters in this book: Mike, Dad. Setting: on a hill. Illustrate exactly what this page says: "At the bottom, Mike stops. He has a big smile." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-007-p13.png   (쪽 글: "Can we do it one more time?")
+Picture-book page illustration for "Mike's Bike Ride", page 13. Characters in this book: Mike, Dad. Setting: on a hill. Illustrate exactly what this page says: ""Can we do it one more time?"" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-007-p14.png   (쪽 글: Dad laughs. "You can ride that hill five times if you like!")
+Picture-book page illustration for "Mike's Bike Ride", page 14. Characters in this book: Mike, Dad. Setting: on a hill. Illustrate exactly what this page says: "Dad laughs. "You can ride that hill five times if you like!"" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-007-p15.png   (쪽 글: And Mike rides it five times.)
+Picture-book page illustration for "Mike's Bike Ride", page 15. Characters in this book: Mike, Dad. Setting: on a hill. Illustrate exactly what this page says: "And Mike rides it five times." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

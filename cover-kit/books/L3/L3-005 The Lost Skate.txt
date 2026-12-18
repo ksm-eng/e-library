@@ -1,0 +1,58 @@
+The Lost Skate (L3-005) 그림 요청문 · 표지 1장 + 내지 16장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-005.png
+Story: "The Lost Skate". Main characters: Dale, his family, a puppy. Setting: at home. Show this moment from the beginning of the story: Dale lost one skate. Match these details from the first page: "Dale has new skates. They have his name on them." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-005-p01.png   (쪽 글: Dale has new skates. They have his name on them.)
+Picture-book page illustration for "The Lost Skate", page 1. Characters in this book: Dale, his family, a puppy. Setting: at home. Illustrate exactly what this page says: "Dale has new skates. They have his name on them." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-005-p02.png   (쪽 글: He wants to skate on the frozen pond.)
+Picture-book page illustration for "The Lost Skate", page 2. Characters in this book: Dale, his family, a puppy. Setting: at home. Illustrate exactly what this page says: "He wants to skate on the frozen pond." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-005-p03.png   (쪽 글: But one skate is missing! Dale looks in his bag.)
+Picture-book page illustration for "The Lost Skate", page 3. Characters in this book: Dale, his family, a puppy. Setting: at home. Illustrate exactly what this page says: "But one skate is missing! Dale looks in his bag." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-005-p04.png   (쪽 글: It is not there. He looks under his bed.)
+Picture-book page illustration for "The Lost Skate", page 4. Characters in this book: Dale, his family, a puppy. Setting: at home. Illustrate exactly what this page says: "It is not there. He looks under his bed." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-005-p05.png   (쪽 글: It is not there.)
+Picture-book page illustration for "The Lost Skate", page 5. Characters in this book: Dale, his family, a puppy. Setting: at home. Illustrate exactly what this page says: "It is not there." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-005-p06.png   (쪽 글: "Where can it be?" Dale asks.)
+Picture-book page illustration for "The Lost Skate", page 6. Characters in this book: Dale, his family, a puppy. Setting: at home. Illustrate exactly what this page says: ""Where can it be?" Dale asks." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-005-p07.png   (쪽 글: Mom looks in the hall. Dad looks in the car. No skate.)
+Picture-book page illustration for "The Lost Skate", page 7. Characters in this book: Dale, his family, a puppy. Setting: at home. Illustrate exactly what this page says: "Mom looks in the hall. Dad looks in the car. No skate." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-005-p08.png   (쪽 글: Dale feels sad. "I cannot skate with just one skate.")
+Picture-book page illustration for "The Lost Skate", page 8. Characters in this book: Dale, his family, a puppy. Setting: at home. Illustrate exactly what this page says: "Dale feels sad. "I cannot skate with just one skate."" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-005-p09.png   (쪽 글: He sits on the step.)
+Picture-book page illustration for "The Lost Skate", page 9. Characters in this book: Dale, his family, a puppy. Setting: at home. Illustrate exactly what this page says: "He sits on the step." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-005-p10.png   (쪽 글: Then Dale sees his dog, Maple. Maple is digging in the snow by the gate.)
+Picture-book page illustration for "The Lost Skate", page 10. Characters in this book: Dale, his family, a puppy. Setting: at home. Illustrate exactly what this page says: "Then Dale sees his dog, Maple. Maple is digging in the snow by the gate." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-005-p11.png   (쪽 글: Dale runs over. Under the snow, he sees a red lace.)
+Picture-book page illustration for "The Lost Skate", page 11. Characters in this book: Dale, his family, a puppy. Setting: at home. Illustrate exactly what this page says: "Dale runs over. Under the snow, he sees a red lace." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-005-p12.png   (쪽 글: It is his skate! Maple hid it there.)
+Picture-book page illustration for "The Lost Skate", page 12. Characters in this book: Dale, his family, a puppy. Setting: at home. Illustrate exactly what this page says: "It is his skate! Maple hid it there." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-005-p13.png   (쪽 글: "Maple, you are a bad dog!" Dale says.)
+Picture-book page illustration for "The Lost Skate", page 13. Characters in this book: Dale, his family, a puppy. Setting: at home. Illustrate exactly what this page says: ""Maple, you are a bad dog!" Dale says." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-005-p14.png   (쪽 글: But he laughs. Maple wags her tail.)
+Picture-book page illustration for "The Lost Skate", page 14. Characters in this book: Dale, his family, a puppy. Setting: at home. Illustrate exactly what this page says: "But he laughs. Maple wags her tail." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-005-p15.png   (쪽 글: Dale takes both skates to the pond. Maple comes too.)
+Picture-book page illustration for "The Lost Skate", page 15. Characters in this book: Dale, his family, a puppy. Setting: at home. Illustrate exactly what this page says: "Dale takes both skates to the pond. Maple comes too." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-005-p16.png   (쪽 글: Dale skates and Maple runs and slides on the ice.)
+Picture-book page illustration for "The Lost Skate", page 16. Characters in this book: Dale, his family, a puppy. Setting: at home. Illustrate exactly what this page says: "Dale skates and Maple runs and slides on the ice." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

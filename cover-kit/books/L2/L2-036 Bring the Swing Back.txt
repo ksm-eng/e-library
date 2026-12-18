@@ -1,0 +1,49 @@
+Bring the Swing Back (L2-036) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-036.png
+Story: "Bring the Swing Back". Main characters: the kids. Setting: at a park. Show this moment from the beginning of the story: The swing got twisted by the wind. Match these details from the first page: "The kids love the swing at the park. It hangs on a long branch." Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-036-p01.png   (쪽 글: The kids love the swing at the park. It hangs on a long branch.)
+Picture-book page illustration for "Bring the Swing Back", page 1. Characters in this book: the kids. Setting: at a park. Illustrate exactly what this page says: "The kids love the swing at the park. It hangs on a long branch." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-036-p02.png   (쪽 글: Then a big wind swings it up and up. Fling!)
+Picture-book page illustration for "Bring the Swing Back", page 2. Characters in this book: the kids. Setting: at a park. Illustrate exactly what this page says: "Then a big wind swings it up and up. Fling!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-036-p03.png   (쪽 글: The swing is stuck on the top of the branch!)
+Picture-book page illustration for "Bring the Swing Back", page 3. Characters in this book: the kids. Setting: at a park. Illustrate exactly what this page says: "The swing is stuck on the top of the branch!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-036-p04.png   (쪽 글: The kids can not get it. "We want our swing!")
+Picture-book page illustration for "Bring the Swing Back", page 4. Characters in this book: the kids. Setting: at a park. Illustrate exactly what this page says: "The kids can not get it. "We want our swing!"" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-036-p05.png   (쪽 글: The kids sing a sad song.)
+Picture-book page illustration for "Bring the Swing Back", page 5. Characters in this book: the kids. Setting: at a park. Illustrate exactly what this page says: "The kids sing a sad song." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-036-p06.png   (쪽 글: Ming has a plan. "Bring a long stick!)
+Picture-book page illustration for "Bring the Swing Back", page 6. Characters in this book: the kids. Setting: at a park. Illustrate exactly what this page says: "Ming has a plan. "Bring a long stick!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-036-p07.png   (쪽 글: Bring a string!")
+Picture-book page illustration for "Bring the Swing Back", page 7. Characters in this book: the kids. Setting: at a park. Illustrate exactly what this page says: "Bring a string!"" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-036-p08.png   (쪽 글: Hank brings a long stick. Ling brings a ball of string.)
+Picture-book page illustration for "Bring the Swing Back", page 8. Characters in this book: the kids. Setting: at a park. Illustrate exactly what this page says: "Hank brings a long stick. Ling brings a ball of string." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-036-p09.png   (쪽 글: Ming ties the string to the stick.)
+Picture-book page illustration for "Bring the Swing Back", page 9. Characters in this book: the kids. Setting: at a park. Illustrate exactly what this page says: "Ming ties the string to the stick." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-036-p10.png   (쪽 글: Ming flings the string up. It hooks the swing!)
+Picture-book page illustration for "Bring the Swing Back", page 10. Characters in this book: the kids. Setting: at a park. Illustrate exactly what this page says: "Ming flings the string up. It hooks the swing!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-036-p11.png   (쪽 글: The kids tug and tug. The swing drops. Swing, swing!)
+Picture-book page illustration for "Bring the Swing Back", page 11. Characters in this book: the kids. Setting: at a park. Illustrate exactly what this page says: "The kids tug and tug. The swing drops. Swing, swing!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L2-036-p12.png   (쪽 글: The kids sing a glad song. Ming gets the first swing. Then Hank. Then Ling.)
+Picture-book page illustration for "Bring the Swing Back", page 12. Characters in this book: the kids. Setting: at a park. Illustrate exactly what this page says: "The kids sing a glad song. Ming gets the first swing. Then Hank. Then Ling." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L2-036-p13.png   (쪽 글: Swing, kids, swing!)
+Picture-book page illustration for "Bring the Swing Back", page 13. Characters in this book: the kids. Setting: at a park. Illustrate exactly what this page says: "Swing, kids, swing!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

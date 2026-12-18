@@ -1,0 +1,52 @@
+Hide and Seek at Night (L3-011) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-011.png
+Story: "Hide and Seek at Night". Main characters: kids, a hidden friend. Setting: at a campsite at night. Show this moment from the beginning of the story: They could not find a hiding friend in the dark. Match these details from the first page: "It is night at the campsite. The moon is white and bright." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-011-p01.png   (쪽 글: It is night at the campsite. The moon is white and bright.)
+Picture-book page illustration for "Hide and Seek at Night", page 1. Characters in this book: kids, a hidden friend. Setting: at a campsite at night. Illustrate exactly what this page says: "It is night at the campsite. The moon is white and bright." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-011-p02.png   (쪽 글: "Let's play hide and seek!" says Rita.)
+Picture-book page illustration for "Hide and Seek at Night", page 2. Characters in this book: kids, a hidden friend. Setting: at a campsite at night. Illustrate exactly what this page says: ""Let's play hide and seek!" says Rita." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-011-p03.png   (쪽 글: Kyle is "it." He shuts his eyes and counts to fifty.)
+Picture-book page illustration for "Hide and Seek at Night", page 3. Characters in this book: kids, a hidden friend. Setting: at a campsite at night. Illustrate exactly what this page says: "Kyle is "it." He shuts his eyes and counts to fifty." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-011-p04.png   (쪽 글: The kids run to hide.)
+Picture-book page illustration for "Hide and Seek at Night", page 4. Characters in this book: kids, a hidden friend. Setting: at a campsite at night. Illustrate exactly what this page says: "The kids run to hide." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-011-p05.png   (쪽 글: Rita hides behind a pine tree. Simon hides inside a tent.)
+Picture-book page illustration for "Hide and Seek at Night", page 5. Characters in this book: kids, a hidden friend. Setting: at a campsite at night. Illustrate exactly what this page says: "Rita hides behind a pine tree. Simon hides inside a tent." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-011-p06.png   (쪽 글: Jade hides by the side of the lake.)
+Picture-book page illustration for "Hide and Seek at Night", page 6. Characters in this book: kids, a hidden friend. Setting: at a campsite at night. Illustrate exactly what this page says: "Jade hides by the side of the lake." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-011-p07.png   (쪽 글: "Ready or not, here I come!" Kyle calls.)
+Picture-book page illustration for "Hide and Seek at Night", page 7. Characters in this book: kids, a hidden friend. Setting: at a campsite at night. Illustrate exactly what this page says: ""Ready or not, here I come!" Kyle calls." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-011-p08.png   (쪽 글: He finds Simon in the tent. He finds Rita by the pine.)
+Picture-book page illustration for "Hide and Seek at Night", page 8. Characters in this book: kids, a hidden friend. Setting: at a campsite at night. Illustrate exactly what this page says: "He finds Simon in the tent. He finds Rita by the pine." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-011-p09.png   (쪽 글: But where is Jade? It is very dark by the lake.)
+Picture-book page illustration for "Hide and Seek at Night", page 9. Characters in this book: kids, a hidden friend. Setting: at a campsite at night. Illustrate exactly what this page says: "But where is Jade? It is very dark by the lake." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-011-p10.png   (쪽 글: Kyle cannot see a thing.)
+Picture-book page illustration for "Hide and Seek at Night", page 10. Characters in this book: kids, a hidden friend. Setting: at a campsite at night. Illustrate exactly what this page says: "Kyle cannot see a thing." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-011-p11.png   (쪽 글: Then little lights blink in the grass. They are fireflies!)
+Picture-book page illustration for "Hide and Seek at Night", page 11. Characters in this book: kids, a hidden friend. Setting: at a campsite at night. Illustrate exactly what this page says: "Then little lights blink in the grass. They are fireflies!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-011-p12.png   (쪽 글: They fly in a line to the lake.)
+Picture-book page illustration for "Hide and Seek at Night", page 12. Characters in this book: kids, a hidden friend. Setting: at a campsite at night. Illustrate exactly what this page says: "They fly in a line to the lake." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-011-p13.png   (쪽 글: The fireflies light up a white shoe. "I see you, Jade!" says Kyle. Jade giggles.)
+Picture-book page illustration for "Hide and Seek at Night", page 13. Characters in this book: kids, a hidden friend. Setting: at a campsite at night. Illustrate exactly what this page says: "The fireflies light up a white shoe. "I see you, Jade!" says Kyle. Jade giggles." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-011-p14.png   (쪽 글: "The fireflies helped you," Jade says. "Next time, I will hide far from the fireflies!")
+Picture-book page illustration for "Hide and Seek at Night", page 14. Characters in this book: kids, a hidden friend. Setting: at a campsite at night. Illustrate exactly what this page says: ""The fireflies helped you," Jade says. "Next time, I will hide far from the fireflies!"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

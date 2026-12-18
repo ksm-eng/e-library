@@ -1,0 +1,55 @@
+Why Do We Need Sleep? (L4-060) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-060.png
+Nonfiction book: "Why Do We Need Sleep?". Topic: sleep. Show an inviting scene that explains: Sleep helps the body grow and heal. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-060-p01.png   (쪽 글: Every night, you go to sleep. You close your eyes and lie still for many hours. It may seem like nothing is happening.)
+Picture-book page illustration for "Why Do We Need Sleep?", page 1. Topic: sleep. Illustrate exactly what this page says: "Every night, you go to sleep. You close your eyes and lie still for many hours. It may seem like nothing is happening." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-060-p02.png   (쪽 글: But while you sleep, your body and brain are very busy!)
+Picture-book page illustration for "Why Do We Need Sleep?", page 2. Topic: sleep. Illustrate exactly what this page says: "But while you sleep, your body and brain are very busy!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-060-p03.png   (쪽 글: When you sleep, your body grows and repairs itself. Kids grow the most while they are sleeping. If you have a cut or a bruise, sleep helps it heal faster.)
+Picture-book page illustration for "Why Do We Need Sleep?", page 3. Topic: sleep. Illustrate exactly what this page says: "When you sleep, your body grows and repairs itself. Kids grow the most while they are sleeping. If you have a cut or a bruise, sleep helps it heal faster." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-060-p04.png   (쪽 글: Your muscles rest after a long day of running and playing.)
+Picture-book page illustration for "Why Do We Need Sleep?", page 4. Topic: sleep. Illustrate exactly what this page says: "Your muscles rest after a long day of running and playing." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-060-p05.png   (쪽 글: Your brain is busy too. During the day, you learn many new things. At night, your brain sorts them out.)
+Picture-book page illustration for "Why Do We Need Sleep?", page 5. Topic: sleep. Illustrate exactly what this page says: "Your brain is busy too. During the day, you learn many new things. At night, your brain sorts them out." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-060-p06.png   (쪽 글: It is like cleaning up a messy room. It puts the important things on shelves so you can remember them later.)
+Picture-book page illustration for "Why Do We Need Sleep?", page 6. Topic: sleep. Illustrate exactly what this page says: "It is like cleaning up a messy room. It puts the important things on shelves so you can remember them later." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-060-p07.png   (쪽 글: Sleep also helps you stay healthy. It makes your body strong enough to fight germs. When you do not get enough sleep, you are more likely to catch a cold.)
+Picture-book page illustration for "Why Do We Need Sleep?", page 7. Topic: sleep. Illustrate exactly what this page says: "Sleep also helps you stay healthy. It makes your body strong enough to fight germs. When you do not get enough sleep, you are more likely to catch a cold." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-060-p08.png   (쪽 글: Have you ever had a dream? Most dreams happen during a part of sleep called REM sleep. During REM sleep, your eyes move quickly under your eyelids.)
+Picture-book page illustration for "Why Do We Need Sleep?", page 8. Topic: sleep. Illustrate exactly what this page says: "Have you ever had a dream? Most dreams happen during a part of sleep called REM sleep. During REM sleep, your eyes move quickly under your eyelids." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-060-p09.png   (쪽 글: Scientists are still learning why we dream.)
+Picture-book page illustration for "Why Do We Need Sleep?", page 9. Topic: sleep. Illustrate exactly what this page says: "Scientists are still learning why we dream." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-060-p10.png   (쪽 글: What happens when we do not sleep enough? We feel tired and grumpy. It is hard to pay attention at school.)
+Picture-book page illustration for "Why Do We Need Sleep?", page 10. Topic: sleep. Illustrate exactly what this page says: "What happens when we do not sleep enough? We feel tired and grumpy. It is hard to pay attention at school." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-060-p11.png   (쪽 글: We might make more mistakes. We might even feel sad or angry more easily.)
+Picture-book page illustration for "Why Do We Need Sleep?", page 11. Topic: sleep. Illustrate exactly what this page says: "We might make more mistakes. We might even feel sad or angry more easily." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-060-p12.png   (쪽 글: How much sleep do you need? Kids your age need about nine to twelve hours of sleep every night. Grown-ups need about seven to nine hours.)
+Picture-book page illustration for "Why Do We Need Sleep?", page 12. Topic: sleep. Illustrate exactly what this page says: "How much sleep do you need? Kids your age need about nine to twelve hours of sleep every night. Grown-ups need about seven to nine hours." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-060-p13.png   (쪽 글: Babies need even more, up to sixteen hours a day!)
+Picture-book page illustration for "Why Do We Need Sleep?", page 13. Topic: sleep. Illustrate exactly what this page says: "Babies need even more, up to sixteen hours a day!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-060-p14.png   (쪽 글: Here are some tips for a good night's sleep. Go to bed at the same time every night. Turn off screens an hour before bed.)
+Picture-book page illustration for "Why Do We Need Sleep?", page 14. Topic: sleep. Illustrate exactly what this page says: "Here are some tips for a good night's sleep. Go to bed at the same time every night. Turn off screens an hour before bed." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-060-p15.png   (쪽 글: Keep your room dark and quiet. Then close your eyes, and let your body and brain do their important work!)
+Picture-book page illustration for "Why Do We Need Sleep?", page 15. Topic: sleep. Illustrate exactly what this page says: "Keep your room dark and quiet. Then close your eyes, and let your body and brain do their important work!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

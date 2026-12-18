@@ -1,0 +1,52 @@
+The First Bird (L4-011) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-011.png
+Story: "The First Bird". Main characters: Kurt, Grandpa. Setting: at home in spring. Show this moment from the beginning of the story: Kurt waited for the first bird of spring. Match these details from the first page: "Every spring, Kurt waits for the first bird to return. All winter, the trees are bare and the yard is quiet. Kurt misses the birds' songs." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-011-p01.png   (쪽 글: Every spring, Kurt waits for the first bird to return. All winter, the trees are bare and the yard is quiet. Kurt misses the birds' songs.)
+Picture-book page illustration for "The First Bird", page 1. Characters in this book: Kurt, Grandpa. Setting: at home in spring. Illustrate exactly what this page says: "Every spring, Kurt waits for the first bird to return. All winter, the trees are bare and the yard is quiet. Kurt misses the birds' songs." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-011-p02.png   (쪽 글: "When will the birds come back?" Kurt asks his grandpa. "When the weather turns warm," says Grandpa.)
+Picture-book page illustration for "The First Bird", page 2. Characters in this book: Kurt, Grandpa. Setting: at home in spring. Illustrate exactly what this page says: ""When will the birds come back?" Kurt asks his grandpa. "When the weather turns warm," says Grandpa." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-011-p03.png   (쪽 글: "But we can help them. Let's build a birdhouse.")
+Picture-book page illustration for "The First Bird", page 3. Characters in this book: Kurt, Grandpa. Setting: at home in spring. Illustrate exactly what this page says: ""But we can help them. Let's build a birdhouse."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-011-p04.png   (쪽 글: They go to the garage. Grandpa cuts the wood. Kurt sands the edges until they are smooth.)
+Picture-book page illustration for "The First Bird", page 4. Characters in this book: Kurt, Grandpa. Setting: at home in spring. Illustrate exactly what this page says: "They go to the garage. Grandpa cuts the wood. Kurt sands the edges until they are smooth." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-011-p05.png   (쪽 글: They nail the pieces together. Grandpa makes a small round hole in the front. "That is the door," he says.)
+Picture-book page illustration for "The First Bird", page 5. Characters in this book: Kurt, Grandpa. Setting: at home in spring. Illustrate exactly what this page says: "They nail the pieces together. Grandpa makes a small round hole in the front. "That is the door," he says." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-011-p06.png   (쪽 글: Kurt paints the birdhouse green with a brown roof. He puts some dry grass and soft fur inside. "Birds like a comfy nest," says Grandpa.)
+Picture-book page illustration for "The First Bird", page 6. Characters in this book: Kurt, Grandpa. Setting: at home in spring. Illustrate exactly what this page says: "Kurt paints the birdhouse green with a brown roof. He puts some dry grass and soft fur inside. "Birds like a comfy nest," says Grandpa." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-011-p07.png   (쪽 글: They hang the birdhouse on the big birch tree. Then they wait. Every morning, Kurt looks out the window.)
+Picture-book page illustration for "The First Bird", page 7. Characters in this book: Kurt, Grandpa. Setting: at home in spring. Illustrate exactly what this page says: "They hang the birdhouse on the big birch tree. Then they wait. Every morning, Kurt looks out the window." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-011-p08.png   (쪽 글: Days pass, and nothing comes. Kurt starts to worry.)
+Picture-book page illustration for "The First Bird", page 8. Characters in this book: Kurt, Grandpa. Setting: at home in spring. Illustrate exactly what this page says: "Days pass, and nothing comes. Kurt starts to worry." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-011-p09.png   (쪽 글: One morning, Kurt hears a chirp. He runs to the window. A small bird is sitting on the roof of the birdhouse!)
+Picture-book page illustration for "The First Bird", page 9. Characters in this book: Kurt, Grandpa. Setting: at home in spring. Illustrate exactly what this page says: "One morning, Kurt hears a chirp. He runs to the window. A small bird is sitting on the roof of the birdhouse!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-011-p10.png   (쪽 글: It has a red chest and a brown back. "It is a robin!" says Grandpa.)
+Picture-book page illustration for "The First Bird", page 10. Characters in this book: Kurt, Grandpa. Setting: at home in spring. Illustrate exactly what this page says: "It has a red chest and a brown back. "It is a robin!" says Grandpa." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-011-p11.png   (쪽 글: The robin hops inside. Then another robin comes. Soon they are flying back and forth with twigs and mud.)
+Picture-book page illustration for "The First Bird", page 11. Characters in this book: Kurt, Grandpa. Setting: at home in spring. Illustrate exactly what this page says: "The robin hops inside. Then another robin comes. Soon they are flying back and forth with twigs and mud." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-011-p12.png   (쪽 글: They are making a nest! Kurt watches them all day.)
+Picture-book page illustration for "The First Bird", page 12. Characters in this book: Kurt, Grandpa. Setting: at home in spring. Illustrate exactly what this page says: "They are making a nest! Kurt watches them all day." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-011-p13.png   (쪽 글: A few weeks later, Kurt hears tiny peeps. There are baby birds in the house! Kurt feels very proud.)
+Picture-book page illustration for "The First Bird", page 13. Characters in this book: Kurt, Grandpa. Setting: at home in spring. Illustrate exactly what this page says: "A few weeks later, Kurt hears tiny peeps. There are baby birds in the house! Kurt feels very proud." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-011-p14.png   (쪽 글: "Our first birds came back," he says. Grandpa smiles. "And they will return every spring.")
+Picture-book page illustration for "The First Bird", page 14. Characters in this book: Kurt, Grandpa. Setting: at home in spring. Illustrate exactly what this page says: ""Our first birds came back," he says. Grandpa smiles. "And they will return every spring."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,55 @@
+The Fight Over the Light (L3-039) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-039.png
+Story: "The Fight Over the Light". Main characters: twin brothers, Mom. Setting: at home at night. Show this moment from the beginning of the story: They fought about the light. Match these details from the first page: "Ryan and Kyle share a room. Every night, they have the same fight." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-039-p01.png   (쪽 글: Ryan and Kyle share a room. Every night, they have the same fight.)
+Picture-book page illustration for "The Fight Over the Light", page 1. Characters in this book: twin brothers, Mom. Setting: at home at night. Illustrate exactly what this page says: "Ryan and Kyle share a room. Every night, they have the same fight." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-039-p02.png   (쪽 글: "Turn off the light!" says Ryan. "I cannot sleep when it is bright.")
+Picture-book page illustration for "The Fight Over the Light", page 2. Characters in this book: twin brothers, Mom. Setting: at home at night. Illustrate exactly what this page says: ""Turn off the light!" says Ryan. "I cannot sleep when it is bright."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-039-p03.png   (쪽 글: He pulls his blanket up tight.)
+Picture-book page illustration for "The Fight Over the Light", page 3. Characters in this book: twin brothers, Mom. Setting: at home at night. Illustrate exactly what this page says: "He pulls his blanket up tight." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-039-p04.png   (쪽 글: "Leave the light on!" says Kyle. "I want to read my book.")
+Picture-book page illustration for "The Fight Over the Light", page 4. Characters in this book: twin brothers, Mom. Setting: at home at night. Illustrate exactly what this page says: ""Leave the light on!" says Kyle. "I want to read my book."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-039-p05.png   (쪽 글: He holds his book up high.)
+Picture-book page illustration for "The Fight Over the Light", page 5. Characters in this book: twin brothers, Mom. Setting: at home at night. Illustrate exactly what this page says: "He holds his book up high." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-039-p06.png   (쪽 글: Click. Ryan turns the light off. Click.)
+Picture-book page illustration for "The Fight Over the Light", page 6. Characters in this book: twin brothers, Mom. Setting: at home at night. Illustrate exactly what this page says: "Click. Ryan turns the light off. Click." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-039-p07.png   (쪽 글: Kyle turns it back on. Click, click, click!)
+Picture-book page illustration for "The Fight Over the Light", page 7. Characters in this book: twin brothers, Mom. Setting: at home at night. Illustrate exactly what this page says: "Kyle turns it back on. Click, click, click!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-039-p08.png   (쪽 글: Mom comes in. "What is going on?" she asks.)
+Picture-book page illustration for "The Fight Over the Light", page 8. Characters in this book: twin brothers, Mom. Setting: at home at night. Illustrate exactly what this page says: "Mom comes in. "What is going on?" she asks." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-039-p09.png   (쪽 글: Both boys yell at the same time.)
+Picture-book page illustration for "The Fight Over the Light", page 9. Characters in this book: twin brothers, Mom. Setting: at home at night. Illustrate exactly what this page says: "Both boys yell at the same time." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-039-p10.png   (쪽 글: Mom thinks. Then she smiles.)
+Picture-book page illustration for "The Fight Over the Light", page 10. Characters in this book: twin brothers, Mom. Setting: at home at night. Illustrate exactly what this page says: "Mom thinks. Then she smiles." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-039-p11.png   (쪽 글: She comes back with a small book light and a sleep mask.)
+Picture-book page illustration for "The Fight Over the Light", page 11. Characters in this book: twin brothers, Mom. Setting: at home at night. Illustrate exactly what this page says: "She comes back with a small book light and a sleep mask." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-039-p12.png   (쪽 글: Kyle clips the book light onto his book. Ryan puts on the sleep mask.)
+Picture-book page illustration for "The Fight Over the Light", page 12. Characters in this book: twin brothers, Mom. Setting: at home at night. Illustrate exactly what this page says: "Kyle clips the book light onto his book. Ryan puts on the sleep mask." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-039-p13.png   (쪽 글: Mom turns off the big light.)
+Picture-book page illustration for "The Fight Over the Light", page 13. Characters in this book: twin brothers, Mom. Setting: at home at night. Illustrate exactly what this page says: "Mom turns off the big light." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-039-p14.png   (쪽 글: "You are right, Mom," says Ryan. "This is just right," says Kyle.)
+Picture-book page illustration for "The Fight Over the Light", page 14. Characters in this book: twin brothers, Mom. Setting: at home at night. Illustrate exactly what this page says: ""You are right, Mom," says Ryan. "This is just right," says Kyle." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-039-p15.png   (쪽 글: And the room is quiet at last.)
+Picture-book page illustration for "The Fight Over the Light", page 15. Characters in this book: twin brothers, Mom. Setting: at home at night. Illustrate exactly what this page says: "And the room is quiet at last." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

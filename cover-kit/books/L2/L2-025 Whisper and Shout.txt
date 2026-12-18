@@ -1,0 +1,40 @@
+Whisper and Shout (L2-025) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-025.png
+Story: "Whisper and Shout". Main characters: Whitney, Chet. Setting: at school, in a play. Show this moment from the beginning of the story: Whitney was too quiet and Chet was too loud. Match these details from the first page: "Whitney is shy. She can only whisper." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-025-p01.png   (쪽 글: Whitney is shy. She can only whisper.)
+Picture-book page illustration for "Whisper and Shout", page 1. Characters in this book: Whitney, Chet. Setting: at school, in a play. Illustrate exactly what this page says: "Whitney is shy. She can only whisper." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-025-p02.png   (쪽 글: Chet is not shy. He can only shout!)
+Picture-book page illustration for "Whisper and Shout", page 2. Characters in this book: Whitney, Chet. Setting: at school, in a play. Illustrate exactly what this page says: "Chet is not shy. He can only shout!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-025-p03.png   (쪽 글: The class has a play. It is about a ship and a whale.)
+Picture-book page illustration for "Whisper and Shout", page 3. Characters in this book: Whitney, Chet. Setting: at school, in a play. Illustrate exactly what this page says: "The class has a play. It is about a ship and a whale." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-025-p04.png   (쪽 글: "Which kid will be the whale?" asks Miss Finch. Chet shouts, "Me!")
+Picture-book page illustration for "Whisper and Shout", page 4. Characters in this book: Whitney, Chet. Setting: at school, in a play. Illustrate exactly what this page says: ""Which kid will be the whale?" asks Miss Finch. Chet shouts, "Me!"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-025-p05.png   (쪽 글: Whitney whispers, "Can I be the ship?" Miss Finch grins. "Yes!")
+Picture-book page illustration for "Whisper and Shout", page 5. Characters in this book: Whitney, Chet. Setting: at school, in a play. Illustrate exactly what this page says: "Whitney whispers, "Can I be the ship?" Miss Finch grins. "Yes!"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-025-p06.png   (쪽 글: At the play, Chet the whale shouts, "SPLASH!" The kids jump.)
+Picture-book page illustration for "Whisper and Shout", page 6. Characters in this book: Whitney, Chet. Setting: at school, in a play. Illustrate exactly what this page says: "At the play, Chet the whale shouts, "SPLASH!" The kids jump." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-025-p07.png   (쪽 글: Whitney the ship whispers, "Shh, whale. Rest.")
+Picture-book page illustration for "Whisper and Shout", page 7. Characters in this book: Whitney, Chet. Setting: at school, in a play. Illustrate exactly what this page says: "Whitney the ship whispers, "Shh, whale. Rest."" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-025-p08.png   (쪽 글: The whale stops and naps. The kids giggle.)
+Picture-book page illustration for "Whisper and Shout", page 8. Characters in this book: Whitney, Chet. Setting: at school, in a play. Illustrate exactly what this page says: "The whale stops and naps. The kids giggle." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-025-p09.png   (쪽 글: The moms and dads clap and clap. Whitney and Chet bow.)
+Picture-book page illustration for "Whisper and Shout", page 9. Characters in this book: Whitney, Chet. Setting: at school, in a play. Illustrate exactly what this page says: "The moms and dads clap and clap. Whitney and Chet bow." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-025-p10.png   (쪽 글: A whisper and a shout make the best play!)
+Picture-book page illustration for "Whisper and Shout", page 10. Characters in this book: Whitney, Chet. Setting: at school, in a play. Illustrate exactly what this page says: "A whisper and a shout make the best play!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

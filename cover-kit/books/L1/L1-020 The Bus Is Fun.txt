@@ -1,0 +1,55 @@
+The Bus Is Fun (L1-020) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-020.png
+Story: "The Bus Is Fun". Main characters: the kids, a bus driver. Setting: on a bus. Show this moment from the beginning of the story: The bus was bumpy. Match these details from the first page: "Gus gets on the bus." Do not show the ending. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-020-p01.png   (쪽 글: Gus gets on the bus.)
+Picture-book page illustration for "The Bus Is Fun", page 1. Characters in this book: the kids, a bus driver. Setting: on a bus. Illustrate exactly what this page says: "Gus gets on the bus." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-020-p02.png   (쪽 글: Kim gets on the bus.)
+Picture-book page illustration for "The Bus Is Fun", page 2. Characters in this book: the kids, a bus driver. Setting: on a bus. Illustrate exactly what this page says: "Kim gets on the bus." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-020-p03.png   (쪽 글: The bus runs and runs.)
+Picture-book page illustration for "The Bus Is Fun", page 3. Characters in this book: the kids, a bus driver. Setting: on a bus. Illustrate exactly what this page says: "The bus runs and runs." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-020-p04.png   (쪽 글: It is fun!)
+Picture-book page illustration for "The Bus Is Fun", page 4. Characters in this book: the kids, a bus driver. Setting: on a bus. Illustrate exactly what this page says: "It is fun!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-020-p05.png   (쪽 글: Bump, bump!)
+Picture-book page illustration for "The Bus Is Fun", page 5. Characters in this book: the kids, a bus driver. Setting: on a bus. Illustrate exactly what this page says: "Bump, bump!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-020-p06.png   (쪽 글: The bus hits a bump.)
+Picture-book page illustration for "The Bus Is Fun", page 6. Characters in this book: the kids, a bus driver. Setting: on a bus. Illustrate exactly what this page says: "The bus hits a bump." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-020-p07.png   (쪽 글: Gus and Kim jump up.)
+Picture-book page illustration for "The Bus Is Fun", page 7. Characters in this book: the kids, a bus driver. Setting: on a bus. Illustrate exactly what this page says: "Gus and Kim jump up." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-020-p08.png   (쪽 글: "Sit, kids!" said Russ.)
+Picture-book page illustration for "The Bus Is Fun", page 8. Characters in this book: the kids, a bus driver. Setting: on a bus. Illustrate exactly what this page says: ""Sit, kids!" said Russ." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-020-p09.png   (쪽 글: Russ runs the bus.)
+Picture-book page illustration for "The Bus Is Fun", page 9. Characters in this book: the kids, a bus driver. Setting: on a bus. Illustrate exactly what this page says: "Russ runs the bus." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-020-p10.png   (쪽 글: The kids sit.)
+Picture-book page illustration for "The Bus Is Fun", page 10. Characters in this book: the kids, a bus driver. Setting: on a bus. Illustrate exactly what this page says: "The kids sit." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L1-020-p11.png   (쪽 글: The kids hum.)
+Picture-book page illustration for "The Bus Is Fun", page 11. Characters in this book: the kids, a bus driver. Setting: on a bus. Illustrate exactly what this page says: "The kids hum." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L1-020-p12.png   (쪽 글: Hum, hum, hum.)
+Picture-book page illustration for "The Bus Is Fun", page 12. Characters in this book: the kids, a bus driver. Setting: on a bus. Illustrate exactly what this page says: "Hum, hum, hum." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L1-020-p13.png   (쪽 글: The bus stops.)
+Picture-book page illustration for "The Bus Is Fun", page 13. Characters in this book: the kids, a bus driver. Setting: on a bus. Illustrate exactly what this page says: "The bus stops." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[14쪽] 파일 이름: L1-020-p14.png   (쪽 글: The kids hug Russ.)
+Picture-book page illustration for "The Bus Is Fun", page 14. Characters in this book: the kids, a bus driver. Setting: on a bus. Illustrate exactly what this page says: "The kids hug Russ." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[15쪽] 파일 이름: L1-020-p15.png   (쪽 글: "The bus is fun!")
+Picture-book page illustration for "The Bus Is Fun", page 15. Characters in this book: the kids, a bus driver. Setting: on a bus. Illustrate exactly what this page says: ""The bus is fun!"" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

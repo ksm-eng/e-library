@@ -1,0 +1,43 @@
+The Bell in the Shell (L2-059) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-059.png
+Story: "The Bell in the Shell". Main characters: the kids, a baby seal. Setting: at the beach. Show this moment from the beginning of the story: A shell seemed to ring like a bell. Match these details from the first page: "Nell and her dad stroll on the sand. Then Nell hears a ding." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-059-p01.png   (쪽 글: Nell and her dad stroll on the sand. Then Nell hears a ding.)
+Picture-book page illustration for "The Bell in the Shell", page 1. Characters in this book: the kids, a baby seal. Setting: at the beach. Illustrate exactly what this page says: "Nell and her dad stroll on the sand. Then Nell hears a ding." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-059-p02.png   (쪽 글: "Dad, I think a shell can ring like a bell!" Dad grins.)
+Picture-book page illustration for "The Bell in the Shell", page 2. Characters in this book: the kids, a baby seal. Setting: at the beach. Illustrate exactly what this page says: ""Dad, I think a shell can ring like a bell!" Dad grins." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-059-p03.png   (쪽 글: Ding! They follow the ding past the rocks.)
+Picture-book page illustration for "The Bell in the Shell", page 3. Characters in this book: the kids, a baby seal. Setting: at the beach. Illustrate exactly what this page says: "Ding! They follow the ding past the rocks." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-059-p04.png   (쪽 글: They follow it past a pile of kelp.)
+Picture-book page illustration for "The Bell in the Shell", page 4. Characters in this book: the kids, a baby seal. Setting: at the beach. Illustrate exactly what this page says: "They follow it past a pile of kelp." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-059-p05.png   (쪽 글: There, on a flat rock, sits a seal pup.)
+Picture-book page illustration for "The Bell in the Shell", page 5. Characters in this book: the kids, a baby seal. Setting: at the beach. Illustrate exactly what this page says: "There, on a flat rock, sits a seal pup." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-059-p06.png   (쪽 글: It has a red strap on its neck with a small bell!)
+Picture-book page illustration for "The Bell in the Shell", page 6. Characters in this book: the kids, a baby seal. Setting: at the beach. Illustrate exactly what this page says: "It has a red strap on its neck with a small bell!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-059-p07.png   (쪽 글: The seal pup is stuck. The strap has a snag on a crack in the rock.)
+Picture-book page illustration for "The Bell in the Shell", page 7. Characters in this book: the kids, a baby seal. Setting: at the beach. Illustrate exactly what this page says: "The seal pup is stuck. The strap has a snag on a crack in the rock." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-059-p08.png   (쪽 글: Dad tugs the strap off the snag. Nell sets the strap and bell on the sand.)
+Picture-book page illustration for "The Bell in the Shell", page 8. Characters in this book: the kids, a baby seal. Setting: at the beach. Illustrate exactly what this page says: "Dad tugs the strap off the snag. Nell sets the strap and bell on the sand." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-059-p09.png   (쪽 글: The pup slips into the sea. Splash!)
+Picture-book page illustration for "The Bell in the Shell", page 9. Characters in this book: the kids, a baby seal. Setting: at the beach. Illustrate exactly what this page says: "The pup slips into the sea. Splash!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-059-p10.png   (쪽 글: Nell picks up the bell. Ding!)
+Picture-book page illustration for "The Bell in the Shell", page 10. Characters in this book: the kids, a baby seal. Setting: at the beach. Illustrate exactly what this page says: "Nell picks up the bell. Ding!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-059-p11.png   (쪽 글: "It was not a shell that rang," she grins. "It was a seal!")
+Picture-book page illustration for "The Bell in the Shell", page 11. Characters in this book: the kids, a baby seal. Setting: at the beach. Illustrate exactly what this page says: ""It was not a shell that rang," she grins. "It was a seal!"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

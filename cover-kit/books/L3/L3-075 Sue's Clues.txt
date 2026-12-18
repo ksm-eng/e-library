@@ -1,0 +1,49 @@
+Sue's Clues (L3-075) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-075.png
+Story: "Sue's Clues". Main characters: Sue, the class hamster. Setting: at school. Show this moment from the beginning of the story: The class hamster was missing. Match these details from the first page: "The class hamster, Stew, is missing! His cage is open." Do not show the ending. Book cover image in this style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-075-p01.png   (쪽 글: The class hamster, Stew, is missing! His cage is open.)
+Picture-book page illustration for "Sue's Clues", page 1. Characters in this book: Sue, the class hamster. Setting: at school. Illustrate exactly what this page says: "The class hamster, Stew, is missing! His cage is open." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-075-p02.png   (쪽 글: "Who can find Stew?" asks Mr. Drew.)
+Picture-book page illustration for "Sue's Clues", page 2. Characters in this book: Sue, the class hamster. Setting: at school. Illustrate exactly what this page says: ""Who can find Stew?" asks Mr. Drew." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-075-p03.png   (쪽 글: Sue puts on her blue hat. "I will find him," she says.)
+Picture-book page illustration for "Sue's Clues", page 3. Characters in this book: Sue, the class hamster. Setting: at school. Illustrate exactly what this page says: "Sue puts on her blue hat. "I will find him," she says." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-075-p04.png   (쪽 글: "I just need some clues.")
+Picture-book page illustration for "Sue's Clues", page 4. Characters in this book: Sue, the class hamster. Setting: at school. Illustrate exactly what this page says: ""I just need some clues."" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-075-p05.png   (쪽 글: Clue one: There are a few seeds on the floor. They make a line to the door.)
+Picture-book page illustration for "Sue's Clues", page 5. Characters in this book: Sue, the class hamster. Setting: at school. Illustrate exactly what this page says: "Clue one: There are a few seeds on the floor. They make a line to the door." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-075-p06.png   (쪽 글: Clue two: There is a chewed paper in the hall. Hamsters like to chew paper.)
+Picture-book page illustration for "Sue's Clues", page 6. Characters in this book: Sue, the class hamster. Setting: at school. Illustrate exactly what this page says: "Clue two: There is a chewed paper in the hall. Hamsters like to chew paper." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-075-p07.png   (쪽 글: Clue three: There is a tiny noise in the music room. Squeak, squeak!)
+Picture-book page illustration for "Sue's Clues", page 7. Characters in this book: Sue, the class hamster. Setting: at school. Illustrate exactly what this page says: "Clue three: There is a tiny noise in the music room. Squeak, squeak!" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-075-p08.png   (쪽 글: Sue tiptoes into the music room. She looks under the piano.)
+Picture-book page illustration for "Sue's Clues", page 8. Characters in this book: Sue, the class hamster. Setting: at school. Illustrate exactly what this page says: "Sue tiptoes into the music room. She looks under the piano." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-075-p09.png   (쪽 글: She looks in the drum. Nothing.)
+Picture-book page illustration for "Sue's Clues", page 9. Characters in this book: Sue, the class hamster. Setting: at school. Illustrate exactly what this page says: "She looks in the drum. Nothing." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-075-p10.png   (쪽 글: Then she looks in a tuba. There is Stew!)
+Picture-book page illustration for "Sue's Clues", page 10. Characters in this book: Sue, the class hamster. Setting: at school. Illustrate exactly what this page says: "Then she looks in a tuba. There is Stew!" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-075-p11.png   (쪽 글: He is sleeping on a nest of chewed paper.)
+Picture-book page illustration for "Sue's Clues", page 11. Characters in this book: Sue, the class hamster. Setting: at school. Illustrate exactly what this page says: "He is sleeping on a nest of chewed paper." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-075-p12.png   (쪽 글: Sue carries Stew back to class. Everyone cheers.)
+Picture-book page illustration for "Sue's Clues", page 12. Characters in this book: Sue, the class hamster. Setting: at school. Illustrate exactly what this page says: "Sue carries Stew back to class. Everyone cheers." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-075-p13.png   (쪽 글: "You are a real detective, Sue!" says Mr. Drew. Then he puts a new lock on the cage.)
+Picture-book page illustration for "Sue's Clues", page 13. Characters in this book: Sue, the class hamster. Setting: at school. Illustrate exactly what this page says: ""You are a real detective, Sue!" says Mr. Drew. Then he puts a new lock on the cage." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,49 @@
+Stamp Collection (L2-070) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-070.png
+Story: "Stamp Collection". Main characters: Stan, Grandpa. Setting: at home. Show this moment from the beginning of the story: Stan got Grandpa's stamp collection. Match these details from the first page: "Gramps hands Stan a thick black book. "This is my stamp book." Do not show the ending. Book cover image in this style: layered paper-cut collage with rich patterns and textures from the culture shown. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-070-p01.png   (쪽 글: Gramps hands Stan a thick black book. "This is my stamp book.)
+Picture-book page illustration for "Stamp Collection", page 1. Characters in this book: Stan, Grandpa. Setting: at home. Illustrate exactly what this page says: "Gramps hands Stan a thick black book. "This is my stamp book." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-070-p02.png   (쪽 글: Now it is yours.")
+Picture-book page illustration for "Stamp Collection", page 2. Characters in this book: Stan, Grandpa. Setting: at home. Illustrate exactly what this page says: "Now it is yours."" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-070-p03.png   (쪽 글: Stan flips it. It has lots and lots of stamps.)
+Picture-book page illustration for "Stamp Collection", page 3. Characters in this book: Stan, Grandpa. Setting: at home. Illustrate exactly what this page says: "Stan flips it. It has lots and lots of stamps." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-070-p04.png   (쪽 글: Stamps with ships. Stamps with kings!)
+Picture-book page illustration for "Stamp Collection", page 4. Characters in this book: Stan, Grandpa. Setting: at home. Illustrate exactly what this page says: "Stamps with ships. Stamps with kings!" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-070-p05.png   (쪽 글: "Each stamp is from a land far off," says Gramps.)
+Picture-book page illustration for "Stamp Collection", page 5. Characters in this book: Stan, Grandpa. Setting: at home. Illustrate exactly what this page says: ""Each stamp is from a land far off," says Gramps." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-070-p06.png   (쪽 글: Stan picks a stamp with a red and white flag.)
+Picture-book page illustration for "Stamp Collection", page 6. Characters in this book: Stan, Grandpa. Setting: at home. Illustrate exactly what this page says: "Stan picks a stamp with a red and white flag." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-070-p07.png   (쪽 글: Stan picks a stamp with a big, black and white bear. "China!)
+Picture-book page illustration for "Stamp Collection", page 7. Characters in this book: Stan, Grandpa. Setting: at home. Illustrate exactly what this page says: "Stan picks a stamp with a big, black and white bear. "China!" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-070-p08.png   (쪽 글: That is a panda.")
+Picture-book page illustration for "Stamp Collection", page 8. Characters in this book: Stan, Grandpa. Setting: at home. Illustrate exactly what this page says: "That is a panda."" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-070-p09.png   (쪽 글: They spot stamps from Brazil, from Egypt, from Kenya.)
+Picture-book page illustration for "Stamp Collection", page 9. Characters in this book: Stan, Grandpa. Setting: at home. Illustrate exactly what this page says: "They spot stamps from Brazil, from Egypt, from Kenya." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-070-p10.png   (쪽 글: Stan sticks a red dot on the map for each land.)
+Picture-book page illustration for "Stamp Collection", page 10. Characters in this book: Stan, Grandpa. Setting: at home. Illustrate exactly what this page says: "Stan sticks a red dot on the map for each land." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-070-p11.png   (쪽 글: The map has lots of red dots. Stan grins.)
+Picture-book page illustration for "Stamp Collection", page 11. Characters in this book: Stan, Grandpa. Setting: at home. Illustrate exactly what this page says: "The map has lots of red dots. Stan grins." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L2-070-p12.png   (쪽 글: "When I get big, I will visit all of them." Gramps hands him a fresh stamp.)
+Picture-book page illustration for "Stamp Collection", page 12. Characters in this book: Stan, Grandpa. Setting: at home. Illustrate exactly what this page says: ""When I get big, I will visit all of them." Gramps hands him a fresh stamp." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L2-070-p13.png   (쪽 글: "Then start with this one!")
+Picture-book page illustration for "Stamp Collection", page 13. Characters in this book: Stan, Grandpa. Setting: at home. Illustrate exactly what this page says: ""Then start with this one!"" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

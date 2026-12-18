@@ -1,0 +1,43 @@
+Ken Can Help (L1-038) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-038.png
+Story: "Ken Can Help". Main characters: Ken, Mom. Setting: at home. Show this moment from the beginning of the story: Ken wanted to help Mom. Match these details from the first page: "Mom is in a rush." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-038-p01.png   (쪽 글: Mom is in a rush.)
+Picture-book page illustration for "Ken Can Help", page 1. Characters in this book: Ken, Mom. Setting: at home. Illustrate exactly what this page says: "Mom is in a rush." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-038-p02.png   (쪽 글: Ken can help!)
+Picture-book page illustration for "Ken Can Help", page 2. Characters in this book: Ken, Mom. Setting: at home. Illustrate exactly what this page says: "Ken can help!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-038-p03.png   (쪽 글: Ken sets his bed.)
+Picture-book page illustration for "Ken Can Help", page 3. Characters in this book: Ken, Mom. Setting: at home. Illustrate exactly what this page says: "Ken sets his bed." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-038-p04.png   (쪽 글: Ken sets the pens on the desk.)
+Picture-book page illustration for "Ken Can Help", page 4. Characters in this book: Ken, Mom. Setting: at home. Illustrate exactly what this page says: "Ken sets the pens on the desk." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-038-p05.png   (쪽 글: Ken gets the eggs.)
+Picture-book page illustration for "Ken Can Help", page 5. Characters in this book: Ken, Mom. Setting: at home. Illustrate exactly what this page says: "Ken gets the eggs." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-038-p06.png   (쪽 글: Ken fed the hens.)
+Picture-book page illustration for "Ken Can Help", page 6. Characters in this book: Ken, Mom. Setting: at home. Illustrate exactly what this page says: "Ken fed the hens." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-038-p07.png   (쪽 글: Ken gets a net and nets six bugs in the pen.)
+Picture-book page illustration for "Ken Can Help", page 7. Characters in this book: Ken, Mom. Setting: at home. Illustrate exactly what this page says: "Ken gets a net and nets six bugs in the pen." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-038-p08.png   (쪽 글: Mom is glad.)
+Picture-book page illustration for "Ken Can Help", page 8. Characters in this book: Ken, Mom. Setting: at home. Illustrate exactly what this page says: "Mom is glad." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-038-p09.png   (쪽 글: "Ken, you are the best!")
+Picture-book page illustration for "Ken Can Help", page 9. Characters in this book: Ken, Mom. Setting: at home. Illustrate exactly what this page says: ""Ken, you are the best!"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-038-p10.png   (쪽 글: Ken and Mom sit.)
+Picture-book page illustration for "Ken Can Help", page 10. Characters in this book: Ken, Mom. Setting: at home. Illustrate exactly what this page says: "Ken and Mom sit." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L1-038-p11.png   (쪽 글: Ken gets a big hug and a hot muffin.)
+Picture-book page illustration for "Ken Can Help", page 11. Characters in this book: Ken, Mom. Setting: at home. Illustrate exactly what this page says: "Ken gets a big hug and a hot muffin." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

@@ -1,0 +1,55 @@
+The Kite Fight (L3-008) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-008.png
+Story: "The Kite Fight". Main characters: the twins. Setting: outside. Show this moment from the beginning of the story: The twins fought over a kite and it got stuck in a tree. Match these details from the first page: "Ivy and Miles are twins. They have one kite." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-008-p01.png   (쪽 글: Ivy and Miles are twins. They have one kite.)
+Picture-book page illustration for "The Kite Fight", page 1. Characters in this book: the twins. Setting: outside. Illustrate exactly what this page says: "Ivy and Miles are twins. They have one kite." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-008-p02.png   (쪽 글: It is white with a smiling face.)
+Picture-book page illustration for "The Kite Fight", page 2. Characters in this book: the twins. Setting: outside. Illustrate exactly what this page says: "It is white with a smiling face." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-008-p03.png   (쪽 글: "It is mine!" says Ivy. "No, it is mine!" says Miles.)
+Picture-book page illustration for "The Kite Fight", page 3. Characters in this book: the twins. Setting: outside. Illustrate exactly what this page says: ""It is mine!" says Ivy. "No, it is mine!" says Miles." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-008-p04.png   (쪽 글: They pull and pull on the kite line.)
+Picture-book page illustration for "The Kite Fight", page 4. Characters in this book: the twins. Setting: outside. Illustrate exactly what this page says: "They pull and pull on the kite line." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-008-p05.png   (쪽 글: The wind blows hard. The kite slips out of their hands.)
+Picture-book page illustration for "The Kite Fight", page 5. Characters in this book: the twins. Setting: outside. Illustrate exactly what this page says: "The wind blows hard. The kite slips out of their hands." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-008-p06.png   (쪽 글: It flies up, up, up!)
+Picture-book page illustration for "The Kite Fight", page 6. Characters in this book: the twins. Setting: outside. Illustrate exactly what this page says: "It flies up, up, up!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-008-p07.png   (쪽 글: The kite gets stuck in a tall pine tree. "Oh no!" they cry.)
+Picture-book page illustration for "The Kite Fight", page 7. Characters in this book: the twins. Setting: outside. Illustrate exactly what this page says: "The kite gets stuck in a tall pine tree. "Oh no!" they cry." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-008-p08.png   (쪽 글: Their fight is over in a second.)
+Picture-book page illustration for "The Kite Fight", page 8. Characters in this book: the twins. Setting: outside. Illustrate exactly what this page says: "Their fight is over in a second." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-008-p09.png   (쪽 글: "I can climb, but I cannot reach it," says Miles. "I can reach, but I cannot climb," says Ivy.)
+Picture-book page illustration for "The Kite Fight", page 9. Characters in this book: the twins. Setting: outside. Illustrate exactly what this page says: ""I can climb, but I cannot reach it," says Miles. "I can reach, but I cannot climb," says Ivy." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-008-p10.png   (쪽 글: So Miles climbs up, and Ivy hands him a long stick. Miles taps the kite.)
+Picture-book page illustration for "The Kite Fight", page 10. Characters in this book: the twins. Setting: outside. Illustrate exactly what this page says: "So Miles climbs up, and Ivy hands him a long stick. Miles taps the kite." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-008-p11.png   (쪽 글: It drops into Ivy's arms.)
+Picture-book page illustration for "The Kite Fight", page 11. Characters in this book: the twins. Setting: outside. Illustrate exactly what this page says: "It drops into Ivy's arms." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-008-p12.png   (쪽 글: "We did it together," says Ivy. "Let's share it.)
+Picture-book page illustration for "The Kite Fight", page 12. Characters in this book: the twins. Setting: outside. Illustrate exactly what this page says: ""We did it together," says Ivy. "Let's share it." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-008-p13.png   (쪽 글: You fly it first this time.")
+Picture-book page illustration for "The Kite Fight", page 13. Characters in this book: the twins. Setting: outside. Illustrate exactly what this page says: "You fly it first this time."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-008-p14.png   (쪽 글: Miles flies the kite. Then Ivy flies it.)
+Picture-book page illustration for "The Kite Fight", page 14. Characters in this book: the twins. Setting: outside. Illustrate exactly what this page says: "Miles flies the kite. Then Ivy flies it." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-008-p15.png   (쪽 글: The kite smiles at them from the sky.)
+Picture-book page illustration for "The Kite Fight", page 15. Characters in this book: the twins. Setting: outside. Illustrate exactly what this page says: "The kite smiles at them from the sky." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

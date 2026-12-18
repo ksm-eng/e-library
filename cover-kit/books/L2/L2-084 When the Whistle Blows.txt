@@ -1,0 +1,43 @@
+When the Whistle Blows (L2-084) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-084.png
+Story: "When the Whistle Blows". Main characters: Mr. Whit, the kids. Setting: at a school bus stop. Show this moment from the beginning of the story: Mr. Whit lost his whistle. Match these details from the first page: "Mr. Whit drives the school bus. When it is time to go, he blows his whistle." Do not show the ending. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-084-p01.png   (쪽 글: Mr. Whit drives the school bus. When it is time to go, he blows his whistle.)
+Picture-book page illustration for "When the Whistle Blows", page 1. Characters in this book: Mr. Whit, the kids. Setting: at a school bus stop. Illustrate exactly what this page says: "Mr. Whit drives the school bus. When it is time to go, he blows his whistle." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-084-p02.png   (쪽 글: TWEET! The kids rush to the bus.)
+Picture-book page illustration for "When the Whistle Blows", page 2. Characters in this book: Mr. Whit, the kids. Setting: at a school bus stop. Illustrate exactly what this page says: "TWEET! The kids rush to the bus." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-084-p03.png   (쪽 글: One day, Mr. Whit checks his neck. He checks the seats.)
+Picture-book page illustration for "When the Whistle Blows", page 3. Characters in this book: Mr. Whit, the kids. Setting: at a school bus stop. Illustrate exactly what this page says: "One day, Mr. Whit checks his neck. He checks the seats." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-084-p04.png   (쪽 글: He checks the steps.)
+Picture-book page illustration for "When the Whistle Blows", page 4. Characters in this book: Mr. Whit, the kids. Setting: at a school bus stop. Illustrate exactly what this page says: "He checks the steps." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-084-p05.png   (쪽 글: The kids are on the swings and slides. They chat and shout.)
+Picture-book page illustration for "When the Whistle Blows", page 5. Characters in this book: Mr. Whit, the kids. Setting: at a school bus stop. Illustrate exactly what this page says: "The kids are on the swings and slides. They chat and shout." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-084-p06.png   (쪽 글: They can not hear Mr. Whit call. The bus will be late!)
+Picture-book page illustration for "When the Whistle Blows", page 6. Characters in this book: Mr. Whit, the kids. Setting: at a school bus stop. Illustrate exactly what this page says: "They can not hear Mr. Whit call. The bus will be late!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-084-p07.png   (쪽 글: Then Whitney has a plan. She puts two fingers on her lips. She whistles. TWEEEET!)
+Picture-book page illustration for "When the Whistle Blows", page 7. Characters in this book: Mr. Whit, the kids. Setting: at a school bus stop. Illustrate exactly what this page says: "Then Whitney has a plan. She puts two fingers on her lips. She whistles. TWEEEET!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-084-p08.png   (쪽 글: The kids stop. They run to the bus.)
+Picture-book page illustration for "When the Whistle Blows", page 8. Characters in this book: Mr. Whit, the kids. Setting: at a school bus stop. Illustrate exactly what this page says: "The kids stop. They run to the bus." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-084-p09.png   (쪽 글: Mr. Whit grins. "Which kid did that?" Whitney blushes. "Me.")
+Picture-book page illustration for "When the Whistle Blows", page 9. Characters in this book: Mr. Whit, the kids. Setting: at a school bus stop. Illustrate exactly what this page says: "Mr. Whit grins. "Which kid did that?" Whitney blushes. "Me."" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-084-p10.png   (쪽 글: Mr. Whit hands her a badge that says Whistle Helper.)
+Picture-book page illustration for "When the Whistle Blows", page 10. Characters in this book: Mr. Whit, the kids. Setting: at a school bus stop. Illustrate exactly what this page says: "Mr. Whit hands her a badge that says Whistle Helper." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-084-p11.png   (쪽 글: Then he finds his whistle... in his own shirt pocket! Everyone laughs.)
+Picture-book page illustration for "When the Whistle Blows", page 11. Characters in this book: Mr. Whit, the kids. Setting: at a school bus stop. Illustrate exactly what this page says: "Then he finds his whistle... in his own shirt pocket! Everyone laughs." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

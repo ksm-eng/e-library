@@ -1,0 +1,61 @@
+A Tooth for a Spoon (L3-048) 그림 요청문 · 표지 1장 + 내지 17장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-048.png
+Story: "A Tooth for a Spoon". Main characters: Ruby, her family. Setting: at home. Show this moment from the beginning of the story: Ruby waited for the tooth fairy. Match these details from the first page: "Ruby has a loose tooth. It wiggles when she eats her food." Do not show the ending. Book cover image in this style: clean, friendly flat vector illustration with simple shapes and clear colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-048-p01.png   (쪽 글: Ruby has a loose tooth. It wiggles when she eats her food.)
+Picture-book page illustration for "A Tooth for a Spoon", page 1. Characters in this book: Ruby, her family. Setting: at home. Illustrate exactly what this page says: "Ruby has a loose tooth. It wiggles when she eats her food." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-048-p02.png   (쪽 글: "It will come out soon," says Mom.)
+Picture-book page illustration for "A Tooth for a Spoon", page 2. Characters in this book: Ruby, her family. Setting: at home. Illustrate exactly what this page says: ""It will come out soon," says Mom." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-048-p03.png   (쪽 글: At lunch, Ruby bites into an apple. Pop!)
+Picture-book page illustration for "A Tooth for a Spoon", page 3. Characters in this book: Ruby, her family. Setting: at home. Illustrate exactly what this page says: "At lunch, Ruby bites into an apple. Pop!" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-048-p04.png   (쪽 글: Her tooth falls out. "My tooth!" she shouts.)
+Picture-book page illustration for "A Tooth for a Spoon", page 4. Characters in this book: Ruby, her family. Setting: at home. Illustrate exactly what this page says: "Her tooth falls out. "My tooth!" she shouts." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-048-p05.png   (쪽 글: That night, Ruby puts the tooth under her pillow. She looks at the moon.)
+Picture-book page illustration for "A Tooth for a Spoon", page 5. Characters in this book: Ruby, her family. Setting: at home. Illustrate exactly what this page says: "That night, Ruby puts the tooth under her pillow. She looks at the moon." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-048-p06.png   (쪽 글: "Come, Tooth Fairy," she whispers.)
+Picture-book page illustration for "A Tooth for a Spoon", page 6. Characters in this book: Ruby, her family. Setting: at home. Illustrate exactly what this page says: ""Come, Tooth Fairy," she whispers." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-048-p07.png   (쪽 글: But her little brother Theo is up too. He sneaks into her room.)
+Picture-book page illustration for "A Tooth for a Spoon", page 7. Characters in this book: Ruby, her family. Setting: at home. Illustrate exactly what this page says: "But her little brother Theo is up too. He sneaks into her room." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-048-p08.png   (쪽 글: He wants to see the tooth.)
+Picture-book page illustration for "A Tooth for a Spoon", page 8. Characters in this book: Ruby, her family. Setting: at home. Illustrate exactly what this page says: "He wants to see the tooth." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-048-p09.png   (쪽 글: Theo takes the tooth to look at it. Then he hears a sound.)
+Picture-book page illustration for "A Tooth for a Spoon", page 9. Characters in this book: Ruby, her family. Setting: at home. Illustrate exactly what this page says: "Theo takes the tooth to look at it. Then he hears a sound." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-048-p10.png   (쪽 글: He drops something under the pillow and runs.)
+Picture-book page illustration for "A Tooth for a Spoon", page 10. Characters in this book: Ruby, her family. Setting: at home. Illustrate exactly what this page says: "He drops something under the pillow and runs." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-048-p11.png   (쪽 글: In the morning, Ruby looks under her pillow. There is no coin.)
+Picture-book page illustration for "A Tooth for a Spoon", page 11. Characters in this book: Ruby, her family. Setting: at home. Illustrate exactly what this page says: "In the morning, Ruby looks under her pillow. There is no coin." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-048-p12.png   (쪽 글: There is a spoon!)
+Picture-book page illustration for "A Tooth for a Spoon", page 12. Characters in this book: Ruby, her family. Setting: at home. Illustrate exactly what this page says: "There is a spoon!" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-048-p13.png   (쪽 글: "The Tooth Fairy gave me a spoon?" Ruby asks.)
+Picture-book page illustration for "A Tooth for a Spoon", page 13. Characters in this book: Ruby, her family. Setting: at home. Illustrate exactly what this page says: ""The Tooth Fairy gave me a spoon?" Ruby asks." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-048-p14.png   (쪽 글: Theo starts to giggle. He opens his hand.)
+Picture-book page illustration for "A Tooth for a Spoon", page 14. Characters in this book: Ruby, her family. Setting: at home. Illustrate exactly what this page says: "Theo starts to giggle. He opens his hand." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-048-p15.png   (쪽 글: He has her tooth!)
+Picture-book page illustration for "A Tooth for a Spoon", page 15. Characters in this book: Ruby, her family. Setting: at home. Illustrate exactly what this page says: "He has her tooth!" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-048-p16.png   (쪽 글: Theo says sorry. That night, Ruby puts the tooth back.)
+Picture-book page illustration for "A Tooth for a Spoon", page 16. Characters in this book: Ruby, her family. Setting: at home. Illustrate exactly what this page says: "Theo says sorry. That night, Ruby puts the tooth back." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-048-p17.png   (쪽 글: In the morning, she finds a shiny coin. And the spoon goes back to the kitchen.)
+Picture-book page illustration for "A Tooth for a Spoon", page 17. Characters in this book: Ruby, her family. Setting: at home. Illustrate exactly what this page says: "In the morning, she finds a shiny coin. And the spoon goes back to the kitchen." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

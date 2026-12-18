@@ -1,0 +1,49 @@
+Team Green Cleans the Street (L3-030) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-030.png
+Story: "Team Green Cleans the Street". Main characters: Team Green, neighbors. Setting: in the town. Show this moment from the beginning of the story: The street was dirty. Match these details from the first page: "The street where Neal lives is a mess. There are cans, cups and bags on the ground." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-030-p01.png   (쪽 글: The street where Neal lives is a mess. There are cans, cups and bags on the ground.)
+Picture-book page illustration for "Team Green Cleans the Street", page 1. Characters in this book: Team Green, neighbors. Setting: in the town. Illustrate exactly what this page says: "The street where Neal lives is a mess. There are cans, cups and bags on the ground." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-030-p02.png   (쪽 글: "We need to clean it up," says Neal. He asks three friends to help.)
+Picture-book page illustration for "Team Green Cleans the Street", page 2. Characters in this book: Team Green, neighbors. Setting: in the town. Illustrate exactly what this page says: ""We need to clean it up," says Neal. He asks three friends to help." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-030-p03.png   (쪽 글: They name their team "Team Green.")
+Picture-book page illustration for "Team Green Cleans the Street", page 3. Characters in this book: Team Green, neighbors. Setting: in the town. Illustrate exactly what this page says: "They name their team "Team Green."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-030-p04.png   (쪽 글: Team Green meets on Saturday. They have gloves, bags and a broom.)
+Picture-book page illustration for "Team Green Cleans the Street", page 4. Characters in this book: Team Green, neighbors. Setting: in the town. Illustrate exactly what this page says: "Team Green meets on Saturday. They have gloves, bags and a broom." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-030-p05.png   (쪽 글: They pick up cans. They pick up cups.)
+Picture-book page illustration for "Team Green Cleans the Street", page 5. Characters in this book: Team Green, neighbors. Setting: in the town. Illustrate exactly what this page says: "They pick up cans. They pick up cups." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-030-p06.png   (쪽 글: Neal sweeps the sidewalk. Swish, swish!)
+Picture-book page illustration for "Team Green Cleans the Street", page 6. Characters in this book: Team Green, neighbors. Setting: in the town. Illustrate exactly what this page says: "Neal sweeps the sidewalk. Swish, swish!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-030-p07.png   (쪽 글: A neighbor sees them. "What are you doing?" he asks.)
+Picture-book page illustration for "Team Green Cleans the Street", page 7. Characters in this book: Team Green, neighbors. Setting: in the town. Illustrate exactly what this page says: "A neighbor sees them. "What are you doing?" he asks." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-030-p08.png   (쪽 글: "We are cleaning our street," says Neal.)
+Picture-book page illustration for "Team Green Cleans the Street", page 8. Characters in this book: Team Green, neighbors. Setting: in the town. Illustrate exactly what this page says: ""We are cleaning our street," says Neal." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-030-p09.png   (쪽 글: The neighbor gets his rake. He helps too.)
+Picture-book page illustration for "Team Green Cleans the Street", page 9. Characters in this book: Team Green, neighbors. Setting: in the town. Illustrate exactly what this page says: "The neighbor gets his rake. He helps too." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-030-p10.png   (쪽 글: Then a lady brings a big trash can. Then more people come!)
+Picture-book page illustration for "Team Green Cleans the Street", page 10. Characters in this book: Team Green, neighbors. Setting: in the town. Illustrate exactly what this page says: "Then a lady brings a big trash can. Then more people come!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-030-p11.png   (쪽 글: By noon, the street is clean. The grass is green.)
+Picture-book page illustration for "Team Green Cleans the Street", page 11. Characters in this book: Team Green, neighbors. Setting: in the town. Illustrate exactly what this page says: "By noon, the street is clean. The grass is green." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-030-p12.png   (쪽 글: A bird sings in a tree.)
+Picture-book page illustration for "Team Green Cleans the Street", page 12. Characters in this book: Team Green, neighbors. Setting: in the town. Illustrate exactly what this page says: "A bird sings in a tree." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-030-p13.png   (쪽 글: "Let's meet each month," says Neal. Now Team Green has twenty people on it!)
+Picture-book page illustration for "Team Green Cleans the Street", page 13. Characters in this book: Team Green, neighbors. Setting: in the town. Illustrate exactly what this page says: ""Let's meet each month," says Neal. Now Team Green has twenty people on it!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

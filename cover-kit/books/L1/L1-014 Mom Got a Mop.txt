@@ -1,0 +1,49 @@
+Mom Got a Mop (L1-014) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-014.png
+Story: "Mom Got a Mop". Main characters: Mom, the kids. Setting: at home in the kitchen. Show this moment from the beginning of the story: The kids spilled milk. Match these details from the first page: "Rob and Dot sit." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-014-p01.png   (쪽 글: Rob and Dot sit.)
+Picture-book page illustration for "Mom Got a Mop", page 1. Characters in this book: Mom, the kids. Setting: at home in the kitchen. Illustrate exactly what this page says: "Rob and Dot sit." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-014-p02.png   (쪽 글: The milk is in a pot.)
+Picture-book page illustration for "Mom Got a Mop", page 2. Characters in this book: Mom, the kids. Setting: at home in the kitchen. Illustrate exactly what this page says: "The milk is in a pot." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-014-p03.png   (쪽 글: Bob!)
+Picture-book page illustration for "Mom Got a Mop", page 3. Characters in this book: Mom, the kids. Setting: at home in the kitchen. Illustrate exactly what this page says: "Bob!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-014-p04.png   (쪽 글: The pot is on its top.)
+Picture-book page illustration for "Mom Got a Mop", page 4. Characters in this book: Mom, the kids. Setting: at home in the kitchen. Illustrate exactly what this page says: "The pot is on its top." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-014-p05.png   (쪽 글: The milk is on the rug.)
+Picture-book page illustration for "Mom Got a Mop", page 5. Characters in this book: Mom, the kids. Setting: at home in the kitchen. Illustrate exactly what this page says: "The milk is on the rug." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-014-p06.png   (쪽 글: It is a big spot.)
+Picture-book page illustration for "Mom Got a Mop", page 6. Characters in this book: Mom, the kids. Setting: at home in the kitchen. Illustrate exactly what this page says: "It is a big spot." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-014-p07.png   (쪽 글: "Oh, no!" said Dot.)
+Picture-book page illustration for "Mom Got a Mop", page 7. Characters in this book: Mom, the kids. Setting: at home in the kitchen. Illustrate exactly what this page says: ""Oh, no!" said Dot." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-014-p08.png   (쪽 글: Mom got a mop.)
+Picture-book page illustration for "Mom Got a Mop", page 8. Characters in this book: Mom, the kids. Setting: at home in the kitchen. Illustrate exactly what this page says: "Mom got a mop." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-014-p09.png   (쪽 글: Rob got a rag.)
+Picture-book page illustration for "Mom Got a Mop", page 9. Characters in this book: Mom, the kids. Setting: at home in the kitchen. Illustrate exactly what this page says: "Rob got a rag." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-014-p10.png   (쪽 글: Rub, rub, rub!)
+Picture-book page illustration for "Mom Got a Mop", page 10. Characters in this book: Mom, the kids. Setting: at home in the kitchen. Illustrate exactly what this page says: "Rub, rub, rub!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L1-014-p11.png   (쪽 글: The spot is not on the rug.)
+Picture-book page illustration for "Mom Got a Mop", page 11. Characters in this book: Mom, the kids. Setting: at home in the kitchen. Illustrate exactly what this page says: "The spot is not on the rug." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L1-014-p12.png   (쪽 글: Mom, Rob and Dot sit.)
+Picture-book page illustration for "Mom Got a Mop", page 12. Characters in this book: Mom, the kids. Setting: at home in the kitchen. Illustrate exactly what this page says: "Mom, Rob and Dot sit." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L1-014-p13.png   (쪽 글: Not a drop!)
+Picture-book page illustration for "Mom Got a Mop", page 13. Characters in this book: Mom, the kids. Setting: at home in the kitchen. Illustrate exactly what this page says: "Not a drop!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

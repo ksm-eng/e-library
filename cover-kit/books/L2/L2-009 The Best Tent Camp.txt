@@ -1,0 +1,43 @@
+The Best Tent Camp (L2-009) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-009.png
+Story: "The Best Tent Camp". Main characters: a family. Setting: at a campsite. Show this moment from the beginning of the story: The wind almost blew the tent away. Match these details from the first page: "Mom, Dad, Kent and Wendy went to camp. It is the best spot." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-009-p01.png   (쪽 글: Mom, Dad, Kent and Wendy went to camp. It is the best spot.)
+Picture-book page illustration for "The Best Tent Camp", page 1. Characters in this book: a family. Setting: at a campsite. Illustrate exactly what this page says: "Mom, Dad, Kent and Wendy went to camp. It is the best spot." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-009-p02.png   (쪽 글: Dad gets the tent. Kent gets the stakes.)
+Picture-book page illustration for "The Best Tent Camp", page 2. Characters in this book: a family. Setting: at a campsite. Illustrate exactly what this page says: "Dad gets the tent. Kent gets the stakes." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-009-p03.png   (쪽 글: Mom gets the lamp.)
+Picture-book page illustration for "The Best Tent Camp", page 3. Characters in this book: a family. Setting: at a campsite. Illustrate exactly what this page says: "Mom gets the lamp." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-009-p04.png   (쪽 글: Kent and Dad set up the tent. It is big and it is tan.)
+Picture-book page illustration for "The Best Tent Camp", page 4. Characters in this book: a family. Setting: at a campsite. Illustrate exactly what this page says: "Kent and Dad set up the tent. It is big and it is tan." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-009-p05.png   (쪽 글: Then the wind gets strong. The tent flaps and lifts! "Grab it!" Mom yells.)
+Picture-book page illustration for "The Best Tent Camp", page 5. Characters in this book: a family. Setting: at a campsite. Illustrate exactly what this page says: "Then the wind gets strong. The tent flaps and lifts! "Grab it!" Mom yells." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-009-p06.png   (쪽 글: Kent grabs a rope. Wendy grabs a rope.)
+Picture-book page illustration for "The Best Tent Camp", page 6. Characters in this book: a family. Setting: at a campsite. Illustrate exactly what this page says: "Kent grabs a rope. Wendy grabs a rope." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-009-p07.png   (쪽 글: Kent ties his rope to a stump. Wendy ties hers to a post.)
+Picture-book page illustration for "The Best Tent Camp", page 7. Characters in this book: a family. Setting: at a campsite. Illustrate exactly what this page says: "Kent ties his rope to a stump. Wendy ties hers to a post." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-009-p08.png   (쪽 글: Dad hammers the stakes in. Thump, thump!)
+Picture-book page illustration for "The Best Tent Camp", page 8. Characters in this book: a family. Setting: at a campsite. Illustrate exactly what this page says: "Dad hammers the stakes in. Thump, thump!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-009-p09.png   (쪽 글: The tent stands still in the wind.)
+Picture-book page illustration for "The Best Tent Camp", page 9. Characters in this book: a family. Setting: at a campsite. Illustrate exactly what this page says: "The tent stands still in the wind." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-009-p10.png   (쪽 글: At dusk, Mom lights the lamp. The wind huffs, but the tent is snug.)
+Picture-book page illustration for "The Best Tent Camp", page 10. Characters in this book: a family. Setting: at a campsite. Illustrate exactly what this page says: "At dusk, Mom lights the lamp. The wind huffs, but the tent is snug." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-009-p11.png   (쪽 글: It is the best camp!)
+Picture-book page illustration for "The Best Tent Camp", page 11. Characters in this book: a family. Setting: at a campsite. Illustrate exactly what this page says: "It is the best camp!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

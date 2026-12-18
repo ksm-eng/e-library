@@ -1,0 +1,55 @@
+The Sea Turtle's Trip (L3-072) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-072.png
+Nonfiction book: "The Sea Turtle's Trip". Topic: sea turtles. Show an inviting scene that explains: Baby turtles hatch on the beach. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-072-p01.png   (쪽 글: Sea turtles live in the sea. But they are born on the beach.)
+Picture-book page illustration for "The Sea Turtle's Trip", page 1. Topic: sea turtles. Illustrate exactly what this page says: "Sea turtles live in the sea. But they are born on the beach." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-072-p02.png   (쪽 글: Here is the story of their trip.)
+Picture-book page illustration for "The Sea Turtle's Trip", page 2. Topic: sea turtles. Illustrate exactly what this page says: "Here is the story of their trip." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-072-p03.png   (쪽 글: Each summer, a mother sea turtle crawls up onto the beach at night. She digs a deep hole in the sand.)
+Picture-book page illustration for "The Sea Turtle's Trip", page 3. Topic: sea turtles. Illustrate exactly what this page says: "Each summer, a mother sea turtle crawls up onto the beach at night. She digs a deep hole in the sand." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-072-p04.png   (쪽 글: She lays about one hundred eggs in the hole. She covers them with sand.)
+Picture-book page illustration for "The Sea Turtle's Trip", page 4. Topic: sea turtles. Illustrate exactly what this page says: "She lays about one hundred eggs in the hole. She covers them with sand." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-072-p05.png   (쪽 글: Then she goes back to the sea.)
+Picture-book page illustration for "The Sea Turtle's Trip", page 5. Topic: sea turtles. Illustrate exactly what this page says: "Then she goes back to the sea." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-072-p06.png   (쪽 글: The eggs stay warm in the sand for about two months. Then the baby turtles hatch.)
+Picture-book page illustration for "The Sea Turtle's Trip", page 6. Topic: sea turtles. Illustrate exactly what this page says: "The eggs stay warm in the sand for about two months. Then the baby turtles hatch." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-072-p07.png   (쪽 글: They dig their way up.)
+Picture-book page illustration for "The Sea Turtle's Trip", page 7. Topic: sea turtles. Illustrate exactly what this page says: "They dig their way up." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-072-p08.png   (쪽 글: The babies come out at night. They see the moon shining on the sea.)
+Picture-book page illustration for "The Sea Turtle's Trip", page 8. Topic: sea turtles. Illustrate exactly what this page says: "The babies come out at night. They see the moon shining on the sea." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-072-p09.png   (쪽 글: They follow the light to the water.)
+Picture-book page illustration for "The Sea Turtle's Trip", page 9. Topic: sea turtles. Illustrate exactly what this page says: "They follow the light to the water." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-072-p10.png   (쪽 글: It is a dangerous trip. Birds and crabs try to eat them.)
+Picture-book page illustration for "The Sea Turtle's Trip", page 10. Topic: sea turtles. Illustrate exactly what this page says: "It is a dangerous trip. Birds and crabs try to eat them." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-072-p11.png   (쪽 글: The babies must be quick.)
+Picture-book page illustration for "The Sea Turtle's Trip", page 11. Topic: sea turtles. Illustrate exactly what this page says: "The babies must be quick." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-072-p12.png   (쪽 글: In the sea, the turtles swim far away. They eat jellyfish and sea grass.)
+Picture-book page illustration for "The Sea Turtle's Trip", page 12. Topic: sea turtles. Illustrate exactly what this page says: "In the sea, the turtles swim far away. They eat jellyfish and sea grass." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-072-p13.png   (쪽 글: They grow big. Some live for more than fifty years.)
+Picture-book page illustration for "The Sea Turtle's Trip", page 13. Topic: sea turtles. Illustrate exactly what this page says: "They grow big. Some live for more than fifty years." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-072-p14.png   (쪽 글: When a female turtle is grown, she swims back to the same beach where she was born.)
+Picture-book page illustration for "The Sea Turtle's Trip", page 14. Topic: sea turtles. Illustrate exactly what this page says: "When a female turtle is grown, she swims back to the same beach where she was born." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-072-p15.png   (쪽 글: And she lays her own eggs. The trip begins again!)
+Picture-book page illustration for "The Sea Turtle's Trip", page 15. Topic: sea turtles. Illustrate exactly what this page says: "And she lays her own eggs. The trip begins again!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

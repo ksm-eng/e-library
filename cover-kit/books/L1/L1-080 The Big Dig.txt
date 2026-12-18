@@ -1,0 +1,40 @@
+The Big Dig (L1-080) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-080.png
+Story: "The Big Dig". Main characters: Jim, Kim. Setting: in a garden. Show this moment from the beginning of the story: They wanted to plant seeds. Match these details from the first page: "Jim and Kim dig." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-080-p01.png   (쪽 글: Jim and Kim dig.)
+Picture-book page illustration for "The Big Dig", page 1. Characters in this book: Jim, Kim. Setting: in a garden. Illustrate exactly what this page says: "Jim and Kim dig." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-080-p02.png   (쪽 글: Jim digs six pits.)
+Picture-book page illustration for "The Big Dig", page 2. Characters in this book: Jim, Kim. Setting: in a garden. Illustrate exactly what this page says: "Jim digs six pits." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-080-p03.png   (쪽 글: Kim sets a pip in a pit.)
+Picture-book page illustration for "The Big Dig", page 3. Characters in this book: Jim, Kim. Setting: in a garden. Illustrate exactly what this page says: "Kim sets a pip in a pit." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-080-p04.png   (쪽 글: Jim and Kim fill the pits.)
+Picture-book page illustration for "The Big Dig", page 4. Characters in this book: Jim, Kim. Setting: in a garden. Illustrate exactly what this page says: "Jim and Kim fill the pits." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-080-p05.png   (쪽 글: Pat, pat, pat.)
+Picture-book page illustration for "The Big Dig", page 5. Characters in this book: Jim, Kim. Setting: in a garden. Illustrate exactly what this page says: "Pat, pat, pat." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-080-p06.png   (쪽 글: Kim gets a can.)
+Picture-book page illustration for "The Big Dig", page 6. Characters in this book: Jim, Kim. Setting: in a garden. Illustrate exactly what this page says: "Kim gets a can." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-080-p07.png   (쪽 글: Kim drips and drips on the pits.)
+Picture-book page illustration for "The Big Dig", page 7. Characters in this book: Jim, Kim. Setting: in a garden. Illustrate exactly what this page says: "Kim drips and drips on the pits." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-080-p08.png   (쪽 글: The sun is up and up. Six stems!)
+Picture-book page illustration for "The Big Dig", page 8. Characters in this book: Jim, Kim. Setting: in a garden. Illustrate exactly what this page says: "The sun is up and up. Six stems!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-080-p09.png   (쪽 글: The stems have lots of red plums!)
+Picture-book page illustration for "The Big Dig", page 9. Characters in this book: Jim, Kim. Setting: in a garden. Illustrate exactly what this page says: "The stems have lots of red plums!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-080-p10.png   (쪽 글: Jim and Kim pick and pick.)
+Picture-book page illustration for "The Big Dig", page 10. Characters in this book: Jim, Kim. Setting: in a garden. Illustrate exactly what this page says: "Jim and Kim pick and pick." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

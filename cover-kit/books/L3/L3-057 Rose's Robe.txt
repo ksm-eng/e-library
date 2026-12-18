@@ -1,0 +1,55 @@
+Rose's Robe (L3-057) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-057.png
+Story: "Rose's Robe". Main characters: Rose, Grandma. Setting: at home. Show this moment from the beginning of the story: Rose thought Grandma's robe was old-fashioned. Match these details from the first page: "Grandma made Rose a robe. It is pink with green spots." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-057-p01.png   (쪽 글: Grandma made Rose a robe. It is pink with green spots.)
+Picture-book page illustration for "Rose's Robe", page 1. Characters in this book: Rose, Grandma. Setting: at home. Illustrate exactly what this page says: "Grandma made Rose a robe. It is pink with green spots." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-057-p02.png   (쪽 글: Rose thinks it looks silly. She puts it in a drawer.)
+Picture-book page illustration for "Rose's Robe", page 2. Characters in this book: Rose, Grandma. Setting: at home. Illustrate exactly what this page says: "Rose thinks it looks silly. She puts it in a drawer." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-057-p03.png   (쪽 글: "Why don't you wear the robe?" asks Mom. "Those spots look like a frog," says Rose.)
+Picture-book page illustration for "Rose's Robe", page 3. Characters in this book: Rose, Grandma. Setting: at home. Illustrate exactly what this page says: ""Why don't you wear the robe?" asks Mom. "Those spots look like a frog," says Rose." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-057-p04.png   (쪽 글: "I will not wear it.")
+Picture-book page illustration for "Rose's Robe", page 4. Characters in this book: Rose, Grandma. Setting: at home. Illustrate exactly what this page says: ""I will not wear it."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-057-p05.png   (쪽 글: One day, Mom gets a call. Grandma is sick.)
+Picture-book page illustration for "Rose's Robe", page 5. Characters in this book: Rose, Grandma. Setting: at home. Illustrate exactly what this page says: "One day, Mom gets a call. Grandma is sick." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-057-p06.png   (쪽 글: She is in the hospital. Rose feels a pang in her chest.)
+Picture-book page illustration for "Rose's Robe", page 6. Characters in this book: Rose, Grandma. Setting: at home. Illustrate exactly what this page says: "She is in the hospital. Rose feels a pang in her chest." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-057-p07.png   (쪽 글: That night, Rose cannot sleep. She feels cold and alone.)
+Picture-book page illustration for "Rose's Robe", page 7. Characters in this book: Rose, Grandma. Setting: at home. Illustrate exactly what this page says: "That night, Rose cannot sleep. She feels cold and alone." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-057-p08.png   (쪽 글: She opens the drawer and takes out the robe.)
+Picture-book page illustration for "Rose's Robe", page 8. Characters in this book: Rose, Grandma. Setting: at home. Illustrate exactly what this page says: "She opens the drawer and takes out the robe." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-057-p09.png   (쪽 글: She puts it on. It is so soft and warm.)
+Picture-book page illustration for "Rose's Robe", page 9. Characters in this book: Rose, Grandma. Setting: at home. Illustrate exactly what this page says: "She puts it on. It is so soft and warm." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-057-p10.png   (쪽 글: It smells like Grandma's home, like cookies and roses.)
+Picture-book page illustration for "Rose's Robe", page 10. Characters in this book: Rose, Grandma. Setting: at home. Illustrate exactly what this page says: "It smells like Grandma's home, like cookies and roses." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-057-p11.png   (쪽 글: Rose holds the robe close. She thinks of Grandma making it, stitch by stitch.)
+Picture-book page illustration for "Rose's Robe", page 11. Characters in this book: Rose, Grandma. Setting: at home. Illustrate exactly what this page says: "Rose holds the robe close. She thinks of Grandma making it, stitch by stitch." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-057-p12.png   (쪽 글: "I hope you get well," she whispers.)
+Picture-book page illustration for "Rose's Robe", page 12. Characters in this book: Rose, Grandma. Setting: at home. Illustrate exactly what this page says: ""I hope you get well," she whispers." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-057-p13.png   (쪽 글: A week later, Grandma comes home. Rose runs to her in the pink robe with green spots.)
+Picture-book page illustration for "Rose's Robe", page 13. Characters in this book: Rose, Grandma. Setting: at home. Illustrate exactly what this page says: "A week later, Grandma comes home. Rose runs to her in the pink robe with green spots." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-057-p14.png   (쪽 글: Grandma laughs. "You are wearing it!")
+Picture-book page illustration for "Rose's Robe", page 14. Characters in this book: Rose, Grandma. Setting: at home. Illustrate exactly what this page says: "Grandma laughs. "You are wearing it!"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-057-p15.png   (쪽 글: "It is my favorite thing," says Rose. And she means it.)
+Picture-book page illustration for "Rose's Robe", page 15. Characters in this book: Rose, Grandma. Setting: at home. Illustrate exactly what this page says: ""It is my favorite thing," says Rose. And she means it." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

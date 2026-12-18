@@ -1,0 +1,46 @@
+The Last Plum (L2-095) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-095.png
+Story: "The Last Plum". Main characters: a squirrel, a bird, a child. Setting: under a plum tree. Show this moment from the beginning of the story: All three wanted the last plum. Match these details from the first page: "It is the end of summer. The plum tree has just one plum left." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-095-p01.png   (쪽 글: It is the end of summer. The plum tree has just one plum left.)
+Picture-book page illustration for "The Last Plum", page 1. Characters in this book: a squirrel, a bird, a child. Setting: under a plum tree. Illustrate exactly what this page says: "It is the end of summer. The plum tree has just one plum left." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-095-p02.png   (쪽 글: It is the last plum. It is big and plump and purple.)
+Picture-book page illustration for "The Last Plum", page 2. Characters in this book: a squirrel, a bird, a child. Setting: under a plum tree. Illustrate exactly what this page says: "It is the last plum. It is big and plump and purple." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-095-p03.png   (쪽 글: A squirrel spots it. She scrambles up the trunk.)
+Picture-book page illustration for "The Last Plum", page 3. Characters in this book: a squirrel, a bird, a child. Setting: under a plum tree. Illustrate exactly what this page says: "A squirrel spots it. She scrambles up the trunk." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-095-p04.png   (쪽 글: A blackbird spots it. He flaps to the branch.)
+Picture-book page illustration for "The Last Plum", page 4. Characters in this book: a squirrel, a bird, a child. Setting: under a plum tree. Illustrate exactly what this page says: "A blackbird spots it. He flaps to the branch." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-095-p05.png   (쪽 글: A girl named Stella spots it. She drags a stool to the tree.)
+Picture-book page illustration for "The Last Plum", page 5. Characters in this book: a squirrel, a bird, a child. Setting: under a plum tree. Illustrate exactly what this page says: "A girl named Stella spots it. She drags a stool to the tree." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-095-p06.png   (쪽 글: The squirrel, the blackbird and Stella all grab the plum at once. Tug! Then, SNAP!)
+Picture-book page illustration for "The Last Plum", page 6. Characters in this book: a squirrel, a bird, a child. Setting: under a plum tree. Illustrate exactly what this page says: "The squirrel, the blackbird and Stella all grab the plum at once. Tug! Then, SNAP!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-095-p07.png   (쪽 글: The stem breaks.)
+Picture-book page illustration for "The Last Plum", page 7. Characters in this book: a squirrel, a bird, a child. Setting: under a plum tree. Illustrate exactly what this page says: "The stem breaks." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-095-p08.png   (쪽 글: The three of them stare at the plum. "Let's split it.")
+Picture-book page illustration for "The Last Plum", page 8. Characters in this book: a squirrel, a bird, a child. Setting: under a plum tree. Illustrate exactly what this page says: "The three of them stare at the plum. "Let's split it."" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-095-p09.png   (쪽 글: She gets a knife and cuts it in three.)
+Picture-book page illustration for "The Last Plum", page 9. Characters in this book: a squirrel, a bird, a child. Setting: under a plum tree. Illustrate exactly what this page says: "She gets a knife and cuts it in three." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-095-p10.png   (쪽 글: The squirrel munches. The blackbird pecks.)
+Picture-book page illustration for "The Last Plum", page 10. Characters in this book: a squirrel, a bird, a child. Setting: under a plum tree. Illustrate exactly what this page says: "The squirrel munches. The blackbird pecks." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-095-p11.png   (쪽 글: Stella sips the sweet juice.)
+Picture-book page illustration for "The Last Plum", page 11. Characters in this book: a squirrel, a bird, a child. Setting: under a plum tree. Illustrate exactly what this page says: "Stella sips the sweet juice." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L2-095-p12.png   (쪽 글: "The last plum is the best plum when we share," says Stella.)
+Picture-book page illustration for "The Last Plum", page 12. Characters in this book: a squirrel, a bird, a child. Setting: under a plum tree. Illustrate exactly what this page says: ""The last plum is the best plum when we share," says Stella." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

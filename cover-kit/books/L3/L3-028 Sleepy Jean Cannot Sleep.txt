@@ -1,0 +1,55 @@
+Sleepy Jean Cannot Sleep (L3-028) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-028.png
+Story: "Sleepy Jean Cannot Sleep". Main characters: Jean, Dad. Setting: at home at night. Show this moment from the beginning of the story: Jean could not sleep. Match these details from the first page: "It is late. Jean is in bed, but she cannot sleep." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-028-p01.png   (쪽 글: It is late. Jean is in bed, but she cannot sleep.)
+Picture-book page illustration for "Sleepy Jean Cannot Sleep", page 1. Characters in this book: Jean, Dad. Setting: at home at night. Illustrate exactly what this page says: "It is late. Jean is in bed, but she cannot sleep." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-028-p02.png   (쪽 글: Her eyes are wide open.)
+Picture-book page illustration for "Sleepy Jean Cannot Sleep", page 2. Characters in this book: Jean, Dad. Setting: at home at night. Illustrate exactly what this page says: "Her eyes are wide open." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-028-p03.png   (쪽 글: She counts sheep. One sheep, two sheep, three sheep...)
+Picture-book page illustration for "Sleepy Jean Cannot Sleep", page 3. Characters in this book: Jean, Dad. Setting: at home at night. Illustrate exactly what this page says: "She counts sheep. One sheep, two sheep, three sheep..." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-028-p04.png   (쪽 글: She gets to one hundred. She is still awake.)
+Picture-book page illustration for "Sleepy Jean Cannot Sleep", page 4. Characters in this book: Jean, Dad. Setting: at home at night. Illustrate exactly what this page says: "She gets to one hundred. She is still awake." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-028-p05.png   (쪽 글: She reads a book. It is a funny book.)
+Picture-book page illustration for "Sleepy Jean Cannot Sleep", page 5. Characters in this book: Jean, Dad. Setting: at home at night. Illustrate exactly what this page says: "She reads a book. It is a funny book." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-028-p06.png   (쪽 글: She giggles and giggles. Now she is even more awake!)
+Picture-book page illustration for "Sleepy Jean Cannot Sleep", page 6. Characters in this book: Jean, Dad. Setting: at home at night. Illustrate exactly what this page says: "She giggles and giggles. Now she is even more awake!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-028-p07.png   (쪽 글: Jean gets up. She goes to the kitchen.)
+Picture-book page illustration for "Sleepy Jean Cannot Sleep", page 7. Characters in this book: Jean, Dad. Setting: at home at night. Illustrate exactly what this page says: "Jean gets up. She goes to the kitchen." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-028-p08.png   (쪽 글: Dad is there. "I cannot sleep," she says.)
+Picture-book page illustration for "Sleepy Jean Cannot Sleep", page 8. Characters in this book: Jean, Dad. Setting: at home at night. Illustrate exactly what this page says: "Dad is there. "I cannot sleep," she says." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-028-p09.png   (쪽 글: Dad makes her a cup of warm milk with honey. They sit by the window and drink it.)
+Picture-book page illustration for "Sleepy Jean Cannot Sleep", page 9. Characters in this book: Jean, Dad. Setting: at home at night. Illustrate exactly what this page says: "Dad makes her a cup of warm milk with honey. They sit by the window and drink it." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-028-p10.png   (쪽 글: "Let's count the stars," says Dad. Jean looks up at the sky.)
+Picture-book page illustration for "Sleepy Jean Cannot Sleep", page 10. Characters in this book: Jean, Dad. Setting: at home at night. Illustrate exactly what this page says: ""Let's count the stars," says Dad. Jean looks up at the sky." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-028-p11.png   (쪽 글: "One star, two stars, three stars...")
+Picture-book page illustration for "Sleepy Jean Cannot Sleep", page 11. Characters in this book: Jean, Dad. Setting: at home at night. Illustrate exactly what this page says: ""One star, two stars, three stars..."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-028-p12.png   (쪽 글: Jean leans on Dad. Her eyes feel heavy.)
+Picture-book page illustration for "Sleepy Jean Cannot Sleep", page 12. Characters in this book: Jean, Dad. Setting: at home at night. Illustrate exactly what this page says: "Jean leans on Dad. Her eyes feel heavy." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-028-p13.png   (쪽 글: "Twelve stars... thirteen..." Her voice gets soft.)
+Picture-book page illustration for "Sleepy Jean Cannot Sleep", page 13. Characters in this book: Jean, Dad. Setting: at home at night. Illustrate exactly what this page says: ""Twelve stars... thirteen..." Her voice gets soft." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-028-p14.png   (쪽 글: Dad carries Jean to bed. He tucks her in.)
+Picture-book page illustration for "Sleepy Jean Cannot Sleep", page 14. Characters in this book: Jean, Dad. Setting: at home at night. Illustrate exactly what this page says: "Dad carries Jean to bed. He tucks her in." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-028-p15.png   (쪽 글: Jean smiles in her sleep. She dreams of stars.)
+Picture-book page illustration for "Sleepy Jean Cannot Sleep", page 15. Characters in this book: Jean, Dad. Setting: at home at night. Illustrate exactly what this page says: "Jean smiles in her sleep. She dreams of stars." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,52 @@
+Bill Has a Drum (L1-061) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-061.png
+Story: "Bill Has a Drum". Main characters: Bill, townspeople. Setting: in town at a festival. Show this moment from the beginning of the story: People said Bill's drum was too loud. Match these details from the first page: "Bill has a drum." Do not show the ending. Book cover image in this style: layered paper-cut collage with rich patterns and textures from the culture shown. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-061-p01.png   (쪽 글: Bill has a drum.)
+Picture-book page illustration for "Bill Has a Drum", page 1. Characters in this book: Bill, townspeople. Setting: in town at a festival. Illustrate exactly what this page says: "Bill has a drum." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-061-p02.png   (쪽 글: It is fun!)
+Picture-book page illustration for "Bill Has a Drum", page 2. Characters in this book: Bill, townspeople. Setting: in town at a festival. Illustrate exactly what this page says: "It is fun!" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-061-p03.png   (쪽 글: Bill drums in bed.)
+Picture-book page illustration for "Bill Has a Drum", page 3. Characters in this book: Bill, townspeople. Setting: in town at a festival. Illustrate exactly what this page says: "Bill drums in bed." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-061-p04.png   (쪽 글: "Hush, Bill!" said Mom.)
+Picture-book page illustration for "Bill Has a Drum", page 4. Characters in this book: Bill, townspeople. Setting: in town at a festival. Illustrate exactly what this page says: ""Hush, Bill!" said Mom." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-061-p05.png   (쪽 글: Bill drums in the den.)
+Picture-book page illustration for "Bill Has a Drum", page 5. Characters in this book: Bill, townspeople. Setting: in town at a festival. Illustrate exactly what this page says: "Bill drums in the den." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-061-p06.png   (쪽 글: "Bill, sit still!" said Dad.)
+Picture-book page illustration for "Bill Has a Drum", page 6. Characters in this book: Bill, townspeople. Setting: in town at a festival. Illustrate exactly what this page says: ""Bill, sit still!" said Dad." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-061-p07.png   (쪽 글: Bill is sad.)
+Picture-book page illustration for "Bill Has a Drum", page 7. Characters in this book: Bill, townspeople. Setting: in town at a festival. Illustrate exactly what this page says: "Bill is sad." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-061-p08.png   (쪽 글: Bill sits on the steps with his drum.)
+Picture-book page illustration for "Bill Has a Drum", page 8. Characters in this book: Bill, townspeople. Setting: in town at a festival. Illustrate exactly what this page says: "Bill sits on the steps with his drum." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-061-p09.png   (쪽 글: Ken runs up.)
+Picture-book page illustration for "Bill Has a Drum", page 9. Characters in this book: Bill, townspeople. Setting: in town at a festival. Illustrate exactly what this page says: "Ken runs up." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-061-p10.png   (쪽 글: "The band can not drum!)
+Picture-book page illustration for "Bill Has a Drum", page 10. Characters in this book: Bill, townspeople. Setting: in town at a festival. Illustrate exactly what this page says: ""The band can not drum!" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L1-061-p11.png   (쪽 글: Can you, Bill?")
+Picture-book page illustration for "Bill Has a Drum", page 11. Characters in this book: Bill, townspeople. Setting: in town at a festival. Illustrate exactly what this page says: "Can you, Bill?"" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L1-061-p12.png   (쪽 글: Bill drums in the band. Thump, thump!)
+Picture-book page illustration for "Bill Has a Drum", page 12. Characters in this book: Bill, townspeople. Setting: in town at a festival. Illustrate exactly what this page says: "Bill drums in the band. Thump, thump!" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L1-061-p13.png   (쪽 글: The kids clap.)
+Picture-book page illustration for "Bill Has a Drum", page 13. Characters in this book: Bill, townspeople. Setting: in town at a festival. Illustrate exactly what this page says: "The kids clap." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[14쪽] 파일 이름: L1-061-p14.png   (쪽 글: Mom and Dad clap!)
+Picture-book page illustration for "Bill Has a Drum", page 14. Characters in this book: Bill, townspeople. Setting: in town at a festival. Illustrate exactly what this page says: "Mom and Dad clap!" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

@@ -1,0 +1,52 @@
+Muff the Pup (L1-035) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-035.png
+Story: "Muff the Pup". Main characters: Muff the pup. Setting: in a yard. Show this moment from the beginning of the story: Muff buried a ball and could not find it. Match these details from the first page: "Muff is a pup." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-035-p01.png   (쪽 글: Muff is a pup.)
+Picture-book page illustration for "Muff the Pup", page 1. Characters in this book: Muff the pup. Setting: in a yard. Illustrate exactly what this page says: "Muff is a pup." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-035-p02.png   (쪽 글: Muff has a ball.)
+Picture-book page illustration for "Muff the Pup", page 2. Characters in this book: Muff the pup. Setting: in a yard. Illustrate exactly what this page says: "Muff has a ball." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-035-p03.png   (쪽 글: Muff hid the ball in the mud.)
+Picture-book page illustration for "Muff the Pup", page 3. Characters in this book: Muff the pup. Setting: in a yard. Illustrate exactly what this page says: "Muff hid the ball in the mud." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-035-p04.png   (쪽 글: Muff dug and dug.)
+Picture-book page illustration for "Muff the Pup", page 4. Characters in this book: Muff the pup. Setting: in a yard. Illustrate exactly what this page says: "Muff dug and dug." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-035-p05.png   (쪽 글: Muff had a nap.)
+Picture-book page illustration for "Muff the Pup", page 5. Characters in this book: Muff the pup. Setting: in a yard. Illustrate exactly what this page says: "Muff had a nap." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-035-p06.png   (쪽 글: Muff got up. "The ball!)
+Picture-book page illustration for "Muff the Pup", page 6. Characters in this book: Muff the pup. Setting: in a yard. Illustrate exactly what this page says: "Muff got up. "The ball!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-035-p07.png   (쪽 글: Is it in the mud?")
+Picture-book page illustration for "Muff the Pup", page 7. Characters in this book: Muff the pup. Setting: in a yard. Illustrate exactly what this page says: "Is it in the mud?"" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-035-p08.png   (쪽 글: Muff dug a pit.)
+Picture-book page illustration for "Muff the Pup", page 8. Characters in this book: Muff the pup. Setting: in a yard. Illustrate exactly what this page says: "Muff dug a pit." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-035-p09.png   (쪽 글: Dug, dug, dug!)
+Picture-book page illustration for "Muff the Pup", page 9. Characters in this book: Muff the pup. Setting: in a yard. Illustrate exactly what this page says: "Dug, dug, dug!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-035-p10.png   (쪽 글: Lots of pits!)
+Picture-book page illustration for "Muff the Pup", page 10. Characters in this book: Muff the pup. Setting: in a yard. Illustrate exactly what this page says: "Lots of pits!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L1-035-p11.png   (쪽 글: Plunk!)
+Picture-book page illustration for "Muff the Pup", page 11. Characters in this book: Muff the pup. Setting: in a yard. Illustrate exactly what this page says: "Plunk!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L1-035-p12.png   (쪽 글: The ball is in a pit.)
+Picture-book page illustration for "Muff the Pup", page 12. Characters in this book: Muff the pup. Setting: in a yard. Illustrate exactly what this page says: "The ball is in a pit." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L1-035-p13.png   (쪽 글: Muff runs and runs.)
+Picture-book page illustration for "Muff the Pup", page 13. Characters in this book: Muff the pup. Setting: in a yard. Illustrate exactly what this page says: "Muff runs and runs." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[14쪽] 파일 이름: L1-035-p14.png   (쪽 글: Mom hugs the mud pup.)
+Picture-book page illustration for "Muff the Pup", page 14. Characters in this book: Muff the pup. Setting: in a yard. Illustrate exactly what this page says: "Mom hugs the mud pup." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

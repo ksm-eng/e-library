@@ -1,0 +1,58 @@
+How a Seed Grows (L3-066) 그림 요청문 · 표지 1장 + 내지 16장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-066.png
+Nonfiction book: "How a Seed Grows". Topic: how a seed grows. Show an inviting scene that explains: A seed needs water and sun. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-066-p01.png   (쪽 글: A seed is very small. But inside, a whole plant is waiting to grow.)
+Picture-book page illustration for "How a Seed Grows", page 1. Topic: how a seed grows. Illustrate exactly what this page says: "A seed is very small. But inside, a whole plant is waiting to grow." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-066-p02.png   (쪽 글: It just needs the right things.)
+Picture-book page illustration for "How a Seed Grows", page 2. Topic: how a seed grows. Illustrate exactly what this page says: "It just needs the right things." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-066-p03.png   (쪽 글: First, the seed needs soil. Soil is the dirt that plants grow in.)
+Picture-book page illustration for "How a Seed Grows", page 3. Topic: how a seed grows. Illustrate exactly what this page says: "First, the seed needs soil. Soil is the dirt that plants grow in." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-066-p04.png   (쪽 글: We plant the seed in the soil.)
+Picture-book page illustration for "How a Seed Grows", page 4. Topic: how a seed grows. Illustrate exactly what this page says: "We plant the seed in the soil." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-066-p05.png   (쪽 글: Next, the seed needs water. Rain or a watering can gives it a drink.)
+Picture-book page illustration for "How a Seed Grows", page 5. Topic: how a seed grows. Illustrate exactly what this page says: "Next, the seed needs water. Rain or a watering can gives it a drink." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-066-p06.png   (쪽 글: The water makes the seed swell up.)
+Picture-book page illustration for "How a Seed Grows", page 6. Topic: how a seed grows. Illustrate exactly what this page says: "The water makes the seed swell up." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-066-p07.png   (쪽 글: Then the seed cracks open. A tiny root grows down into the soil.)
+Picture-book page illustration for "How a Seed Grows", page 7. Topic: how a seed grows. Illustrate exactly what this page says: "Then the seed cracks open. A tiny root grows down into the soil." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-066-p08.png   (쪽 글: The root drinks water for the plant.)
+Picture-book page illustration for "How a Seed Grows", page 8. Topic: how a seed grows. Illustrate exactly what this page says: "The root drinks water for the plant." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-066-p09.png   (쪽 글: A little green shoot pokes up out of the soil. It grows toward the light.)
+Picture-book page illustration for "How a Seed Grows", page 9. Topic: how a seed grows. Illustrate exactly what this page says: "A little green shoot pokes up out of the soil. It grows toward the light." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-066-p10.png   (쪽 글: Plants need sunlight to make food.)
+Picture-book page illustration for "How a Seed Grows", page 10. Topic: how a seed grows. Illustrate exactly what this page says: "Plants need sunlight to make food." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-066-p11.png   (쪽 글: The shoot grows leaves. The leaves soak up the sunlight.)
+Picture-book page illustration for "How a Seed Grows", page 11. Topic: how a seed grows. Illustrate exactly what this page says: "The shoot grows leaves. The leaves soak up the sunlight." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-066-p12.png   (쪽 글: The plant gets taller and taller.)
+Picture-book page illustration for "How a Seed Grows", page 12. Topic: how a seed grows. Illustrate exactly what this page says: "The plant gets taller and taller." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-066-p13.png   (쪽 글: At last, a bud forms. The bud opens into a flower.)
+Picture-book page illustration for "How a Seed Grows", page 13. Topic: how a seed grows. Illustrate exactly what this page says: "At last, a bud forms. The bud opens into a flower." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-066-p14.png   (쪽 글: Bees come to visit the flower.)
+Picture-book page illustration for "How a Seed Grows", page 14. Topic: how a seed grows. Illustrate exactly what this page says: "Bees come to visit the flower." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-066-p15.png   (쪽 글: The flower makes new seeds. When the seeds fall to the ground, they can grow into new plants.)
+Picture-book page illustration for "How a Seed Grows", page 15. Topic: how a seed grows. Illustrate exactly what this page says: "The flower makes new seeds. When the seeds fall to the ground, they can grow into new plants." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-066-p16.png   (쪽 글: And it all starts again!)
+Picture-book page illustration for "How a Seed Grows", page 16. Topic: how a seed grows. Illustrate exactly what this page says: "And it all starts again!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

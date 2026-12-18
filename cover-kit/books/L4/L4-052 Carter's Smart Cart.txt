@@ -1,0 +1,67 @@
+Carter's Smart Cart (L4-052) 그림 요청문 · 표지 1장 + 내지 19장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-052.png
+Story: "Carter's Smart Cart". Main characters: Carter, Grandma. Setting: at home. Show this moment from the beginning of the story: Grandma's bags were heavy. Match these details from the first page: "Carter's grandma goes to the market every Monday. She is strong, but her bags are heavy. When she walks home, she has to stop and rest many times." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-052-p01.png   (쪽 글: Carter's grandma goes to the market every Monday. She is strong, but her bags are heavy. When she walks home, she has to stop and rest many times.)
+Picture-book page illustration for "Carter's Smart Cart", page 1. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: "Carter's grandma goes to the market every Monday. She is strong, but her bags are heavy. When she walks home, she has to stop and rest many times." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-052-p02.png   (쪽 글: Carter wants to help her.)
+Picture-book page illustration for "Carter's Smart Cart", page 2. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: "Carter wants to help her." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-052-p03.png   (쪽 글: Carter loves to invent things. His room is full of wires, wheels and old toys. "I will make Grandma a smart cart," he says.)
+Picture-book page illustration for "Carter's Smart Cart", page 3. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: "Carter loves to invent things. His room is full of wires, wheels and old toys. "I will make Grandma a smart cart," he says." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-052-p04.png   (쪽 글: "A cart that follows her all by itself!" He starts to draw a plan.)
+Picture-book page illustration for "Carter's Smart Cart", page 4. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: ""A cart that follows her all by itself!" He starts to draw a plan." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-052-p05.png   (쪽 글: Carter uses an old wagon for the body. He adds four wheels and a small motor. He puts a sensor on the front.)
+Picture-book page illustration for "Carter's Smart Cart", page 5. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: "Carter uses an old wagon for the body. He adds four wheels and a small motor. He puts a sensor on the front." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-052-p06.png   (쪽 글: The sensor will see Grandma and follow her. He tests it in the yard. The cart rolls forward... and crashes into the fence!)
+Picture-book page illustration for "Carter's Smart Cart", page 6. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: "The sensor will see Grandma and follow her. He tests it in the yard. The cart rolls forward... and crashes into the fence!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-052-p07.png   (쪽 글: Carter does not give up. He moves the sensor higher. He tries again.)
+Picture-book page illustration for "Carter's Smart Cart", page 7. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: "Carter does not give up. He moves the sensor higher. He tries again." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-052-p08.png   (쪽 글: This time, the cart follows the dog instead of Carter! The dog runs in circles, and the cart chases it. Carter laughs.)
+Picture-book page illustration for "Carter's Smart Cart", page 8. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: "This time, the cart follows the dog instead of Carter! The dog runs in circles, and the cart chases it. Carter laughs." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-052-p09.png   (쪽 글: "Back to work!")
+Picture-book page illustration for "Carter's Smart Cart", page 9. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: ""Back to work!"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-052-p10.png   (쪽 글: Carter gives Grandma a special red scarf. He changes the sensor so it only follows the color red. He tests it one more time.)
+Picture-book page illustration for "Carter's Smart Cart", page 10. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: "Carter gives Grandma a special red scarf. He changes the sensor so it only follows the color red. He tests it one more time." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-052-p11.png   (쪽 글: He wears the scarf and walks around the yard. The cart follows him perfectly. It stops when he stops.)
+Picture-book page illustration for "Carter's Smart Cart", page 11. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: "He wears the scarf and walks around the yard. The cart follows him perfectly. It stops when he stops." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-052-p12.png   (쪽 글: It turns when he turns.)
+Picture-book page illustration for "Carter's Smart Cart", page 12. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: "It turns when he turns." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-052-p13.png   (쪽 글: On Monday, Carter shows Grandma the smart cart. "Wear this scarf," he says, "and the cart will carry your bags." Grandma ties on the scarf.)
+Picture-book page illustration for "Carter's Smart Cart", page 13. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: "On Monday, Carter shows Grandma the smart cart. "Wear this scarf," he says, "and the cart will carry your bags." Grandma ties on the scarf." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-052-p14.png   (쪽 글: She walks toward the store. The cart rolls along behind her like a puppy.)
+Picture-book page illustration for "Carter's Smart Cart", page 14. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: "She walks toward the store. The cart rolls along behind her like a puppy." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-052-p15.png   (쪽 글: At the market, people stare. "What is that?" they ask. "It is my grandson's invention," Grandma says proudly.)
+Picture-book page illustration for "Carter's Smart Cart", page 15. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: "At the market, people stare. "What is that?" they ask. "It is my grandson's invention," Grandma says proudly." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-052-p16.png   (쪽 글: She fills the cart with apples, bread, milk and flowers. Then she walks home without stopping once.)
+Picture-book page illustration for "Carter's Smart Cart", page 16. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: "She fills the cart with apples, bread, milk and flowers. Then she walks home without stopping once." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-052-p17.png   (쪽 글: "Carter, this is wonderful," Grandma says. "I have never had such an easy walk home." Carter smiles.)
+Picture-book page illustration for "Carter's Smart Cart", page 17. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: ""Carter, this is wonderful," Grandma says. "I have never had such an easy walk home." Carter smiles." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-052-p18.png   (쪽 글: "Next, I will make it carry you, too!" Grandma laughs. "Let's not go that far," she says.)
+Picture-book page illustration for "Carter's Smart Cart", page 18. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: ""Next, I will make it carry you, too!" Grandma laughs. "Let's not go that far," she says." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-052-p19.png   (쪽 글: But she wears her red scarf every Monday.)
+Picture-book page illustration for "Carter's Smart Cart", page 19. Characters in this book: Carter, Grandma. Setting: at home. Illustrate exactly what this page says: "But she wears her red scarf every Monday." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,55 @@
+The Coat for the Goat (L3-061) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-061.png
+Story: "The Coat for the Goat". Main characters: a farm kid, an old goat. Setting: on a farm in winter. Show this moment from the beginning of the story: The old goat was cold. Match these details from the first page: "On Mr. Lowe's farm, there is an old goat named Toby. Toby is gray and slow." Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-061-p01.png   (쪽 글: On Mr. Lowe's farm, there is an old goat named Toby. Toby is gray and slow.)
+Picture-book page illustration for "The Coat for the Goat", page 1. Characters in this book: a farm kid, an old goat. Setting: on a farm in winter. Illustrate exactly what this page says: "On Mr. Lowe's farm, there is an old goat named Toby. Toby is gray and slow." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-061-p02.png   (쪽 글: He likes to munch oats.)
+Picture-book page illustration for "The Coat for the Goat", page 2. Characters in this book: a farm kid, an old goat. Setting: on a farm in winter. Illustrate exactly what this page says: "He likes to munch oats." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-061-p03.png   (쪽 글: This winter, it is very cold. Snow falls every day.)
+Picture-book page illustration for "The Coat for the Goat", page 3. Characters in this book: a farm kid, an old goat. Setting: on a farm in winter. Illustrate exactly what this page says: "This winter, it is very cold. Snow falls every day." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-061-p04.png   (쪽 글: Toby shivers in his pen. His fur is thin.)
+Picture-book page illustration for "The Coat for the Goat", page 4. Characters in this book: a farm kid, an old goat. Setting: on a farm in winter. Illustrate exactly what this page says: "Toby shivers in his pen. His fur is thin." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-061-p05.png   (쪽 글: Mr. Lowe's daughter, Joan, sees Toby shiver. "Toby needs a coat," she says.)
+Picture-book page illustration for "The Coat for the Goat", page 5. Characters in this book: a farm kid, an old goat. Setting: on a farm in winter. Illustrate exactly what this page says: "Mr. Lowe's daughter, Joan, sees Toby shiver. "Toby needs a coat," she says." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-061-p06.png   (쪽 글: Joan finds her own old coat. It is red and too small for her now.)
+Picture-book page illustration for "The Coat for the Goat", page 6. Characters in this book: a farm kid, an old goat. Setting: on a farm in winter. Illustrate exactly what this page says: "Joan finds her own old coat. It is red and too small for her now." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-061-p07.png   (쪽 글: She gets scissors and a needle.)
+Picture-book page illustration for "The Coat for the Goat", page 7. Characters in this book: a farm kid, an old goat. Setting: on a farm in winter. Illustrate exactly what this page says: "She gets scissors and a needle." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-061-p08.png   (쪽 글: Joan cuts the coat. She sews the sides.)
+Picture-book page illustration for "The Coat for the Goat", page 8. Characters in this book: a farm kid, an old goat. Setting: on a farm in winter. Illustrate exactly what this page says: "Joan cuts the coat. She sews the sides." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-061-p09.png   (쪽 글: She makes holes for Toby's legs. It takes all day.)
+Picture-book page illustration for "The Coat for the Goat", page 9. Characters in this book: a farm kid, an old goat. Setting: on a farm in winter. Illustrate exactly what this page says: "She makes holes for Toby's legs. It takes all day." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-061-p10.png   (쪽 글: Joan puts the coat on Toby. It fits!)
+Picture-book page illustration for "The Coat for the Goat", page 10. Characters in this book: a farm kid, an old goat. Setting: on a farm in winter. Illustrate exactly what this page says: "Joan puts the coat on Toby. It fits!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-061-p11.png   (쪽 글: Toby stops shivering. He kicks up his heels in the snow.)
+Picture-book page illustration for "The Coat for the Goat", page 11. Characters in this book: a farm kid, an old goat. Setting: on a farm in winter. Illustrate exactly what this page says: "Toby stops shivering. He kicks up his heels in the snow." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-061-p12.png   (쪽 글: The other animals look at Toby. The hens cluck.)
+Picture-book page illustration for "The Coat for the Goat", page 12. Characters in this book: a farm kid, an old goat. Setting: on a farm in winter. Illustrate exactly what this page says: "The other animals look at Toby. The hens cluck." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-061-p13.png   (쪽 글: The cows moo. Toby shows off his red coat.)
+Picture-book page illustration for "The Coat for the Goat", page 13. Characters in this book: a farm kid, an old goat. Setting: on a farm in winter. Illustrate exactly what this page says: "The cows moo. Toby shows off his red coat." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-061-p14.png   (쪽 글: "You look like a king, Toby," says Joan. Toby bleats.)
+Picture-book page illustration for "The Coat for the Goat", page 14. Characters in this book: a farm kid, an old goat. Setting: on a farm in winter. Illustrate exactly what this page says: ""You look like a king, Toby," says Joan. Toby bleats." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-061-p15.png   (쪽 글: He likes his coat, and he likes Joan most of all.)
+Picture-book page illustration for "The Coat for the Goat", page 15. Characters in this book: a farm kid, an old goat. Setting: on a farm in winter. Illustrate exactly what this page says: "He likes his coat, and he likes Joan most of all." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

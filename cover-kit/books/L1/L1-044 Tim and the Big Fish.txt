@@ -1,0 +1,52 @@
+Tim and the Big Fish (L1-044) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-044.png
+Story: "Tim and the Big Fish". Main characters: Tim, Grandpa. Setting: at a lake. Show this moment from the beginning of the story: A big fish was on the line. Match these details from the first page: "Tim and Gramps sit on a dock." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-044-p01.png   (쪽 글: Tim and Gramps sit on a dock.)
+Picture-book page illustration for "Tim and the Big Fish", page 1. Characters in this book: Tim, Grandpa. Setting: at a lake. Illustrate exactly what this page says: "Tim and Gramps sit on a dock." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-044-p02.png   (쪽 글: Tim has a rod.)
+Picture-book page illustration for "Tim and the Big Fish", page 2. Characters in this book: Tim, Grandpa. Setting: at a lake. Illustrate exactly what this page says: "Tim has a rod." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-044-p03.png   (쪽 글: Tim sits and sits.)
+Picture-book page illustration for "Tim and the Big Fish", page 3. Characters in this book: Tim, Grandpa. Setting: at a lake. Illustrate exactly what this page says: "Tim sits and sits." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-044-p04.png   (쪽 글: It is not quick.)
+Picture-book page illustration for "Tim and the Big Fish", page 4. Characters in this book: Tim, Grandpa. Setting: at a lake. Illustrate exactly what this page says: "It is not quick." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-044-p05.png   (쪽 글: Tug!)
+Picture-book page illustration for "Tim and the Big Fish", page 5. Characters in this book: Tim, Grandpa. Setting: at a lake. Illustrate exactly what this page says: "Tug!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-044-p06.png   (쪽 글: It is a fish!)
+Picture-book page illustration for "Tim and the Big Fish", page 6. Characters in this book: Tim, Grandpa. Setting: at a lake. Illustrate exactly what this page says: "It is a fish!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-044-p07.png   (쪽 글: Tim tugs.)
+Picture-book page illustration for "Tim and the Big Fish", page 7. Characters in this book: Tim, Grandpa. Setting: at a lake. Illustrate exactly what this page says: "Tim tugs." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-044-p08.png   (쪽 글: Tim slips on the dock!)
+Picture-book page illustration for "Tim and the Big Fish", page 8. Characters in this book: Tim, Grandpa. Setting: at a lake. Illustrate exactly what this page says: "Tim slips on the dock!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-044-p09.png   (쪽 글: Gramps grabs Tim. Snap!)
+Picture-book page illustration for "Tim and the Big Fish", page 9. Characters in this book: Tim, Grandpa. Setting: at a lake. Illustrate exactly what this page says: "Gramps grabs Tim. Snap!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-044-p10.png   (쪽 글: The big fish swims off.)
+Picture-book page illustration for "Tim and the Big Fish", page 10. Characters in this book: Tim, Grandpa. Setting: at a lake. Illustrate exactly what this page says: "The big fish swims off." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L1-044-p11.png   (쪽 글: Tim is not sad.)
+Picture-book page illustration for "Tim and the Big Fish", page 11. Characters in this book: Tim, Grandpa. Setting: at a lake. Illustrate exactly what this page says: "Tim is not sad." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L1-044-p12.png   (쪽 글: Tim gets a fish.)
+Picture-book page illustration for "Tim and the Big Fish", page 12. Characters in this book: Tim, Grandpa. Setting: at a lake. Illustrate exactly what this page says: "Tim gets a fish." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L1-044-p13.png   (쪽 글: It is not big.)
+Picture-book page illustration for "Tim and the Big Fish", page 13. Characters in this book: Tim, Grandpa. Setting: at a lake. Illustrate exactly what this page says: "It is not big." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[14쪽] 파일 이름: L1-044-p14.png   (쪽 글: It is a fish!)
+Picture-book page illustration for "Tim and the Big Fish", page 14. Characters in this book: Tim, Grandpa. Setting: at a lake. Illustrate exactly what this page says: "It is a fish!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

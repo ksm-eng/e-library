@@ -1,0 +1,58 @@
+The Gentle Giant Panda (L3-076) 그림 요청문 · 표지 1장 + 내지 16장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-076.png
+Nonfiction book: "The Gentle Giant Panda". Topic: giant pandas. Show an inviting scene that explains: Pandas live in bamboo forests. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-076-p01.png   (쪽 글: The giant panda is a big black and white bear. It looks soft and gentle.)
+Picture-book page illustration for "The Gentle Giant Panda", page 1. Topic: giant pandas. Illustrate exactly what this page says: "The giant panda is a big black and white bear. It looks soft and gentle." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-076-p02.png   (쪽 글: It lives in the mountains of China.)
+Picture-book page illustration for "The Gentle Giant Panda", page 2. Topic: giant pandas. Illustrate exactly what this page says: "It lives in the mountains of China." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-076-p03.png   (쪽 글: Pandas live in cool, wet forests. These places have lots of bamboo.)
+Picture-book page illustration for "The Gentle Giant Panda", page 3. Topic: giant pandas. Illustrate exactly what this page says: "Pandas live in cool, wet forests. These places have lots of bamboo." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-076-p04.png   (쪽 글: Bamboo is a tall, green plant.)
+Picture-book page illustration for "The Gentle Giant Panda", page 4. Topic: giant pandas. Illustrate exactly what this page says: "Bamboo is a tall, green plant." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-076-p05.png   (쪽 글: Pandas eat bamboo almost all day. A panda can eat for about twelve hours a day!)
+Picture-book page illustration for "The Gentle Giant Panda", page 5. Topic: giant pandas. Illustrate exactly what this page says: "Pandas eat bamboo almost all day. A panda can eat for about twelve hours a day!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-076-p06.png   (쪽 글: It munches leaves and stems.)
+Picture-book page illustration for "The Gentle Giant Panda", page 6. Topic: giant pandas. Illustrate exactly what this page says: "It munches leaves and stems." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-076-p07.png   (쪽 글: Pandas have a special bump on their paws. It works like a thumb.)
+Picture-book page illustration for "The Gentle Giant Panda", page 7. Topic: giant pandas. Illustrate exactly what this page says: "Pandas have a special bump on their paws. It works like a thumb." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-076-p08.png   (쪽 글: It helps them hold the bamboo.)
+Picture-book page illustration for "The Gentle Giant Panda", page 8. Topic: giant pandas. Illustrate exactly what this page says: "It helps them hold the bamboo." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-076-p09.png   (쪽 글: When pandas are not eating, they sleep. They nap in trees or on the ground.)
+Picture-book page illustration for "The Gentle Giant Panda", page 9. Topic: giant pandas. Illustrate exactly what this page says: "When pandas are not eating, they sleep. They nap in trees or on the ground." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-076-p10.png   (쪽 글: They like to be alone.)
+Picture-book page illustration for "The Gentle Giant Panda", page 10. Topic: giant pandas. Illustrate exactly what this page says: "They like to be alone." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-076-p11.png   (쪽 글: A baby panda is tiny when it is born. It is about the size of a stick of butter!)
+Picture-book page illustration for "The Gentle Giant Panda", page 11. Topic: giant pandas. Illustrate exactly what this page says: "A baby panda is tiny when it is born. It is about the size of a stick of butter!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-076-p12.png   (쪽 글: It is pink and has no fur.)
+Picture-book page illustration for "The Gentle Giant Panda", page 12. Topic: giant pandas. Illustrate exactly what this page says: "It is pink and has no fur." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-076-p13.png   (쪽 글: Long ago, there were not many pandas left. People cut down the bamboo forests.)
+Picture-book page illustration for "The Gentle Giant Panda", page 13. Topic: giant pandas. Illustrate exactly what this page says: "Long ago, there were not many pandas left. People cut down the bamboo forests." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-076-p14.png   (쪽 글: The pandas had no place to live.)
+Picture-book page illustration for "The Gentle Giant Panda", page 14. Topic: giant pandas. Illustrate exactly what this page says: "The pandas had no place to live." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-076-p15.png   (쪽 글: Now, people protect the forests. They plant new bamboo.)
+Picture-book page illustration for "The Gentle Giant Panda", page 15. Topic: giant pandas. Illustrate exactly what this page says: "Now, people protect the forests. They plant new bamboo." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-076-p16.png   (쪽 글: The number of pandas is going up. That is good news!)
+Picture-book page illustration for "The Gentle Giant Panda", page 16. Topic: giant pandas. Illustrate exactly what this page says: "The number of pandas is going up. That is good news!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

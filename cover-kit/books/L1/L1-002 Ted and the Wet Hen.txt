@@ -1,0 +1,46 @@
+Ted and the Wet Hen (L1-002) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-002.png
+Story: "Ted and the Wet Hen". Main characters: Ted, a hen. Setting: on a farm in the rain. Show this moment from the beginning of the story: The hen got wet in the rain. Match these details from the first page: "Ted has a hen." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-002-p01.png   (쪽 글: Ted has a hen.)
+Picture-book page illustration for "Ted and the Wet Hen", page 1. Characters in this book: Ted, a hen. Setting: on a farm in the rain. Illustrate exactly what this page says: "Ted has a hen." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-002-p02.png   (쪽 글: The hen is red.)
+Picture-book page illustration for "Ted and the Wet Hen", page 2. Characters in this book: Ted, a hen. Setting: on a farm in the rain. Illustrate exactly what this page says: "The hen is red." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-002-p03.png   (쪽 글: The hen is in the pen.)
+Picture-book page illustration for "Ted and the Wet Hen", page 3. Characters in this book: Ted, a hen. Setting: on a farm in the rain. Illustrate exactly what this page says: "The hen is in the pen." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-002-p04.png   (쪽 글: It is wet.)
+Picture-book page illustration for "Ted and the Wet Hen", page 4. Characters in this book: Ted, a hen. Setting: on a farm in the rain. Illustrate exactly what this page says: "It is wet." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-002-p05.png   (쪽 글: Ted gets a rag.)
+Picture-book page illustration for "Ted and the Wet Hen", page 5. Characters in this book: Ted, a hen. Setting: on a farm in the rain. Illustrate exactly what this page says: "Ted gets a rag." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-002-p06.png   (쪽 글: Ted rubs the hen.)
+Picture-book page illustration for "Ted and the Wet Hen", page 6. Characters in this book: Ted, a hen. Setting: on a farm in the rain. Illustrate exactly what this page says: "Ted rubs the hen." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-002-p07.png   (쪽 글: The hen is not wet.)
+Picture-book page illustration for "Ted and the Wet Hen", page 7. Characters in this book: Ted, a hen. Setting: on a farm in the rain. Illustrate exactly what this page says: "The hen is not wet." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-002-p08.png   (쪽 글: The hen is fed.)
+Picture-book page illustration for "Ted and the Wet Hen", page 8. Characters in this book: Ted, a hen. Setting: on a farm in the rain. Illustrate exactly what this page says: "The hen is fed." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-002-p09.png   (쪽 글: Ted sets the hen in a bed.)
+Picture-book page illustration for "Ted and the Wet Hen", page 9. Characters in this book: Ted, a hen. Setting: on a farm in the rain. Illustrate exactly what this page says: "Ted sets the hen in a bed." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-002-p10.png   (쪽 글: The bed is in the den.)
+Picture-book page illustration for "Ted and the Wet Hen", page 10. Characters in this book: Ted, a hen. Setting: on a farm in the rain. Illustrate exactly what this page says: "The bed is in the den." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L1-002-p11.png   (쪽 글: The hen can rest.)
+Picture-book page illustration for "Ted and the Wet Hen", page 11. Characters in this book: Ted, a hen. Setting: on a farm in the rain. Illustrate exactly what this page says: "The hen can rest." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L1-002-p12.png   (쪽 글: Ted and the hen get ten eggs!)
+Picture-book page illustration for "Ted and the Wet Hen", page 12. Characters in this book: Ted, a hen. Setting: on a farm in the rain. Illustrate exactly what this page says: "Ted and the hen get ten eggs!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

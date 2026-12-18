@@ -1,0 +1,46 @@
+The Stone Home (L3-013) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-013.png
+Story: "The Stone Home". Main characters: Rose the mouse, friends. Setting: in a stone home. Show this moment from the beginning of the story: Winter was coming and it was cold. Match these details from the first page: "Rose is a small mouse. Winter is coming, and she needs a home." Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-013-p01.png   (쪽 글: Rose is a small mouse. Winter is coming, and she needs a home.)
+Picture-book page illustration for "The Stone Home", page 1. Characters in this book: Rose the mouse, friends. Setting: in a stone home. Illustrate exactly what this page says: "Rose is a small mouse. Winter is coming, and she needs a home." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-013-p02.png   (쪽 글: The wind is cold.)
+Picture-book page illustration for "The Stone Home", page 2. Characters in this book: Rose the mouse, friends. Setting: in a stone home. Illustrate exactly what this page says: "The wind is cold." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-013-p03.png   (쪽 글: She finds a hole under a big stone. "This will be my home," says Rose.)
+Picture-book page illustration for "The Stone Home", page 3. Characters in this book: Rose the mouse, friends. Setting: in a stone home. Illustrate exactly what this page says: "She finds a hole under a big stone. "This will be my home," says Rose." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-013-p04.png   (쪽 글: Rose fills the hole with soft grass and bits of cloth. She drags in seeds and nuts.)
+Picture-book page illustration for "The Stone Home", page 4. Characters in this book: Rose the mouse, friends. Setting: in a stone home. Illustrate exactly what this page says: "Rose fills the hole with soft grass and bits of cloth. She drags in seeds and nuts." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-013-p05.png   (쪽 글: Then the snow comes. Rose is warm in her stone home.)
+Picture-book page illustration for "The Stone Home", page 5. Characters in this book: Rose the mouse, friends. Setting: in a stone home. Illustrate exactly what this page says: "Then the snow comes. Rose is warm in her stone home." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-013-p06.png   (쪽 글: But she hears a sad sound.)
+Picture-book page illustration for "The Stone Home", page 6. Characters in this book: Rose the mouse, friends. Setting: in a stone home. Illustrate exactly what this page says: "But she hears a sad sound." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-013-p07.png   (쪽 글: It is Mole and Toad. They are close to the stone, shaking in the snow.)
+Picture-book page illustration for "The Stone Home", page 7. Characters in this book: Rose the mouse, friends. Setting: in a stone home. Illustrate exactly what this page says: "It is Mole and Toad. They are close to the stone, shaking in the snow." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-013-p08.png   (쪽 글: "We have no home," says Mole.)
+Picture-book page illustration for "The Stone Home", page 8. Characters in this book: Rose the mouse, friends. Setting: in a stone home. Illustrate exactly what this page says: ""We have no home," says Mole." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-013-p09.png   (쪽 글: "Come in," says Rose. "My home is small, but it is warm.)
+Picture-book page illustration for "The Stone Home", page 9. Characters in this book: Rose the mouse, friends. Setting: in a stone home. Illustrate exactly what this page says: ""Come in," says Rose. "My home is small, but it is warm." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-013-p10.png   (쪽 글: We can share.")
+Picture-book page illustration for "The Stone Home", page 10. Characters in this book: Rose the mouse, friends. Setting: in a stone home. Illustrate exactly what this page says: "We can share."" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-013-p11.png   (쪽 글: All winter, the three friends tell jokes and eat seeds. They sleep close together.)
+Picture-book page illustration for "The Stone Home", page 11. Characters in this book: Rose the mouse, friends. Setting: in a stone home. Illustrate exactly what this page says: "All winter, the three friends tell jokes and eat seeds. They sleep close together." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-013-p12.png   (쪽 글: When spring comes, Mole and Toad help Rose make her home bigger. Now there is room for those who need it.)
+Picture-book page illustration for "The Stone Home", page 12. Characters in this book: Rose the mouse, friends. Setting: in a stone home. Illustrate exactly what this page says: "When spring comes, Mole and Toad help Rose make her home bigger. Now there is room for those who need it." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

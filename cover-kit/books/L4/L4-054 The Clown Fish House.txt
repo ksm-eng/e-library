@@ -1,0 +1,58 @@
+The Clown Fish House (L4-054) 그림 요청문 · 표지 1장 + 내지 16장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-054.png
+Nonfiction book: "The Clown Fish House". Topic: clownfish and sea anemones. Show an inviting scene that explains: Clownfish live in sea anemones. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-054-p01.png   (쪽 글: Have you ever seen a little orange fish with white stripes? That is a clownfish. Clownfish are found in warm oceans, near coral reefs.)
+Picture-book page illustration for "The Clown Fish House", page 1. Topic: clownfish and sea anemones. Illustrate exactly what this page says: "Have you ever seen a little orange fish with white stripes? That is a clownfish. Clownfish are found in warm oceans, near coral reefs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-054-p02.png   (쪽 글: They are famous for their very special house.)
+Picture-book page illustration for "The Clown Fish House", page 2. Topic: clownfish and sea anemones. Illustrate exactly what this page says: "They are famous for their very special house." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-054-p03.png   (쪽 글: A clownfish lives inside a sea anemone. A sea anemone looks like a plant or a flower. But it is really an animal!)
+Picture-book page illustration for "The Clown Fish House", page 3. Topic: clownfish and sea anemones. Illustrate exactly what this page says: "A clownfish lives inside a sea anemone. A sea anemone looks like a plant or a flower. But it is really an animal!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-054-p04.png   (쪽 글: It has lots of long, wavy arms called tentacles. It sticks to a rock and does not move around much.)
+Picture-book page illustration for "The Clown Fish House", page 4. Topic: clownfish and sea anemones. Illustrate exactly what this page says: "It has lots of long, wavy arms called tentacles. It sticks to a rock and does not move around much." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-054-p05.png   (쪽 글: The tentacles of a sea anemone can sting. Each one has tiny poison darts. If a small fish swims into the tentacles, the anemone stings it and eats it.)
+Picture-book page illustration for "The Clown Fish House", page 5. Topic: clownfish and sea anemones. Illustrate exactly what this page says: "The tentacles of a sea anemone can sting. Each one has tiny poison darts. If a small fish swims into the tentacles, the anemone stings it and eats it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-054-p06.png   (쪽 글: Most fish stay far away.)
+Picture-book page illustration for "The Clown Fish House", page 6. Topic: clownfish and sea anemones. Illustrate exactly what this page says: "Most fish stay far away." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-054-p07.png   (쪽 글: So how can a clownfish live there? A clownfish is covered in a special slime, or mucus. This slime protects it.)
+Picture-book page illustration for "The Clown Fish House", page 7. Topic: clownfish and sea anemones. Illustrate exactly what this page says: "So how can a clownfish live there? A clownfish is covered in a special slime, or mucus. This slime protects it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-054-p08.png   (쪽 글: The anemone cannot sting the clownfish. So the clownfish can hide safely among the tentacles.)
+Picture-book page illustration for "The Clown Fish House", page 8. Topic: clownfish and sea anemones. Illustrate exactly what this page says: "The anemone cannot sting the clownfish. So the clownfish can hide safely among the tentacles." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-054-p09.png   (쪽 글: The anemone keeps the clownfish safe from bigger fish. When a hungry fish comes close, the clownfish swims down into its anemone house.)
+Picture-book page illustration for "The Clown Fish House", page 9. Topic: clownfish and sea anemones. Illustrate exactly what this page says: "The anemone keeps the clownfish safe from bigger fish. When a hungry fish comes close, the clownfish swims down into its anemone house." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-054-p10.png   (쪽 글: The big fish does not want to get stung, so it goes away.)
+Picture-book page illustration for "The Clown Fish House", page 10. Topic: clownfish and sea anemones. Illustrate exactly what this page says: "The big fish does not want to get stung, so it goes away." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-054-p11.png   (쪽 글: But the clownfish helps the anemone too! It cleans the anemone by eating little bits of food and dirt on its tentacles. It chases away fish that want to eat the anemone.)
+Picture-book page illustration for "The Clown Fish House", page 11. Topic: clownfish and sea anemones. Illustrate exactly what this page says: "But the clownfish helps the anemone too! It cleans the anemone by eating little bits of food and dirt on its tentacles. It chases away fish that want to eat the anemone." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-054-p12.png   (쪽 글: And when it swims around, it moves the water and brings fresh water to the anemone.)
+Picture-book page illustration for "The Clown Fish House", page 12. Topic: clownfish and sea anemones. Illustrate exactly what this page says: "And when it swims around, it moves the water and brings fresh water to the anemone." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-054-p13.png   (쪽 글: When two animals help each other like this, it is called a partnership. The clownfish gets a safe house. The anemone gets cleaned and protected.)
+Picture-book page illustration for "The Clown Fish House", page 13. Topic: clownfish and sea anemones. Illustrate exactly what this page says: "When two animals help each other like this, it is called a partnership. The clownfish gets a safe house. The anemone gets cleaned and protected." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-054-p14.png   (쪽 글: They both win!)
+Picture-book page illustration for "The Clown Fish House", page 14. Topic: clownfish and sea anemones. Illustrate exactly what this page says: "They both win!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-054-p15.png   (쪽 글: A clownfish almost never leaves its anemone. It stays close to home its whole life. So if you see a clownfish on a dive one day, look closely.)
+Picture-book page illustration for "The Clown Fish House", page 15. Topic: clownfish and sea anemones. Illustrate exactly what this page says: "A clownfish almost never leaves its anemone. It stays close to home its whole life. So if you see a clownfish on a dive one day, look closely." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-054-p16.png   (쪽 글: You will probably find its anemone house right nearby.)
+Picture-book page illustration for "The Clown Fish House", page 16. Topic: clownfish and sea anemones. Illustrate exactly what this page says: "You will probably find its anemone house right nearby." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

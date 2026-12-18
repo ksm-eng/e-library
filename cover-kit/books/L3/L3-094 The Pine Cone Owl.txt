@@ -1,0 +1,52 @@
+The Pine Cone Owl (L3-094) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-094.png
+Story: "The Pine Cone Owl". Main characters: a boy. Setting: in the forest and at school. Show this moment from the beginning of the story: The boy wanted to make art. Match these details from the first page: "Ty goes on a walk in the woods with his dad. The ground is covered with pine cones." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-094-p01.png   (쪽 글: Ty goes on a walk in the woods with his dad. The ground is covered with pine cones.)
+Picture-book page illustration for "The Pine Cone Owl", page 1. Characters in this book: a boy. Setting: in the forest and at school. Illustrate exactly what this page says: "Ty goes on a walk in the woods with his dad. The ground is covered with pine cones." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-094-p02.png   (쪽 글: "What can I make with these?" Ty asks.)
+Picture-book page illustration for "The Pine Cone Owl", page 2. Characters in this book: a boy. Setting: in the forest and at school. Illustrate exactly what this page says: ""What can I make with these?" Ty asks." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-094-p03.png   (쪽 글: He picks up a big brown pine cone. It looks a little like a bird.)
+Picture-book page illustration for "The Pine Cone Owl", page 3. Characters in this book: a boy. Setting: in the forest and at school. Illustrate exactly what this page says: "He picks up a big brown pine cone. It looks a little like a bird." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-094-p04.png   (쪽 글: At home, Ty gets glue, felt and two buttons. He glues the buttons on the cone for eyes.)
+Picture-book page illustration for "The Pine Cone Owl", page 4. Characters in this book: a boy. Setting: in the forest and at school. Illustrate exactly what this page says: "At home, Ty gets glue, felt and two buttons. He glues the buttons on the cone for eyes." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-094-p05.png   (쪽 글: They are big and round.)
+Picture-book page illustration for "The Pine Cone Owl", page 5. Characters in this book: a boy. Setting: in the forest and at school. Illustrate exactly what this page says: "They are big and round." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-094-p06.png   (쪽 글: He cuts a small triangle of orange felt for the beak. He cuts two wings from brown felt.)
+Picture-book page illustration for "The Pine Cone Owl", page 6. Characters in this book: a boy. Setting: in the forest and at school. Illustrate exactly what this page says: "He cuts a small triangle of orange felt for the beak. He cuts two wings from brown felt." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-094-p07.png   (쪽 글: He glues them on the sides.)
+Picture-book page illustration for "The Pine Cone Owl", page 7. Characters in this book: a boy. Setting: in the forest and at school. Illustrate exactly what this page says: "He glues them on the sides." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-094-p08.png   (쪽 글: Ty finds a smooth white stone. He glues the owl on top so it can stand.)
+Picture-book page illustration for "The Pine Cone Owl", page 8. Characters in this book: a boy. Setting: in the forest and at school. Illustrate exactly what this page says: "Ty finds a smooth white stone. He glues the owl on top so it can stand." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-094-p09.png   (쪽 글: "It is an owl!" says Dad. "It looks fine.)
+Picture-book page illustration for "The Pine Cone Owl", page 9. Characters in this book: a boy. Setting: in the forest and at school. Illustrate exactly what this page says: ""It is an owl!" says Dad. "It looks fine." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-094-p10.png   (쪽 글: It looks wise." Ty names it Hoot.)
+Picture-book page illustration for "The Pine Cone Owl", page 10. Characters in this book: a boy. Setting: in the forest and at school. Illustrate exactly what this page says: "It looks wise." Ty names it Hoot." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-094-p11.png   (쪽 글: Ty takes Hoot to the school art show. The other kids made art with paint and paper.)
+Picture-book page illustration for "The Pine Cone Owl", page 11. Characters in this book: a boy. Setting: in the forest and at school. Illustrate exactly what this page says: "Ty takes Hoot to the school art show. The other kids made art with paint and paper." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-094-p12.png   (쪽 글: Ty's owl is the only one from the woods.)
+Picture-book page illustration for "The Pine Cone Owl", page 12. Characters in this book: a boy. Setting: in the forest and at school. Illustrate exactly what this page says: "Ty's owl is the only one from the woods." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-094-p13.png   (쪽 글: Kids crowd around Hoot. "Can you show us how to make one?" they ask.)
+Picture-book page illustration for "The Pine Cone Owl", page 13. Characters in this book: a boy. Setting: in the forest and at school. Illustrate exactly what this page says: "Kids crowd around Hoot. "Can you show us how to make one?" they ask." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-094-p14.png   (쪽 글: Next week, the whole class goes on a pine cone walk.)
+Picture-book page illustration for "The Pine Cone Owl", page 14. Characters in this book: a boy. Setting: in the forest and at school. Illustrate exactly what this page says: "Next week, the whole class goes on a pine cone walk." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

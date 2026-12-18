@@ -1,0 +1,55 @@
+The Gray Day Play (L3-071) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-071.png
+Story: "The Gray Day Play". Main characters: a brother and sister. Setting: at home on a rainy day. Show this moment from the beginning of the story: They were stuck at home on a rainy day. Match these details from the first page: "It is a gray day. Rain taps on the window." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-071-p01.png   (쪽 글: It is a gray day. Rain taps on the window.)
+Picture-book page illustration for "The Gray Day Play", page 1. Characters in this book: a brother and sister. Setting: at home on a rainy day. Illustrate exactly what this page says: "It is a gray day. Rain taps on the window." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-071-p02.png   (쪽 글: "We have to stay in," says Mom. "It is too wet to play outside.")
+Picture-book page illustration for "The Gray Day Play", page 2. Characters in this book: a brother and sister. Setting: at home on a rainy day. Illustrate exactly what this page says: ""We have to stay in," says Mom. "It is too wet to play outside."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-071-p03.png   (쪽 글: Jay and May are bored. They have read all their books.)
+Picture-book page illustration for "The Gray Day Play", page 3. Characters in this book: a brother and sister. Setting: at home on a rainy day. Illustrate exactly what this page says: "Jay and May are bored. They have read all their books." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-071-p04.png   (쪽 글: They have played all their games.)
+Picture-book page illustration for "The Gray Day Play", page 4. Characters in this book: a brother and sister. Setting: at home on a rainy day. Illustrate exactly what this page says: "They have played all their games." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-071-p05.png   (쪽 글: Then May has an idea. "Let's put on a play!" she says.)
+Picture-book page illustration for "The Gray Day Play", page 5. Characters in this book: a brother and sister. Setting: at home on a rainy day. Illustrate exactly what this page says: "Then May has an idea. "Let's put on a play!" she says." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-071-p06.png   (쪽 글: "We can make a castle.")
+Picture-book page illustration for "The Gray Day Play", page 6. Characters in this book: a brother and sister. Setting: at home on a rainy day. Illustrate exactly what this page says: ""We can make a castle."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-071-p07.png   (쪽 글: They drag chairs into the living room. They hang a big blanket over them.)
+Picture-book page illustration for "The Gray Day Play", page 7. Characters in this book: a brother and sister. Setting: at home on a rainy day. Illustrate exactly what this page says: "They drag chairs into the living room. They hang a big blanket over them." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-071-p08.png   (쪽 글: Now they have a castle!)
+Picture-book page illustration for "The Gray Day Play", page 8. Characters in this book: a brother and sister. Setting: at home on a rainy day. Illustrate exactly what this page says: "Now they have a castle!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-071-p09.png   (쪽 글: Jay paints a sign. "The Rainy Day Play.")
+Picture-book page illustration for "The Gray Day Play", page 9. Characters in this book: a brother and sister. Setting: at home on a rainy day. Illustrate exactly what this page says: "Jay paints a sign. "The Rainy Day Play."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-071-p10.png   (쪽 글: May makes paper crowns. She paints them yellow.)
+Picture-book page illustration for "The Gray Day Play", page 10. Characters in this book: a brother and sister. Setting: at home on a rainy day. Illustrate exactly what this page says: "May makes paper crowns. She paints them yellow." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-071-p11.png   (쪽 글: Jay is a king who lost his crown. May is a brave knight who finds it in a dragon's cave.)
+Picture-book page illustration for "The Gray Day Play", page 11. Characters in this book: a brother and sister. Setting: at home on a rainy day. Illustrate exactly what this page says: "Jay is a king who lost his crown. May is a brave knight who finds it in a dragon's cave." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-071-p12.png   (쪽 글: Mom and Dad sit on the couch. They clap and cheer.)
+Picture-book page illustration for "The Gray Day Play", page 12. Characters in this book: a brother and sister. Setting: at home on a rainy day. Illustrate exactly what this page says: "Mom and Dad sit on the couch. They clap and cheer." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-071-p13.png   (쪽 글: The dog is the dragon. He wags his tail and barks.)
+Picture-book page illustration for "The Gray Day Play", page 13. Characters in this book: a brother and sister. Setting: at home on a rainy day. Illustrate exactly what this page says: "The dog is the dragon. He wags his tail and barks." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-071-p14.png   (쪽 글: The rain stops, but Jay and May do not want to go out. "Can we do the play again?" they ask.)
+Picture-book page illustration for "The Gray Day Play", page 14. Characters in this book: a brother and sister. Setting: at home on a rainy day. Illustrate exactly what this page says: "The rain stops, but Jay and May do not want to go out. "Can we do the play again?" they ask." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-071-p15.png   (쪽 글: Mom laughs. "Every gray day!")
+Picture-book page illustration for "The Gray Day Play", page 15. Characters in this book: a brother and sister. Setting: at home on a rainy day. Illustrate exactly what this page says: "Mom laughs. "Every gray day!"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

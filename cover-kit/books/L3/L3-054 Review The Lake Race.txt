@@ -1,0 +1,58 @@
+Review: The Lake Race (L3-054) 그림 요청문 · 표지 1장 + 내지 16장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-054.png
+Story: "Review: The Lake Race". Main characters: duck brothers, a duckling. Setting: at a lake. Show this moment from the beginning of the story: The ducks had a race. Match these details from the first page: "The ducks on the lake have a race each June. They line up by the reeds." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-054-p01.png   (쪽 글: The ducks on the lake have a race each June. They line up by the reeds.)
+Picture-book page illustration for "Review: The Lake Race", page 1. Characters in this book: duck brothers, a duckling. Setting: at a lake. Illustrate exactly what this page says: "The ducks on the lake have a race each June. They line up by the reeds." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-054-p02.png   (쪽 글: Who will win this time?)
+Picture-book page illustration for "Review: The Lake Race", page 2. Characters in this book: duck brothers, a duckling. Setting: at a lake. Illustrate exactly what this page says: "Who will win this time?" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-054-p03.png   (쪽 글: There is Dale, who is big and strong. There is Kay, who is quick.)
+Picture-book page illustration for "Review: The Lake Race", page 3. Characters in this book: duck brothers, a duckling. Setting: at a lake. Illustrate exactly what this page says: "There is Dale, who is big and strong. There is Kay, who is quick." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-054-p04.png   (쪽 글: And there is Joe, who is slow but kind.)
+Picture-book page illustration for "Review: The Lake Race", page 4. Characters in this book: duck brothers, a duckling. Setting: at a lake. Illustrate exactly what this page says: "And there is Joe, who is slow but kind." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-054-p05.png   (쪽 글: "Ready, set, go!" quacks the old goose. The ducks paddle fast.)
+Picture-book page illustration for "Review: The Lake Race", page 5. Characters in this book: duck brothers, a duckling. Setting: at a lake. Illustrate exactly what this page says: ""Ready, set, go!" quacks the old goose. The ducks paddle fast." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-054-p06.png   (쪽 글: Splash, splash, splash!)
+Picture-book page illustration for "Review: The Lake Race", page 6. Characters in this book: duck brothers, a duckling. Setting: at a lake. Illustrate exactly what this page says: "Splash, splash, splash!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-054-p07.png   (쪽 글: Dale is in the lead. Kay is right behind him.)
+Picture-book page illustration for "Review: The Lake Race", page 7. Characters in this book: duck brothers, a duckling. Setting: at a lake. Illustrate exactly what this page says: "Dale is in the lead. Kay is right behind him." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-054-p08.png   (쪽 글: Joe is far at the back. He paddles slow and steady.)
+Picture-book page illustration for "Review: The Lake Race", page 8. Characters in this book: duck brothers, a duckling. Setting: at a lake. Illustrate exactly what this page says: "Joe is far at the back. He paddles slow and steady." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-054-p09.png   (쪽 글: Then Joe hears a peep. A tiny duckling is stuck in some weeds.)
+Picture-book page illustration for "Review: The Lake Race", page 9. Characters in this book: duck brothers, a duckling. Setting: at a lake. Illustrate exactly what this page says: "Then Joe hears a peep. A tiny duckling is stuck in some weeds." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-054-p10.png   (쪽 글: It cannot get out.)
+Picture-book page illustration for "Review: The Lake Race", page 10. Characters in this book: duck brothers, a duckling. Setting: at a lake. Illustrate exactly what this page says: "It cannot get out." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-054-p11.png   (쪽 글: Joe stops. He pulls the weeds away with his beak.)
+Picture-book page illustration for "Review: The Lake Race", page 11. Characters in this book: duck brothers, a duckling. Setting: at a lake. Illustrate exactly what this page says: "Joe stops. He pulls the weeds away with his beak." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-054-p12.png   (쪽 글: The duckling is free! It swims close to Joe.)
+Picture-book page illustration for "Review: The Lake Race", page 12. Characters in this book: duck brothers, a duckling. Setting: at a lake. Illustrate exactly what this page says: "The duckling is free! It swims close to Joe." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-054-p13.png   (쪽 글: Joe swims to the end of the race with the duckling. He is last.)
+Picture-book page illustration for "Review: The Lake Race", page 13. Characters in this book: duck brothers, a duckling. Setting: at a lake. Illustrate exactly what this page says: "Joe swims to the end of the race with the duckling. He is last." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-054-p14.png   (쪽 글: But the duckling's mom is waiting there.)
+Picture-book page illustration for "Review: The Lake Race", page 14. Characters in this book: duck brothers, a duckling. Setting: at a lake. Illustrate exactly what this page says: "But the duckling's mom is waiting there." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-054-p15.png   (쪽 글: "You saved my baby," she says. All the ducks cheer for Joe.)
+Picture-book page illustration for "Review: The Lake Race", page 15. Characters in this book: duck brothers, a duckling. Setting: at a lake. Illustrate exactly what this page says: ""You saved my baby," she says. All the ducks cheer for Joe." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-054-p16.png   (쪽 글: "Joe is the true winner of the lake race!")
+Picture-book page illustration for "Review: The Lake Race", page 16. Characters in this book: duck brothers, a duckling. Setting: at a lake. Illustrate exactly what this page says: ""Joe is the true winner of the lake race!"" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,61 @@
+The Goat in the Boat (L3-031) 그림 요청문 · 표지 1장 + 내지 17장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-031.png
+Story: "The Goat in the Boat". Main characters: Joe the goat, friends. Setting: at a river. Show this moment from the beginning of the story: Joe wanted to cross the river in a boat. Match these details from the first page: "Joan is a goat. She lives by a river." Do not show the ending. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-031-p01.png   (쪽 글: Joan is a goat. She lives by a river.)
+Picture-book page illustration for "The Goat in the Boat", page 1. Characters in this book: Joe the goat, friends. Setting: at a river. Illustrate exactly what this page says: "Joan is a goat. She lives by a river." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-031-p02.png   (쪽 글: She wants to see the other side. "I need a boat," she says.)
+Picture-book page illustration for "The Goat in the Boat", page 2. Characters in this book: Joe the goat, friends. Setting: at a river. Illustrate exactly what this page says: "She wants to see the other side. "I need a boat," she says." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-031-p03.png   (쪽 글: Toad helps her find an old boat. It has a hole in it.)
+Picture-book page illustration for "The Goat in the Boat", page 3. Characters in this book: Joe the goat, friends. Setting: at a river. Illustrate exactly what this page says: "Toad helps her find an old boat. It has a hole in it." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-031-p04.png   (쪽 글: "This boat will not float," says Toad.)
+Picture-book page illustration for "The Goat in the Boat", page 4. Characters in this book: Joe the goat, friends. Setting: at a river. Illustrate exactly what this page says: ""This boat will not float," says Toad." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-031-p05.png   (쪽 글: Joan fills the hole with soap and mud. Toad finds two oars.)
+Picture-book page illustration for "The Goat in the Boat", page 5. Characters in this book: Joe the goat, friends. Setting: at a river. Illustrate exactly what this page says: "Joan fills the hole with soap and mud. Toad finds two oars." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-031-p06.png   (쪽 글: "Now you can row," he says.)
+Picture-book page illustration for "The Goat in the Boat", page 6. Characters in this book: Joe the goat, friends. Setting: at a river. Illustrate exactly what this page says: ""Now you can row," he says." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-031-p07.png   (쪽 글: Joan puts on her yellow coat. She gets into the boat.)
+Picture-book page illustration for "The Goat in the Boat", page 7. Characters in this book: Joe the goat, friends. Setting: at a river. Illustrate exactly what this page says: "Joan puts on her yellow coat. She gets into the boat." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-031-p08.png   (쪽 글: She rows slow and steady.)
+Picture-book page illustration for "The Goat in the Boat", page 8. Characters in this book: Joe the goat, friends. Setting: at a river. Illustrate exactly what this page says: "She rows slow and steady." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-031-p09.png   (쪽 글: The boat floats! Joan rows to the middle of the river.)
+Picture-book page illustration for "The Goat in the Boat", page 9. Characters in this book: Joe the goat, friends. Setting: at a river. Illustrate exactly what this page says: "The boat floats! Joan rows to the middle of the river." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-031-p10.png   (쪽 글: Fish swim below her.)
+Picture-book page illustration for "The Goat in the Boat", page 10. Characters in this book: Joe the goat, friends. Setting: at a river. Illustrate exactly what this page says: "Fish swim below her." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-031-p11.png   (쪽 글: Then the sky turns dark. Rain comes down hard.)
+Picture-book page illustration for "The Goat in the Boat", page 11. Characters in this book: Joe the goat, friends. Setting: at a river. Illustrate exactly what this page says: "Then the sky turns dark. Rain comes down hard." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-031-p12.png   (쪽 글: Joan's boat fills with water. Soon she is soaked.)
+Picture-book page illustration for "The Goat in the Boat", page 12. Characters in this book: Joe the goat, friends. Setting: at a river. Illustrate exactly what this page says: "Joan's boat fills with water. Soon she is soaked." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-031-p13.png   (쪽 글: But she keeps rowing. At last, she gets to the other side.)
+Picture-book page illustration for "The Goat in the Boat", page 13. Characters in this book: Joe the goat, friends. Setting: at a river. Illustrate exactly what this page says: "But she keeps rowing. At last, she gets to the other side." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-031-p14.png   (쪽 글: She hops out onto the soft grass.)
+Picture-book page illustration for "The Goat in the Boat", page 14. Characters in this book: Joe the goat, friends. Setting: at a river. Illustrate exactly what this page says: "She hops out onto the soft grass." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-031-p15.png   (쪽 글: Joan shakes off the water. "I did it!" she shouts.)
+Picture-book page illustration for "The Goat in the Boat", page 15. Characters in this book: Joe the goat, friends. Setting: at a river. Illustrate exactly what this page says: "Joan shakes off the water. "I did it!" she shouts." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-031-p16.png   (쪽 글: Toad waves from far away. Joan laughs.)
+Picture-book page illustration for "The Goat in the Boat", page 16. Characters in this book: Joe the goat, friends. Setting: at a river. Illustrate exactly what this page says: "Toad waves from far away. Joan laughs." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-031-p17.png   (쪽 글: She is a wet, happy goat.)
+Picture-book page illustration for "The Goat in the Boat", page 17. Characters in this book: Joe the goat, friends. Setting: at a river. Illustrate exactly what this page says: "She is a wet, happy goat." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

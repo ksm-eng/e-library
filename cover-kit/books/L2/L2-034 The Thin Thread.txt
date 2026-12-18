@@ -1,0 +1,52 @@
+The Thin Thread (L2-034) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-034.png
+Story: "The Thin Thread". Main characters: Seth, Mom. Setting: at home. Show this moment from the beginning of the story: Seth's button fell off. Match these details from the first page: "Seth has a shirt with three buttons. Then, plink!" Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-034-p01.png   (쪽 글: Seth has a shirt with three buttons. Then, plink!)
+Picture-book page illustration for "The Thin Thread", page 1. Characters in this book: Seth, Mom. Setting: at home. Illustrate exactly what this page says: "Seth has a shirt with three buttons. Then, plink!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-034-p02.png   (쪽 글: A button drops off.)
+Picture-book page illustration for "The Thin Thread", page 2. Characters in this book: Seth, Mom. Setting: at home. Illustrate exactly what this page says: "A button drops off." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-034-p03.png   (쪽 글: "Mom, can you fix it?" Seth asks. Mom grins.)
+Picture-book page illustration for "The Thin Thread", page 3. Characters in this book: Seth, Mom. Setting: at home. Illustrate exactly what this page says: ""Mom, can you fix it?" Seth asks. Mom grins." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-034-p04.png   (쪽 글: "You can fix it. I will help.")
+Picture-book page illustration for "The Thin Thread", page 4. Characters in this book: Seth, Mom. Setting: at home. Illustrate exactly what this page says: ""You can fix it. I will help."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-034-p05.png   (쪽 글: Mom gets a thin needle and a spool of thread. "Snip the thread.)
+Picture-book page illustration for "The Thin Thread", page 5. Characters in this book: Seth, Mom. Setting: at home. Illustrate exactly what this page says: "Mom gets a thin needle and a spool of thread. "Snip the thread." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-034-p06.png   (쪽 글: Then put it in the hole of the needle.")
+Picture-book page illustration for "The Thin Thread", page 6. Characters in this book: Seth, Mom. Setting: at home. Illustrate exactly what this page says: "Then put it in the hole of the needle."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-034-p07.png   (쪽 글: Seth squints. Seth pokes. Miss! Miss! Then, zip!)
+Picture-book page illustration for "The Thin Thread", page 7. Characters in this book: Seth, Mom. Setting: at home. Illustrate exactly what this page says: "Seth squints. Seth pokes. Miss! Miss! Then, zip!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-034-p08.png   (쪽 글: The thread is in.)
+Picture-book page illustration for "The Thin Thread", page 8. Characters in this book: Seth, Mom. Setting: at home. Illustrate exactly what this page says: "The thread is in." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-034-p09.png   (쪽 글: Seth sets the button on the shirt. In, out. In, out.)
+Picture-book page illustration for "The Thin Thread", page 9. Characters in this book: Seth, Mom. Setting: at home. Illustrate exactly what this page says: "Seth sets the button on the shirt. In, out. In, out." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-034-p10.png   (쪽 글: "Watch your thumb!" says Mom.)
+Picture-book page illustration for "The Thin Thread", page 10. Characters in this book: Seth, Mom. Setting: at home. Illustrate exactly what this page says: ""Watch your thumb!" says Mom." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-034-p11.png   (쪽 글: Seth stitches and stitches. Then Mom shows him how to knot it. Snip!)
+Picture-book page illustration for "The Thin Thread", page 11. Characters in this book: Seth, Mom. Setting: at home. Illustrate exactly what this page says: "Seth stitches and stitches. Then Mom shows him how to knot it. Snip!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L2-034-p12.png   (쪽 글: Seth puts on his shirt. Three buttons!)
+Picture-book page illustration for "The Thin Thread", page 12. Characters in this book: Seth, Mom. Setting: at home. Illustrate exactly what this page says: "Seth puts on his shirt. Three buttons!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L2-034-p13.png   (쪽 글: "I did it!" Seth is so glad.)
+Picture-book page illustration for "The Thin Thread", page 13. Characters in this book: Seth, Mom. Setting: at home. Illustrate exactly what this page says: ""I did it!" Seth is so glad." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[14쪽] 파일 이름: L2-034-p14.png   (쪽 글: "Thank you, Mom.")
+Picture-book page illustration for "The Thin Thread", page 14. Characters in this book: Seth, Mom. Setting: at home. Illustrate exactly what this page says: ""Thank you, Mom."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

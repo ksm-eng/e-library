@@ -1,0 +1,55 @@
+Pete and the Sheep (L3-078) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-078.png
+Story: "Pete and the Sheep". Main characters: Pete, Grandpa, sheep. Setting: on Grandpa's farm. Show this moment from the beginning of the story: The sheep ran away when Pete hurried. Match these details from the first page: "Pete is staying at Grandpa's farm. Grandpa has three fields and a lot of sheep." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-078-p01.png   (쪽 글: Pete is staying at Grandpa's farm. Grandpa has three fields and a lot of sheep.)
+Picture-book page illustration for "Pete and the Sheep", page 1. Characters in this book: Pete, Grandpa, sheep. Setting: on Grandpa's farm. Illustrate exactly what this page says: "Pete is staying at Grandpa's farm. Grandpa has three fields and a lot of sheep." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-078-p02.png   (쪽 글: "Can you help me bring the sheep in?" asks Grandpa. "Yes!" says Pete.)
+Picture-book page illustration for "Pete and the Sheep", page 2. Characters in this book: Pete, Grandpa, sheep. Setting: on Grandpa's farm. Illustrate exactly what this page says: ""Can you help me bring the sheep in?" asks Grandpa. "Yes!" says Pete." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-078-p03.png   (쪽 글: He runs into the field.)
+Picture-book page illustration for "Pete and the Sheep", page 3. Characters in this book: Pete, Grandpa, sheep. Setting: on Grandpa's farm. Illustrate exactly what this page says: "He runs into the field." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-078-p04.png   (쪽 글: Pete runs at the sheep. He yells and waves his arms. "Go in! Go in!")
+Picture-book page illustration for "Pete and the Sheep", page 4. Characters in this book: Pete, Grandpa, sheep. Setting: on Grandpa's farm. Illustrate exactly what this page says: "Pete runs at the sheep. He yells and waves his arms. "Go in! Go in!"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-078-p05.png   (쪽 글: But the sheep run every way.)
+Picture-book page illustration for "Pete and the Sheep", page 5. Characters in this book: Pete, Grandpa, sheep. Setting: on Grandpa's farm. Illustrate exactly what this page says: "But the sheep run every way." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-078-p06.png   (쪽 글: Some sheep run to the hill. Some sheep run to the stream.)
+Picture-book page illustration for "Pete and the Sheep", page 6. Characters in this book: Pete, Grandpa, sheep. Setting: on Grandpa's farm. Illustrate exactly what this page says: "Some sheep run to the hill. Some sheep run to the stream." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-078-p07.png   (쪽 글: One sheep hides behind a tree.)
+Picture-book page illustration for "Pete and the Sheep", page 7. Characters in this book: Pete, Grandpa, sheep. Setting: on Grandpa's farm. Illustrate exactly what this page says: "One sheep hides behind a tree." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-078-p08.png   (쪽 글: Pete is out of breath. "They will not listen," he says. Grandpa smiles.)
+Picture-book page illustration for "Pete and the Sheep", page 8. Characters in this book: Pete, Grandpa, sheep. Setting: on Grandpa's farm. Illustrate exactly what this page says: "Pete is out of breath. "They will not listen," he says. Grandpa smiles." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-078-p09.png   (쪽 글: "Sheep do not like to be rushed. Watch.")
+Picture-book page illustration for "Pete and the Sheep", page 9. Characters in this book: Pete, Grandpa, sheep. Setting: on Grandpa's farm. Illustrate exactly what this page says: ""Sheep do not like to be rushed. Watch."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-078-p10.png   (쪽 글: Grandpa walks slowly. He hums a soft song.)
+Picture-book page illustration for "Pete and the Sheep", page 10. Characters in this book: Pete, Grandpa, sheep. Setting: on Grandpa's farm. Illustrate exactly what this page says: "Grandpa walks slowly. He hums a soft song." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-078-p11.png   (쪽 글: He holds out a bucket of feed. "Come, sheep," he says.)
+Picture-book page illustration for "Pete and the Sheep", page 11. Characters in this book: Pete, Grandpa, sheep. Setting: on Grandpa's farm. Illustrate exactly what this page says: "He holds out a bucket of feed. "Come, sheep," he says." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-078-p12.png   (쪽 글: One by one, the sheep follow him. They keep close together.)
+Picture-book page illustration for "Pete and the Sheep", page 12. Characters in this book: Pete, Grandpa, sheep. Setting: on Grandpa's farm. Illustrate exactly what this page says: "One by one, the sheep follow him. They keep close together." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-078-p13.png   (쪽 글: They walk into the barn.)
+Picture-book page illustration for "Pete and the Sheep", page 13. Characters in this book: Pete, Grandpa, sheep. Setting: on Grandpa's farm. Illustrate exactly what this page says: "They walk into the barn." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-078-p14.png   (쪽 글: "Slow is fast with sheep," says Grandpa. The next day, Pete tries it.)
+Picture-book page illustration for "Pete and the Sheep", page 14. Characters in this book: Pete, Grandpa, sheep. Setting: on Grandpa's farm. Illustrate exactly what this page says: ""Slow is fast with sheep," says Grandpa. The next day, Pete tries it." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-078-p15.png   (쪽 글: He hums and walks slowly. The sheep follow him too!)
+Picture-book page illustration for "Pete and the Sheep", page 15. Characters in this book: Pete, Grandpa, sheep. Setting: on Grandpa's farm. Illustrate exactly what this page says: "He hums and walks slowly. The sheep follow him too!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

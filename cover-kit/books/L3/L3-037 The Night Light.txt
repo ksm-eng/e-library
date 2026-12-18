@@ -1,0 +1,55 @@
+The Night Light (L3-037) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-037.png
+Story: "The Night Light". Main characters: Miley, Dad. Setting: at home at night. Show this moment from the beginning of the story: Miley was scared of the dark. Match these details from the first page: "Every night, Miley is scared of the dark. "My room is too dark," she says." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-037-p01.png   (쪽 글: Every night, Miley is scared of the dark. "My room is too dark," she says.)
+Picture-book page illustration for "The Night Light", page 1. Characters in this book: Miley, Dad. Setting: at home at night. Illustrate exactly what this page says: "Every night, Miley is scared of the dark. "My room is too dark," she says." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-037-p02.png   (쪽 글: "I might see a monster.")
+Picture-book page illustration for "The Night Light", page 2. Characters in this book: Miley, Dad. Setting: at home at night. Illustrate exactly what this page says: ""I might see a monster."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-037-p03.png   (쪽 글: Dad sits by her bed. "There are no monsters," he says.)
+Picture-book page illustration for "The Night Light", page 3. Characters in this book: Miley, Dad. Setting: at home at night. Illustrate exactly what this page says: "Dad sits by her bed. "There are no monsters," he says." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-037-p04.png   (쪽 글: But Miley still wants to cry.)
+Picture-book page illustration for "The Night Light", page 4. Characters in this book: Miley, Dad. Setting: at home at night. Illustrate exactly what this page says: "But Miley still wants to cry." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-037-p05.png   (쪽 글: "Let's make a night light," says Dad. "A light that is just for you.")
+Picture-book page illustration for "The Night Light", page 5. Characters in this book: Miley, Dad. Setting: at home at night. Illustrate exactly what this page says: ""Let's make a night light," says Dad. "A light that is just for you."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-037-p06.png   (쪽 글: They get a jar, some paper stars and a tiny lamp. Miley cuts out the stars.)
+Picture-book page illustration for "The Night Light", page 6. Characters in this book: Miley, Dad. Setting: at home at night. Illustrate exactly what this page says: "They get a jar, some paper stars and a tiny lamp. Miley cuts out the stars." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-037-p07.png   (쪽 글: Dad helps her glue them on the jar.)
+Picture-book page illustration for "The Night Light", page 7. Characters in this book: Miley, Dad. Setting: at home at night. Illustrate exactly what this page says: "Dad helps her glue them on the jar." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-037-p08.png   (쪽 글: Dad puts the tiny lamp inside the jar. He turns it on.)
+Picture-book page illustration for "The Night Light", page 8. Characters in this book: Miley, Dad. Setting: at home at night. Illustrate exactly what this page says: "Dad puts the tiny lamp inside the jar. He turns it on." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-037-p09.png   (쪽 글: Stars glow on the walls and the ceiling!)
+Picture-book page illustration for "The Night Light", page 9. Characters in this book: Miley, Dad. Setting: at home at night. Illustrate exactly what this page says: "Stars glow on the walls and the ceiling!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-037-p10.png   (쪽 글: "Wow!" says Miley. "It looks like the night sky.")
+Picture-book page illustration for "The Night Light", page 10. Characters in this book: Miley, Dad. Setting: at home at night. Illustrate exactly what this page says: ""Wow!" says Miley. "It looks like the night sky."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-037-p11.png   (쪽 글: The light is soft, not too bright.)
+Picture-book page illustration for "The Night Light", page 11. Characters in this book: Miley, Dad. Setting: at home at night. Illustrate exactly what this page says: "The light is soft, not too bright." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-037-p12.png   (쪽 글: Miley lies down. She looks at the stars on the ceiling.)
+Picture-book page illustration for "The Night Light", page 12. Characters in this book: Miley, Dad. Setting: at home at night. Illustrate exactly what this page says: "Miley lies down. She looks at the stars on the ceiling." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-037-p13.png   (쪽 글: She does not feel any fright now.)
+Picture-book page illustration for "The Night Light", page 13. Characters in this book: Miley, Dad. Setting: at home at night. Illustrate exactly what this page says: "She does not feel any fright now." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-037-p14.png   (쪽 글: "Good night, Dad," she says with a sigh. "Good night, my star girl," says Dad.)
+Picture-book page illustration for "The Night Light", page 14. Characters in this book: Miley, Dad. Setting: at home at night. Illustrate exactly what this page says: ""Good night, Dad," she says with a sigh. "Good night, my star girl," says Dad." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-037-p15.png   (쪽 글: Soon Miley is asleep.)
+Picture-book page illustration for "The Night Light", page 15. Characters in this book: Miley, Dad. Setting: at home at night. Illustrate exactly what this page says: "Soon Miley is asleep." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

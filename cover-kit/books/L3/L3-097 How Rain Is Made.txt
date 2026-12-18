@@ -1,0 +1,58 @@
+How Rain Is Made (L3-097) 그림 요청문 · 표지 1장 + 내지 16장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-097.png
+Nonfiction book: "How Rain Is Made". Topic: rain. Show an inviting scene that explains: Water from the sea goes up into the air. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-097-p01.png   (쪽 글: Where does rain come from? It comes from clouds.)
+Picture-book page illustration for "How Rain Is Made", page 1. Topic: rain. Illustrate exactly what this page says: "Where does rain come from? It comes from clouds." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-097-p02.png   (쪽 글: But how does water get up into the clouds? Let's find out.)
+Picture-book page illustration for "How Rain Is Made", page 2. Topic: rain. Illustrate exactly what this page says: "But how does water get up into the clouds? Let's find out." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-097-p03.png   (쪽 글: It starts with the sun. The sun heats the water in seas, lakes and rivers.)
+Picture-book page illustration for "How Rain Is Made", page 3. Topic: rain. Illustrate exactly what this page says: "It starts with the sun. The sun heats the water in seas, lakes and rivers." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-097-p04.png   (쪽 글: The water gets warm.)
+Picture-book page illustration for "How Rain Is Made", page 4. Topic: rain. Illustrate exactly what this page says: "The water gets warm." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-097-p05.png   (쪽 글: Warm water turns into a gas. This gas is called water vapor.)
+Picture-book page illustration for "How Rain Is Made", page 5. Topic: rain. Illustrate exactly what this page says: "Warm water turns into a gas. This gas is called water vapor." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-097-p06.png   (쪽 글: We cannot see it. It rises up into the sky, like steam from a hot bath.)
+Picture-book page illustration for "How Rain Is Made", page 6. Topic: rain. Illustrate exactly what this page says: "We cannot see it. It rises up into the sky, like steam from a hot bath." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-097-p07.png   (쪽 글: High in the sky, the air is cold. The water vapor cools down.)
+Picture-book page illustration for "How Rain Is Made", page 7. Topic: rain. Illustrate exactly what this page says: "High in the sky, the air is cold. The water vapor cools down." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-097-p08.png   (쪽 글: It turns back into tiny drops of water.)
+Picture-book page illustration for "How Rain Is Made", page 8. Topic: rain. Illustrate exactly what this page says: "It turns back into tiny drops of water." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-097-p09.png   (쪽 글: Millions of tiny drops stick together. They make a cloud.)
+Picture-book page illustration for "How Rain Is Made", page 9. Topic: rain. Illustrate exactly what this page says: "Millions of tiny drops stick together. They make a cloud." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-097-p10.png   (쪽 글: A cloud is just a big group of water drops!)
+Picture-book page illustration for "How Rain Is Made", page 10. Topic: rain. Illustrate exactly what this page says: "A cloud is just a big group of water drops!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-097-p11.png   (쪽 글: The drops in the cloud bump into each other. They join and get bigger and heavier.)
+Picture-book page illustration for "How Rain Is Made", page 11. Topic: rain. Illustrate exactly what this page says: "The drops in the cloud bump into each other. They join and get bigger and heavier." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-097-p12.png   (쪽 글: When they are too heavy to float, they fall down. That is rain!)
+Picture-book page illustration for "How Rain Is Made", page 12. Topic: rain. Illustrate exactly what this page says: "When they are too heavy to float, they fall down. That is rain!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-097-p13.png   (쪽 글: The rain falls into the seas, lakes and rivers. It falls on the land, too.)
+Picture-book page illustration for "How Rain Is Made", page 13. Topic: rain. Illustrate exactly what this page says: "The rain falls into the seas, lakes and rivers. It falls on the land, too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-097-p14.png   (쪽 글: Plants drink it. People drink it.)
+Picture-book page illustration for "How Rain Is Made", page 14. Topic: rain. Illustrate exactly what this page says: "Plants drink it. People drink it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-097-p15.png   (쪽 글: Then the sun heats the water again, and it all starts over. This is called the water cycle.)
+Picture-book page illustration for "How Rain Is Made", page 15. Topic: rain. Illustrate exactly what this page says: "Then the sun heats the water again, and it all starts over. This is called the water cycle." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-097-p16.png   (쪽 글: It goes round and round, every day!)
+Picture-book page illustration for "How Rain Is Made", page 16. Topic: rain. Illustrate exactly what this page says: "It goes round and round, every day!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

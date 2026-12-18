@@ -1,0 +1,49 @@
+The Slow Old Road (L3-034) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-034.png
+Story: "The Slow Old Road". Main characters: a child. Setting: on a slow bus. Show this moment from the beginning of the story: The bus was slow and the child was bored. Match these details from the first page: "Noah is on the bus to the zoo. But the road is full of cars." Do not show the ending. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-034-p01.png   (쪽 글: Noah is on the bus to the zoo. But the road is full of cars.)
+Picture-book page illustration for "The Slow Old Road", page 1. Characters in this book: a child. Setting: on a slow bus. Illustrate exactly what this page says: "Noah is on the bus to the zoo. But the road is full of cars." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-034-p02.png   (쪽 글: The bus goes slow, slow, slow.)
+Picture-book page illustration for "The Slow Old Road", page 2. Characters in this book: a child. Setting: on a slow bus. Illustrate exactly what this page says: "The bus goes slow, slow, slow." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-034-p03.png   (쪽 글: "This is so boring," says Noah. He sinks low in his seat.)
+Picture-book page illustration for "The Slow Old Road", page 3. Characters in this book: a child. Setting: on a slow bus. Illustrate exactly what this page says: ""This is so boring," says Noah. He sinks low in his seat." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-034-p04.png   (쪽 글: He pulls his coat over his head.)
+Picture-book page illustration for "The Slow Old Road", page 4. Characters in this book: a child. Setting: on a slow bus. Illustrate exactly what this page says: "He pulls his coat over his head." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-034-p05.png   (쪽 글: His mom taps him. "Look out the window," she says.)
+Picture-book page illustration for "The Slow Old Road", page 5. Characters in this book: a child. Setting: on a slow bus. Illustrate exactly what this page says: "His mom taps him. "Look out the window," she says." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-034-p06.png   (쪽 글: "What can you see?")
+Picture-book page illustration for "The Slow Old Road", page 6. Characters in this book: a child. Setting: on a slow bus. Illustrate exactly what this page says: ""What can you see?"" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-034-p07.png   (쪽 글: Noah peeks out. He sees a man with a goat on a rope.)
+Picture-book page illustration for "The Slow Old Road", page 7. Characters in this book: a child. Setting: on a slow bus. Illustrate exactly what this page says: "Noah peeks out. He sees a man with a goat on a rope." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-034-p08.png   (쪽 글: The goat is eating his hat!)
+Picture-book page illustration for "The Slow Old Road", page 8. Characters in this book: a child. Setting: on a slow bus. Illustrate exactly what this page says: "The goat is eating his hat!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-034-p09.png   (쪽 글: Then he sees a yellow house with a rainbow on the door. He sees a boy flying a kite.)
+Picture-book page illustration for "The Slow Old Road", page 9. Characters in this book: a child. Setting: on a slow bus. Illustrate exactly what this page says: "Then he sees a yellow house with a rainbow on the door. He sees a boy flying a kite." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-034-p10.png   (쪽 글: He sees a big crow on a lamp post. It has a whole loaf of bread in its beak!)
+Picture-book page illustration for "The Slow Old Road", page 10. Characters in this book: a child. Setting: on a slow bus. Illustrate exactly what this page says: "He sees a big crow on a lamp post. It has a whole loaf of bread in its beak!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-034-p11.png   (쪽 글: Noah laughs. "This road is like a show," he says.)
+Picture-book page illustration for "The Slow Old Road", page 11. Characters in this book: a child. Setting: on a slow bus. Illustrate exactly what this page says: "Noah laughs. "This road is like a show," he says." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-034-p12.png   (쪽 글: He sits up tall and looks and looks.)
+Picture-book page illustration for "The Slow Old Road", page 12. Characters in this book: a child. Setting: on a slow bus. Illustrate exactly what this page says: "He sits up tall and looks and looks." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-034-p13.png   (쪽 글: When they get to the zoo, Noah says, "Can we take the slow road home too?")
+Picture-book page illustration for "The Slow Old Road", page 13. Characters in this book: a child. Setting: on a slow bus. Illustrate exactly what this page says: "When they get to the zoo, Noah says, "Can we take the slow road home too?"" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

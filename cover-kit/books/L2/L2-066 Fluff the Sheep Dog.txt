@@ -1,0 +1,52 @@
+Fluff the Sheep Dog (L2-066) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-066.png
+Story: "Fluff the Sheep Dog". Main characters: Fluff the sheepdog, sheep. Setting: on a farm. Show this moment from the beginning of the story: Fluff could not get the sheep into the pen. Match these details from the first page: "Fluff is a sheep dog. He has a big job." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-066-p01.png   (쪽 글: Fluff is a sheep dog. He has a big job.)
+Picture-book page illustration for "Fluff the Sheep Dog", page 1. Characters in this book: Fluff the sheepdog, sheep. Setting: on a farm. Illustrate exactly what this page says: "Fluff is a sheep dog. He has a big job." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-066-p02.png   (쪽 글: He must get the flock of sheep into the pen.)
+Picture-book page illustration for "Fluff the Sheep Dog", page 2. Characters in this book: Fluff the sheepdog, sheep. Setting: on a farm. Illustrate exactly what this page says: "He must get the flock of sheep into the pen." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-066-p03.png   (쪽 글: Fluff barks and dashes. "Get in! Get in!")
+Picture-book page illustration for "Fluff the Sheep Dog", page 3. Characters in this book: Fluff the sheepdog, sheep. Setting: on a farm. Illustrate exactly what this page says: "Fluff barks and dashes. "Get in! Get in!"" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-066-p04.png   (쪽 글: The sheep run in all ways. Flash! Dash!)
+Picture-book page illustration for "Fluff the Sheep Dog", page 4. Characters in this book: Fluff the sheepdog, sheep. Setting: on a farm. Illustrate exactly what this page says: "The sheep run in all ways. Flash! Dash!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-066-p05.png   (쪽 글: Fluff flops on the grass. He is so sad.)
+Picture-book page illustration for "Fluff the Sheep Dog", page 5. Characters in this book: Fluff the sheepdog, sheep. Setting: on a farm. Illustrate exactly what this page says: "Fluff flops on the grass. He is so sad." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-066-p06.png   (쪽 글: Then Fluff hums a soft song. Hmm, hmm, hmm.)
+Picture-book page illustration for "Fluff the Sheep Dog", page 6. Characters in this book: Fluff the sheepdog, sheep. Setting: on a farm. Illustrate exactly what this page says: "Then Fluff hums a soft song. Hmm, hmm, hmm." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-066-p07.png   (쪽 글: A sheep lifts its head. Then a sheep steps up.)
+Picture-book page illustration for "Fluff the Sheep Dog", page 7. Characters in this book: Fluff the sheepdog, sheep. Setting: on a farm. Illustrate exactly what this page says: "A sheep lifts its head. Then a sheep steps up." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-066-p08.png   (쪽 글: Fluff hums and walks to the pen. The sheep trot after him.)
+Picture-book page illustration for "Fluff the Sheep Dog", page 8. Characters in this book: Fluff the sheepdog, sheep. Setting: on a farm. Illustrate exactly what this page says: "Fluff hums and walks to the pen. The sheep trot after him." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-066-p09.png   (쪽 글: Clip, clop, clip, clop.)
+Picture-book page illustration for "Fluff the Sheep Dog", page 9. Characters in this book: Fluff the sheepdog, sheep. Setting: on a farm. Illustrate exactly what this page says: "Clip, clop, clip, clop." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-066-p10.png   (쪽 글: Fluff steps into the pen. The sheep step in, too.)
+Picture-book page illustration for "Fluff the Sheep Dog", page 10. Characters in this book: Fluff the sheepdog, sheep. Setting: on a farm. Illustrate exactly what this page says: "Fluff steps into the pen. The sheep step in, too." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-066-p11.png   (쪽 글: Farmer Chad shuts the gate. Click!)
+Picture-book page illustration for "Fluff the Sheep Dog", page 11. Characters in this book: Fluff the sheepdog, sheep. Setting: on a farm. Illustrate exactly what this page says: "Farmer Chad shuts the gate. Click!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L2-066-p12.png   (쪽 글: Farmer Chad checks the flock. All the sheep!)
+Picture-book page illustration for "Fluff the Sheep Dog", page 12. Characters in this book: Fluff the sheepdog, sheep. Setting: on a farm. Illustrate exactly what this page says: "Farmer Chad checks the flock. All the sheep!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L2-066-p13.png   (쪽 글: "Fluff, you are the best sheep dog!" Fluff wags.)
+Picture-book page illustration for "Fluff the Sheep Dog", page 13. Characters in this book: Fluff the sheepdog, sheep. Setting: on a farm. Illustrate exactly what this page says: ""Fluff, you are the best sheep dog!" Fluff wags." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[14쪽] 파일 이름: L2-066-p14.png   (쪽 글: Soft songs, not barks!)
+Picture-book page illustration for "Fluff the Sheep Dog", page 14. Characters in this book: Fluff the sheepdog, sheep. Setting: on a farm. Illustrate exactly what this page says: "Soft songs, not barks!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

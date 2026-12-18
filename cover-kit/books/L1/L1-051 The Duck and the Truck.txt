@@ -1,0 +1,40 @@
+The Duck and the Truck (L1-051) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-051.png
+Story: "The Duck and the Truck". Main characters: a duck, a truck driver. Setting: on a truck going to the market. Show this moment from the beginning of the story: The truck was very bumpy. Match these details from the first page: "A duck is on a truck. Quack!" Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-051-p01.png   (쪽 글: A duck is on a truck. Quack!)
+Picture-book page illustration for "The Duck and the Truck", page 1. Characters in this book: a duck, a truck driver. Setting: on a truck going to the market. Illustrate exactly what this page says: "A duck is on a truck. Quack!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-051-p02.png   (쪽 글: The truck runs up a hill. Bump!)
+Picture-book page illustration for "The Duck and the Truck", page 2. Characters in this book: a duck, a truck driver. Setting: on a truck going to the market. Illustrate exactly what this page says: "The truck runs up a hill. Bump!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-051-p03.png   (쪽 글: The duck jumps.)
+Picture-book page illustration for "The Duck and the Truck", page 3. Characters in this book: a duck, a truck driver. Setting: on a truck going to the market. Illustrate exactly what this page says: "The duck jumps." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-051-p04.png   (쪽 글: The truck runs past a pond. Quack, quack!)
+Picture-book page illustration for "The Duck and the Truck", page 4. Characters in this book: a duck, a truck driver. Setting: on a truck going to the market. Illustrate exactly what this page says: "The truck runs past a pond. Quack, quack!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-051-p05.png   (쪽 글: The truck is stuck in mud.)
+Picture-book page illustration for "The Duck and the Truck", page 5. Characters in this book: a duck, a truck driver. Setting: on a truck going to the market. Illustrate exactly what this page says: "The truck is stuck in mud." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-051-p06.png   (쪽 글: The duck hops off.)
+Picture-book page illustration for "The Duck and the Truck", page 6. Characters in this book: a duck, a truck driver. Setting: on a truck going to the market. Illustrate exactly what this page says: "The duck hops off." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-051-p07.png   (쪽 글: The duck tugs. Gus tugs.)
+Picture-book page illustration for "The Duck and the Truck", page 7. Characters in this book: a duck, a truck driver. Setting: on a truck going to the market. Illustrate exactly what this page says: "The duck tugs. Gus tugs." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-051-p08.png   (쪽 글: The truck is not stuck.)
+Picture-book page illustration for "The Duck and the Truck", page 8. Characters in this book: a duck, a truck driver. Setting: on a truck going to the market. Illustrate exactly what this page says: "The truck is not stuck." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-051-p09.png   (쪽 글: The duck hops on the truck. Bump! Bump! "Quack!")
+Picture-book page illustration for "The Duck and the Truck", page 9. Characters in this book: a duck, a truck driver. Setting: on a truck going to the market. Illustrate exactly what this page says: "The duck hops on the truck. Bump! Bump! "Quack!"" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-051-p10.png   (쪽 글: It is fun on a truck.)
+Picture-book page illustration for "The Duck and the Truck", page 10. Characters in this book: a duck, a truck driver. Setting: on a truck going to the market. Illustrate exactly what this page says: "It is fun on a truck." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

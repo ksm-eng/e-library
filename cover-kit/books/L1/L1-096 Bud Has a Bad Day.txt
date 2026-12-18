@@ -1,0 +1,46 @@
+Bud Has a Bad Day (L1-096) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-096.png
+Story: "Bud Has a Bad Day". Main characters: Bud, Grandma. Setting: at home. Show this moment from the beginning of the story: Bud had a bad day. Match these details from the first page: "Bud has a bad day." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-096-p01.png   (쪽 글: Bud has a bad day.)
+Picture-book page illustration for "Bud Has a Bad Day", page 1. Characters in this book: Bud, Grandma. Setting: at home. Illustrate exactly what this page says: "Bud has a bad day." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-096-p02.png   (쪽 글: Bud bumps his leg on the bed.)
+Picture-book page illustration for "Bud Has a Bad Day", page 2. Characters in this book: Bud, Grandma. Setting: at home. Illustrate exactly what this page says: "Bud bumps his leg on the bed." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-096-p03.png   (쪽 글: Bud spills his milk.)
+Picture-book page illustration for "Bud Has a Bad Day", page 3. Characters in this book: Bud, Grandma. Setting: at home. Illustrate exactly what this page says: "Bud spills his milk." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-096-p04.png   (쪽 글: Bud gets mud on his pants.)
+Picture-book page illustration for "Bud Has a Bad Day", page 4. Characters in this book: Bud, Grandma. Setting: at home. Illustrate exactly what this page says: "Bud gets mud on his pants." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-096-p05.png   (쪽 글: The bus is not at the stop.)
+Picture-book page illustration for "Bud Has a Bad Day", page 5. Characters in this book: Bud, Grandma. Setting: at home. Illustrate exactly what this page says: "The bus is not at the stop." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-096-p06.png   (쪽 글: Bud has a test.)
+Picture-book page illustration for "Bud Has a Bad Day", page 6. Characters in this book: Bud, Grandma. Setting: at home. Illustrate exactly what this page says: "Bud has a test." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-096-p07.png   (쪽 글: Bud gets in.)
+Picture-book page illustration for "Bud Has a Bad Day", page 7. Characters in this book: Bud, Grandma. Setting: at home. Illustrate exactly what this page says: "Bud gets in." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-096-p08.png   (쪽 글: Gran is in the den.)
+Picture-book page illustration for "Bud Has a Bad Day", page 8. Characters in this book: Bud, Grandma. Setting: at home. Illustrate exactly what this page says: "Gran is in the den." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-096-p09.png   (쪽 글: Gran hugs Bud.)
+Picture-book page illustration for "Bud Has a Bad Day", page 9. Characters in this book: Bud, Grandma. Setting: at home. Illustrate exactly what this page says: "Gran hugs Bud." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-096-p10.png   (쪽 글: Bud sits with Gran.)
+Picture-book page illustration for "Bud Has a Bad Day", page 10. Characters in this book: Bud, Grandma. Setting: at home. Illustrate exactly what this page says: "Bud sits with Gran." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L1-096-p11.png   (쪽 글: It is not a bad day.)
+Picture-book page illustration for "Bud Has a Bad Day", page 11. Characters in this book: Bud, Grandma. Setting: at home. Illustrate exactly what this page says: "It is not a bad day." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L1-096-p12.png   (쪽 글: It is a fab day.)
+Picture-book page illustration for "Bud Has a Bad Day", page 12. Characters in this book: Bud, Grandma. Setting: at home. Illustrate exactly what this page says: "It is a fab day." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

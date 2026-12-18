@@ -1,0 +1,46 @@
+Ray's Clay Day (L3-021) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-021.png
+Story: "Ray's Clay Day". Main characters: Ray, Mom. Setting: at school and at home. Show this moment from the beginning of the story: Ray's clay bowl cracked. Match these details from the first page: "Today is clay day in Ray's class. Mr. Gray puts a lump of clay on each tray." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-021-p01.png   (쪽 글: Today is clay day in Ray's class. Mr. Gray puts a lump of clay on each tray.)
+Picture-book page illustration for "Ray's Clay Day", page 1. Characters in this book: Ray, Mom. Setting: at school and at home. Illustrate exactly what this page says: "Today is clay day in Ray's class. Mr. Gray puts a lump of clay on each tray." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-021-p02.png   (쪽 글: "Make something for a person you love," says Mr. Gray. Ray wants to make a bowl for Mom.)
+Picture-book page illustration for "Ray's Clay Day", page 2. Characters in this book: Ray, Mom. Setting: at school and at home. Illustrate exactly what this page says: ""Make something for a person you love," says Mr. Gray. Ray wants to make a bowl for Mom." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-021-p03.png   (쪽 글: Ray rolls the clay into a ball. He pushes his thumbs into the middle.)
+Picture-book page illustration for "Ray's Clay Day", page 3. Characters in this book: Ray, Mom. Setting: at school and at home. Illustrate exactly what this page says: "Ray rolls the clay into a ball. He pushes his thumbs into the middle." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-021-p04.png   (쪽 글: He pinches the sides.)
+Picture-book page illustration for "Ray's Clay Day", page 4. Characters in this book: Ray, Mom. Setting: at school and at home. Illustrate exactly what this page says: "He pinches the sides." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-021-p05.png   (쪽 글: The bowl is a bit lumpy. "That is OK," says Mr. Gray.)
+Picture-book page illustration for "Ray's Clay Day", page 5. Characters in this book: Ray, Mom. Setting: at school and at home. Illustrate exactly what this page says: "The bowl is a bit lumpy. "That is OK," says Mr. Gray." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-021-p06.png   (쪽 글: "Handmade things are not perfect.")
+Picture-book page illustration for "Ray's Clay Day", page 6. Characters in this book: Ray, Mom. Setting: at school and at home. Illustrate exactly what this page says: ""Handmade things are not perfect."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-021-p07.png   (쪽 글: The bowl must dry for three days. Then Ray paints it yellow with blue dots.)
+Picture-book page illustration for "Ray's Clay Day", page 7. Characters in this book: Ray, Mom. Setting: at school and at home. Illustrate exactly what this page says: "The bowl must dry for three days. Then Ray paints it yellow with blue dots." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-021-p08.png   (쪽 글: But when Ray takes it home, he sees a crack on the side. His face falls.)
+Picture-book page illustration for "Ray's Clay Day", page 8. Characters in this book: Ray, Mom. Setting: at school and at home. Illustrate exactly what this page says: "But when Ray takes it home, he sees a crack on the side. His face falls." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-021-p09.png   (쪽 글: "It is broken," he says.)
+Picture-book page illustration for "Ray's Clay Day", page 9. Characters in this book: Ray, Mom. Setting: at school and at home. Illustrate exactly what this page says: ""It is broken," he says." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-021-p10.png   (쪽 글: Mom holds the bowl like a treasure. "It is not broken.)
+Picture-book page illustration for "Ray's Clay Day", page 10. Characters in this book: Ray, Mom. Setting: at school and at home. Illustrate exactly what this page says: "Mom holds the bowl like a treasure. "It is not broken." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-021-p11.png   (쪽 글: It is special," she says. "I will use it every day.")
+Picture-book page illustration for "Ray's Clay Day", page 11. Characters in this book: Ray, Mom. Setting: at school and at home. Illustrate exactly what this page says: "It is special," she says. "I will use it every day."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-021-p12.png   (쪽 글: Now Mom keeps her rings and keys in the yellow bowl. Ray smiles when he sees it.)
+Picture-book page illustration for "Ray's Clay Day", page 12. Characters in this book: Ray, Mom. Setting: at school and at home. Illustrate exactly what this page says: "Now Mom keeps her rings and keys in the yellow bowl. Ray smiles when he sees it." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

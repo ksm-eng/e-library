@@ -1,0 +1,46 @@
+The Kite Race (L3-000) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-000.png
+Story: "The Kite Race". Main characters: Jade, Pete. Setting: on a green hill on a windy day. Show this moment from the beginning of the story: Jade and Pete raced their kites. Match these details from the first page: "It is a fine day. Jade has a kite." Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-000-p01.png   (쪽 글: It is a fine day. Jade has a kite.)
+Picture-book page illustration for "The Kite Race", page 1. Characters in this book: Jade, Pete. Setting: on a green hill on a windy day. Illustrate exactly what this page says: "It is a fine day. Jade has a kite." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-000-p02.png   (쪽 글: Her kite is blue and white.)
+Picture-book page illustration for "The Kite Race", page 2. Characters in this book: Jade, Pete. Setting: on a green hill on a windy day. Illustrate exactly what this page says: "Her kite is blue and white." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-000-p03.png   (쪽 글: Pete has a kite, too. His kite has a long tail.)
+Picture-book page illustration for "The Kite Race", page 3. Characters in this book: Jade, Pete. Setting: on a green hill on a windy day. Illustrate exactly what this page says: "Pete has a kite, too. His kite has a long tail." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-000-p04.png   (쪽 글: "Let's race!" said Pete.)
+Picture-book page illustration for "The Kite Race", page 4. Characters in this book: Jade, Pete. Setting: on a green hill on a windy day. Illustrate exactly what this page says: ""Let's race!" said Pete." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-000-p05.png   (쪽 글: Jade and Pete run up the green hill. The wind is strong.)
+Picture-book page illustration for "The Kite Race", page 5. Characters in this book: Jade, Pete. Setting: on a green hill on a windy day. Illustrate exactly what this page says: "Jade and Pete run up the green hill. The wind is strong." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-000-p06.png   (쪽 글: Up go the kites!)
+Picture-book page illustration for "The Kite Race", page 6. Characters in this book: Jade, Pete. Setting: on a green hill on a windy day. Illustrate exactly what this page says: "Up go the kites!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-000-p07.png   (쪽 글: Pete's kite goes up high. Then it dives down!)
+Picture-book page illustration for "The Kite Race", page 7. Characters in this book: Jade, Pete. Setting: on a green hill on a windy day. Illustrate exactly what this page says: "Pete's kite goes up high. Then it dives down!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-000-p08.png   (쪽 글: It is stuck in a tree.)
+Picture-book page illustration for "The Kite Race", page 8. Characters in this book: Jade, Pete. Setting: on a green hill on a windy day. Illustrate exactly what this page says: "It is stuck in a tree." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-000-p09.png   (쪽 글: Jade stops. She will not leave Pete.)
+Picture-book page illustration for "The Kite Race", page 9. Characters in this book: Jade, Pete. Setting: on a green hill on a windy day. Illustrate exactly what this page says: "Jade stops. She will not leave Pete." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-000-p10.png   (쪽 글: She helps him with the kite. They pull the string with care.)
+Picture-book page illustration for "The Kite Race", page 10. Characters in this book: Jade, Pete. Setting: on a green hill on a windy day. Illustrate exactly what this page says: "She helps him with the kite. They pull the string with care." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-000-p11.png   (쪽 글: The kite is free. "You did not win the race," said Pete.)
+Picture-book page illustration for "The Kite Race", page 11. Characters in this book: Jade, Pete. Setting: on a green hill on a windy day. Illustrate exactly what this page says: "The kite is free. "You did not win the race," said Pete." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-000-p12.png   (쪽 글: "I did not need to," said Jade with a smile. "Now we can fly them side by side.")
+Picture-book page illustration for "The Kite Race", page 12. Characters in this book: Jade, Pete. Setting: on a green hill on a windy day. Illustrate exactly what this page says: ""I did not need to," said Jade with a smile. "Now we can fly them side by side."" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

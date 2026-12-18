@@ -1,0 +1,55 @@
+The Snail's Tail (L3-020) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-020.png
+Story: "The Snail's Tail". Main characters: Gail the snail, friends. Setting: outside. Show this moment from the beginning of the story: Gail was too slow to race. Match these details from the first page: "Gail is a snail. She is very slow." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-020-p01.png   (쪽 글: Gail is a snail. She is very slow.)
+Picture-book page illustration for "The Snail's Tail", page 1. Characters in this book: Gail the snail, friends. Setting: outside. Illustrate exactly what this page says: "Gail is a snail. She is very slow." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-020-p02.png   (쪽 글: When the bugs play a race, they say, "Stay out, Gail. You are too slow.")
+Picture-book page illustration for "The Snail's Tail", page 2. Characters in this book: Gail the snail, friends. Setting: outside. Illustrate exactly what this page says: "When the bugs play a race, they say, "Stay out, Gail. You are too slow."" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-020-p03.png   (쪽 글: Gail feels sad. She goes along her trail by herself.)
+Picture-book page illustration for "The Snail's Tail", page 3. Characters in this book: Gail the snail, friends. Setting: outside. Illustrate exactly what this page says: "Gail feels sad. She goes along her trail by herself." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-020-p04.png   (쪽 글: Her trail shines in the sun.)
+Picture-book page illustration for "The Snail's Tail", page 4. Characters in this book: Gail the snail, friends. Setting: outside. Illustrate exactly what this page says: "Her trail shines in the sun." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-020-p05.png   (쪽 글: One day, a big rain comes. The bugs are far from home.)
+Picture-book page illustration for "The Snail's Tail", page 5. Characters in this book: Gail the snail, friends. Setting: outside. Illustrate exactly what this page says: "One day, a big rain comes. The bugs are far from home." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-020-p06.png   (쪽 글: Water fills the paths.)
+Picture-book page illustration for "The Snail's Tail", page 6. Characters in this book: Gail the snail, friends. Setting: outside. Illustrate exactly what this page says: "Water fills the paths." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-020-p07.png   (쪽 글: The bugs cannot find their way. "Which way is home?" cries Ant.)
+Picture-book page illustration for "The Snail's Tail", page 7. Characters in this book: Gail the snail, friends. Setting: outside. Illustrate exactly what this page says: "The bugs cannot find their way. "Which way is home?" cries Ant." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-020-p08.png   (쪽 글: "We are lost!" cries Beetle.)
+Picture-book page illustration for "The Snail's Tail", page 8. Characters in this book: Gail the snail, friends. Setting: outside. Illustrate exactly what this page says: ""We are lost!" cries Beetle." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-020-p09.png   (쪽 글: Then they see a shiny trail. It is Gail's trail!)
+Picture-book page illustration for "The Snail's Tail", page 9. Characters in this book: Gail the snail, friends. Setting: outside. Illustrate exactly what this page says: "Then they see a shiny trail. It is Gail's trail!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-020-p10.png   (쪽 글: It leads all the way home.)
+Picture-book page illustration for "The Snail's Tail", page 10. Characters in this book: Gail the snail, friends. Setting: outside. Illustrate exactly what this page says: "It leads all the way home." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-020-p11.png   (쪽 글: "Follow my trail," says Gail. "It always takes me home.")
+Picture-book page illustration for "The Snail's Tail", page 11. Characters in this book: Gail the snail, friends. Setting: outside. Illustrate exactly what this page says: ""Follow my trail," says Gail. "It always takes me home."" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-020-p12.png   (쪽 글: She goes slow, and the bugs follow.)
+Picture-book page illustration for "The Snail's Tail", page 12. Characters in this book: Gail the snail, friends. Setting: outside. Illustrate exactly what this page says: "She goes slow, and the bugs follow." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-020-p13.png   (쪽 글: At last, they get home safe and dry. "Thank you, Gail," say the bugs.)
+Picture-book page illustration for "The Snail's Tail", page 13. Characters in this book: Gail the snail, friends. Setting: outside. Illustrate exactly what this page says: "At last, they get home safe and dry. "Thank you, Gail," say the bugs." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-020-p14.png   (쪽 글: "You are slow, but you saved us.")
+Picture-book page illustration for "The Snail's Tail", page 14. Characters in this book: Gail the snail, friends. Setting: outside. Illustrate exactly what this page says: ""You are slow, but you saved us."" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-020-p15.png   (쪽 글: From that day, the bugs ask Gail to play every day. Gail is the one who shows the way.)
+Picture-book page illustration for "The Snail's Tail", page 15. Characters in this book: Gail the snail, friends. Setting: outside. Illustrate exactly what this page says: "From that day, the bugs ask Gail to play every day. Gail is the one who shows the way." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

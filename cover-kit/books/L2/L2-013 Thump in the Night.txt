@@ -1,0 +1,46 @@
+Thump in the Night (L2-013) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-013.png
+Story: "Thump in the Night". Main characters: Seth, a cat. Setting: at home at night. Show this moment from the beginning of the story: Seth heard a thump and was scared. Match these details from the first page: "Seth is in bed. It is late. Then, thump!" Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-013-p01.png   (쪽 글: Seth is in bed. It is late. Then, thump!)
+Picture-book page illustration for "Thump in the Night", page 1. Characters in this book: Seth, a cat. Setting: at home at night. Illustrate exactly what this page says: "Seth is in bed. It is late. Then, thump!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-013-p02.png   (쪽 글: Seth sits up.)
+Picture-book page illustration for "Thump in the Night", page 2. Characters in this book: Seth, a cat. Setting: at home at night. Illustrate exactly what this page says: "Seth sits up." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-013-p03.png   (쪽 글: "What is that thing?" Seth thinks. Thump! Thump!)
+Picture-book page illustration for "Thump in the Night", page 3. Characters in this book: Seth, a cat. Setting: at home at night. Illustrate exactly what this page says: ""What is that thing?" Seth thinks. Thump! Thump!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-013-p04.png   (쪽 글: Seth gets his flashlight. Click!)
+Picture-book page illustration for "Thump in the Night", page 4. Characters in this book: Seth, a cat. Setting: at home at night. Illustrate exactly what this page says: "Seth gets his flashlight. Click!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-013-p05.png   (쪽 글: He tiptoes to the den.)
+Picture-book page illustration for "Thump in the Night", page 5. Characters in this book: Seth, a cat. Setting: at home at night. Illustrate exactly what this page says: "He tiptoes to the den." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-013-p06.png   (쪽 글: Seth checks the bench. No thing.)
+Picture-book page illustration for "Thump in the Night", page 6. Characters in this book: Seth, a cat. Setting: at home at night. Illustrate exactly what this page says: "Seth checks the bench. No thing." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-013-p07.png   (쪽 글: He checks the bath. No thing.)
+Picture-book page illustration for "Thump in the Night", page 7. Characters in this book: Seth, a cat. Setting: at home at night. Illustrate exactly what this page says: "He checks the bath. No thing." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-013-p08.png   (쪽 글: Thump! It is on the shelf.)
+Picture-book page illustration for "Thump in the Night", page 8. Characters in this book: Seth, a cat. Setting: at home at night. Illustrate exactly what this page says: "Thump! It is on the shelf." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-013-p09.png   (쪽 글: Seth shines the flashlight on it.)
+Picture-book page illustration for "Thump in the Night", page 9. Characters in this book: Seth, a cat. Setting: at home at night. Illustrate exactly what this page says: "Seth shines the flashlight on it." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-013-p10.png   (쪽 글: It is Beth the cat! Beth swats a thick book off the shelf. Thump!)
+Picture-book page illustration for "Thump in the Night", page 10. Characters in this book: Seth, a cat. Setting: at home at night. Illustrate exactly what this page says: "It is Beth the cat! Beth swats a thick book off the shelf. Thump!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-013-p11.png   (쪽 글: Seth grins. "So this is the thing that thumps!")
+Picture-book page illustration for "Thump in the Night", page 11. Characters in this book: Seth, a cat. Setting: at home at night. Illustrate exactly what this page says: "Seth grins. "So this is the thing that thumps!"" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L2-013-p12.png   (쪽 글: Seth and Beth snuggle in bed.)
+Picture-book page illustration for "Thump in the Night", page 12. Characters in this book: Seth, a cat. Setting: at home at night. Illustrate exactly what this page says: "Seth and Beth snuggle in bed." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

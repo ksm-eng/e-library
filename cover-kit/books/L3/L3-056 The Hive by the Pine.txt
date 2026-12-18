@@ -1,0 +1,49 @@
+The Hive by the Pine (L3-056) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-056.png
+Nonfiction book: "The Hive by the Pine". Topic: honeybees. Show an inviting scene that explains: The queen bee lays eggs. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-056-p01.png   (쪽 글: Look at the pine tree. Do you see the hive?)
+Picture-book page illustration for "The Hive by the Pine", page 1. Topic: honeybees. Illustrate exactly what this page says: "Look at the pine tree. Do you see the hive?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-056-p02.png   (쪽 글: It is a home for bees. Thousands of bees live inside.)
+Picture-book page illustration for "The Hive by the Pine", page 2. Topic: honeybees. Illustrate exactly what this page says: "It is a home for bees. Thousands of bees live inside." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-056-p03.png   (쪽 글: Each hive has one queen bee. She is the biggest bee.)
+Picture-book page illustration for "The Hive by the Pine", page 3. Topic: honeybees. Illustrate exactly what this page says: "Each hive has one queen bee. She is the biggest bee." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-056-p04.png   (쪽 글: Her job is to lay eggs. She can lay a thousand eggs in one day!)
+Picture-book page illustration for "The Hive by the Pine", page 4. Topic: honeybees. Illustrate exactly what this page says: "Her job is to lay eggs. She can lay a thousand eggs in one day!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-056-p05.png   (쪽 글: Most bees in the hive are worker bees. They are small, but they work all the time.)
+Picture-book page illustration for "The Hive by the Pine", page 5. Topic: honeybees. Illustrate exactly what this page says: "Most bees in the hive are worker bees. They are small, but they work all the time." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-056-p06.png   (쪽 글: Some worker bees fly out to find flowers. They can fly five miles from the hive.)
+Picture-book page illustration for "The Hive by the Pine", page 6. Topic: honeybees. Illustrate exactly what this page says: "Some worker bees fly out to find flowers. They can fly five miles from the hive." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-056-p07.png   (쪽 글: They drink nectar from the flowers.)
+Picture-book page illustration for "The Hive by the Pine", page 7. Topic: honeybees. Illustrate exactly what this page says: "They drink nectar from the flowers." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-056-p08.png   (쪽 글: Back at the hive, the bees turn the nectar into honey. They keep the honey in little six-sided rooms made of wax.)
+Picture-book page illustration for "The Hive by the Pine", page 8. Topic: honeybees. Illustrate exactly what this page says: "Back at the hive, the bees turn the nectar into honey. They keep the honey in little six-sided rooms made of wax." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-056-p09.png   (쪽 글: Some worker bees clean the hive. Some feed the baby bees.)
+Picture-book page illustration for "The Hive by the Pine", page 9. Topic: honeybees. Illustrate exactly what this page says: "Some worker bees clean the hive. Some feed the baby bees." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-056-p10.png   (쪽 글: Some guard the door to keep out danger.)
+Picture-book page illustration for "The Hive by the Pine", page 10. Topic: honeybees. Illustrate exactly what this page says: "Some guard the door to keep out danger." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-056-p11.png   (쪽 글: When a bee finds good flowers, it does a dance. The dance tells the other bees which way to fly.)
+Picture-book page illustration for "The Hive by the Pine", page 11. Topic: honeybees. Illustrate exactly what this page says: "When a bee finds good flowers, it does a dance. The dance tells the other bees which way to fly." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-056-p12.png   (쪽 글: Bees help flowers grow fruit and seeds. So the next time you see a bee, say thank you.)
+Picture-book page illustration for "The Hive by the Pine", page 12. Topic: honeybees. Illustrate exactly what this page says: "Bees help flowers grow fruit and seeds. So the next time you see a bee, say thank you." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-056-p13.png   (쪽 글: Just do not get too close!)
+Picture-book page illustration for "The Hive by the Pine", page 13. Topic: honeybees. Illustrate exactly what this page says: "Just do not get too close!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,61 @@
+The Train Brain Game (L3-083) 그림 요청문 · 표지 1장 + 내지 17장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-083.png
+Story: "The Train Brain Game". Main characters: a brother and sister. Setting: on a train. Show this moment from the beginning of the story: The train trip was boring. Match these details from the first page: "Jay and his sister Raina are on a long train ride. It will take six hours." Do not show the ending. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-083-p01.png   (쪽 글: Jay and his sister Raina are on a long train ride. It will take six hours.)
+Picture-book page illustration for "The Train Brain Game", page 1. Characters in this book: a brother and sister. Setting: on a train. Illustrate exactly what this page says: "Jay and his sister Raina are on a long train ride. It will take six hours." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-083-p02.png   (쪽 글: "This is so long," says Jay.)
+Picture-book page illustration for "The Train Brain Game", page 2. Characters in this book: a brother and sister. Setting: on a train. Illustrate exactly what this page says: ""This is so long," says Jay." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-083-p03.png   (쪽 글: "Let's play a brain game," says Raina. "I will say a word.)
+Picture-book page illustration for "The Train Brain Game", page 3. Characters in this book: a brother and sister. Setting: on a train. Illustrate exactly what this page says: ""Let's play a brain game," says Raina. "I will say a word." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-083-p04.png   (쪽 글: You say a word that starts with the last letter.")
+Picture-book page illustration for "The Train Brain Game", page 4. Characters in this book: a brother and sister. Setting: on a train. Illustrate exactly what this page says: "You say a word that starts with the last letter."" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-083-p05.png   (쪽 글: "Rain," says Raina. Jay thinks. "Nail!")
+Picture-book page illustration for "The Train Brain Game", page 5. Characters in this book: a brother and sister. Setting: on a train. Illustrate exactly what this page says: ""Rain," says Raina. Jay thinks. "Nail!"" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-083-p06.png   (쪽 글: "Lake," says Raina. "Egg!" says Jay.)
+Picture-book page illustration for "The Train Brain Game", page 6. Characters in this book: a brother and sister. Setting: on a train. Illustrate exactly what this page says: ""Lake," says Raina. "Egg!" says Jay." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-083-p07.png   (쪽 글: They play and play.)
+Picture-book page illustration for "The Train Brain Game", page 7. Characters in this book: a brother and sister. Setting: on a train. Illustrate exactly what this page says: "They play and play." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-083-p08.png   (쪽 글: Then they play a riddle game. "What has keys but cannot open a lock?" asks Raina.)
+Picture-book page illustration for "The Train Brain Game", page 8. Characters in this book: a brother and sister. Setting: on a train. Illustrate exactly what this page says: "Then they play a riddle game. "What has keys but cannot open a lock?" asks Raina." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-083-p09.png   (쪽 글: "A piano!" says Jay.)
+Picture-book page illustration for "The Train Brain Game", page 9. Characters in this book: a brother and sister. Setting: on a train. Illustrate exactly what this page says: ""A piano!" says Jay." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-083-p10.png   (쪽 글: "What has hands but cannot clap?" asks Jay. Raina thinks hard.)
+Picture-book page illustration for "The Train Brain Game", page 10. Characters in this book: a brother and sister. Setting: on a train. Illustrate exactly what this page says: ""What has hands but cannot clap?" asks Jay. Raina thinks hard." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-083-p11.png   (쪽 글: "A clock!" she says.)
+Picture-book page illustration for "The Train Brain Game", page 11. Characters in this book: a brother and sister. Setting: on a train. Illustrate exactly what this page says: ""A clock!" she says." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-083-p12.png   (쪽 글: They make up stories, too. Each one says one line.)
+Picture-book page illustration for "The Train Brain Game", page 12. Characters in this book: a brother and sister. Setting: on a train. Illustrate exactly what this page says: "They make up stories, too. Each one says one line." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-083-p13.png   (쪽 글: Their story is about a snail who drives a train. They laugh so hard.)
+Picture-book page illustration for "The Train Brain Game", page 13. Characters in this book: a brother and sister. Setting: on a train. Illustrate exactly what this page says: "Their story is about a snail who drives a train. They laugh so hard." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-083-p14.png   (쪽 글: Then the train stops. "Are we there?" asks Jay. Mom nods.)
+Picture-book page illustration for "The Train Brain Game", page 14. Characters in this book: a brother and sister. Setting: on a train. Illustrate exactly what this page says: "Then the train stops. "Are we there?" asks Jay. Mom nods." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-083-p15.png   (쪽 글: "Six hours went by in no time!" Jay says.)
+Picture-book page illustration for "The Train Brain Game", page 15. Characters in this book: a brother and sister. Setting: on a train. Illustrate exactly what this page says: ""Six hours went by in no time!" Jay says." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-083-p16.png   (쪽 글: On the way home, Jay says, "Can we play the brain game again?" Raina smiles.)
+Picture-book page illustration for "The Train Brain Game", page 16. Characters in this book: a brother and sister. Setting: on a train. Illustrate exactly what this page says: "On the way home, Jay says, "Can we play the brain game again?" Raina smiles." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-083-p17.png   (쪽 글: "All the way!")
+Picture-book page illustration for "The Train Brain Game", page 17. Characters in this book: a brother and sister. Setting: on a train. Illustrate exactly what this page says: ""All the way!"" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

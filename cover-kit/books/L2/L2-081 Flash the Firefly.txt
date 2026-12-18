@@ -1,0 +1,49 @@
+Flash the Firefly (L2-081) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-081.png
+Story: "Flash the Firefly". Main characters: Flash the firefly, friends, a frog. Setting: in a forest at night. Show this moment from the beginning of the story: Flash's light was too weak and a frog was lost. Match these details from the first page: "Flash is a firefly. His pals glow bright. Blink, blink!" Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-081-p01.png   (쪽 글: Flash is a firefly. His pals glow bright. Blink, blink!)
+Picture-book page illustration for "Flash the Firefly", page 1. Characters in this book: Flash the firefly, friends, a frog. Setting: in a forest at night. Illustrate exactly what this page says: "Flash is a firefly. His pals glow bright. Blink, blink!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-081-p02.png   (쪽 글: But Flash can only flicker. Flick... flick.)
+Picture-book page illustration for "Flash the Firefly", page 2. Characters in this book: Flash the firefly, friends, a frog. Setting: in a forest at night. Illustrate exactly what this page says: "But Flash can only flicker. Flick... flick." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-081-p03.png   (쪽 글: "My glow is so dim," Flash sighs. He hides in the grass.)
+Picture-book page illustration for "Flash the Firefly", page 3. Characters in this book: Flash the firefly, friends, a frog. Setting: in a forest at night. Illustrate exactly what this page says: ""My glow is so dim," Flash sighs. He hides in the grass." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-081-p04.png   (쪽 글: One night, Flash hears a croak. A small frog is lost in the dark grass.)
+Picture-book page illustration for "Flash the Firefly", page 4. Characters in this book: Flash the firefly, friends, a frog. Setting: in a forest at night. Illustrate exactly what this page says: "One night, Flash hears a croak. A small frog is lost in the dark grass." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-081-p05.png   (쪽 글: "I can not find the pond!")
+Picture-book page illustration for "Flash the Firefly", page 5. Characters in this book: Flash the firefly, friends, a frog. Setting: in a forest at night. Illustrate exactly what this page says: ""I can not find the pond!"" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-081-p06.png   (쪽 글: Flash flickers. It is not much. "A light!)
+Picture-book page illustration for "Flash the Firefly", page 6. Characters in this book: Flash the firefly, friends, a frog. Setting: in a forest at night. Illustrate exactly what this page says: "Flash flickers. It is not much. "A light!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-081-p07.png   (쪽 글: Can you help?")
+Picture-book page illustration for "Flash the Firefly", page 7. Characters in this book: Flash the firefly, friends, a frog. Setting: in a forest at night. Illustrate exactly what this page says: "Can you help?"" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-081-p08.png   (쪽 글: Flash zips to his pals. "A frog is lost!)
+Picture-book page illustration for "Flash the Firefly", page 8. Characters in this book: Flash the firefly, friends, a frog. Setting: in a forest at night. Illustrate exactly what this page says: "Flash zips to his pals. "A frog is lost!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-081-p09.png   (쪽 글: Help me glow!" The fireflies flap up.)
+Picture-book page illustration for "Flash the Firefly", page 9. Characters in this book: Flash the firefly, friends, a frog. Setting: in a forest at night. Illustrate exactly what this page says: "Help me glow!" The fireflies flap up." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-081-p10.png   (쪽 글: They make a path of glowing dots in the grass.)
+Picture-book page illustration for "Flash the Firefly", page 10. Characters in this book: Flash the firefly, friends, a frog. Setting: in a forest at night. Illustrate exactly what this page says: "They make a path of glowing dots in the grass." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-081-p11.png   (쪽 글: The frog hops from dot to dot. Hop, hop, hop... Splash!)
+Picture-book page illustration for "Flash the Firefly", page 11. Characters in this book: Flash the firefly, friends, a frog. Setting: in a forest at night. Illustrate exactly what this page says: "The frog hops from dot to dot. Hop, hop, hop... Splash!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L2-081-p12.png   (쪽 글: "Thank you!" croaks the frog. Flash flickers.)
+Picture-book page illustration for "Flash the Firefly", page 12. Characters in this book: Flash the firefly, friends, a frog. Setting: in a forest at night. Illustrate exactly what this page says: ""Thank you!" croaks the frog. Flash flickers." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L2-081-p13.png   (쪽 글: His pals glow. "A small glow is still a glow," says Flash.)
+Picture-book page illustration for "Flash the Firefly", page 13. Characters in this book: Flash the firefly, friends, a frog. Setting: in a forest at night. Illustrate exactly what this page says: "His pals glow. "A small glow is still a glow," says Flash." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

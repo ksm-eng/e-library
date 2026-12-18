@@ -1,0 +1,61 @@
+A Note in the Boat (L3-096) 그림 요청문 · 표지 1장 + 내지 17장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-096.png
+Story: "A Note in the Boat". Main characters: a brother and sister, a girl. Setting: by a river. Show this moment from the beginning of the story: They found a note in a bottle. Match these details from the first page: "Rhona and her brother Joel walk along the coast. They find an old wooden boat on the sand." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-096-p01.png   (쪽 글: Rhona and her brother Joel walk along the coast. They find an old wooden boat on the sand.)
+Picture-book page illustration for "A Note in the Boat", page 1. Characters in this book: a brother and sister, a girl. Setting: by a river. Illustrate exactly what this page says: "Rhona and her brother Joel walk along the coast. They find an old wooden boat on the sand." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-096-p02.png   (쪽 글: In the boat, there is a glass bottle. Inside the bottle, there is a rolled-up note.)
+Picture-book page illustration for "A Note in the Boat", page 2. Characters in this book: a brother and sister, a girl. Setting: by a river. Illustrate exactly what this page says: "In the boat, there is a glass bottle. Inside the bottle, there is a rolled-up note." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-096-p03.png   (쪽 글: "A message in a bottle!" says Joel.)
+Picture-book page illustration for "A Note in the Boat", page 3. Characters in this book: a brother and sister, a girl. Setting: by a river. Illustrate exactly what this page says: ""A message in a bottle!" says Joel." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-096-p04.png   (쪽 글: They open the bottle. The note says, "Hi!)
+Picture-book page illustration for "A Note in the Boat", page 4. Characters in this book: a brother and sister, a girl. Setting: by a river. Illustrate exactly what this page says: "They open the bottle. The note says, "Hi!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-096-p05.png   (쪽 글: My name is Zoe. I live on an island.)
+Picture-book page illustration for "A Note in the Boat", page 5. Characters in this book: a brother and sister, a girl. Setting: by a river. Illustrate exactly what this page says: "My name is Zoe. I live on an island." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-096-p06.png   (쪽 글: I hope someone finds this. Please write back!")
+Picture-book page illustration for "A Note in the Boat", page 6. Characters in this book: a brother and sister, a girl. Setting: by a river. Illustrate exactly what this page says: "I hope someone finds this. Please write back!"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-096-p07.png   (쪽 글: There is an address at the bottom. "The island is far away," says Rhona.)
+Picture-book page illustration for "A Note in the Boat", page 7. Characters in this book: a brother and sister, a girl. Setting: by a river. Illustrate exactly what this page says: "There is an address at the bottom. "The island is far away," says Rhona." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-096-p08.png   (쪽 글: "This bottle must have floated for a long time.")
+Picture-book page illustration for "A Note in the Boat", page 8. Characters in this book: a brother and sister, a girl. Setting: by a river. Illustrate exactly what this page says: ""This bottle must have floated for a long time."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-096-p09.png   (쪽 글: Rhona and Joel write a letter. They tell Zoe about their town, their dog and the coast.)
+Picture-book page illustration for "A Note in the Boat", page 9. Characters in this book: a brother and sister, a girl. Setting: by a river. Illustrate exactly what this page says: "Rhona and Joel write a letter. They tell Zoe about their town, their dog and the coast." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-096-p10.png   (쪽 글: They put in a photo.)
+Picture-book page illustration for "A Note in the Boat", page 10. Characters in this book: a brother and sister, a girl. Setting: by a river. Illustrate exactly what this page says: "They put in a photo." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-096-p11.png   (쪽 글: They mail the letter. Then they wait.)
+Picture-book page illustration for "A Note in the Boat", page 11. Characters in this book: a brother and sister, a girl. Setting: by a river. Illustrate exactly what this page says: "They mail the letter. Then they wait." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-096-p12.png   (쪽 글: One month goes by. Then two.)
+Picture-book page illustration for "A Note in the Boat", page 12. Characters in this book: a brother and sister, a girl. Setting: by a river. Illustrate exactly what this page says: "One month goes by. Then two." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-096-p13.png   (쪽 글: "Maybe she moved," says Joel.)
+Picture-book page illustration for "A Note in the Boat", page 13. Characters in this book: a brother and sister, a girl. Setting: by a river. Illustrate exactly what this page says: ""Maybe she moved," says Joel." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-096-p14.png   (쪽 글: Then a letter comes. It is from Zoe!)
+Picture-book page illustration for "A Note in the Boat", page 14. Characters in this book: a brother and sister, a girl. Setting: by a river. Illustrate exactly what this page says: "Then a letter comes. It is from Zoe!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-096-p15.png   (쪽 글: "I cannot believe it!" she wrote. "My bottle floated so far!)
+Picture-book page illustration for "A Note in the Boat", page 15. Characters in this book: a brother and sister, a girl. Setting: by a river. Illustrate exactly what this page says: ""I cannot believe it!" she wrote. "My bottle floated so far!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-096-p16.png   (쪽 글: Let's be pen pals!")
+Picture-book page illustration for "A Note in the Boat", page 16. Characters in this book: a brother and sister, a girl. Setting: by a river. Illustrate exactly what this page says: "Let's be pen pals!"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-096-p17.png   (쪽 글: Now Rhona, Joel and Zoe write every month. Someday, they hope to sail a boat to the island and meet.)
+Picture-book page illustration for "A Note in the Boat", page 17. Characters in this book: a brother and sister, a girl. Setting: by a river. Illustrate exactly what this page says: "Now Rhona, Joel and Zoe write every month. Someday, they hope to sail a boat to the island and meet." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

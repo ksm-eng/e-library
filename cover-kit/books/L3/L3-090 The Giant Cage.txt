@@ -1,0 +1,61 @@
+The Giant Cage (L3-090) 그림 요청문 · 표지 1장 + 내지 17장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-090.png
+Story: "The Giant Cage". Main characters: Gigi the parrot, the zookeeper. Setting: at a zoo. Show this moment from the beginning of the story: Gigi wanted to see the world outside the cage. Match these details from the first page: "Gigi is a parrot at the zoo. She is green and red." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-090-p01.png   (쪽 글: Gigi is a parrot at the zoo. She is green and red.)
+Picture-book page illustration for "The Giant Cage", page 1. Characters in this book: Gigi the parrot, the zookeeper. Setting: at a zoo. Illustrate exactly what this page says: "Gigi is a parrot at the zoo. She is green and red." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-090-p02.png   (쪽 글: She lives in a cage. It is not giant.)
+Picture-book page illustration for "The Giant Cage", page 2. Characters in this book: Gigi the parrot, the zookeeper. Setting: at a zoo. Illustrate exactly what this page says: "She lives in a cage. It is not giant." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-090-p03.png   (쪽 글: It is small.)
+Picture-book page illustration for "The Giant Cage", page 3. Characters in this book: Gigi the parrot, the zookeeper. Setting: at a zoo. Illustrate exactly what this page says: "It is small." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-090-p04.png   (쪽 글: Gigi looks out at the sky. She sees wild birds fly over the trees.)
+Picture-book page illustration for "The Giant Cage", page 4. Characters in this book: Gigi the parrot, the zookeeper. Setting: at a zoo. Illustrate exactly what this page says: "Gigi looks out at the sky. She sees wild birds fly over the trees." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-090-p05.png   (쪽 글: "I want to fly far like them," she says.)
+Picture-book page illustration for "The Giant Cage", page 5. Characters in this book: Gigi the parrot, the zookeeper. Setting: at a zoo. Illustrate exactly what this page says: ""I want to fly far like them," she says." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-090-p06.png   (쪽 글: Gigi sits on the edge of her perch.)
+Picture-book page illustration for "The Giant Cage", page 6. Characters in this book: Gigi the parrot, the zookeeper. Setting: at a zoo. Illustrate exactly what this page says: "Gigi sits on the edge of her perch." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-090-p07.png   (쪽 글: She flaps her wings, but she can only fly from one side to the other.)
+Picture-book page illustration for "The Giant Cage", page 7. Characters in this book: Gigi the parrot, the zookeeper. Setting: at a zoo. Illustrate exactly what this page says: "She flaps her wings, but she can only fly from one side to the other." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-090-p08.png   (쪽 글: The zookeeper, Gene, sees that Gigi is sad. He looks at a page in his notebook.)
+Picture-book page illustration for "The Giant Cage", page 8. Characters in this book: Gigi the parrot, the zookeeper. Setting: at a zoo. Illustrate exactly what this page says: "The zookeeper, Gene, sees that Gigi is sad. He looks at a page in his notebook." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-090-p09.png   (쪽 글: He has a plan.)
+Picture-book page illustration for "The Giant Cage", page 9. Characters in this book: Gigi the parrot, the zookeeper. Setting: at a zoo. Illustrate exactly what this page says: "He has a plan." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-090-p10.png   (쪽 글: Gene and the zoo crew work for a month. They build something huge behind the bird house.)
+Picture-book page illustration for "The Giant Cage", page 10. Characters in this book: Gigi the parrot, the zookeeper. Setting: at a zoo. Illustrate exactly what this page says: "Gene and the zoo crew work for a month. They build something huge behind the bird house." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-090-p11.png   (쪽 글: One morning, Gene opens Gigi's cage. He carries her outside.)
+Picture-book page illustration for "The Giant Cage", page 11. Characters in this book: Gigi the parrot, the zookeeper. Setting: at a zoo. Illustrate exactly what this page says: "One morning, Gene opens Gigi's cage. He carries her outside." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-090-p12.png   (쪽 글: "Look, Gigi," he says.)
+Picture-book page illustration for "The Giant Cage", page 12. Characters in this book: Gigi the parrot, the zookeeper. Setting: at a zoo. Illustrate exactly what this page says: ""Look, Gigi," he says." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-090-p13.png   (쪽 글: It is a giant new cage! It has trees, a pond and a waterfall.)
+Picture-book page illustration for "The Giant Cage", page 13. Characters in this book: Gigi the parrot, the zookeeper. Setting: at a zoo. Illustrate exactly what this page says: "It is a giant new cage! It has trees, a pond and a waterfall." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-090-p14.png   (쪽 글: It is as big as a garden.)
+Picture-book page illustration for "The Giant Cage", page 14. Characters in this book: Gigi the parrot, the zookeeper. Setting: at a zoo. Illustrate exactly what this page says: "It is as big as a garden." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-090-p15.png   (쪽 글: Gigi flaps her wings. She flies up, up, up, to the top of a tree.)
+Picture-book page illustration for "The Giant Cage", page 15. Characters in this book: Gigi the parrot, the zookeeper. Setting: at a zoo. Illustrate exactly what this page says: "Gigi flaps her wings. She flies up, up, up, to the top of a tree." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-090-p16.png   (쪽 글: She sings and sings. Gene smiles.)
+Picture-book page illustration for "The Giant Cage", page 16. Characters in this book: Gigi the parrot, the zookeeper. Setting: at a zoo. Illustrate exactly what this page says: "She sings and sings. Gene smiles." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-090-p17.png   (쪽 글: "Welcome home, Gigi.")
+Picture-book page illustration for "The Giant Cage", page 17. Characters in this book: Gigi the parrot, the zookeeper. Setting: at a zoo. Illustrate exactly what this page says: ""Welcome home, Gigi."" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

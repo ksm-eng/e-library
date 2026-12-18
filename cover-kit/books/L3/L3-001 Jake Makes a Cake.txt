@@ -1,0 +1,58 @@
+Jake Makes a Cake (L3-001) 그림 요청문 · 표지 1장 + 내지 16장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-001.png
+Story: "Jake Makes a Cake". Main characters: Jake, Mom. Setting: in the kitchen at home. Show this moment from the beginning of the story: Jake made mistakes while baking the cake. Match these details from the first page: "It is Mom's birthday. Jake wants to make a cake for her." Do not show the ending. Book cover image in this style: warm, rich oil-pastel style illustration that makes the food look delicious. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-001-p01.png   (쪽 글: It is Mom's birthday. Jake wants to make a cake for her.)
+Picture-book page illustration for "Jake Makes a Cake", page 1. Characters in this book: Jake, Mom. Setting: in the kitchen at home. Illustrate exactly what this page says: "It is Mom's birthday. Jake wants to make a cake for her." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-001-p02.png   (쪽 글: He gets a big bowl and a pan.)
+Picture-book page illustration for "Jake Makes a Cake", page 2. Characters in this book: Jake, Mom. Setting: in the kitchen at home. Illustrate exactly what this page says: "He gets a big bowl and a pan." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-001-p03.png   (쪽 글: Jake puts in flour, eggs and milk. He mixes and mixes.)
+Picture-book page illustration for "Jake Makes a Cake", page 3. Characters in this book: Jake, Mom. Setting: in the kitchen at home. Illustrate exactly what this page says: "Jake puts in flour, eggs and milk. He mixes and mixes." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-001-p04.png   (쪽 글: The batter is thick and pale.)
+Picture-book page illustration for "Jake Makes a Cake", page 4. Characters in this book: Jake, Mom. Setting: in the kitchen at home. Illustrate exactly what this page says: "The batter is thick and pale." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-001-p05.png   (쪽 글: "I will bake it now," says Jake. He puts the pan in the oven.)
+Picture-book page illustration for "Jake Makes a Cake", page 5. Characters in this book: Jake, Mom. Setting: in the kitchen at home. Illustrate exactly what this page says: ""I will bake it now," says Jake. He puts the pan in the oven." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-001-p06.png   (쪽 글: Dad sets the timer.)
+Picture-book page illustration for "Jake Makes a Cake", page 6. Characters in this book: Jake, Mom. Setting: in the kitchen at home. Illustrate exactly what this page says: "Dad sets the timer." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-001-p07.png   (쪽 글: Jake waits and waits. He plays a game.)
+Picture-book page illustration for "Jake Makes a Cake", page 7. Characters in this book: Jake, Mom. Setting: in the kitchen at home. Illustrate exactly what this page says: "Jake waits and waits. He plays a game." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-001-p08.png   (쪽 글: Then he smells something. Is the cake burning?)
+Picture-book page illustration for "Jake Makes a Cake", page 8. Characters in this book: Jake, Mom. Setting: in the kitchen at home. Illustrate exactly what this page says: "Then he smells something. Is the cake burning?" Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-001-p09.png   (쪽 글: Dad opens the oven. The cake is brown on the top, but it is not burned.)
+Picture-book page illustration for "Jake Makes a Cake", page 9. Characters in this book: Jake, Mom. Setting: in the kitchen at home. Illustrate exactly what this page says: "Dad opens the oven. The cake is brown on the top, but it is not burned." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-001-p10.png   (쪽 글: "Just in time!" says Dad.)
+Picture-book page illustration for "Jake Makes a Cake", page 10. Characters in this book: Jake, Mom. Setting: in the kitchen at home. Illustrate exactly what this page says: ""Just in time!" says Dad." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-001-p11.png   (쪽 글: The cake must cool. Jake makes pink icing.)
+Picture-book page illustration for "Jake Makes a Cake", page 11. Characters in this book: Jake, Mom. Setting: in the kitchen at home. Illustrate exactly what this page says: "The cake must cool. Jake makes pink icing." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-001-p12.png   (쪽 글: He shapes the icing into a big wave on the top.)
+Picture-book page illustration for "Jake Makes a Cake", page 12. Characters in this book: Jake, Mom. Setting: in the kitchen at home. Illustrate exactly what this page says: "He shapes the icing into a big wave on the top." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-001-p13.png   (쪽 글: It is late when Mom comes home. Jake sets the cake on a plate.)
+Picture-book page illustration for "Jake Makes a Cake", page 13. Characters in this book: Jake, Mom. Setting: in the kitchen at home. Illustrate exactly what this page says: "It is late when Mom comes home. Jake sets the cake on a plate." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-001-p14.png   (쪽 글: He lights the candles.)
+Picture-book page illustration for "Jake Makes a Cake", page 14. Characters in this book: Jake, Mom. Setting: in the kitchen at home. Illustrate exactly what this page says: "He lights the candles." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-001-p15.png   (쪽 글: "You made this?" Mom asks.)
+Picture-book page illustration for "Jake Makes a Cake", page 15. Characters in this book: Jake, Mom. Setting: in the kitchen at home. Illustrate exactly what this page says: ""You made this?" Mom asks." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-001-p16.png   (쪽 글: She gives Jake a hug. "This is the best cake I ever ate!")
+Picture-book page illustration for "Jake Makes a Cake", page 16. Characters in this book: Jake, Mom. Setting: in the kitchen at home. Illustrate exactly what this page says: "She gives Jake a hug. "This is the best cake I ever ate!"" Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

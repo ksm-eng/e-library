@@ -1,0 +1,55 @@
+The Bright Night Market (L3-088) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-088.png
+Story: "The Bright Night Market". Main characters: a child, the family. Setting: at a night market. Show this moment from the beginning of the story: The child wanted a gift for Grandma. Match these details from the first page: "Tonight, Kai and his family go to the night market. The streets are full of bright lights and people." Do not show the ending. Book cover image in this style: layered paper-cut collage with rich patterns and textures from the culture shown. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-088-p01.png   (쪽 글: Tonight, Kai and his family go to the night market. The streets are full of bright lights and people.)
+Picture-book page illustration for "The Bright Night Market", page 1. Characters in this book: a child, the family. Setting: at a night market. Illustrate exactly what this page says: "Tonight, Kai and his family go to the night market. The streets are full of bright lights and people." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-088-p02.png   (쪽 글: Lanterns hang high above. They are red and gold.)
+Picture-book page illustration for "The Bright Night Market", page 2. Characters in this book: a child, the family. Setting: at a night market. Illustrate exactly what this page says: "Lanterns hang high above. They are red and gold." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-088-p03.png   (쪽 글: They glow like little moons.)
+Picture-book page illustration for "The Bright Night Market", page 3. Characters in this book: a child, the family. Setting: at a night market. Illustrate exactly what this page says: "They glow like little moons." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-088-p04.png   (쪽 글: The market smells so good. There are noodles, dumplings and sweet buns.)
+Picture-book page illustration for "The Bright Night Market", page 4. Characters in this book: a child, the family. Setting: at a night market. Illustrate exactly what this page says: "The market smells so good. There are noodles, dumplings and sweet buns." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-088-p05.png   (쪽 글: "Can I try one?" Kai asks.)
+Picture-book page illustration for "The Bright Night Market", page 5. Characters in this book: a child, the family. Setting: at a night market. Illustrate exactly what this page says: ""Can I try one?" Kai asks." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-088-p06.png   (쪽 글: Dad buys him a hot bun.)
+Picture-book page illustration for "The Bright Night Market", page 6. Characters in this book: a child, the family. Setting: at a night market. Illustrate exactly what this page says: "Dad buys him a hot bun." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-088-p07.png   (쪽 글: Kai sees a man making candy. He pulls and twists the sugar into the shape of a dragon!)
+Picture-book page illustration for "The Bright Night Market", page 7. Characters in this book: a child, the family. Setting: at a night market. Illustrate exactly what this page says: "Kai sees a man making candy. He pulls and twists the sugar into the shape of a dragon!" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-088-p08.png   (쪽 글: It shines in the light.)
+Picture-book page illustration for "The Bright Night Market", page 8. Characters in this book: a child, the family. Setting: at a night market. Illustrate exactly what this page says: "It shines in the light." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-088-p09.png   (쪽 글: There is a stand with kites, fans and toys. Kai wants a toy.)
+Picture-book page illustration for "The Bright Night Market", page 9. Characters in this book: a child, the family. Setting: at a night market. Illustrate exactly what this page says: "There is a stand with kites, fans and toys. Kai wants a toy." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-088-p10.png   (쪽 글: But he remembers. "I want to buy something for Grandma.")
+Picture-book page illustration for "The Bright Night Market", page 10. Characters in this book: a child, the family. Setting: at a night market. Illustrate exactly what this page says: "But he remembers. "I want to buy something for Grandma."" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-088-p11.png   (쪽 글: Kai looks and looks. He sees a small fan.)
+Picture-book page illustration for "The Bright Night Market", page 11. Characters in this book: a child, the family. Setting: at a night market. Illustrate exactly what this page says: "Kai looks and looks. He sees a small fan." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-088-p12.png   (쪽 글: It has a picture of a crane flying in the sky. Grandma loves cranes.)
+Picture-book page illustration for "The Bright Night Market", page 12. Characters in this book: a child, the family. Setting: at a night market. Illustrate exactly what this page says: "It has a picture of a crane flying in the sky. Grandma loves cranes." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-088-p13.png   (쪽 글: Kai uses his own money to buy the fan. He holds it tight so it will not get lost in the crowd.)
+Picture-book page illustration for "The Bright Night Market", page 13. Characters in this book: a child, the family. Setting: at a night market. Illustrate exactly what this page says: "Kai uses his own money to buy the fan. He holds it tight so it will not get lost in the crowd." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-088-p14.png   (쪽 글: When they get home, Kai gives Grandma the fan. "It is so beautiful," she says.)
+Picture-book page illustration for "The Bright Night Market", page 14. Characters in this book: a child, the family. Setting: at a night market. Illustrate exactly what this page says: "When they get home, Kai gives Grandma the fan. "It is so beautiful," she says." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-088-p15.png   (쪽 글: "You are my bright light, Kai.")
+Picture-book page illustration for "The Bright Night Market", page 15. Characters in this book: a child, the family. Setting: at a night market. Illustrate exactly what this page says: ""You are my bright light, Kai."" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,46 @@
+A Hat for Max (L1-017) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-017.png
+Story: "A Hat for Max". Main characters: Max, a cat. Setting: at home. Show this moment from the beginning of the story: Max lost his hat. Match these details from the first page: "Max has a hat." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-017-p01.png   (쪽 글: Max has a hat.)
+Picture-book page illustration for "A Hat for Max", page 1. Characters in this book: Max, a cat. Setting: at home. Illustrate exactly what this page says: "Max has a hat." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-017-p02.png   (쪽 글: It is a tan hat.)
+Picture-book page illustration for "A Hat for Max", page 2. Characters in this book: Max, a cat. Setting: at home. Illustrate exactly what this page says: "It is a tan hat." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-017-p03.png   (쪽 글: The hat is not on Max.)
+Picture-book page illustration for "A Hat for Max", page 3. Characters in this book: Max, a cat. Setting: at home. Illustrate exactly what this page says: "The hat is not on Max." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-017-p04.png   (쪽 글: "Is it in the bag?")
+Picture-book page illustration for "A Hat for Max", page 4. Characters in this book: Max, a cat. Setting: at home. Illustrate exactly what this page says: ""Is it in the bag?"" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-017-p05.png   (쪽 글: It is not in the bag.)
+Picture-book page illustration for "A Hat for Max", page 5. Characters in this book: Max, a cat. Setting: at home. Illustrate exactly what this page says: "It is not in the bag." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-017-p06.png   (쪽 글: Is it on the mat?)
+Picture-book page illustration for "A Hat for Max", page 6. Characters in this book: Max, a cat. Setting: at home. Illustrate exactly what this page says: "Is it on the mat?" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-017-p07.png   (쪽 글: Max is sad.)
+Picture-book page illustration for "A Hat for Max", page 7. Characters in this book: Max, a cat. Setting: at home. Illustrate exactly what this page says: "Max is sad." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-017-p08.png   (쪽 글: Max can see Tab the cat.)
+Picture-book page illustration for "A Hat for Max", page 8. Characters in this book: Max, a cat. Setting: at home. Illustrate exactly what this page says: "Max can see Tab the cat." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-017-p09.png   (쪽 글: Tab is in the hat!)
+Picture-book page illustration for "A Hat for Max", page 9. Characters in this book: Max, a cat. Setting: at home. Illustrate exactly what this page says: "Tab is in the hat!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-017-p10.png   (쪽 글: Tab has a nap.)
+Picture-book page illustration for "A Hat for Max", page 10. Characters in this book: Max, a cat. Setting: at home. Illustrate exactly what this page says: "Tab has a nap." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L1-017-p11.png   (쪽 글: Max pats Tab. "Nap, Tab.)
+Picture-book page illustration for "A Hat for Max", page 11. Characters in this book: Max, a cat. Setting: at home. Illustrate exactly what this page says: "Max pats Tab. "Nap, Tab." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L1-017-p12.png   (쪽 글: It is a cat hat.")
+Picture-book page illustration for "A Hat for Max", page 12. Characters in this book: Max, a cat. Setting: at home. Illustrate exactly what this page says: "It is a cat hat."" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

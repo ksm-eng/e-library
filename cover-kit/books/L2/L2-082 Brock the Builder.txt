@@ -1,0 +1,52 @@
+Brock the Builder (L2-082) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-082.png
+Story: "Brock the Builder". Main characters: Brock the robot, friends. Setting: in a town. Show this moment from the beginning of the story: Brock built a bridge for a friend but needed help. Match these details from the first page: "Brock is a robot. He can build with bricks and blocks. Clank, clank!" Do not show the ending. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-082-p01.png   (쪽 글: Brock is a robot. He can build with bricks and blocks. Clank, clank!)
+Picture-book page illustration for "Brock the Builder", page 1. Characters in this book: Brock the robot, friends. Setting: in a town. Illustrate exactly what this page says: "Brock is a robot. He can build with bricks and blocks. Clank, clank!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-082-p02.png   (쪽 글: He builds a tower. He builds a shed.)
+Picture-book page illustration for "Brock the Builder", page 2. Characters in this book: Brock the robot, friends. Setting: in a town. Illustrate exactly what this page says: "He builds a tower. He builds a shed." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-082-p03.png   (쪽 글: One day, Brock spots Blink the bunny by a creek.)
+Picture-book page illustration for "Brock the Builder", page 3. Characters in this book: Brock the robot, friends. Setting: in a town. Illustrate exactly what this page says: "One day, Brock spots Blink the bunny by a creek." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-082-p04.png   (쪽 글: She can not get to the grass on the other bank.)
+Picture-book page illustration for "Brock the Builder", page 4. Characters in this book: Brock the robot, friends. Setting: in a town. Illustrate exactly what this page says: "She can not get to the grass on the other bank." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-082-p05.png   (쪽 글: "I will build you a bridge!" He sets planks on top.)
+Picture-book page illustration for "Brock the Builder", page 5. Characters in this book: Brock the robot, friends. Setting: in a town. Illustrate exactly what this page says: ""I will build you a bridge!" He sets planks on top." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-082-p06.png   (쪽 글: Blink hops on the bridge. Hop, hop, hop!)
+Picture-book page illustration for "Brock the Builder", page 6. Characters in this book: Brock the robot, friends. Setting: in a town. Illustrate exactly what this page says: "Blink hops on the bridge. Hop, hop, hop!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-082-p07.png   (쪽 글: She gets to the other bank.)
+Picture-book page illustration for "Brock the Builder", page 7. Characters in this book: Brock the robot, friends. Setting: in a town. Illustrate exactly what this page says: "She gets to the other bank." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-082-p08.png   (쪽 글: Brock steps on the bridge. CRACK!)
+Picture-book page illustration for "Brock the Builder", page 8. Characters in this book: Brock the robot, friends. Setting: in a town. Illustrate exactly what this page says: "Brock steps on the bridge. CRACK!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-082-p09.png   (쪽 글: A plank snaps. Splash!)
+Picture-book page illustration for "Brock the Builder", page 9. Characters in this book: Brock the robot, friends. Setting: in a town. Illustrate exactly what this page says: "A plank snaps. Splash!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-082-p10.png   (쪽 글: His legs are stuck in the mud!)
+Picture-book page illustration for "Brock the Builder", page 10. Characters in this book: Brock the robot, friends. Setting: in a town. Illustrate exactly what this page says: "His legs are stuck in the mud!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-082-p11.png   (쪽 글: Blink thumps the ground. Her pals rush up.)
+Picture-book page illustration for "Brock the Builder", page 11. Characters in this book: Brock the robot, friends. Setting: in a town. Illustrate exactly what this page says: "Blink thumps the ground. Her pals rush up." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L2-082-p12.png   (쪽 글: Six bunnies tug Brock's arms. Pull, pull! Pop!)
+Picture-book page illustration for "Brock the Builder", page 12. Characters in this book: Brock the robot, friends. Setting: in a town. Illustrate exactly what this page says: "Six bunnies tug Brock's arms. Pull, pull! Pop!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L2-082-p13.png   (쪽 글: Brock grins. "I build bridges.)
+Picture-book page illustration for "Brock the Builder", page 13. Characters in this book: Brock the robot, friends. Setting: in a town. Illustrate exactly what this page says: "Brock grins. "I build bridges." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[14쪽] 파일 이름: L2-082-p14.png   (쪽 글: But pals build me back up!" Then he builds a better, stronger bridge for all.)
+Picture-book page illustration for "Brock the Builder", page 14. Characters in this book: Brock the robot, friends. Setting: in a town. Illustrate exactly what this page says: "But pals build me back up!" Then he builds a better, stronger bridge for all." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

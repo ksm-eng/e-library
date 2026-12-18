@@ -1,0 +1,61 @@
+A Mule Named Prune (L3-070) 그림 요청문 · 표지 1장 + 내지 17장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-070.png
+Story: "A Mule Named Prune". Main characters: Prune the mule, a boy. Setting: on a farm. Show this moment from the beginning of the story: Prune would not move. Match these details from the first page: "Luke has a mule named Prune. She carries apples from the farm to the market every June." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-070-p01.png   (쪽 글: Luke has a mule named Prune. She carries apples from the farm to the market every June.)
+Picture-book page illustration for "A Mule Named Prune", page 1. Characters in this book: Prune the mule, a boy. Setting: on a farm. Illustrate exactly what this page says: "Luke has a mule named Prune. She carries apples from the farm to the market every June." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-070-p02.png   (쪽 글: But today, Prune stops at the bridge. She will not move.)
+Picture-book page illustration for "A Mule Named Prune", page 2. Characters in this book: Prune the mule, a boy. Setting: on a farm. Illustrate exactly what this page says: "But today, Prune stops at the bridge. She will not move." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-070-p03.png   (쪽 글: She plants her feet and refuses to go.)
+Picture-book page illustration for "A Mule Named Prune", page 3. Characters in this book: Prune the mule, a boy. Setting: on a farm. Illustrate exactly what this page says: "She plants her feet and refuses to go." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-070-p04.png   (쪽 글: Luke pulls the rope. "Come on, Prune!")
+Picture-book page illustration for "A Mule Named Prune", page 4. Characters in this book: Prune the mule, a boy. Setting: on a farm. Illustrate exactly what this page says: "Luke pulls the rope. "Come on, Prune!"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-070-p05.png   (쪽 글: Prune does not move. He pushes her.)
+Picture-book page illustration for "A Mule Named Prune", page 5. Characters in this book: Prune the mule, a boy. Setting: on a farm. Illustrate exactly what this page says: "Prune does not move. He pushes her." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-070-p06.png   (쪽 글: It is no use.)
+Picture-book page illustration for "A Mule Named Prune", page 6. Characters in this book: Prune the mule, a boy. Setting: on a farm. Illustrate exactly what this page says: "It is no use." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-070-p07.png   (쪽 글: Luke sits down and thinks. "Why won't you go, Prune?")
+Picture-book page illustration for "A Mule Named Prune", page 7. Characters in this book: Prune the mule, a boy. Setting: on a farm. Illustrate exactly what this page says: "Luke sits down and thinks. "Why won't you go, Prune?"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-070-p08.png   (쪽 글: He looks at the bridge. It is old.)
+Picture-book page illustration for "A Mule Named Prune", page 8. Characters in this book: Prune the mule, a boy. Setting: on a farm. Illustrate exactly what this page says: "He looks at the bridge. It is old." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-070-p09.png   (쪽 글: The boards make a huge creak.)
+Picture-book page illustration for "A Mule Named Prune", page 9. Characters in this book: Prune the mule, a boy. Setting: on a farm. Illustrate exactly what this page says: "The boards make a huge creak." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-070-p10.png   (쪽 글: The river below is loud and fast. "Are you scared?" asks Luke.)
+Picture-book page illustration for "A Mule Named Prune", page 10. Characters in this book: Prune the mule, a boy. Setting: on a farm. Illustrate exactly what this page says: "The river below is loud and fast. "Are you scared?" asks Luke." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-070-p11.png   (쪽 글: Prune's ears go flat.)
+Picture-book page illustration for "A Mule Named Prune", page 11. Characters in this book: Prune the mule, a boy. Setting: on a farm. Illustrate exactly what this page says: "Prune's ears go flat." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-070-p12.png   (쪽 글: Luke gets off the cart. He walks to the front.)
+Picture-book page illustration for "A Mule Named Prune", page 12. Characters in this book: Prune the mule, a boy. Setting: on a farm. Illustrate exactly what this page says: "Luke gets off the cart. He walks to the front." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-070-p13.png   (쪽 글: He stands next to Prune's head. He pats her nose.)
+Picture-book page illustration for "A Mule Named Prune", page 13. Characters in this book: Prune the mule, a boy. Setting: on a farm. Illustrate exactly what this page says: "He stands next to Prune's head. He pats her nose." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-070-p14.png   (쪽 글: "I will walk with you," he says softly. "One step at a time.")
+Picture-book page illustration for "A Mule Named Prune", page 14. Characters in this book: Prune the mule, a boy. Setting: on a farm. Illustrate exactly what this page says: ""I will walk with you," he says softly. "One step at a time."" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-070-p15.png   (쪽 글: Luke takes a step. Prune takes a step.)
+Picture-book page illustration for "A Mule Named Prune", page 15. Characters in this book: Prune the mule, a boy. Setting: on a farm. Illustrate exactly what this page says: "Luke takes a step. Prune takes a step." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-070-p16.png   (쪽 글: Step by step, they cross the bridge. On the other side, Luke gives Prune an apple.)
+Picture-book page illustration for "A Mule Named Prune", page 16. Characters in this book: Prune the mule, a boy. Setting: on a farm. Illustrate exactly what this page says: "Step by step, they cross the bridge. On the other side, Luke gives Prune an apple." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-070-p17.png   (쪽 글: "You were brave," he says.)
+Picture-book page illustration for "A Mule Named Prune", page 17. Characters in this book: Prune the mule, a boy. Setting: on a farm. Illustrate exactly what this page says: ""You were brave," he says." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

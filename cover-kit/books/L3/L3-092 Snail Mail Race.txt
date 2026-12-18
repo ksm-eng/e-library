@@ -1,0 +1,61 @@
+Snail Mail Race (L3-092) 그림 요청문 · 표지 1장 + 내지 17장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-092.png
+Story: "Snail Mail Race". Main characters: a girl, a friend. Setting: at home. Show this moment from the beginning of the story: They bet on whether email or mail is faster. Match these details from the first page: "Kay and her friend Maya live in different towns. They want to send each other a note." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-092-p01.png   (쪽 글: Kay and her friend Maya live in different towns. They want to send each other a note.)
+Picture-book page illustration for "Snail Mail Race", page 1. Characters in this book: a girl, a friend. Setting: at home. Illustrate exactly what this page says: "Kay and her friend Maya live in different towns. They want to send each other a note." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-092-p02.png   (쪽 글: "I will send an email," says Maya.)
+Picture-book page illustration for "Snail Mail Race", page 2. Characters in this book: a girl, a friend. Setting: at home. Illustrate exactly what this page says: ""I will send an email," says Maya." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-092-p03.png   (쪽 글: "I will send snail mail," says Kay. "Snail mail is a letter in the mailbox.)
+Picture-book page illustration for "Snail Mail Race", page 3. Characters in this book: a girl, a friend. Setting: at home. Illustrate exactly what this page says: ""I will send snail mail," says Kay. "Snail mail is a letter in the mailbox." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-092-p04.png   (쪽 글: It is slow, like a snail!")
+Picture-book page illustration for "Snail Mail Race", page 4. Characters in this book: a girl, a friend. Setting: at home. Illustrate exactly what this page says: "It is slow, like a snail!"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-092-p05.png   (쪽 글: Maya's email comes in one second. Ding!)
+Picture-book page illustration for "Snail Mail Race", page 5. Characters in this book: a girl, a friend. Setting: at home. Illustrate exactly what this page says: "Maya's email comes in one second. Ding!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-092-p06.png   (쪽 글: It says, "Hi Kay! I miss you!")
+Picture-book page illustration for "Snail Mail Race", page 6. Characters in this book: a girl, a friend. Setting: at home. Illustrate exactly what this page says: "It says, "Hi Kay! I miss you!"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-092-p07.png   (쪽 글: That is all.)
+Picture-book page illustration for "Snail Mail Race", page 7. Characters in this book: a girl, a friend. Setting: at home. Illustrate exactly what this page says: "That is all." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-092-p08.png   (쪽 글: Kay takes her time. She writes a long letter.)
+Picture-book page illustration for "Snail Mail Race", page 8. Characters in this book: a girl, a friend. Setting: at home. Illustrate exactly what this page says: "Kay takes her time. She writes a long letter." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-092-p09.png   (쪽 글: She paints a picture of the two of them. She adds a pressed flower and a sticker.)
+Picture-book page illustration for "Snail Mail Race", page 9. Characters in this book: a girl, a friend. Setting: at home. Illustrate exactly what this page says: "She paints a picture of the two of them. She adds a pressed flower and a sticker." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-092-p10.png   (쪽 글: She puts the letter in the mailbox. Now she has to wait.)
+Picture-book page illustration for "Snail Mail Race", page 10. Characters in this book: a girl, a friend. Setting: at home. Illustrate exactly what this page says: "She puts the letter in the mailbox. Now she has to wait." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-092-p11.png   (쪽 글: One day goes by. Two days. Three days.)
+Picture-book page illustration for "Snail Mail Race", page 11. Characters in this book: a girl, a friend. Setting: at home. Illustrate exactly what this page says: "One day goes by. Two days. Three days." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-092-p12.png   (쪽 글: On the fifth day, Maya gets a fat envelope. She opens it.)
+Picture-book page illustration for "Snail Mail Race", page 12. Characters in this book: a girl, a friend. Setting: at home. Illustrate exactly what this page says: "On the fifth day, Maya gets a fat envelope. She opens it." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-092-p13.png   (쪽 글: Out falls the painting, the flower and the sticker!)
+Picture-book page illustration for "Snail Mail Race", page 13. Characters in this book: a girl, a friend. Setting: at home. Illustrate exactly what this page says: "Out falls the painting, the flower and the sticker!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-092-p14.png   (쪽 글: Maya reads the long letter. She smiles and smiles.)
+Picture-book page illustration for "Snail Mail Race", page 14. Characters in this book: a girl, a friend. Setting: at home. Illustrate exactly what this page says: "Maya reads the long letter. She smiles and smiles." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-092-p15.png   (쪽 글: She puts the painting on her wall.)
+Picture-book page illustration for "Snail Mail Race", page 15. Characters in this book: a girl, a friend. Setting: at home. Illustrate exactly what this page says: "She puts the painting on her wall." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-092-p16.png   (쪽 글: Then Maya calls Kay. "Your snail mail was slow," she says, "but it was the best mail I ever got.)
+Picture-book page illustration for "Snail Mail Race", page 16. Characters in this book: a girl, a friend. Setting: at home. Illustrate exactly what this page says: "Then Maya calls Kay. "Your snail mail was slow," she says, "but it was the best mail I ever got." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-092-p17.png   (쪽 글: I will send you one too!")
+Picture-book page illustration for "Snail Mail Race", page 17. Characters in this book: a girl, a friend. Setting: at home. Illustrate exactly what this page says: "I will send you one too!"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

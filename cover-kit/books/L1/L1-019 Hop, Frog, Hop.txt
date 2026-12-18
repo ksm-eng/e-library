@@ -1,0 +1,46 @@
+Hop, Frog, Hop (L1-019) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-019.png
+Story: "Hop, Frog, Hop". Main characters: Frog, his friends. Setting: at the ponds. Show this moment from the beginning of the story: Frog wanted to find friends. Match these details from the first page: "A frog is on a log." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-019-p01.png   (쪽 글: A frog is on a log.)
+Picture-book page illustration for "Hop, Frog, Hop", page 1. Characters in this book: Frog, his friends. Setting: at the ponds. Illustrate exactly what this page says: "A frog is on a log." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-019-p02.png   (쪽 글: Hop, frog, hop!)
+Picture-book page illustration for "Hop, Frog, Hop", page 2. Characters in this book: Frog, his friends. Setting: at the ponds. Illustrate exactly what this page says: "Hop, frog, hop!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-019-p03.png   (쪽 글: The frog hops on a rock.)
+Picture-book page illustration for "Hop, Frog, Hop", page 3. Characters in this book: Frog, his friends. Setting: at the ponds. Illustrate exactly what this page says: "The frog hops on a rock." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-019-p04.png   (쪽 글: The rock is hot.)
+Picture-book page illustration for "Hop, Frog, Hop", page 4. Characters in this book: Frog, his friends. Setting: at the ponds. Illustrate exactly what this page says: "The rock is hot." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-019-p05.png   (쪽 글: The frog hops to a pond.)
+Picture-book page illustration for "Hop, Frog, Hop", page 5. Characters in this book: Frog, his friends. Setting: at the ponds. Illustrate exactly what this page says: "The frog hops to a pond." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-019-p06.png   (쪽 글: The pond is not hot. Plop!)
+Picture-book page illustration for "Hop, Frog, Hop", page 6. Characters in this book: Frog, his friends. Setting: at the ponds. Illustrate exactly what this page says: "The pond is not hot. Plop!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-019-p07.png   (쪽 글: The frog can not stop.)
+Picture-book page illustration for "Hop, Frog, Hop", page 7. Characters in this book: Frog, his friends. Setting: at the ponds. Illustrate exactly what this page says: "The frog can not stop." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-019-p08.png   (쪽 글: Ten frogs sit on a log.)
+Picture-book page illustration for "Hop, Frog, Hop", page 8. Characters in this book: Frog, his friends. Setting: at the ponds. Illustrate exactly what this page says: "Ten frogs sit on a log." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-019-p09.png   (쪽 글: "Hop on, frog!")
+Picture-book page illustration for "Hop, Frog, Hop", page 9. Characters in this book: Frog, his friends. Setting: at the ponds. Illustrate exactly what this page says: ""Hop on, frog!"" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-019-p10.png   (쪽 글: The frog hops on the log.)
+Picture-book page illustration for "Hop, Frog, Hop", page 10. Characters in this book: Frog, his friends. Setting: at the ponds. Illustrate exactly what this page says: "The frog hops on the log." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L1-019-p11.png   (쪽 글: Ten frogs and a frog.)
+Picture-book page illustration for "Hop, Frog, Hop", page 11. Characters in this book: Frog, his friends. Setting: at the ponds. Illustrate exactly what this page says: "Ten frogs and a frog." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L1-019-p12.png   (쪽 글: A lot of frogs!)
+Picture-book page illustration for "Hop, Frog, Hop", page 12. Characters in this book: Frog, his friends. Setting: at the ponds. Illustrate exactly what this page says: "A lot of frogs!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

@@ -1,0 +1,43 @@
+Liz and the Lid (L1-074) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-074.png
+Story: "Liz and the Lid". Main characters: Liz. Setting: in a kitchen. Show this moment from the beginning of the story: Liz could not open the lid. Match these details from the first page: "Liz has a jam tin." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-074-p01.png   (쪽 글: Liz has a jam tin.)
+Picture-book page illustration for "Liz and the Lid", page 1. Characters in this book: Liz. Setting: in a kitchen. Illustrate exactly what this page says: "Liz has a jam tin." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-074-p02.png   (쪽 글: Liz can not lift the lid.)
+Picture-book page illustration for "Liz and the Lid", page 2. Characters in this book: Liz. Setting: in a kitchen. Illustrate exactly what this page says: "Liz can not lift the lid." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-074-p03.png   (쪽 글: Liz twists. Twist, twist!)
+Picture-book page illustration for "Liz and the Lid", page 3. Characters in this book: Liz. Setting: in a kitchen. Illustrate exactly what this page says: "Liz twists. Twist, twist!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-074-p04.png   (쪽 글: It will not budge.)
+Picture-book page illustration for "Liz and the Lid", page 4. Characters in this book: Liz. Setting: in a kitchen. Illustrate exactly what this page says: "It will not budge." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-074-p05.png   (쪽 글: Liz taps it on the desk. Tap, tap!)
+Picture-book page illustration for "Liz and the Lid", page 5. Characters in this book: Liz. Setting: in a kitchen. Illustrate exactly what this page says: "Liz taps it on the desk. Tap, tap!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-074-p06.png   (쪽 글: It will not budge.)
+Picture-book page illustration for "Liz and the Lid", page 6. Characters in this book: Liz. Setting: in a kitchen. Illustrate exactly what this page says: "It will not budge." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-074-p07.png   (쪽 글: Liz gets Dad.)
+Picture-book page illustration for "Liz and the Lid", page 7. Characters in this book: Liz. Setting: in a kitchen. Illustrate exactly what this page says: "Liz gets Dad." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-074-p08.png   (쪽 글: It will not budge!)
+Picture-book page illustration for "Liz and the Lid", page 8. Characters in this book: Liz. Setting: in a kitchen. Illustrate exactly what this page says: "It will not budge!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-074-p09.png   (쪽 글: Dad sets the tin in a hot dish. Pop!)
+Picture-book page illustration for "Liz and the Lid", page 9. Characters in this book: Liz. Setting: in a kitchen. Illustrate exactly what this page says: "Dad sets the tin in a hot dish. Pop!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-074-p10.png   (쪽 글: The lid is off!)
+Picture-book page illustration for "Liz and the Lid", page 10. Characters in this book: Liz. Setting: in a kitchen. Illustrate exactly what this page says: "The lid is off!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L1-074-p11.png   (쪽 글: Liz and Dad get jam on buns. Yum!)
+Picture-book page illustration for "Liz and the Lid", page 11. Characters in this book: Liz. Setting: in a kitchen. Illustrate exactly what this page says: "Liz and Dad get jam on buns. Yum!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

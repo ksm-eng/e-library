@@ -1,0 +1,49 @@
+The Shy Spider (L3-040) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-040.png
+Story: "The Shy Spider". Main characters: Sy the spider, friends. Setting: outside. Show this moment from the beginning of the story: Sy was too shy. Match these details from the first page: "Skye is a spider. She is very shy." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-040-p01.png   (쪽 글: Skye is a spider. She is very shy.)
+Picture-book page illustration for "The Shy Spider", page 1. Characters in this book: Sy the spider, friends. Setting: outside. Illustrate exactly what this page says: "Skye is a spider. She is very shy." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-040-p02.png   (쪽 글: When other bugs come by, she hides under a leaf.)
+Picture-book page illustration for "The Shy Spider", page 2. Characters in this book: Sy the spider, friends. Setting: outside. Illustrate exactly what this page says: "When other bugs come by, she hides under a leaf." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-040-p03.png   (쪽 글: "Why do you hide?" asks Ladybug. "I am not good at anything," Skye says with a sigh.)
+Picture-book page illustration for "The Shy Spider", page 3. Characters in this book: Sy the spider, friends. Setting: outside. Illustrate exactly what this page says: ""Why do you hide?" asks Ladybug. "I am not good at anything," Skye says with a sigh." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-040-p04.png   (쪽 글: That night, Skye spins a web. She works in the moonlight.)
+Picture-book page illustration for "The Shy Spider", page 4. Characters in this book: Sy the spider, friends. Setting: outside. Illustrate exactly what this page says: "That night, Skye spins a web. She works in the moonlight." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-040-p05.png   (쪽 글: Her legs go round and round.)
+Picture-book page illustration for "The Shy Spider", page 5. Characters in this book: Sy the spider, friends. Setting: outside. Illustrate exactly what this page says: "Her legs go round and round." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-040-p06.png   (쪽 글: In the morning, it rains. Then the sun comes out.)
+Picture-book page illustration for "The Shy Spider", page 6. Characters in this book: Sy the spider, friends. Setting: outside. Illustrate exactly what this page says: "In the morning, it rains. Then the sun comes out." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-040-p07.png   (쪽 글: The bugs see a bright sight in the tree.)
+Picture-book page illustration for "The Shy Spider", page 7. Characters in this book: Sy the spider, friends. Setting: outside. Illustrate exactly what this page says: "The bugs see a bright sight in the tree." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-040-p08.png   (쪽 글: It is Skye's web! Tiny drops of rain hang on every thread.)
+Picture-book page illustration for "The Shy Spider", page 8. Characters in this book: Sy the spider, friends. Setting: outside. Illustrate exactly what this page says: "It is Skye's web! Tiny drops of rain hang on every thread." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-040-p09.png   (쪽 글: They shine like little lights.)
+Picture-book page illustration for "The Shy Spider", page 9. Characters in this book: Sy the spider, friends. Setting: outside. Illustrate exactly what this page says: "They shine like little lights." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-040-p10.png   (쪽 글: "Who made this?" asks Ladybug. "It is the most beautiful thing I have ever seen!")
+Picture-book page illustration for "The Shy Spider", page 10. Characters in this book: Sy the spider, friends. Setting: outside. Illustrate exactly what this page says: ""Who made this?" asks Ladybug. "It is the most beautiful thing I have ever seen!"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-040-p11.png   (쪽 글: Skye peeks out from her leaf. "I did," she says in a tiny voice.)
+Picture-book page illustration for "The Shy Spider", page 11. Characters in this book: Sy the spider, friends. Setting: outside. Illustrate exactly what this page says: "Skye peeks out from her leaf. "I did," she says in a tiny voice." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-040-p12.png   (쪽 글: All the bugs cheer for Skye. She is still a little shy.)
+Picture-book page illustration for "The Shy Spider", page 12. Characters in this book: Sy the spider, friends. Setting: outside. Illustrate exactly what this page says: "All the bugs cheer for Skye. She is still a little shy." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-040-p13.png   (쪽 글: But now she knows she is good at something.)
+Picture-book page illustration for "The Shy Spider", page 13. Characters in this book: Sy the spider, friends. Setting: outside. Illustrate exactly what this page says: "But now she knows she is good at something." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,49 @@
+The Peach Tree (L3-029) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-029.png
+Story: "The Peach Tree". Main characters: Lee, neighbors. Setting: at home. Show this moment from the beginning of the story: Lee had to wait years for peaches. Match these details from the first page: "Lee eats a sweet peach. He sees the big seed in the middle." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-029-p01.png   (쪽 글: Lee eats a sweet peach. He sees the big seed in the middle.)
+Picture-book page illustration for "The Peach Tree", page 1. Characters in this book: Lee, neighbors. Setting: at home. Illustrate exactly what this page says: "Lee eats a sweet peach. He sees the big seed in the middle." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-029-p02.png   (쪽 글: "Can I plant this?" he asks.)
+Picture-book page illustration for "The Peach Tree", page 2. Characters in this book: Lee, neighbors. Setting: at home. Illustrate exactly what this page says: ""Can I plant this?" he asks." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-029-p03.png   (쪽 글: "Yes," says Mom. "But a peach tree takes a long time to grow.")
+Picture-book page illustration for "The Peach Tree", page 3. Characters in this book: Lee, neighbors. Setting: at home. Illustrate exactly what this page says: ""Yes," says Mom. "But a peach tree takes a long time to grow."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-029-p04.png   (쪽 글: Lee plants the seed in the yard.)
+Picture-book page illustration for "The Peach Tree", page 4. Characters in this book: Lee, neighbors. Setting: at home. Illustrate exactly what this page says: "Lee plants the seed in the yard." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-029-p05.png   (쪽 글: Each day, Lee waters the seed. Weeks go by.)
+Picture-book page illustration for "The Peach Tree", page 5. Characters in this book: Lee, neighbors. Setting: at home. Illustrate exactly what this page says: "Each day, Lee waters the seed. Weeks go by." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-029-p06.png   (쪽 글: At last, a tiny green leaf pokes up.)
+Picture-book page illustration for "The Peach Tree", page 6. Characters in this book: Lee, neighbors. Setting: at home. Illustrate exactly what this page says: "At last, a tiny green leaf pokes up." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-029-p07.png   (쪽 글: The little tree grows each year. Lee grows too.)
+Picture-book page illustration for "The Peach Tree", page 7. Characters in this book: Lee, neighbors. Setting: at home. Illustrate exactly what this page says: "The little tree grows each year. Lee grows too." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-029-p08.png   (쪽 글: He builds a small fence around it.)
+Picture-book page illustration for "The Peach Tree", page 8. Characters in this book: Lee, neighbors. Setting: at home. Illustrate exactly what this page says: "He builds a small fence around it." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-029-p09.png   (쪽 글: When Lee is ten, the tree has pink flowers. "Peaches are coming!" says Mom.)
+Picture-book page illustration for "The Peach Tree", page 9. Characters in this book: Lee, neighbors. Setting: at home. Illustrate exactly what this page says: "When Lee is ten, the tree has pink flowers. "Peaches are coming!" says Mom." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-029-p10.png   (쪽 글: In summer, the tree is full of round peaches. They are pink and yellow and very sweet.)
+Picture-book page illustration for "The Peach Tree", page 10. Characters in this book: Lee, neighbors. Setting: at home. Illustrate exactly what this page says: "In summer, the tree is full of round peaches. They are pink and yellow and very sweet." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-029-p11.png   (쪽 글: Lee picks a big basket of peaches. "We have too many to eat," he says.)
+Picture-book page illustration for "The Peach Tree", page 11. Characters in this book: Lee, neighbors. Setting: at home. Illustrate exactly what this page says: "Lee picks a big basket of peaches. "We have too many to eat," he says." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-029-p12.png   (쪽 글: So Lee gives a peach to each neighbor on the street. "Thank you, Lee!" they say.)
+Picture-book page illustration for "The Peach Tree", page 12. Characters in this book: Lee, neighbors. Setting: at home. Illustrate exactly what this page says: "So Lee gives a peach to each neighbor on the street. "Thank you, Lee!" they say." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-029-p13.png   (쪽 글: Lee feels proud of his tree.)
+Picture-book page illustration for "The Peach Tree", page 13. Characters in this book: Lee, neighbors. Setting: at home. Illustrate exactly what this page says: "Lee feels proud of his tree." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

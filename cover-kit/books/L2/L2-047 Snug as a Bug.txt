@@ -1,0 +1,52 @@
+Snug as a Bug (L2-047) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-047.png
+Story: "Snug as a Bug". Main characters: a little bug, other bugs. Setting: outside on a cold night. Show this moment from the beginning of the story: The bug needed a warm place. Match these details from the first page: "Snip is a small bug. It is a cold night." Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-047-p01.png   (쪽 글: Snip is a small bug. It is a cold night.)
+Picture-book page illustration for "Snug as a Bug", page 1. Characters in this book: a little bug, other bugs. Setting: outside on a cold night. Illustrate exactly what this page says: "Snip is a small bug. It is a cold night." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-047-p02.png   (쪽 글: Snow drifts on the grass.)
+Picture-book page illustration for "Snug as a Bug", page 2. Characters in this book: a little bug, other bugs. Setting: outside on a cold night. Illustrate exactly what this page says: "Snow drifts on the grass." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-047-p03.png   (쪽 글: Snip is cold. He hunts for a snug spot. A stump? Too wet. A stick?)
+Picture-book page illustration for "Snug as a Bug", page 3. Characters in this book: a little bug, other bugs. Setting: outside on a cold night. Illustrate exactly what this page says: "Snip is cold. He hunts for a snug spot. A stump? Too wet. A stick?" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-047-p04.png   (쪽 글: Too thin.)
+Picture-book page illustration for "Snug as a Bug", page 4. Characters in this book: a little bug, other bugs. Setting: outside on a cold night. Illustrate exactly what this page says: "Too thin." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-047-p05.png   (쪽 글: Then Snip spots a red glove on the step. It is a glove a kid dropped.)
+Picture-book page illustration for "Snug as a Bug", page 5. Characters in this book: a little bug, other bugs. Setting: outside on a cold night. Illustrate exactly what this page says: "Then Snip spots a red glove on the step. It is a glove a kid dropped." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-047-p06.png   (쪽 글: Snip slips in the glove. It is soft.)
+Picture-book page illustration for "Snug as a Bug", page 6. Characters in this book: a little bug, other bugs. Setting: outside on a cold night. Illustrate exactly what this page says: "Snip slips in the glove. It is soft." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-047-p07.png   (쪽 글: It is snug! But then... a tap!)
+Picture-book page illustration for "Snug as a Bug", page 7. Characters in this book: a little bug, other bugs. Setting: outside on a cold night. Illustrate exactly what this page says: "It is snug! But then... a tap!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-047-p08.png   (쪽 글: A slug slides in.)
+Picture-book page illustration for "Snug as a Bug", page 8. Characters in this book: a little bug, other bugs. Setting: outside on a cold night. Illustrate exactly what this page says: "A slug slides in." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-047-p09.png   (쪽 글: Then a fluffy moth flaps in. Then an ant.)
+Picture-book page illustration for "Snug as a Bug", page 9. Characters in this book: a little bug, other bugs. Setting: outside on a cold night. Illustrate exactly what this page says: "Then a fluffy moth flaps in. Then an ant." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-047-p10.png   (쪽 글: Then a black beetle! The glove is packed.)
+Picture-book page illustration for "Snug as a Bug", page 10. Characters in this book: a little bug, other bugs. Setting: outside on a cold night. Illustrate exactly what this page says: "Then a black beetle! The glove is packed." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-047-p11.png   (쪽 글: "Can we all fit?" asks the slug. "If we stay still!" says Snip.)
+Picture-book page illustration for "Snug as a Bug", page 11. Characters in this book: a little bug, other bugs. Setting: outside on a cold night. Illustrate exactly what this page says: ""Can we all fit?" asks the slug. "If we stay still!" says Snip." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L2-047-p12.png   (쪽 글: They squish up close.)
+Picture-book page illustration for "Snug as a Bug", page 12. Characters in this book: a little bug, other bugs. Setting: outside on a cold night. Illustrate exactly what this page says: "They squish up close." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L2-047-p13.png   (쪽 글: The snow falls. The wind blows.)
+Picture-book page illustration for "Snug as a Bug", page 13. Characters in this book: a little bug, other bugs. Setting: outside on a cold night. Illustrate exactly what this page says: "The snow falls. The wind blows." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[14쪽] 파일 이름: L2-047-p14.png   (쪽 글: But in the red glove, the bugs are snug as can be.)
+Picture-book page illustration for "Snug as a Bug", page 14. Characters in this book: a little bug, other bugs. Setting: outside on a cold night. Illustrate exactly what this page says: "But in the red glove, the bugs are snug as can be." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

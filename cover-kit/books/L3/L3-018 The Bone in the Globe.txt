@@ -1,0 +1,49 @@
+The Bone in the Globe (L3-018) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-018.png
+Story: "The Bone in the Globe". Main characters: Coco the dog, the family. Setting: at home. Show this moment from the beginning of the story: Coco needed a place to hide a bone. Match these details from the first page: "Coco is a small dog with a big bone. She wants to hide it so no one can take it." Do not show the ending. Book cover image in this style: clean, friendly flat vector illustration with simple shapes and clear colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-018-p01.png   (쪽 글: Coco is a small dog with a big bone. She wants to hide it so no one can take it.)
+Picture-book page illustration for "The Bone in the Globe", page 1. Characters in this book: Coco the dog, the family. Setting: at home. Illustrate exactly what this page says: "Coco is a small dog with a big bone. She wants to hide it so no one can take it." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-018-p02.png   (쪽 글: She tries to dig a hole in the yard. But the dirt is too hard.)
+Picture-book page illustration for "The Bone in the Globe", page 2. Characters in this book: Coco the dog, the family. Setting: at home. Illustrate exactly what this page says: "She tries to dig a hole in the yard. But the dirt is too hard." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-018-p03.png   (쪽 글: She cannot dig.)
+Picture-book page illustration for "The Bone in the Globe", page 3. Characters in this book: Coco the dog, the family. Setting: at home. Illustrate exactly what this page says: "She cannot dig." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-018-p04.png   (쪽 글: She tries to put it in her bed. But the cat sniffs around.)
+Picture-book page illustration for "The Bone in the Globe", page 4. Characters in this book: Coco the dog, the family. Setting: at home. Illustrate exactly what this page says: "She tries to put it in her bed. But the cat sniffs around." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-018-p05.png   (쪽 글: That is not safe.)
+Picture-book page illustration for "The Bone in the Globe", page 5. Characters in this book: Coco the dog, the family. Setting: at home. Illustrate exactly what this page says: "That is not safe." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-018-p06.png   (쪽 글: Then Coco sees the big globe in the den. It has a hole on the top.)
+Picture-book page illustration for "The Bone in the Globe", page 6. Characters in this book: Coco the dog, the family. Setting: at home. Illustrate exactly what this page says: "Then Coco sees the big globe in the den. It has a hole on the top." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-018-p07.png   (쪽 글: She drops the bone in!)
+Picture-book page illustration for "The Bone in the Globe", page 7. Characters in this book: Coco the dog, the family. Setting: at home. Illustrate exactly what this page says: "She drops the bone in!" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-018-p08.png   (쪽 글: That night, Dad picks up the globe. "Why is this globe so heavy?")
+Picture-book page illustration for "The Bone in the Globe", page 8. Characters in this book: Coco the dog, the family. Setting: at home. Illustrate exactly what this page says: "That night, Dad picks up the globe. "Why is this globe so heavy?"" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-018-p09.png   (쪽 글: He shakes it. Clunk, clunk!)
+Picture-book page illustration for "The Bone in the Globe", page 9. Characters in this book: Coco the dog, the family. Setting: at home. Illustrate exactly what this page says: "He shakes it. Clunk, clunk!" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-018-p10.png   (쪽 글: Dad opens the globe. Out falls a bone! Everyone laughs.)
+Picture-book page illustration for "The Bone in the Globe", page 10. Characters in this book: Coco the dog, the family. Setting: at home. Illustrate exactly what this page says: "Dad opens the globe. Out falls a bone! Everyone laughs." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-018-p11.png   (쪽 글: "Coco, you hid your bone in the whole world!")
+Picture-book page illustration for "The Bone in the Globe", page 11. Characters in this book: Coco the dog, the family. Setting: at home. Illustrate exactly what this page says: ""Coco, you hid your bone in the whole world!"" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-018-p12.png   (쪽 글: Coco barks and grabs her bone. She runs to her bed with it.)
+Picture-book page illustration for "The Bone in the Globe", page 12. Characters in this book: Coco the dog, the family. Setting: at home. Illustrate exactly what this page says: "Coco barks and grabs her bone. She runs to her bed with it." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-018-p13.png   (쪽 글: The next day, Dad gives Coco a box with a rope handle. "Here is a home for your bone," he says.)
+Picture-book page illustration for "The Bone in the Globe", page 13. Characters in this book: Coco the dog, the family. Setting: at home. Illustrate exactly what this page says: "The next day, Dad gives Coco a box with a rope handle. "Here is a home for your bone," he says." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

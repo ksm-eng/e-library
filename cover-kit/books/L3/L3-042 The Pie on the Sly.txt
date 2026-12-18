@@ -1,0 +1,64 @@
+The Pie on the Sly (L3-042) 그림 요청문 · 표지 1장 + 내지 18장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-042.png
+Story: "The Pie on the Sly". Main characters: Riley, the family. Setting: at home. Show this moment from the beginning of the story: Riley tried to eat the pie secretly and got caught. Match these details from the first page: "Grandma bakes an apple pie. She sets it by the window to cool." Do not show the ending. Book cover image in this style: warm, rich oil-pastel style illustration that makes the food look delicious. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-042-p01.png   (쪽 글: Grandma bakes an apple pie. She sets it by the window to cool.)
+Picture-book page illustration for "The Pie on the Sly", page 1. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: "Grandma bakes an apple pie. She sets it by the window to cool." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-042-p02.png   (쪽 글: "Wait until dinner," she says.)
+Picture-book page illustration for "The Pie on the Sly", page 2. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: ""Wait until dinner," she says." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-042-p03.png   (쪽 글: Riley smells the pie. It smells so good.)
+Picture-book page illustration for "The Pie on the Sly", page 3. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: "Riley smells the pie. It smells so good." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-042-p04.png   (쪽 글: "I might just take one tiny bite," she thinks.)
+Picture-book page illustration for "The Pie on the Sly", page 4. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: ""I might just take one tiny bite," she thinks." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-042-p05.png   (쪽 글: Riley looks left. She looks right.)
+Picture-book page illustration for "The Pie on the Sly", page 5. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: "Riley looks left. She looks right." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-042-p06.png   (쪽 글: No one is there. On the sly, she takes a fork.)
+Picture-book page illustration for "The Pie on the Sly", page 6. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: "No one is there. On the sly, she takes a fork." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-042-p07.png   (쪽 글: She takes one bite. Yum!)
+Picture-book page illustration for "The Pie on the Sly", page 7. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: "She takes one bite. Yum!" Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-042-p08.png   (쪽 글: She takes one more. Then one more.)
+Picture-book page illustration for "The Pie on the Sly", page 8. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: "She takes one more. Then one more." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-042-p09.png   (쪽 글: Soon there is a big hole in the pie.)
+Picture-book page illustration for "The Pie on the Sly", page 9. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: "Soon there is a big hole in the pie." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-042-p10.png   (쪽 글: Riley tries to hide the hole. She puts a napkin over it.)
+Picture-book page illustration for "The Pie on the Sly", page 10. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: "Riley tries to hide the hole. She puts a napkin over it." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-042-p11.png   (쪽 글: But the napkin looks very odd.)
+Picture-book page illustration for "The Pie on the Sly", page 11. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: "But the napkin looks very odd." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-042-p12.png   (쪽 글: At dinner, Grandma lifts the napkin. "Who ate my pie?" she asks.)
+Picture-book page illustration for "The Pie on the Sly", page 12. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: "At dinner, Grandma lifts the napkin. "Who ate my pie?" she asks." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-042-p13.png   (쪽 글: Riley's face turns red.)
+Picture-book page illustration for "The Pie on the Sly", page 13. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: "Riley's face turns red." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-042-p14.png   (쪽 글: "I did," says Riley. "I am sorry.)
+Picture-book page illustration for "The Pie on the Sly", page 14. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: ""I did," says Riley. "I am sorry." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-042-p15.png   (쪽 글: I tried to wait, but it smelled too good." She looks at her plate.)
+Picture-book page illustration for "The Pie on the Sly", page 15. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: "I tried to wait, but it smelled too good." She looks at her plate." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-042-p16.png   (쪽 글: Grandma laughs. "Thank you for telling the truth.)
+Picture-book page illustration for "The Pie on the Sly", page 16. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: "Grandma laughs. "Thank you for telling the truth." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-042-p17.png   (쪽 글: Next time, ask me. I might say yes!")
+Picture-book page illustration for "The Pie on the Sly", page 17. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: "Next time, ask me. I might say yes!"" Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-042-p18.png   (쪽 글: They all share what is left.)
+Picture-book page illustration for "The Pie on the Sly", page 18. Characters in this book: Riley, the family. Setting: at home. Illustrate exactly what this page says: "They all share what is left." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

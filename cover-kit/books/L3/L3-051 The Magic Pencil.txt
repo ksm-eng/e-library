@@ -1,0 +1,52 @@
+The Magic Pencil (L3-051) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-051.png
+Story: "The Magic Pencil". Main characters: Cecil. Setting: at home and in town. Show this moment from the beginning of the story: Cecil got greedy with a magic pencil. Match these details from the first page: "Cecil finds a pencil on the sidewalk. It is gold." Do not show the ending. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-051-p01.png   (쪽 글: Cecil finds a pencil on the sidewalk. It is gold.)
+Picture-book page illustration for "The Magic Pencil", page 1. Characters in this book: Cecil. Setting: at home and in town. Illustrate exactly what this page says: "Cecil finds a pencil on the sidewalk. It is gold." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-051-p02.png   (쪽 글: When he draws a cup of juice, a real cup of juice appears!)
+Picture-book page illustration for "The Magic Pencil", page 2. Characters in this book: Cecil. Setting: at home and in town. Illustrate exactly what this page says: "When he draws a cup of juice, a real cup of juice appears!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-051-p03.png   (쪽 글: "A magic pencil!" says Cecil. He draws a big bowl of rice.)
+Picture-book page illustration for "The Magic Pencil", page 3. Characters in this book: Cecil. Setting: at home and in town. Illustrate exactly what this page says: ""A magic pencil!" says Cecil. He draws a big bowl of rice." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-051-p04.png   (쪽 글: It appears too. He draws a bike. It appears!)
+Picture-book page illustration for "The Magic Pencil", page 4. Characters in this book: Cecil. Setting: at home and in town. Illustrate exactly what this page says: "It appears too. He draws a bike. It appears!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-051-p05.png   (쪽 글: Cecil draws and draws. He draws ten bikes, a hundred toys and a mountain of ice cream.)
+Picture-book page illustration for "The Magic Pencil", page 5. Characters in this book: Cecil. Setting: at home and in town. Illustrate exactly what this page says: "Cecil draws and draws. He draws ten bikes, a hundred toys and a mountain of ice cream." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-051-p06.png   (쪽 글: Soon his room is full. Toys pile up to the ceiling.)
+Picture-book page illustration for "The Magic Pencil", page 6. Characters in this book: Cecil. Setting: at home and in town. Illustrate exactly what this page says: "Soon his room is full. Toys pile up to the ceiling." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-051-p07.png   (쪽 글: The ice cream melts on the floor. What a mess!)
+Picture-book page illustration for "The Magic Pencil", page 7. Characters in this book: Cecil. Setting: at home and in town. Illustrate exactly what this page says: "The ice cream melts on the floor. What a mess!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-051-p08.png   (쪽 글: Cecil cannot move. "I have too much," he says.)
+Picture-book page illustration for "The Magic Pencil", page 8. Characters in this book: Cecil. Setting: at home and in town. Illustrate exactly what this page says: "Cecil cannot move. "I have too much," he says." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-051-p09.png   (쪽 글: "I do not even need all this.")
+Picture-book page illustration for "The Magic Pencil", page 9. Characters in this book: Cecil. Setting: at home and in town. Illustrate exactly what this page says: ""I do not even need all this."" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-051-p10.png   (쪽 글: Cecil looks out the window. He sees kids in the city with no bikes and no toys.)
+Picture-book page illustration for "The Magic Pencil", page 10. Characters in this book: Cecil. Setting: at home and in town. Illustrate exactly what this page says: "Cecil looks out the window. He sees kids in the city with no bikes and no toys." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-051-p11.png   (쪽 글: He opens his door. "Come in!" he calls.)
+Picture-book page illustration for "The Magic Pencil", page 11. Characters in this book: Cecil. Setting: at home and in town. Illustrate exactly what this page says: "He opens his door. "Come in!" he calls." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-051-p12.png   (쪽 글: "Take what you need." The kids smile and pick toys and bikes.)
+Picture-book page illustration for "The Magic Pencil", page 12. Characters in this book: Cecil. Setting: at home and in town. Illustrate exactly what this page says: ""Take what you need." The kids smile and pick toys and bikes." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-051-p13.png   (쪽 글: Then Cecil draws one more thing. He draws a big park for everyone in the city.)
+Picture-book page illustration for "The Magic Pencil", page 13. Characters in this book: Cecil. Setting: at home and in town. Illustrate exactly what this page says: "Then Cecil draws one more thing. He draws a big park for everyone in the city." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-051-p14.png   (쪽 글: And he puts the pencil away.)
+Picture-book page illustration for "The Magic Pencil", page 14. Characters in this book: Cecil. Setting: at home and in town. Illustrate exactly what this page says: "And he puts the pencil away." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

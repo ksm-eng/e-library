@@ -1,0 +1,58 @@
+The Snowflake Race (L3-085) 그림 요청문 · 표지 1장 + 내지 16장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-085.png
+Nonfiction book: "The Snowflake Race". Topic: snowflakes. Show an inviting scene that explains: Snowflakes form in cold clouds. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-085-p01.png   (쪽 글: Look at a snowflake. It is tiny and white.)
+Picture-book page illustration for "The Snowflake Race", page 1. Topic: snowflakes. Illustrate exactly what this page says: "Look at a snowflake. It is tiny and white." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-085-p02.png   (쪽 글: It has six sides. But how is a snowflake made?)
+Picture-book page illustration for "The Snowflake Race", page 2. Topic: snowflakes. Illustrate exactly what this page says: "It has six sides. But how is a snowflake made?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-085-p03.png   (쪽 글: It starts high up in a cold cloud. A tiny bit of dust floats in the cloud.)
+Picture-book page illustration for "The Snowflake Race", page 3. Topic: snowflakes. Illustrate exactly what this page says: "It starts high up in a cold cloud. A tiny bit of dust floats in the cloud." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-085-p04.png   (쪽 글: Water in the air sticks to it.)
+Picture-book page illustration for "The Snowflake Race", page 4. Topic: snowflakes. Illustrate exactly what this page says: "Water in the air sticks to it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-085-p05.png   (쪽 글: The water freezes into ice. Now it is a tiny ice crystal.)
+Picture-book page illustration for "The Snowflake Race", page 5. Topic: snowflakes. Illustrate exactly what this page says: "The water freezes into ice. Now it is a tiny ice crystal." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-085-p06.png   (쪽 글: It has six sides, like a hexagon.)
+Picture-book page illustration for "The Snowflake Race", page 6. Topic: snowflakes. Illustrate exactly what this page says: "It has six sides, like a hexagon." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-085-p07.png   (쪽 글: The crystal falls through the cloud. More water freezes on it.)
+Picture-book page illustration for "The Snowflake Race", page 7. Topic: snowflakes. Illustrate exactly what this page says: "The crystal falls through the cloud. More water freezes on it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-085-p08.png   (쪽 글: It grows arms on each side.)
+Picture-book page illustration for "The Snowflake Race", page 8. Topic: snowflakes. Illustrate exactly what this page says: "It grows arms on each side." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-085-p09.png   (쪽 글: The air is not the same all the way down. Some parts are colder.)
+Picture-book page illustration for "The Snowflake Race", page 9. Topic: snowflakes. Illustrate exactly what this page says: "The air is not the same all the way down. Some parts are colder." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-085-p10.png   (쪽 글: Some parts are wetter. Each change makes the arms grow in a new way.)
+Picture-book page illustration for "The Snowflake Race", page 10. Topic: snowflakes. Illustrate exactly what this page says: "Some parts are wetter. Each change makes the arms grow in a new way." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-085-p11.png   (쪽 글: No two snowflakes fall the same way. So no two snowflakes look the same!)
+Picture-book page illustration for "The Snowflake Race", page 11. Topic: snowflakes. Illustrate exactly what this page says: "No two snowflakes fall the same way. So no two snowflakes look the same!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-085-p12.png   (쪽 글: Each one has its own shape.)
+Picture-book page illustration for "The Snowflake Race", page 12. Topic: snowflakes. Illustrate exactly what this page says: "Each one has its own shape." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-085-p13.png   (쪽 글: Some snowflakes look like stars. Some look like plates.)
+Picture-book page illustration for "The Snowflake Race", page 13. Topic: snowflakes. Illustrate exactly what this page says: "Some snowflakes look like stars. Some look like plates." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-085-p14.png   (쪽 글: Some look like needles. Some look like lace.)
+Picture-book page illustration for "The Snowflake Race", page 14. Topic: snowflakes. Illustrate exactly what this page says: "Some look like needles. Some look like lace." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-085-p15.png   (쪽 글: Next time it snows, catch a snowflake on a dark mitten. Look at it fast before it melts.)
+Picture-book page illustration for "The Snowflake Race", page 15. Topic: snowflakes. Illustrate exactly what this page says: "Next time it snows, catch a snowflake on a dark mitten. Look at it fast before it melts." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-085-p16.png   (쪽 글: You will see a little piece of art!)
+Picture-book page illustration for "The Snowflake Race", page 16. Topic: snowflakes. Illustrate exactly what this page says: "You will see a little piece of art!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

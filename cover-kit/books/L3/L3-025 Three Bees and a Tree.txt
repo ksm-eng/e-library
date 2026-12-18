@@ -1,0 +1,43 @@
+Three Bees and a Tree (L3-025) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-025.png
+Story: "Three Bees and a Tree". Main characters: three bees. Setting: near a tree. Show this moment from the beginning of the story: The tree had no flowers. Match these details from the first page: "Three bees live in a big tree. They need flowers to make sweet honey." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-025-p01.png   (쪽 글: Three bees live in a big tree. They need flowers to make sweet honey.)
+Picture-book page illustration for "Three Bees and a Tree", page 1. Characters in this book: three bees. Setting: near a tree. Illustrate exactly what this page says: "Three bees live in a big tree. They need flowers to make sweet honey." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-025-p02.png   (쪽 글: But this year, there are no flowers near the tree. The field is dry and brown.)
+Picture-book page illustration for "Three Bees and a Tree", page 2. Characters in this book: three bees. Setting: near a tree. Illustrate exactly what this page says: "But this year, there are no flowers near the tree. The field is dry and brown." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-025-p03.png   (쪽 글: "We need to fly far to find flowers," says the first bee. They fly and fly.)
+Picture-book page illustration for "Three Bees and a Tree", page 3. Characters in this book: three bees. Setting: near a tree. Illustrate exactly what this page says: ""We need to fly far to find flowers," says the first bee. They fly and fly." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-025-p04.png   (쪽 글: Their wings get tired.)
+Picture-book page illustration for "Three Bees and a Tree", page 4. Characters in this book: three bees. Setting: near a tree. Illustrate exactly what this page says: "Their wings get tired." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-025-p05.png   (쪽 글: The second bee has an idea. "What if we plant seeds near our tree?")
+Picture-book page illustration for "Three Bees and a Tree", page 5. Characters in this book: three bees. Setting: near a tree. Illustrate exactly what this page says: "The second bee has an idea. "What if we plant seeds near our tree?"" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-025-p06.png   (쪽 글: The bees ask a kind girl named Jean for help. Jean has a bag of flower seeds.)
+Picture-book page illustration for "Three Bees and a Tree", page 6. Characters in this book: three bees. Setting: near a tree. Illustrate exactly what this page says: "The bees ask a kind girl named Jean for help. Jean has a bag of flower seeds." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-025-p07.png   (쪽 글: Jean plants the seeds in neat rows. She waters them each week.)
+Picture-book page illustration for "Three Bees and a Tree", page 7. Characters in this book: three bees. Setting: near a tree. Illustrate exactly what this page says: "Jean plants the seeds in neat rows. She waters them each week." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-025-p08.png   (쪽 글: The bees buzz and cheer.)
+Picture-book page illustration for "Three Bees and a Tree", page 8. Characters in this book: three bees. Setting: near a tree. Illustrate exactly what this page says: "The bees buzz and cheer." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-025-p09.png   (쪽 글: When spring comes, the field is green. Then red, yellow and pink flowers peek out.)
+Picture-book page illustration for "Three Bees and a Tree", page 9. Characters in this book: three bees. Setting: near a tree. Illustrate exactly what this page says: "When spring comes, the field is green. Then red, yellow and pink flowers peek out." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-025-p10.png   (쪽 글: The three bees are so happy. They make lots of sweet honey.)
+Picture-book page illustration for "Three Bees and a Tree", page 10. Characters in this book: three bees. Setting: near a tree. Illustrate exactly what this page says: "The three bees are so happy. They make lots of sweet honey." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-025-p11.png   (쪽 글: They give a jar to Jean to say thank you.)
+Picture-book page illustration for "Three Bees and a Tree", page 11. Characters in this book: three bees. Setting: near a tree. Illustrate exactly what this page says: "They give a jar to Jean to say thank you." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

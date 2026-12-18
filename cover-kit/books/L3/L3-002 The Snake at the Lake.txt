@@ -1,0 +1,55 @@
+The Snake at the Lake (L3-002) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-002.png
+Story: "The Snake at the Lake". Main characters: Dave, Kate. Setting: at a lake. Show this moment from the beginning of the story: They saw a snake and were scared. Match these details from the first page: "Dave and Kate go to the lake with Grandpa. They take a basket of grapes and a game." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-002-p01.png   (쪽 글: Dave and Kate go to the lake with Grandpa. They take a basket of grapes and a game.)
+Picture-book page illustration for "The Snake at the Lake", page 1. Characters in this book: Dave, Kate. Setting: at a lake. Illustrate exactly what this page says: "Dave and Kate go to the lake with Grandpa. They take a basket of grapes and a game." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-002-p02.png   (쪽 글: They sit in the shade of a big tree. The lake is calm.)
+Picture-book page illustration for "The Snake at the Lake", page 2. Characters in this book: Dave, Kate. Setting: at a lake. Illustrate exactly what this page says: "They sit in the shade of a big tree. The lake is calm." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-002-p03.png   (쪽 글: Ducks paddle by.)
+Picture-book page illustration for "The Snake at the Lake", page 3. Characters in this book: Dave, Kate. Setting: at a lake. Illustrate exactly what this page says: "Ducks paddle by." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-002-p04.png   (쪽 글: Then Kate sees something in the grass. It is long and green.)
+Picture-book page illustration for "The Snake at the Lake", page 4. Characters in this book: Dave, Kate. Setting: at a lake. Illustrate exactly what this page says: "Then Kate sees something in the grass. It is long and green." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-002-p05.png   (쪽 글: It is a snake!)
+Picture-book page illustration for "The Snake at the Lake", page 5. Characters in this book: Dave, Kate. Setting: at a lake. Illustrate exactly what this page says: "It is a snake!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-002-p06.png   (쪽 글: "Ahh!" yells Dave. He jumps up and hides behind the gate.)
+Picture-book page illustration for "The Snake at the Lake", page 6. Characters in this book: Dave, Kate. Setting: at a lake. Illustrate exactly what this page says: ""Ahh!" yells Dave. He jumps up and hides behind the gate." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-002-p07.png   (쪽 글: Kate stays still.)
+Picture-book page illustration for "The Snake at the Lake", page 7. Characters in this book: Dave, Kate. Setting: at a lake. Illustrate exactly what this page says: "Kate stays still." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-002-p08.png   (쪽 글: "Do not be afraid," says Grandpa. "This snake is not dangerous.)
+Picture-book page illustration for "The Snake at the Lake", page 8. Characters in this book: Dave, Kate. Setting: at a lake. Illustrate exactly what this page says: ""Do not be afraid," says Grandpa. "This snake is not dangerous." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-002-p09.png   (쪽 글: It is more scared of you than you are of it.")
+Picture-book page illustration for "The Snake at the Lake", page 9. Characters in this book: Dave, Kate. Setting: at a lake. Illustrate exactly what this page says: "It is more scared of you than you are of it."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-002-p10.png   (쪽 글: The snake lifts its head. It looks at them.)
+Picture-book page illustration for "The Snake at the Lake", page 10. Characters in this book: Dave, Kate. Setting: at a lake. Illustrate exactly what this page says: "The snake lifts its head. It looks at them." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-002-p11.png   (쪽 글: Then it slides into the lake and swims away.)
+Picture-book page illustration for "The Snake at the Lake", page 11. Characters in this book: Dave, Kate. Setting: at a lake. Illustrate exactly what this page says: "Then it slides into the lake and swims away." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-002-p12.png   (쪽 글: "It was safe all the time," says Kate. Dave comes back from the gate.)
+Picture-book page illustration for "The Snake at the Lake", page 12. Characters in this book: Dave, Kate. Setting: at a lake. Illustrate exactly what this page says: ""It was safe all the time," says Kate. Dave comes back from the gate." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-002-p13.png   (쪽 글: His face is red.)
+Picture-book page illustration for "The Snake at the Lake", page 13. Characters in this book: Dave, Kate. Setting: at a lake. Illustrate exactly what this page says: "His face is red." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-002-p14.png   (쪽 글: Grandpa smiles. "Snakes help the lake.)
+Picture-book page illustration for "The Snake at the Lake", page 14. Characters in this book: Dave, Kate. Setting: at a lake. Illustrate exactly what this page says: "Grandpa smiles. "Snakes help the lake." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-002-p15.png   (쪽 글: They eat bugs and mice." Now Dave and Kate want to learn more about snakes.)
+Picture-book page illustration for "The Snake at the Lake", page 15. Characters in this book: Dave, Kate. Setting: at a lake. Illustrate exactly what this page says: "They eat bugs and mice." Now Dave and Kate want to learn more about snakes." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

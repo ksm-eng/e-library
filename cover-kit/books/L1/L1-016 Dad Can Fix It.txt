@@ -1,0 +1,49 @@
+Dad Can Fix It (L1-016) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-016.png
+Story: "Dad Can Fix It". Main characters: Dad, a kid. Setting: at home. Show this moment from the beginning of the story: The kid's robot toy was broken. Match these details from the first page: "Dad can fix it." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-016-p01.png   (쪽 글: Dad can fix it.)
+Picture-book page illustration for "Dad Can Fix It", page 1. Characters in this book: Dad, a kid. Setting: at home. Illustrate exactly what this page says: "Dad can fix it." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-016-p02.png   (쪽 글: Dad can fix a lid.)
+Picture-book page illustration for "Dad Can Fix It", page 2. Characters in this book: Dad, a kid. Setting: at home. Illustrate exactly what this page says: "Dad can fix a lid." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-016-p03.png   (쪽 글: Dad can fix a mitt.)
+Picture-book page illustration for "Dad Can Fix It", page 3. Characters in this book: Dad, a kid. Setting: at home. Illustrate exactly what this page says: "Dad can fix a mitt." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-016-p04.png   (쪽 글: Tim has a tin bot.)
+Picture-book page illustration for "Dad Can Fix It", page 4. Characters in this book: Dad, a kid. Setting: at home. Illustrate exactly what this page says: "Tim has a tin bot." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-016-p05.png   (쪽 글: The bot can not tick.)
+Picture-book page illustration for "Dad Can Fix It", page 5. Characters in this book: Dad, a kid. Setting: at home. Illustrate exactly what this page says: "The bot can not tick." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-016-p06.png   (쪽 글: "Dad, can you fix it?")
+Picture-book page illustration for "Dad Can Fix It", page 6. Characters in this book: Dad, a kid. Setting: at home. Illustrate exactly what this page says: ""Dad, can you fix it?"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-016-p07.png   (쪽 글: Dad gets his kit.)
+Picture-book page illustration for "Dad Can Fix It", page 7. Characters in this book: Dad, a kid. Setting: at home. Illustrate exactly what this page says: "Dad gets his kit." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-016-p08.png   (쪽 글: Dad can fit a bit in the bot.)
+Picture-book page illustration for "Dad Can Fix It", page 8. Characters in this book: Dad, a kid. Setting: at home. Illustrate exactly what this page says: "Dad can fit a bit in the bot." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-016-p09.png   (쪽 글: Tick, tick, tick!)
+Picture-book page illustration for "Dad Can Fix It", page 9. Characters in this book: Dad, a kid. Setting: at home. Illustrate exactly what this page says: "Tick, tick, tick!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-016-p10.png   (쪽 글: The bot can spin!)
+Picture-book page illustration for "Dad Can Fix It", page 10. Characters in this book: Dad, a kid. Setting: at home. Illustrate exactly what this page says: "The bot can spin!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L1-016-p11.png   (쪽 글: Tim is glad.)
+Picture-book page illustration for "Dad Can Fix It", page 11. Characters in this book: Dad, a kid. Setting: at home. Illustrate exactly what this page says: "Tim is glad." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L1-016-p12.png   (쪽 글: "Dad can fix it!)
+Picture-book page illustration for "Dad Can Fix It", page 12. Characters in this book: Dad, a kid. Setting: at home. Illustrate exactly what this page says: ""Dad can fix it!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L1-016-p13.png   (쪽 글: Dad is the best!")
+Picture-book page illustration for "Dad Can Fix It", page 13. Characters in this book: Dad, a kid. Setting: at home. Illustrate exactly what this page says: "Dad is the best!"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

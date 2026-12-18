@@ -1,0 +1,64 @@
+Clive the Kind Knight (L3-086) 그림 요청문 · 표지 1장 + 내지 18장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-086.png
+Story: "Clive the Kind Knight". Main characters: Clive the knight, a dragon. Setting: in a village. Show this moment from the beginning of the story: Everyone wanted Clive to fight the dragon. Match these details from the first page: "Clive is a young knight. The king calls him." Do not show the ending. Book cover image in this style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-086-p01.png   (쪽 글: Clive is a young knight. The king calls him.)
+Picture-book page illustration for "Clive the Kind Knight", page 1. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: "Clive is a young knight. The king calls him." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-086-p02.png   (쪽 글: "A dragon is in the hills. It roars all night.)
+Picture-book page illustration for "Clive the Kind Knight", page 2. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: ""A dragon is in the hills. It roars all night." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-086-p03.png   (쪽 글: Go and fight it!")
+Picture-book page illustration for "Clive the Kind Knight", page 3. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: "Go and fight it!"" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-086-p04.png   (쪽 글: Clive rides his horse up the hills. He has a sword and a shield.)
+Picture-book page illustration for "Clive the Kind Knight", page 4. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: "Clive rides his horse up the hills. He has a sword and a shield." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-086-p05.png   (쪽 글: But he does not want to fight.)
+Picture-book page illustration for "Clive the Kind Knight", page 5. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: "But he does not want to fight." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-086-p06.png   (쪽 글: He finds the dragon in a cave. It is huge.)
+Picture-book page illustration for "Clive the Kind Knight", page 6. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: "He finds the dragon in a cave. It is huge." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-086-p07.png   (쪽 글: It roars, and the ground shakes. But Clive sees a tear in its eye.)
+Picture-book page illustration for "Clive the Kind Knight", page 7. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: "It roars, and the ground shakes. But Clive sees a tear in its eye." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-086-p08.png   (쪽 글: "Why are you sad?" asks Clive. The dragon stops.)
+Picture-book page illustration for "Clive the Kind Knight", page 8. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: ""Why are you sad?" asks Clive. The dragon stops." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-086-p09.png   (쪽 글: No one has ever asked it that.)
+Picture-book page illustration for "Clive the Kind Knight", page 9. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: "No one has ever asked it that." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-086-p10.png   (쪽 글: "I have a thorn in my foot," says the dragon. "It hurts so much.)
+Picture-book page illustration for "Clive the Kind Knight", page 10. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: ""I have a thorn in my foot," says the dragon. "It hurts so much." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-086-p11.png   (쪽 글: That is why I roar all night.")
+Picture-book page illustration for "Clive the Kind Knight", page 11. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: "That is why I roar all night."" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-086-p12.png   (쪽 글: Clive puts down his sword. He kneels by the dragon's foot.)
+Picture-book page illustration for "Clive the Kind Knight", page 12. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: "Clive puts down his sword. He kneels by the dragon's foot." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-086-p13.png   (쪽 글: He pulls out the thorn with care.)
+Picture-book page illustration for "Clive the Kind Knight", page 13. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: "He pulls out the thorn with care." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-086-p14.png   (쪽 글: The dragon sighs. "Thank you," it says.)
+Picture-book page illustration for "Clive the Kind Knight", page 14. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: "The dragon sighs. "Thank you," it says." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-086-p15.png   (쪽 글: It gives Clive a wide smile. Then it falls asleep.)
+Picture-book page illustration for "Clive the Kind Knight", page 15. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: "It gives Clive a wide smile. Then it falls asleep." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-086-p16.png   (쪽 글: Clive rides home. "Did you fight the dragon?" asks the king.)
+Picture-book page illustration for "Clive the Kind Knight", page 16. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: "Clive rides home. "Did you fight the dragon?" asks the king." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-086-p17.png   (쪽 글: "No," says Clive. "I helped it.)
+Picture-book page illustration for "Clive the Kind Knight", page 17. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: ""No," says Clive. "I helped it." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-086-p18.png   (쪽 글: Now it is quiet." The king says, "That was wise.")
+Picture-book page illustration for "Clive the Kind Knight", page 18. Characters in this book: Clive the knight, a dragon. Setting: in a village. Illustrate exactly what this page says: "Now it is quiet." The king says, "That was wise."" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

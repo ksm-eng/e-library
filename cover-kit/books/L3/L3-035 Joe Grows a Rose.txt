@@ -1,0 +1,55 @@
+Joe Grows a Rose (L3-035) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-035.png
+Story: "Joe Grows a Rose". Main characters: Joe, Grandma. Setting: in a garden. Show this moment from the beginning of the story: Bugs were hurting the rose. Match these details from the first page: "Joe wants to grow a rose for his grandma. She loves red roses most of all." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-035-p01.png   (쪽 글: Joe wants to grow a rose for his grandma. She loves red roses most of all.)
+Picture-book page illustration for "Joe Grows a Rose", page 1. Characters in this book: Joe, Grandma. Setting: in a garden. Illustrate exactly what this page says: "Joe wants to grow a rose for his grandma. She loves red roses most of all." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-035-p02.png   (쪽 글: Joe digs with a hoe. He plants a little rose bush in the yard.)
+Picture-book page illustration for "Joe Grows a Rose", page 2. Characters in this book: Joe, Grandma. Setting: in a garden. Illustrate exactly what this page says: "Joe digs with a hoe. He plants a little rose bush in the yard." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-035-p03.png   (쪽 글: He soaks the dirt with water.)
+Picture-book page illustration for "Joe Grows a Rose", page 3. Characters in this book: Joe, Grandma. Setting: in a garden. Illustrate exactly what this page says: "He soaks the dirt with water." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-035-p04.png   (쪽 글: The bush grows green leaves. Then little buds show up.)
+Picture-book page illustration for "Joe Grows a Rose", page 4. Characters in this book: Joe, Grandma. Setting: in a garden. Illustrate exactly what this page says: "The bush grows green leaves. Then little buds show up." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-035-p05.png   (쪽 글: "Soon it will bloom," says Joe.)
+Picture-book page illustration for "Joe Grows a Rose", page 5. Characters in this book: Joe, Grandma. Setting: in a garden. Illustrate exactly what this page says: ""Soon it will bloom," says Joe." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-035-p06.png   (쪽 글: But one day, Joe sees tiny green bugs on the buds. They are eating the rose!)
+Picture-book page illustration for "Joe Grows a Rose", page 6. Characters in this book: Joe, Grandma. Setting: in a garden. Illustrate exactly what this page says: "But one day, Joe sees tiny green bugs on the buds. They are eating the rose!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-035-p07.png   (쪽 글: "Oh no!" says Joe.)
+Picture-book page illustration for "Joe Grows a Rose", page 7. Characters in this book: Joe, Grandma. Setting: in a garden. Illustrate exactly what this page says: ""Oh no!" says Joe." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-035-p08.png   (쪽 글: Dad looks. "Those are aphids," he says.)
+Picture-book page illustration for "Joe Grows a Rose", page 8. Characters in this book: Joe, Grandma. Setting: in a garden. Illustrate exactly what this page says: "Dad looks. "Those are aphids," he says." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-035-p09.png   (쪽 글: "We need some help. Let's get ladybugs.")
+Picture-book page illustration for "Joe Grows a Rose", page 9. Characters in this book: Joe, Grandma. Setting: in a garden. Illustrate exactly what this page says: ""We need some help. Let's get ladybugs."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-035-p10.png   (쪽 글: They let a box of ladybugs go on the bush. The ladybugs crawl over the leaves.)
+Picture-book page illustration for "Joe Grows a Rose", page 10. Characters in this book: Joe, Grandma. Setting: in a garden. Illustrate exactly what this page says: "They let a box of ladybugs go on the bush. The ladybugs crawl over the leaves." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-035-p11.png   (쪽 글: They eat the aphids, one by one.)
+Picture-book page illustration for "Joe Grows a Rose", page 11. Characters in this book: Joe, Grandma. Setting: in a garden. Illustrate exactly what this page says: "They eat the aphids, one by one." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-035-p12.png   (쪽 글: In a week, the bugs are gone. A big red rose opens up.)
+Picture-book page illustration for "Joe Grows a Rose", page 12. Characters in this book: Joe, Grandma. Setting: in a garden. Illustrate exactly what this page says: "In a week, the bugs are gone. A big red rose opens up." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-035-p13.png   (쪽 글: It smells so sweet.)
+Picture-book page illustration for "Joe Grows a Rose", page 13. Characters in this book: Joe, Grandma. Setting: in a garden. Illustrate exactly what this page says: "It smells so sweet." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-035-p14.png   (쪽 글: Joe cuts the rose and takes it to Grandma. "You grew this for me?" she asks.)
+Picture-book page illustration for "Joe Grows a Rose", page 14. Characters in this book: Joe, Grandma. Setting: in a garden. Illustrate exactly what this page says: "Joe cuts the rose and takes it to Grandma. "You grew this for me?" she asks." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-035-p15.png   (쪽 글: She holds it close and smiles.)
+Picture-book page illustration for "Joe Grows a Rose", page 15. Characters in this book: Joe, Grandma. Setting: in a garden. Illustrate exactly what this page says: "She holds it close and smiles." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

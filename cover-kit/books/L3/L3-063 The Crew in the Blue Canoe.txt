@@ -1,0 +1,58 @@
+The Crew in the Blue Canoe (L3-063) 그림 요청문 · 표지 1장 + 내지 16장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-063.png
+Story: "The Crew in the Blue Canoe". Main characters: three friends. Setting: on a river in a canoe. Show this moment from the beginning of the story: They could not paddle together. Match these details from the first page: "Drew, Sue and Lou are a crew. They have a blue canoe." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-063-p01.png   (쪽 글: Drew, Sue and Lou are a crew. They have a blue canoe.)
+Picture-book page illustration for "The Crew in the Blue Canoe", page 1. Characters in this book: three friends. Setting: on a river in a canoe. Illustrate exactly what this page says: "Drew, Sue and Lou are a crew. They have a blue canoe." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-063-p02.png   (쪽 글: Today, they will paddle down the river.)
+Picture-book page illustration for "The Crew in the Blue Canoe", page 2. Characters in this book: three friends. Setting: on a river in a canoe. Illustrate exactly what this page says: "Today, they will paddle down the river." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-063-p03.png   (쪽 글: They push off from the shore. Drew paddles fast.)
+Picture-book page illustration for "The Crew in the Blue Canoe", page 3. Characters in this book: three friends. Setting: on a river in a canoe. Illustrate exactly what this page says: "They push off from the shore. Drew paddles fast." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-063-p04.png   (쪽 글: Sue paddles slow. Lou paddles in the wrong direction.)
+Picture-book page illustration for "The Crew in the Blue Canoe", page 4. Characters in this book: three friends. Setting: on a river in a canoe. Illustrate exactly what this page says: "Sue paddles slow. Lou paddles in the wrong direction." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-063-p05.png   (쪽 글: The canoe spins in a circle. Round and round they go!)
+Picture-book page illustration for "The Crew in the Blue Canoe", page 5. Characters in this book: three friends. Setting: on a river in a canoe. Illustrate exactly what this page says: "The canoe spins in a circle. Round and round they go!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-063-p06.png   (쪽 글: "We are going nowhere," says Sue.)
+Picture-book page illustration for "The Crew in the Blue Canoe", page 6. Characters in this book: three friends. Setting: on a river in a canoe. Illustrate exactly what this page says: ""We are going nowhere," says Sue." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-063-p07.png   (쪽 글: They try again. But Drew is too fast.)
+Picture-book page illustration for "The Crew in the Blue Canoe", page 7. Characters in this book: three friends. Setting: on a river in a canoe. Illustrate exactly what this page says: "They try again. But Drew is too fast." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-063-p08.png   (쪽 글: The canoe tips to the left. Splash!)
+Picture-book page illustration for "The Crew in the Blue Canoe", page 8. Characters in this book: three friends. Setting: on a river in a canoe. Illustrate exactly what this page says: "The canoe tips to the left. Splash!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-063-p09.png   (쪽 글: Water gets in.)
+Picture-book page illustration for "The Crew in the Blue Canoe", page 9. Characters in this book: three friends. Setting: on a river in a canoe. Illustrate exactly what this page says: "Water gets in." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-063-p10.png   (쪽 글: "We need to paddle at the same time," says Lou. "But how?" asks Drew.)
+Picture-book page illustration for "The Crew in the Blue Canoe", page 10. Characters in this book: three friends. Setting: on a river in a canoe. Illustrate exactly what this page says: ""We need to paddle at the same time," says Lou. "But how?" asks Drew." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-063-p11.png   (쪽 글: Sue has an idea. "Let's sing a song.)
+Picture-book page illustration for "The Crew in the Blue Canoe", page 11. Characters in this book: three friends. Setting: on a river in a canoe. Illustrate exactly what this page says: "Sue has an idea. "Let's sing a song." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-063-p12.png   (쪽 글: We can paddle on each beat." She sings, "Row, row, row...")
+Picture-book page illustration for "The Crew in the Blue Canoe", page 12. Characters in this book: three friends. Setting: on a river in a canoe. Illustrate exactly what this page says: "We can paddle on each beat." She sings, "Row, row, row..."" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-063-p13.png   (쪽 글: They all paddle to the beat. Dip, pull. Dip, pull.)
+Picture-book page illustration for "The Crew in the Blue Canoe", page 13. Characters in this book: three friends. Setting: on a river in a canoe. Illustrate exactly what this page says: "They all paddle to the beat. Dip, pull. Dip, pull." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-063-p14.png   (쪽 글: Soon the canoe glides straight down the river.)
+Picture-book page illustration for "The Crew in the Blue Canoe", page 14. Characters in this book: three friends. Setting: on a river in a canoe. Illustrate exactly what this page says: "Soon the canoe glides straight down the river." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-063-p15.png   (쪽 글: A few ducks swim next to them. "We are a true crew now," says Drew.)
+Picture-book page illustration for "The Crew in the Blue Canoe", page 15. Characters in this book: three friends. Setting: on a river in a canoe. Illustrate exactly what this page says: "A few ducks swim next to them. "We are a true crew now," says Drew." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-063-p16.png   (쪽 글: They sing all the way home.)
+Picture-book page illustration for "The Crew in the Blue Canoe", page 16. Characters in this book: three friends. Setting: on a river in a canoe. Illustrate exactly what this page says: "They sing all the way home." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,52 @@
+The Blue Glue (L3-043) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-043.png
+Story: "The Blue Glue". Main characters: Sue. Setting: at an invention contest. Show this moment from the beginning of the story: Sue's robot broke. Match these details from the first page: "Sue is making a new robot for the science fair. It has a box body and tin can legs." Do not show the ending. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-043-p01.png   (쪽 글: Sue is making a new robot for the science fair. It has a box body and tin can legs.)
+Picture-book page illustration for "The Blue Glue", page 1. Characters in this book: Sue. Setting: at an invention contest. Illustrate exactly what this page says: "Sue is making a new robot for the science fair. It has a box body and tin can legs." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-043-p02.png   (쪽 글: But the night before the fair, a leg falls off. Clunk!)
+Picture-book page illustration for "The Blue Glue", page 2. Characters in this book: Sue. Setting: at an invention contest. Illustrate exactly what this page says: "But the night before the fair, a leg falls off. Clunk!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-043-p03.png   (쪽 글: "Oh no," says Sue. "I need glue!")
+Picture-book page illustration for "The Blue Glue", page 3. Characters in this book: Sue. Setting: at an invention contest. Illustrate exactly what this page says: ""Oh no," says Sue. "I need glue!"" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-043-p04.png   (쪽 글: Sue finds a tube of blue glue. She squeezes a lot on the leg.)
+Picture-book page illustration for "The Blue Glue", page 4. Characters in this book: Sue. Setting: at an invention contest. Illustrate exactly what this page says: "Sue finds a tube of blue glue. She squeezes a lot on the leg." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-043-p05.png   (쪽 글: She sticks it on. It holds!)
+Picture-book page illustration for "The Blue Glue", page 5. Characters in this book: Sue. Setting: at an invention contest. Illustrate exactly what this page says: "She sticks it on. It holds!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-043-p06.png   (쪽 글: The next day, Sue carries the robot to school. She sets it on the table.)
+Picture-book page illustration for "The Blue Glue", page 6. Characters in this book: Sue. Setting: at an invention contest. Illustrate exactly what this page says: "The next day, Sue carries the robot to school. She sets it on the table." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-043-p07.png   (쪽 글: "Ta-da!" she says.)
+Picture-book page illustration for "The Blue Glue", page 7. Characters in this book: Sue. Setting: at an invention contest. Illustrate exactly what this page says: ""Ta-da!" she says." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-043-p08.png   (쪽 글: But wait. Sue cannot let go of the robot.)
+Picture-book page illustration for "The Blue Glue", page 8. Characters in this book: Sue. Setting: at an invention contest. Illustrate exactly what this page says: "But wait. Sue cannot let go of the robot." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-043-p09.png   (쪽 글: Her hand is stuck to it with blue glue!)
+Picture-book page illustration for "The Blue Glue", page 9. Characters in this book: Sue. Setting: at an invention contest. Illustrate exactly what this page says: "Her hand is stuck to it with blue glue!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-043-p10.png   (쪽 글: Her friends laugh. The teacher laughs.)
+Picture-book page illustration for "The Blue Glue", page 10. Characters in this book: Sue. Setting: at an invention contest. Illustrate exactly what this page says: "Her friends laugh. The teacher laughs." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-043-p11.png   (쪽 글: Sue laughs too. "Now I am part of my robot," she says.)
+Picture-book page illustration for "The Blue Glue", page 11. Characters in this book: Sue. Setting: at an invention contest. Illustrate exactly what this page says: "Sue laughs too. "Now I am part of my robot," she says." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-043-p12.png   (쪽 글: The teacher helps Sue wash her hand with warm water. In a few minutes, she is free.)
+Picture-book page illustration for "The Blue Glue", page 12. Characters in this book: Sue. Setting: at an invention contest. Illustrate exactly what this page says: "The teacher helps Sue wash her hand with warm water. In a few minutes, she is free." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-043-p13.png   (쪽 글: Sue does not win first prize. But she wins a prize for "Most Fun Robot.")
+Picture-book page illustration for "The Blue Glue", page 13. Characters in this book: Sue. Setting: at an invention contest. Illustrate exactly what this page says: "Sue does not win first prize. But she wins a prize for "Most Fun Robot."" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-043-p14.png   (쪽 글: It is true!)
+Picture-book page illustration for "The Blue Glue", page 14. Characters in this book: Sue. Setting: at an invention contest. Illustrate exactly what this page says: "It is true!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

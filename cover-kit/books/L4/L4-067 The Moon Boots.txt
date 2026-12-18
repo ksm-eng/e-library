@@ -1,0 +1,58 @@
+The Moon Boots (L4-067) 그림 요청문 · 표지 1장 + 내지 16장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-067.png
+Story: "The Moon Boots". Main characters: Luna, Dad. Setting: at home. Show this moment from the beginning of the story: Luna pretended to go to the moon. Match these details from the first page: "Luna gets a new pair of boots. They are silver and puffy, like real astronaut boots. "Moon boots!" she says." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-067-p01.png   (쪽 글: Luna gets a new pair of boots. They are silver and puffy, like real astronaut boots. "Moon boots!" she says.)
+Picture-book page illustration for "The Moon Boots", page 1. Characters in this book: Luna, Dad. Setting: at home. Illustrate exactly what this page says: "Luna gets a new pair of boots. They are silver and puffy, like real astronaut boots. "Moon boots!" she says." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-067-p02.png   (쪽 글: She puts them on and stomps around her room. "I am going to the moon!")
+Picture-book page illustration for "The Moon Boots", page 2. Characters in this book: Luna, Dad. Setting: at home. Illustrate exactly what this page says: "She puts them on and stomps around her room. "I am going to the moon!"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-067-p03.png   (쪽 글: Luna makes a rocket out of a big cardboard box. She draws buttons and a window. She puts on her bike helmet.)
+Picture-book page illustration for "The Moon Boots", page 3. Characters in this book: Luna, Dad. Setting: at home. Illustrate exactly what this page says: "Luna makes a rocket out of a big cardboard box. She draws buttons and a window. She puts on her bike helmet." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-067-p04.png   (쪽 글: "Five, four, three, two, one... blast off!" She makes a loud zoom sound and pretends to fly.)
+Picture-book page illustration for "The Moon Boots", page 4. Characters in this book: Luna, Dad. Setting: at home. Illustrate exactly what this page says: ""Five, four, three, two, one... blast off!" She makes a loud zoom sound and pretends to fly." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-067-p05.png   (쪽 글: Dad knocks on the door. "Where are you going?" he asks. "To the moon!" says Luna. Dad smiles.)
+Picture-book page illustration for "The Moon Boots", page 5. Characters in this book: Luna, Dad. Setting: at home. Illustrate exactly what this page says: "Dad knocks on the door. "Where are you going?" he asks. "To the moon!" says Luna. Dad smiles." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-067-p06.png   (쪽 글: "Did you know the moon has no air? You will need a space suit." Luna puts on her winter coat and gloves. "Ready!")
+Picture-book page illustration for "The Moon Boots", page 6. Characters in this book: Luna, Dad. Setting: at home. Illustrate exactly what this page says: ""Did you know the moon has no air? You will need a space suit." Luna puts on her winter coat and gloves. "Ready!"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-067-p07.png   (쪽 글: Luna lands on the moon, which is really the backyard. "The moon is very gray and dusty," says Dad. "It is covered in rocks and big holes called craters.")
+Picture-book page illustration for "The Moon Boots", page 7. Characters in this book: Luna, Dad. Setting: at home. Illustrate exactly what this page says: "Luna lands on the moon, which is really the backyard. "The moon is very gray and dusty," says Dad. "It is covered in rocks and big holes called craters."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-067-p08.png   (쪽 글: Luna jumps over a pile of leaves. "I found a crater!")
+Picture-book page illustration for "The Moon Boots", page 8. Characters in this book: Luna, Dad. Setting: at home. Illustrate exactly what this page says: "Luna jumps over a pile of leaves. "I found a crater!"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-067-p09.png   (쪽 글: Luna takes big, slow steps. "Why are you walking so funny?" asks Dad. "Because there is less gravity on the moon," says Luna.)
+Picture-book page illustration for "The Moon Boots", page 9. Characters in this book: Luna, Dad. Setting: at home. Illustrate exactly what this page says: "Luna takes big, slow steps. "Why are you walking so funny?" asks Dad. "Because there is less gravity on the moon," says Luna." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-067-p10.png   (쪽 글: "You learned that from your book!" says Dad. On the moon, you can jump six times higher than on Earth.)
+Picture-book page illustration for "The Moon Boots", page 10. Characters in this book: Luna, Dad. Setting: at home. Illustrate exactly what this page says: ""You learned that from your book!" says Dad. On the moon, you can jump six times higher than on Earth." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-067-p11.png   (쪽 글: Luna looks down at the mud. Her moon boots make a deep footprint. "Will my footprint stay on the moon forever?" she asks.)
+Picture-book page illustration for "The Moon Boots", page 11. Characters in this book: Luna, Dad. Setting: at home. Illustrate exactly what this page says: "Luna looks down at the mud. Her moon boots make a deep footprint. "Will my footprint stay on the moon forever?" she asks." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-067-p12.png   (쪽 글: "Yes!" says Dad. "There is no wind or rain on the moon. The footprints the astronauts made long ago are still there.")
+Picture-book page illustration for "The Moon Boots", page 12. Characters in this book: Luna, Dad. Setting: at home. Illustrate exactly what this page says: ""Yes!" says Dad. "There is no wind or rain on the moon. The footprints the astronauts made long ago are still there."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-067-p13.png   (쪽 글: Luna looks up at the real moon in the sky. It is pale and round. "Someday I will go there for real," she says.)
+Picture-book page illustration for "The Moon Boots", page 13. Characters in this book: Luna, Dad. Setting: at home. Illustrate exactly what this page says: "Luna looks up at the real moon in the sky. It is pale and round. "Someday I will go there for real," she says." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-067-p14.png   (쪽 글: "I will put my footprint next to theirs." Dad puts his hand on her shoulder. "I believe you will.")
+Picture-book page illustration for "The Moon Boots", page 14. Characters in this book: Luna, Dad. Setting: at home. Illustrate exactly what this page says: ""I will put my footprint next to theirs." Dad puts his hand on her shoulder. "I believe you will."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-067-p15.png   (쪽 글: That night, Luna goes to bed with her moon boots on. Mom tries to take them off, but Luna is already fast asleep. She is dreaming of the moon.)
+Picture-book page illustration for "The Moon Boots", page 15. Characters in this book: Luna, Dad. Setting: at home. Illustrate exactly what this page says: "That night, Luna goes to bed with her moon boots on. Mom tries to take them off, but Luna is already fast asleep. She is dreaming of the moon." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-067-p16.png   (쪽 글: And in her dream, she is leaving footprints in the soft gray dust.)
+Picture-book page illustration for "The Moon Boots", page 16. Characters in this book: Luna, Dad. Setting: at home. Illustrate exactly what this page says: "And in her dream, she is leaving footprints in the soft gray dust." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

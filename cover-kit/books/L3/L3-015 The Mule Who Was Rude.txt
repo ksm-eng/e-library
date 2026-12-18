@@ -1,0 +1,49 @@
+The Mule Who Was Rude (L3-015) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-015.png
+Story: "The Mule Who Was Rude". Main characters: Luke the mule, farm animals. Setting: on a farm. Show this moment from the beginning of the story: Luke was rude to the other animals. Match these details from the first page: "Luke is a huge mule on Pete's farm. He is strong, but he is rude." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-015-p01.png   (쪽 글: Luke is a huge mule on Pete's farm. He is strong, but he is rude.)
+Picture-book page illustration for "The Mule Who Was Rude", page 1. Characters in this book: Luke the mule, farm animals. Setting: on a farm. Illustrate exactly what this page says: "Luke is a huge mule on Pete's farm. He is strong, but he is rude." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-015-p02.png   (쪽 글: "Get out of my way!" Luke yells at the cute little goat.)
+Picture-book page illustration for "The Mule Who Was Rude", page 2. Characters in this book: Luke the mule, farm animals. Setting: on a farm. Illustrate exactly what this page says: ""Get out of my way!" Luke yells at the cute little goat." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-015-p03.png   (쪽 글: He kicks dirt at the hens.)
+Picture-book page illustration for "The Mule Who Was Rude", page 3. Characters in this book: Luke the mule, farm animals. Setting: on a farm. Illustrate exactly what this page says: "He kicks dirt at the hens." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-015-p04.png   (쪽 글: The animals do not like Luke. When he comes, they run away.)
+Picture-book page illustration for "The Mule Who Was Rude", page 4. Characters in this book: Luke the mule, farm animals. Setting: on a farm. Illustrate exactly what this page says: "The animals do not like Luke. When he comes, they run away." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-015-p05.png   (쪽 글: Nobody plays with him.)
+Picture-book page illustration for "The Mule Who Was Rude", page 5. Characters in this book: Luke the mule, farm animals. Setting: on a farm. Illustrate exactly what this page says: "Nobody plays with him." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-015-p06.png   (쪽 글: One day, Luke sees the animals having a picnic by the pond. They laugh and share apples.)
+Picture-book page illustration for "The Mule Who Was Rude", page 6. Characters in this book: Luke the mule, farm animals. Setting: on a farm. Illustrate exactly what this page says: "One day, Luke sees the animals having a picnic by the pond. They laugh and share apples." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-015-p07.png   (쪽 글: Luke wants to join them. But they turn away.)
+Picture-book page illustration for "The Mule Who Was Rude", page 7. Characters in this book: Luke the mule, farm animals. Setting: on a farm. Illustrate exactly what this page says: "Luke wants to join them. But they turn away." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-015-p08.png   (쪽 글: Luke feels lonely. He hangs his head.)
+Picture-book page illustration for "The Mule Who Was Rude", page 8. Characters in this book: Luke the mule, farm animals. Setting: on a farm. Illustrate exactly what this page says: "Luke feels lonely. He hangs his head." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-015-p09.png   (쪽 글: Then the little goat comes over. "Why are you so rude, Luke?" she asks.)
+Picture-book page illustration for "The Mule Who Was Rude", page 9. Characters in this book: Luke the mule, farm animals. Setting: on a farm. Illustrate exactly what this page says: "Then the little goat comes over. "Why are you so rude, Luke?" she asks." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-015-p10.png   (쪽 글: "I did not know how to be nice," Luke says. "I am sorry.)
+Picture-book page illustration for "The Mule Who Was Rude", page 10. Characters in this book: Luke the mule, farm animals. Setting: on a farm. Illustrate exactly what this page says: ""I did not know how to be nice," Luke says. "I am sorry." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-015-p11.png   (쪽 글: I will use kind words now.")
+Picture-book page illustration for "The Mule Who Was Rude", page 11. Characters in this book: Luke the mule, farm animals. Setting: on a farm. Illustrate exactly what this page says: "I will use kind words now."" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-015-p12.png   (쪽 글: The goat smiles. "Then come and eat an apple with us.")
+Picture-book page illustration for "The Mule Who Was Rude", page 12. Characters in this book: Luke the mule, farm animals. Setting: on a farm. Illustrate exactly what this page says: "The goat smiles. "Then come and eat an apple with us."" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-015-p13.png   (쪽 글: From that day, Luke is a kind and gentle mule.)
+Picture-book page illustration for "The Mule Who Was Rude", page 13. Characters in this book: Luke the mule, farm animals. Setting: on a farm. Illustrate exactly what this page says: "From that day, Luke is a kind and gentle mule." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

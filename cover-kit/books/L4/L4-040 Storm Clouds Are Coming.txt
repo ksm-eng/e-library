@@ -1,0 +1,55 @@
+Storm Clouds Are Coming (L4-040) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-040.png
+Nonfiction book: "Storm Clouds Are Coming". Topic: storm clouds. Show an inviting scene that explains: Storm clouds grow tall and dark. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-040-p01.png   (쪽 글: Have you ever seen the sky turn dark in the middle of the day? Big gray clouds roll in. The wind starts to blow.)
+Picture-book page illustration for "Storm Clouds Are Coming", page 1. Topic: storm clouds. Illustrate exactly what this page says: "Have you ever seen the sky turn dark in the middle of the day? Big gray clouds roll in. The wind starts to blow." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-040-p02.png   (쪽 글: You hear a rumble far away. A storm is coming!)
+Picture-book page illustration for "Storm Clouds Are Coming", page 2. Topic: storm clouds. Illustrate exactly what this page says: "You hear a rumble far away. A storm is coming!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-040-p03.png   (쪽 글: Storm clouds are called thunderclouds. They start on hot, sticky days. The sun warms the ground.)
+Picture-book page illustration for "Storm Clouds Are Coming", page 3. Topic: storm clouds. Illustrate exactly what this page says: "Storm clouds are called thunderclouds. They start on hot, sticky days. The sun warms the ground." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-040-p04.png   (쪽 글: Warm, wet air rises up into the sky, like steam from a hot pot.)
+Picture-book page illustration for "Storm Clouds Are Coming", page 4. Topic: storm clouds. Illustrate exactly what this page says: "Warm, wet air rises up into the sky, like steam from a hot pot." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-040-p05.png   (쪽 글: As the warm air goes higher, it cools down. The water in the air turns into tiny drops. The drops make a cloud.)
+Picture-book page illustration for "Storm Clouds Are Coming", page 5. Topic: storm clouds. Illustrate exactly what this page says: "As the warm air goes higher, it cools down. The water in the air turns into tiny drops. The drops make a cloud." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-040-p06.png   (쪽 글: On stormy days, the warm air keeps rising very fast. The cloud grows taller and taller, like a tower. Some thunderclouds are taller than mountains!)
+Picture-book page illustration for "Storm Clouds Are Coming", page 6. Topic: storm clouds. Illustrate exactly what this page says: "On stormy days, the warm air keeps rising very fast. The cloud grows taller and taller, like a tower. Some thunderclouds are taller than mountains!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-040-p07.png   (쪽 글: Inside the cloud, it is very windy. The drops of water and bits of ice bump into each other. This bumping makes electricity, a kind of power.)
+Picture-book page illustration for "Storm Clouds Are Coming", page 7. Topic: storm clouds. Illustrate exactly what this page says: "Inside the cloud, it is very windy. The drops of water and bits of ice bump into each other. This bumping makes electricity, a kind of power." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-040-p08.png   (쪽 글: When there is too much, it jumps out as lightning!)
+Picture-book page illustration for "Storm Clouds Are Coming", page 8. Topic: storm clouds. Illustrate exactly what this page says: "When there is too much, it jumps out as lightning!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-040-p09.png   (쪽 글: Lightning is very hot. It heats the air around it so fast that the air explodes. That loud boom is thunder.)
+Picture-book page illustration for "Storm Clouds Are Coming", page 9. Topic: storm clouds. Illustrate exactly what this page says: "Lightning is very hot. It heats the air around it so fast that the air explodes. That loud boom is thunder." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-040-p10.png   (쪽 글: Because light moves faster than sound, we see lightning before we hear thunder.)
+Picture-book page illustration for "Storm Clouds Are Coming", page 10. Topic: storm clouds. Illustrate exactly what this page says: "Because light moves faster than sound, we see lightning before we hear thunder." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-040-p11.png   (쪽 글: You can tell how far away a storm is. When you see a flash, count the seconds until you hear the thunder. Every five seconds means the storm is about one mile away.)
+Picture-book page illustration for "Storm Clouds Are Coming", page 11. Topic: storm clouds. Illustrate exactly what this page says: "You can tell how far away a storm is. When you see a flash, count the seconds until you hear the thunder. Every five seconds means the storm is about one mile away." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-040-p12.png   (쪽 글: Storms can be dangerous. If you hear thunder, go inside a building or a car right away. Stay away from windows, water and tall trees.)
+Picture-book page illustration for "Storm Clouds Are Coming", page 12. Topic: storm clouds. Illustrate exactly what this page says: "Storms can be dangerous. If you hear thunder, go inside a building or a car right away. Stay away from windows, water and tall trees." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-040-p13.png   (쪽 글: Do not use anything that plugs into the wall.)
+Picture-book page illustration for "Storm Clouds Are Coming", page 13. Topic: storm clouds. Illustrate exactly what this page says: "Do not use anything that plugs into the wall." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-040-p14.png   (쪽 글: After a storm passes, the air often smells fresh and clean. Sometimes, there is a rainbow. Storms can be scary, but they also bring rain that plants and animals need.)
+Picture-book page illustration for "Storm Clouds Are Coming", page 14. Topic: storm clouds. Illustrate exactly what this page says: "After a storm passes, the air often smells fresh and clean. Sometimes, there is a rainbow. Storms can be scary, but they also bring rain that plants and animals need." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-040-p15.png   (쪽 글: Now you know the story of the storm!)
+Picture-book page illustration for "Storm Clouds Are Coming", page 15. Topic: storm clouds. Illustrate exactly what this page says: "Now you know the story of the storm!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

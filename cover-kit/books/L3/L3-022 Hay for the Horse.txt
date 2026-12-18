@@ -1,0 +1,55 @@
+Hay for the Horse (L3-022) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-022.png
+Story: "Hay for the Horse". Main characters: Daisy, the horse. Setting: on a farm. Show this moment from the beginning of the story: A storm was coming. Match these details from the first page: "Daisy lives on a farm. Every day she feeds hay to Bay, the big brown horse." Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-022-p01.png   (쪽 글: Daisy lives on a farm. Every day she feeds hay to Bay, the big brown horse.)
+Picture-book page illustration for "Hay for the Horse", page 1. Characters in this book: Daisy, the horse. Setting: on a farm. Illustrate exactly what this page says: "Daisy lives on a farm. Every day she feeds hay to Bay, the big brown horse." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-022-p02.png   (쪽 글: Bay waits for her by the gate. He neighs when he sees her.)
+Picture-book page illustration for "Hay for the Horse", page 2. Characters in this book: Daisy, the horse. Setting: on a farm. Illustrate exactly what this page says: "Bay waits for her by the gate. He neighs when he sees her." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-022-p03.png   (쪽 글: "Here is your hay, Bay," she says.)
+Picture-book page illustration for "Hay for the Horse", page 3. Characters in this book: Daisy, the horse. Setting: on a farm. Illustrate exactly what this page says: ""Here is your hay, Bay," she says." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-022-p04.png   (쪽 글: One day, the sky turns gray. The wind blows hard.)
+Picture-book page illustration for "Hay for the Horse", page 4. Characters in this book: Daisy, the horse. Setting: on a farm. Illustrate exactly what this page says: "One day, the sky turns gray. The wind blows hard." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-022-p05.png   (쪽 글: Thunder rumbles far away.)
+Picture-book page illustration for "Hay for the Horse", page 5. Characters in this book: Daisy, the horse. Setting: on a farm. Illustrate exactly what this page says: "Thunder rumbles far away." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-022-p06.png   (쪽 글: "A storm is coming," says Dad. "We must get Bay into the barn.")
+Picture-book page illustration for "Hay for the Horse", page 6. Characters in this book: Daisy, the horse. Setting: on a farm. Illustrate exactly what this page says: ""A storm is coming," says Dad. "We must get Bay into the barn."" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-022-p07.png   (쪽 글: But Bay is scared. He will not move.)
+Picture-book page illustration for "Hay for the Horse", page 7. Characters in this book: Daisy, the horse. Setting: on a farm. Illustrate exactly what this page says: "But Bay is scared. He will not move." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-022-p08.png   (쪽 글: Daisy takes a bunch of hay. She holds it out. "Come, Bay.)
+Picture-book page illustration for "Hay for the Horse", page 8. Characters in this book: Daisy, the horse. Setting: on a farm. Illustrate exactly what this page says: "Daisy takes a bunch of hay. She holds it out. "Come, Bay." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-022-p09.png   (쪽 글: Stay with me," she says in a soft voice.)
+Picture-book page illustration for "Hay for the Horse", page 9. Characters in this book: Daisy, the horse. Setting: on a farm. Illustrate exactly what this page says: "Stay with me," she says in a soft voice." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-022-p10.png   (쪽 글: Bay sniffs the hay. He takes one step, then two.)
+Picture-book page illustration for "Hay for the Horse", page 10. Characters in this book: Daisy, the horse. Setting: on a farm. Illustrate exactly what this page says: "Bay sniffs the hay. He takes one step, then two." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-022-p11.png   (쪽 글: Daisy walks slowly to the barn. Bay follows her.)
+Picture-book page illustration for "Hay for the Horse", page 11. Characters in this book: Daisy, the horse. Setting: on a farm. Illustrate exactly what this page says: "Daisy walks slowly to the barn. Bay follows her." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-022-p12.png   (쪽 글: Just as Bay gets in, the rain pours down. Daisy shuts the barn door.)
+Picture-book page illustration for "Hay for the Horse", page 12. Characters in this book: Daisy, the horse. Setting: on a farm. Illustrate exactly what this page says: "Just as Bay gets in, the rain pours down. Daisy shuts the barn door." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-022-p13.png   (쪽 글: Bay is safe and dry.)
+Picture-book page illustration for "Hay for the Horse", page 13. Characters in this book: Daisy, the horse. Setting: on a farm. Illustrate exactly what this page says: "Bay is safe and dry." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-022-p14.png   (쪽 글: Dad pats Daisy on the back. "You did a great job today," he says.)
+Picture-book page illustration for "Hay for the Horse", page 14. Characters in this book: Daisy, the horse. Setting: on a farm. Illustrate exactly what this page says: "Dad pats Daisy on the back. "You did a great job today," he says." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-022-p15.png   (쪽 글: Bay munches his hay.)
+Picture-book page illustration for "Hay for the Horse", page 15. Characters in this book: Daisy, the horse. Setting: on a farm. Illustrate exactly what this page says: "Bay munches his hay." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

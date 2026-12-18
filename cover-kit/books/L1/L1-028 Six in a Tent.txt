@@ -1,0 +1,55 @@
+Six in a Tent (L1-028) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-028.png
+Story: "Six in a Tent". Main characters: six friends. Setting: in a tent. Show this moment from the beginning of the story: The tent was too small for six. Match these details from the first page: "Six kids get a tent." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-028-p01.png   (쪽 글: Six kids get a tent.)
+Picture-book page illustration for "Six in a Tent", page 1. Characters in this book: six friends. Setting: in a tent. Illustrate exactly what this page says: "Six kids get a tent." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-028-p02.png   (쪽 글: It is a big tent.)
+Picture-book page illustration for "Six in a Tent", page 2. Characters in this book: six friends. Setting: in a tent. Illustrate exactly what this page says: "It is a big tent." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-028-p03.png   (쪽 글: Jim gets in.)
+Picture-book page illustration for "Six in a Tent", page 3. Characters in this book: six friends. Setting: in a tent. Illustrate exactly what this page says: "Jim gets in." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-028-p04.png   (쪽 글: Lin gets in. It fits.)
+Picture-book page illustration for "Six in a Tent", page 4. Characters in this book: six friends. Setting: in a tent. Illustrate exactly what this page says: "Lin gets in. It fits." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-028-p05.png   (쪽 글: Meg gets in.)
+Picture-book page illustration for "Six in a Tent", page 5. Characters in this book: six friends. Setting: in a tent. Illustrate exactly what this page says: "Meg gets in." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-028-p06.png   (쪽 글: Ben gets in.)
+Picture-book page illustration for "Six in a Tent", page 6. Characters in this book: six friends. Setting: in a tent. Illustrate exactly what this page says: "Ben gets in." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-028-p07.png   (쪽 글: It is a bit snug.)
+Picture-book page illustration for "Six in a Tent", page 7. Characters in this book: six friends. Setting: in a tent. Illustrate exactly what this page says: "It is a bit snug." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-028-p08.png   (쪽 글: Kim gets in.)
+Picture-book page illustration for "Six in a Tent", page 8. Characters in this book: six friends. Setting: in a tent. Illustrate exactly what this page says: "Kim gets in." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-028-p09.png   (쪽 글: It can not fit.)
+Picture-book page illustration for "Six in a Tent", page 9. Characters in this book: six friends. Setting: in a tent. Illustrate exactly what this page says: "It can not fit." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-028-p10.png   (쪽 글: Rip! Flop!)
+Picture-book page illustration for "Six in a Tent", page 10. Characters in this book: six friends. Setting: in a tent. Illustrate exactly what this page says: "Rip! Flop!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L1-028-p11.png   (쪽 글: The tent is flat.)
+Picture-book page illustration for "Six in a Tent", page 11. Characters in this book: six friends. Setting: in a tent. Illustrate exactly what this page says: "The tent is flat." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L1-028-p12.png   (쪽 글: Six kids sit in a lump.)
+Picture-book page illustration for "Six in a Tent", page 12. Characters in this book: six friends. Setting: in a tent. Illustrate exactly what this page says: "Six kids sit in a lump." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L1-028-p13.png   (쪽 글: The kids look up.)
+Picture-book page illustration for "Six in a Tent", page 13. Characters in this book: six friends. Setting: in a tent. Illustrate exactly what this page says: "The kids look up." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[14쪽] 파일 이름: L1-028-p14.png   (쪽 글: Lots of stars!)
+Picture-book page illustration for "Six in a Tent", page 14. Characters in this book: six friends. Setting: in a tent. Illustrate exactly what this page says: "Lots of stars!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[15쪽] 파일 이름: L1-028-p15.png   (쪽 글: "No tent is fun!")
+Picture-book page illustration for "Six in a Tent", page 15. Characters in this book: six friends. Setting: in a tent. Illustrate exactly what this page says: ""No tent is fun!"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

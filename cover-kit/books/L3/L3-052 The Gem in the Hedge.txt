@@ -1,0 +1,55 @@
+The Gem in the Hedge (L3-052) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-052.png
+Story: "The Gem in the Hedge". Main characters: Gina the rabbit, a magpie. Setting: in a hedge. Show this moment from the beginning of the story: Gina found a shiny gem. Match these details from the first page: "Gina is a rabbit. She lives by a big hedge at the edge of a farm." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-052-p01.png   (쪽 글: Gina is a rabbit. She lives by a big hedge at the edge of a farm.)
+Picture-book page illustration for "The Gem in the Hedge", page 1. Characters in this book: Gina the rabbit, a magpie. Setting: in a hedge. Illustrate exactly what this page says: "Gina is a rabbit. She lives by a big hedge at the edge of a farm." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-052-p02.png   (쪽 글: One day, Gina sees something shine in the hedge. She hops over.)
+Picture-book page illustration for "The Gem in the Hedge", page 2. Characters in this book: Gina the rabbit, a magpie. Setting: in a hedge. Illustrate exactly what this page says: "One day, Gina sees something shine in the hedge. She hops over." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-052-p03.png   (쪽 글: It is a red gem! It is huge and bright.)
+Picture-book page illustration for "The Gem in the Hedge", page 3. Characters in this book: Gina the rabbit, a magpie. Setting: in a hedge. Illustrate exactly what this page says: "It is a red gem! It is huge and bright." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-052-p04.png   (쪽 글: "This gem is mine now," she says. She takes it home.)
+Picture-book page illustration for "The Gem in the Hedge", page 4. Characters in this book: Gina the rabbit, a magpie. Setting: in a hedge. Illustrate exactly what this page says: ""This gem is mine now," she says. She takes it home." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-052-p05.png   (쪽 글: She puts it by her bed.)
+Picture-book page illustration for "The Gem in the Hedge", page 5. Characters in this book: Gina the rabbit, a magpie. Setting: in a hedge. Illustrate exactly what this page says: "She puts it by her bed." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-052-p06.png   (쪽 글: The next day, Gina hears a magpie crying. "My gem!)
+Picture-book page illustration for "The Gem in the Hedge", page 6. Characters in this book: Gina the rabbit, a magpie. Setting: in a hedge. Illustrate exactly what this page says: "The next day, Gina hears a magpie crying. "My gem!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-052-p07.png   (쪽 글: My red gem is gone!" The magpie looks so sad.)
+Picture-book page illustration for "The Gem in the Hedge", page 7. Characters in this book: Gina the rabbit, a magpie. Setting: in a hedge. Illustrate exactly what this page says: "My red gem is gone!" The magpie looks so sad." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-052-p08.png   (쪽 글: Gina looks at the gem. She looks at the magpie.)
+Picture-book page illustration for "The Gem in the Hedge", page 8. Characters in this book: Gina the rabbit, a magpie. Setting: in a hedge. Illustrate exactly what this page says: "Gina looks at the gem. She looks at the magpie." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-052-p09.png   (쪽 글: She feels a lump in her throat.)
+Picture-book page illustration for "The Gem in the Hedge", page 9. Characters in this book: Gina the rabbit, a magpie. Setting: in a hedge. Illustrate exactly what this page says: "She feels a lump in her throat." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-052-p10.png   (쪽 글: Gina hops to the magpie. "I found this in the hedge," she says.)
+Picture-book page illustration for "The Gem in the Hedge", page 10. Characters in this book: Gina the rabbit, a magpie. Setting: in a hedge. Illustrate exactly what this page says: "Gina hops to the magpie. "I found this in the hedge," she says." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-052-p11.png   (쪽 글: "I did not know it was yours.")
+Picture-book page illustration for "The Gem in the Hedge", page 11. Characters in this book: Gina the rabbit, a magpie. Setting: in a hedge. Illustrate exactly what this page says: ""I did not know it was yours."" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-052-p12.png   (쪽 글: The magpie is so happy. "I keep it in my nest at the top of the hedge.)
+Picture-book page illustration for "The Gem in the Hedge", page 12. Characters in this book: Gina the rabbit, a magpie. Setting: in a hedge. Illustrate exactly what this page says: "The magpie is so happy. "I keep it in my nest at the top of the hedge." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-052-p13.png   (쪽 글: It must have fallen.")
+Picture-book page illustration for "The Gem in the Hedge", page 13. Characters in this book: Gina the rabbit, a magpie. Setting: in a hedge. Illustrate exactly what this page says: "It must have fallen."" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-052-p14.png   (쪽 글: The magpie gives Gina a gift. It is a page from an old book with a picture of a rabbit on it.)
+Picture-book page illustration for "The Gem in the Hedge", page 14. Characters in this book: Gina the rabbit, a magpie. Setting: in a hedge. Illustrate exactly what this page says: "The magpie gives Gina a gift. It is a page from an old book with a picture of a rabbit on it." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-052-p15.png   (쪽 글: Gina loves it more than any gem.)
+Picture-book page illustration for "The Gem in the Hedge", page 15. Characters in this book: Gina the rabbit, a magpie. Setting: in a hedge. Illustrate exactly what this page says: "Gina loves it more than any gem." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

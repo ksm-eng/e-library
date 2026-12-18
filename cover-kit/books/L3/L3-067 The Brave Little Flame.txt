@@ -1,0 +1,58 @@
+The Brave Little Flame (L3-067) 그림 요청문 · 표지 1장 + 내지 16장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-067.png
+Story: "The Brave Little Flame". Main characters: a little flame, the family. Setting: at home in a blackout. Show this moment from the beginning of the story: The power went out. Match these details from the first page: "In a drawer, there is a little candle. It has never been lit." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-067-p01.png   (쪽 글: In a drawer, there is a little candle. It has never been lit.)
+Picture-book page illustration for "The Brave Little Flame", page 1. Characters in this book: a little flame, the family. Setting: at home in a blackout. Illustrate exactly what this page says: "In a drawer, there is a little candle. It has never been lit." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-067-p02.png   (쪽 글: "Nobody needs me," it thinks. "The lamps are so bright.")
+Picture-book page illustration for "The Brave Little Flame", page 2. Characters in this book: a little flame, the family. Setting: at home in a blackout. Illustrate exactly what this page says: ""Nobody needs me," it thinks. "The lamps are so bright."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-067-p03.png   (쪽 글: One night, a big storm came. The wind howled.)
+Picture-book page illustration for "The Brave Little Flame", page 3. Characters in this book: a little flame, the family. Setting: at home in a blackout. Illustrate exactly what this page says: "One night, a big storm came. The wind howled." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-067-p04.png   (쪽 글: Then all the lamps went out. The house was dark.)
+Picture-book page illustration for "The Brave Little Flame", page 4. Characters in this book: a little flame, the family. Setting: at home in a blackout. Illustrate exactly what this page says: "Then all the lamps went out. The house was dark." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-067-p05.png   (쪽 글: "I cannot see!" said Kate. "Where is the flashlight?" asked Dad.)
+Picture-book page illustration for "The Brave Little Flame", page 5. Characters in this book: a little flame, the family. Setting: at home in a blackout. Illustrate exactly what this page says: ""I cannot see!" said Kate. "Where is the flashlight?" asked Dad." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-067-p06.png   (쪽 글: But the flashlight had no power.)
+Picture-book page illustration for "The Brave Little Flame", page 6. Characters in this book: a little flame, the family. Setting: at home in a blackout. Illustrate exactly what this page says: "But the flashlight had no power." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-067-p07.png   (쪽 글: Mom opened the drawer. She found the little candle.)
+Picture-book page illustration for "The Brave Little Flame", page 7. Characters in this book: a little flame, the family. Setting: at home in a blackout. Illustrate exactly what this page says: "Mom opened the drawer. She found the little candle." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-067-p08.png   (쪽 글: She lit it with a match. A small flame came to life.)
+Picture-book page illustration for "The Brave Little Flame", page 8. Characters in this book: a little flame, the family. Setting: at home in a blackout. Illustrate exactly what this page says: "She lit it with a match. A small flame came to life." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-067-p09.png   (쪽 글: The flame was tiny, but it was brave. It stood up tall.)
+Picture-book page illustration for "The Brave Little Flame", page 9. Characters in this book: a little flame, the family. Setting: at home in a blackout. Illustrate exactly what this page says: "The flame was tiny, but it was brave. It stood up tall." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-067-p10.png   (쪽 글: It gave off a warm, gold light.)
+Picture-book page illustration for "The Brave Little Flame", page 10. Characters in this book: a little flame, the family. Setting: at home in a blackout. Illustrate exactly what this page says: "It gave off a warm, gold light." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-067-p11.png   (쪽 글: The family sat around the candle. They told stories.)
+Picture-book page illustration for "The Brave Little Flame", page 11. Characters in this book: a little flame, the family. Setting: at home in a blackout. Illustrate exactly what this page says: "The family sat around the candle. They told stories." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-067-p12.png   (쪽 글: They played shadow games on the wall. Kate made a duck shape.)
+Picture-book page illustration for "The Brave Little Flame", page 12. Characters in this book: a little flame, the family. Setting: at home in a blackout. Illustrate exactly what this page says: "They played shadow games on the wall. Kate made a duck shape." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-067-p13.png   (쪽 글: Dad made a snake.)
+Picture-book page illustration for "The Brave Little Flame", page 13. Characters in this book: a little flame, the family. Setting: at home in a blackout. Illustrate exactly what this page says: "Dad made a snake." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-067-p14.png   (쪽 글: "This is more fun than the lamps," said Kate. The flame danced and glowed.)
+Picture-book page illustration for "The Brave Little Flame", page 14. Characters in this book: a little flame, the family. Setting: at home in a blackout. Illustrate exactly what this page says: ""This is more fun than the lamps," said Kate. The flame danced and glowed." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-067-p15.png   (쪽 글: When the lights came back on, Mom blew the candle out. But she kept it close.)
+Picture-book page illustration for "The Brave Little Flame", page 15. Characters in this book: a little flame, the family. Setting: at home in a blackout. Illustrate exactly what this page says: "When the lights came back on, Mom blew the candle out. But she kept it close." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-067-p16.png   (쪽 글: "For the next storm," she said. The little candle felt proud.)
+Picture-book page illustration for "The Brave Little Flame", page 16. Characters in this book: a little flame, the family. Setting: at home in a blackout. Illustrate exactly what this page says: ""For the next storm," she said. The little candle felt proud." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

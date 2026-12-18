@@ -1,0 +1,61 @@
+The Fair Share (L4-032) 그림 요청문 · 표지 1장 + 내지 17장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-032.png
+Story: "The Fair Share". Main characters: a brother and sister, Grandma. Setting: at home. Show this moment from the beginning of the story: They fought about sharing a cake. Match these details from the first page: "Grandma baked a big chocolate cake. "You two can share the last piece," she says to Blair and Jared. But the twins do not like to share." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-032-p01.png   (쪽 글: Grandma baked a big chocolate cake. "You two can share the last piece," she says to Blair and Jared. But the twins do not like to share.)
+Picture-book page illustration for "The Fair Share", page 1. Characters in this book: a brother and sister, Grandma. Setting: at home. Illustrate exactly what this page says: "Grandma baked a big chocolate cake. "You two can share the last piece," she says to Blair and Jared. But the twins do not like to share." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-032-p02.png   (쪽 글: They always fight about who gets more.)
+Picture-book page illustration for "The Fair Share", page 2. Characters in this book: a brother and sister, Grandma. Setting: at home. Illustrate exactly what this page says: "They always fight about who gets more." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-032-p03.png   (쪽 글: "I will cut it," says Jared. He takes a knife. But Blair shouts, "No!)
+Picture-book page illustration for "The Fair Share", page 3. Characters in this book: a brother and sister, Grandma. Setting: at home. Illustrate exactly what this page says: ""I will cut it," says Jared. He takes a knife. But Blair shouts, "No!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-032-p04.png   (쪽 글: You will make your piece bigger!" Jared frowns. "Then you cut it.")
+Picture-book page illustration for "The Fair Share", page 4. Characters in this book: a brother and sister, Grandma. Setting: at home. Illustrate exactly what this page says: "You will make your piece bigger!" Jared frowns. "Then you cut it."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-032-p05.png   (쪽 글: "No," says Jared. "Then you will cut yours bigger!")
+Picture-book page illustration for "The Fair Share", page 5. Characters in this book: a brother and sister, Grandma. Setting: at home. Illustrate exactly what this page says: ""No," says Jared. "Then you will cut yours bigger!"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-032-p06.png   (쪽 글: They argue and argue. They grab the plate. The cake almost falls on the floor.)
+Picture-book page illustration for "The Fair Share", page 6. Characters in this book: a brother and sister, Grandma. Setting: at home. Illustrate exactly what this page says: "They argue and argue. They grab the plate. The cake almost falls on the floor." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-032-p07.png   (쪽 글: Grandma comes into the kitchen. She sits down on a chair and folds her hands. "Let me tell you a fair way to share," she says.)
+Picture-book page illustration for "The Fair Share", page 7. Characters in this book: a brother and sister, Grandma. Setting: at home. Illustrate exactly what this page says: "Grandma comes into the kitchen. She sits down on a chair and folds her hands. "Let me tell you a fair way to share," she says." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-032-p08.png   (쪽 글: "One of you cuts the cake into two pieces," says Grandma. "The other one picks first." The twins stare at her.)
+Picture-book page illustration for "The Fair Share", page 8. Characters in this book: a brother and sister, Grandma. Setting: at home. Illustrate exactly what this page says: ""One of you cuts the cake into two pieces," says Grandma. "The other one picks first." The twins stare at her." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-032-p09.png   (쪽 글: Blair thinks about it. "So if Jared cuts, I get to pick first?" Grandma nods.)
+Picture-book page illustration for "The Fair Share", page 9. Characters in this book: a brother and sister, Grandma. Setting: at home. Illustrate exactly what this page says: "Blair thinks about it. "So if Jared cuts, I get to pick first?" Grandma nods." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-032-p10.png   (쪽 글: Jared takes the knife. Now he is very careful. He looks at the cake from every side.)
+Picture-book page illustration for "The Fair Share", page 10. Characters in this book: a brother and sister, Grandma. Setting: at home. Illustrate exactly what this page says: "Jared takes the knife. Now he is very careful. He looks at the cake from every side." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-032-p11.png   (쪽 글: He measures with his eyes. He cuts slowly, right down the middle. The two pieces look exactly the same.)
+Picture-book page illustration for "The Fair Share", page 11. Characters in this book: a brother and sister, Grandma. Setting: at home. Illustrate exactly what this page says: "He measures with his eyes. He cuts slowly, right down the middle. The two pieces look exactly the same." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-032-p12.png   (쪽 글: "Why are you being so careful?" asks Blair. Jared laughs. "Because if one piece is bigger, you will take it!)
+Picture-book page illustration for "The Fair Share", page 12. Characters in this book: a brother and sister, Grandma. Setting: at home. Illustrate exactly what this page says: ""Why are you being so careful?" asks Blair. Jared laughs. "Because if one piece is bigger, you will take it!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-032-p13.png   (쪽 글: So I have to make them equal." Blair compares the pieces. She cannot tell which is bigger.)
+Picture-book page illustration for "The Fair Share", page 13. Characters in this book: a brother and sister, Grandma. Setting: at home. Illustrate exactly what this page says: "So I have to make them equal." Blair compares the pieces. She cannot tell which is bigger." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-032-p14.png   (쪽 글: Blair picks one. Jared gets the other. They eat their cake at the same time.)
+Picture-book page illustration for "The Fair Share", page 14. Characters in this book: a brother and sister, Grandma. Setting: at home. Illustrate exactly what this page says: "Blair picks one. Jared gets the other. They eat their cake at the same time." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-032-p15.png   (쪽 글: "This is the best way to share," says Blair with chocolate on her chin. "It is fair for both of us.")
+Picture-book page illustration for "The Fair Share", page 15. Characters in this book: a brother and sister, Grandma. Setting: at home. Illustrate exactly what this page says: ""This is the best way to share," says Blair with chocolate on her chin. "It is fair for both of us."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-032-p16.png   (쪽 글: From then on, the twins use Grandma's rule for everything. When they share a pair of pears, a bag of chips or even the TV, one splits and one picks.)
+Picture-book page illustration for "The Fair Share", page 16. Characters in this book: a brother and sister, Grandma. Setting: at home. Illustrate exactly what this page says: "From then on, the twins use Grandma's rule for everything. When they share a pair of pears, a bag of chips or even the TV, one splits and one picks." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-032-p17.png   (쪽 글: And Grandma has a lot less fighting to listen to.)
+Picture-book page illustration for "The Fair Share", page 17. Characters in this book: a brother and sister, Grandma. Setting: at home. Illustrate exactly what this page says: "And Grandma has a lot less fighting to listen to." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,55 @@
+The Mud Truck (L2-049) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-049.png
+Story: "The Mud Truck". Main characters: farm animals. Setting: on a farm. Show this moment from the beginning of the story: The truck got stuck in mud. Match these details from the first page: "Farmer Trish has a big blue truck." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-049-p01.png   (쪽 글: Farmer Trish has a big blue truck.)
+Picture-book page illustration for "The Mud Truck", page 1. Characters in this book: farm animals. Setting: on a farm. Illustrate exactly what this page says: "Farmer Trish has a big blue truck." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-049-p02.png   (쪽 글: One wet day, the truck gets stuck in the mud!)
+Picture-book page illustration for "The Mud Truck", page 2. Characters in this book: farm animals. Setting: on a farm. Illustrate exactly what this page says: "One wet day, the truck gets stuck in the mud!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-049-p03.png   (쪽 글: Vroom! The wheels spin.)
+Picture-book page illustration for "The Mud Truck", page 3. Characters in this book: farm animals. Setting: on a farm. Illustrate exactly what this page says: "Vroom! The wheels spin." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-049-p04.png   (쪽 글: Mud flicks up. But the truck is still stuck.)
+Picture-book page illustration for "The Mud Truck", page 4. Characters in this book: farm animals. Setting: on a farm. Illustrate exactly what this page says: "Mud flicks up. But the truck is still stuck." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-049-p05.png   (쪽 글: The pig pushes. The sheep push.)
+Picture-book page illustration for "The Mud Truck", page 5. Characters in this book: farm animals. Setting: on a farm. Illustrate exactly what this page says: "The pig pushes. The sheep push." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-049-p06.png   (쪽 글: The duck pushes. Grunt! Baa! Quack!)
+Picture-book page illustration for "The Mud Truck", page 6. Characters in this book: farm animals. Setting: on a farm. Illustrate exactly what this page says: "The duck pushes. Grunt! Baa! Quack!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-049-p07.png   (쪽 글: The truck does not budge.)
+Picture-book page illustration for "The Mud Truck", page 7. Characters in this book: farm animals. Setting: on a farm. Illustrate exactly what this page says: "The truck does not budge." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-049-p08.png   (쪽 글: Then the hen clucks. "Sticks!)
+Picture-book page illustration for "The Mud Truck", page 8. Characters in this book: farm animals. Setting: on a farm. Illustrate exactly what this page says: "Then the hen clucks. "Sticks!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-049-p09.png   (쪽 글: Put sticks in the mud!")
+Picture-book page illustration for "The Mud Truck", page 9. Characters in this book: farm animals. Setting: on a farm. Illustrate exactly what this page says: "Put sticks in the mud!"" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-049-p10.png   (쪽 글: The animals rush off. They bring back sticks and twigs and branches.)
+Picture-book page illustration for "The Mud Truck", page 10. Characters in this book: farm animals. Setting: on a farm. Illustrate exactly what this page says: "The animals rush off. They bring back sticks and twigs and branches." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-049-p11.png   (쪽 글: They stack them in front of the wheels.)
+Picture-book page illustration for "The Mud Truck", page 11. Characters in this book: farm animals. Setting: on a farm. Illustrate exactly what this page says: "They stack them in front of the wheels." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L2-049-p12.png   (쪽 글: Vroom! The wheels grip the sticks. Crunch, crunch!)
+Picture-book page illustration for "The Mud Truck", page 12. Characters in this book: farm animals. Setting: on a farm. Illustrate exactly what this page says: "Vroom! The wheels grip the sticks. Crunch, crunch!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L2-049-p13.png   (쪽 글: The truck rolls up and out of the mud!)
+Picture-book page illustration for "The Mud Truck", page 13. Characters in this book: farm animals. Setting: on a farm. Illustrate exactly what this page says: "The truck rolls up and out of the mud!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[14쪽] 파일 이름: L2-049-p14.png   (쪽 글: Farmer Trish cheers. "Trust a hen to think of it!")
+Picture-book page illustration for "The Mud Truck", page 14. Characters in this book: farm animals. Setting: on a farm. Illustrate exactly what this page says: "Farmer Trish cheers. "Trust a hen to think of it!"" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[15쪽] 파일 이름: L2-049-p15.png   (쪽 글: The hen gets the front seat in the truck.)
+Picture-book page illustration for "The Mud Truck", page 15. Characters in this book: farm animals. Setting: on a farm. Illustrate exactly what this page says: "The hen gets the front seat in the truck." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

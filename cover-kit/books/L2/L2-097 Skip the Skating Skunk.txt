@@ -1,0 +1,52 @@
+Skip the Skating Skunk (L2-097) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-097.png
+Story: "Skip the Skating Skunk". Main characters: Skip the skunk. Setting: on the ice. Show this moment from the beginning of the story: Skip kept falling when skating. Match these details from the first page: "Skip is a skunk. It is winter." Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-097-p01.png   (쪽 글: Skip is a skunk. It is winter.)
+Picture-book page illustration for "Skip the Skating Skunk", page 1. Characters in this book: Skip the skunk. Setting: on the ice. Illustrate exactly what this page says: "Skip is a skunk. It is winter." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-097-p02.png   (쪽 글: The pond is frozen. The other animals skate on the ice. Swish! Spin!)
+Picture-book page illustration for "Skip the Skating Skunk", page 2. Characters in this book: Skip the skunk. Setting: on the ice. Illustrate exactly what this page says: "The pond is frozen. The other animals skate on the ice. Swish! Spin!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-097-p03.png   (쪽 글: Skip steps on the ice. Slip! Plop!)
+Picture-book page illustration for "Skip the Skating Skunk", page 3. Characters in this book: Skip the skunk. Setting: on the ice. Illustrate exactly what this page says: "Skip steps on the ice. Slip! Plop!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-097-p04.png   (쪽 글: He is on his back. "Ouch!")
+Picture-book page illustration for "Skip the Skating Skunk", page 4. Characters in this book: Skip the skunk. Setting: on the ice. Illustrate exactly what this page says: "He is on his back. "Ouch!"" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-097-p05.png   (쪽 글: He gets up. He is on his nose.)
+Picture-book page illustration for "Skip the Skating Skunk", page 5. Characters in this book: Skip the skunk. Setting: on the ice. Illustrate exactly what this page says: "He gets up. He is on his nose." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-097-p06.png   (쪽 글: The rabbits giggle.)
+Picture-book page illustration for "Skip the Skating Skunk", page 6. Characters in this book: Skip the skunk. Setting: on the ice. Illustrate exactly what this page says: "The rabbits giggle." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-097-p07.png   (쪽 글: Skip sits on the bank. He is glum.)
+Picture-book page illustration for "Skip the Skating Skunk", page 7. Characters in this book: Skip the skunk. Setting: on the ice. Illustrate exactly what this page says: "Skip sits on the bank. He is glum." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-097-p08.png   (쪽 글: Then a gust of wind lifts his big fluffy tail. It sticks out like a flag.)
+Picture-book page illustration for "Skip the Skating Skunk", page 8. Characters in this book: Skip the skunk. Setting: on the ice. Illustrate exactly what this page says: "Then a gust of wind lifts his big fluffy tail. It sticks out like a flag." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-097-p09.png   (쪽 글: Skip thinks. He steps on the ice.)
+Picture-book page illustration for "Skip the Skating Skunk", page 9. Characters in this book: Skip the skunk. Setting: on the ice. Illustrate exactly what this page says: "Skip thinks. He steps on the ice." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-097-p10.png   (쪽 글: He holds his tail up high and still. It helps him stand straight!)
+Picture-book page illustration for "Skip the Skating Skunk", page 10. Characters in this book: Skip the skunk. Setting: on the ice. Illustrate exactly what this page says: "He holds his tail up high and still. It helps him stand straight!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-097-p11.png   (쪽 글: Skip slides. He spins.)
+Picture-book page illustration for "Skip the Skating Skunk", page 11. Characters in this book: Skip the skunk. Setting: on the ice. Illustrate exactly what this page says: "Skip slides. He spins." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L2-097-p12.png   (쪽 글: "Look at Skip!" the rabbits yell.)
+Picture-book page illustration for "Skip the Skating Skunk", page 12. Characters in this book: Skip the skunk. Setting: on the ice. Illustrate exactly what this page says: ""Look at Skip!" the rabbits yell." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L2-097-p13.png   (쪽 글: Skip skates and skates. His tail swishes left and right.)
+Picture-book page illustration for "Skip the Skating Skunk", page 13. Characters in this book: Skip the skunk. Setting: on the ice. Illustrate exactly what this page says: "Skip skates and skates. His tail swishes left and right." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[14쪽] 파일 이름: L2-097-p14.png   (쪽 글: That night, the animals call him the Skating Skunk.)
+Picture-book page illustration for "Skip the Skating Skunk", page 14. Characters in this book: Skip the skunk. Setting: on the ice. Illustrate exactly what this page says: "That night, the animals call him the Skating Skunk." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
