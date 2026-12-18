@@ -68,12 +68,28 @@ def motion_layers(src: Path, pg: Path, name: str, motion: dict) -> bool:
     if frac < 0.01 or frac > 0.5 or edges >= 3 or w > 900:
         return False
     rgb = np.array(im)
-    Image.fromarray(np.dstack([rgb, (a * keep).astype(np.uint8)]), "RGBA").save(pg / f"{name}.fg.webp", "WEBP", quality=80, method=6)
+    Image.fromarray(np.dstack([rgb, solid_alpha(a, keep)]), "RGBA").save(pg / f"{name}.fg.webp", "WEBP", quality=80, method=6)
     hole = cv2.dilate(keep * 255, np.ones((27, 27), np.uint8))
     bg = cv2.inpaint(cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR), hole, 9, cv2.INPAINT_TELEA)
     Image.fromarray(cv2.cvtColor(bg, cv2.COLOR_BGR2RGB)).save(pg / f"{name}.bg.webp", "WEBP", quality=78, method=6)
     motion[name] = [round((x + w / 2) / 9.6, 1), round(min(y + h, 540) / 5.4, 1), "b" if y + h >= 497 else motion_kind(keep[y:y + h, x:x + w])]
     return True
+
+
+def solid_alpha(a, keep):
+    """Alpha of the cutout, opaque inside the character so pale patches (faces, white fur) don't show the background."""
+    import cv2
+    import numpy as np
+    near = cv2.dilate(keep, np.ones((15, 15), np.uint8))
+    m = ((a > 30) & (near > 0)).astype(np.uint8)
+    m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (7, 7)))
+    n, lab, st, _ = cv2.connectedComponentsWithStats((1 - m).astype(np.uint8), connectivity=4)
+    for i in range(1, n):
+        x, y, w, h, area = st[i]
+        if area < 2500 and x > 0 and y > 0 and x + w < m.shape[1] and y + h < m.shape[0]:
+            m[lab == i] = 1
+    solid = cv2.erode(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9)))
+    return np.where(solid > 0, 255, np.minimum(a, 255) * (near > 0)).astype(np.uint8)
 
 
 def motion_kind(mask) -> str:
