@@ -72,8 +72,19 @@ def motion_layers(src: Path, pg: Path, name: str, motion: dict) -> bool:
     hole = cv2.dilate(keep * 255, np.ones((15, 15), np.uint8))
     bg = cv2.inpaint(cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR), hole, 9, cv2.INPAINT_TELEA)
     Image.fromarray(cv2.cvtColor(bg, cv2.COLOR_BGR2RGB)).save(pg / f"{name}.bg.webp", "WEBP", quality=78, method=6)
-    motion[name] = [round((x + w / 2) / 9.6, 1), round(min(y + h, 540) / 5.4, 1)]
+    motion[name] = [round((x + w / 2) / 9.6, 1), round(min(y + h, 540) / 5.4, 1), "b" if y + h >= 497 else motion_kind(keep[y:y + h, x:x + w])]
     return True
+
+
+def motion_kind(mask) -> str:
+    """'s' (sway) for a standalone character, 'b' (breathe) when it stands on a wide base such as a mat."""
+    rows = mask.sum(axis=1)
+    h = len(rows)
+    if h < 10:
+        return "b"
+    upper = rows[: int(h * 0.6)].max()
+    base = rows[int(h * 0.85):].max()
+    return "b" if base > upper * 1.25 or mask.shape[1] > mask.shape[0] * 1.8 else "s"
 
 
 def save_vid(src: Path, dst: Path, poster: Path) -> None:
