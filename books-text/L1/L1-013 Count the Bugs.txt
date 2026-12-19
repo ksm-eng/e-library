@@ -1,0 +1,58 @@
+Count the Bugs  (L1-013)
+============================================================
+Level 1 · DRA 1 · nonfiction · Animals · 26 words · 6 pages
+학습 초점: 반복 문장: I see ___ ___. (숫자와 곤충 낱말)
+
+[줄거리]
+정원에서 무당벌레 한 마리, 개미 두 마리, 벌 세 마리, 지렁이 네 마리, 나비 다섯 마리를 세어 봐요.
+
+[본문]
+(1) I see one ladybug.
+
+(2) I see two ants.
+
+(3) I see three bees.
+
+(4) I see four worms.
+
+(5) I see five butterflies.
+
+(6) That is a lot of bugs!
+
+[낱말]
+- one: 하나
+- ladybug: 무당벌레
+- ants: 개미들
+- bees: 벌들
+- worms: 지렁이들
+- butterflies: 나비들
+- bugs: 벌레들
+
+[퀴즈]
+1. (어휘) 'one'의 뜻은?
+   ① 하나 / ② 무당벌레 / ③ 개미들  → 정답 하나
+2. (어휘) 'ladybug'의 뜻은?
+   ① 지렁이들 / ② 무당벌레 / ③ 나비들  → 정답 무당벌레
+3. (어휘) 'ants'의 뜻은?
+   ① 하나 / ② 무당벌레 / ③ 개미들  → 정답 개미들
+4. (어휘) 'bees'의 뜻은?
+   ① 벌들 / ② 지렁이들 / ③ 나비들  → 정답 벌들
+5. (어휘) 'worms'의 뜻은?
+   ① 하나 / ② 지렁이들 / ③ 무당벌레  → 정답 지렁이들
+6. (어휘) 'butterflies'의 뜻은?
+   ① 벌들 / ② 지렁이들 / ③ 나비들  → 정답 나비들
+
+[생각해 보기]
+- 책에 나온 벌레는 모두 몇 마리인가요?
+- 내가 본 적 있는 벌레를 말해 보세요.
+
+[독후 활동 예시 답]
+- bugs in a garden
+- I see one ladybug and two ants.
+- I see three bees.
+- I see five butterflies.
+- counting bugs
+- I see one ladybug and two ants
+- I see four worms and five butterflies
+- that is a lot of bugs
+- many bugs live in a garden

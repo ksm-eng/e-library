@@ -1,0 +1,98 @@
+Bridges: Spanning the Gaps  (L6-072)
+============================================================
+Level 6 ·  · nonfiction · Machines & Tools · 660 words · 20 pages
+학습 초점: 설명문(기술) : 구조의 원리와 종류
+
+[줄거리]
+통나무 다리부터 아치교, 현수교, 사장교까지 다리의 종류와 각 다리가 무게를 견디는 원리(압축과 인장)를 설명하고, 금문교·광안대교 등 유명한 다리와 다리 설계 시 고려할 점을 알려 주는 글이에요.
+
+[본문]
+(1) Getting to the Other Side. Rivers, valleys, roads and even seas can block our way. To cross them, people build bridges. The first bridges were probably simple: a fallen tree across a stream or a few flat stones laid in shallow water.
+
+(2) Today, engineers build bridges that stretch for kilometers and stand strong against wind, earthquakes and heavy traffic. But all bridges must solve the same problem: how to hold up weight.
+
+(3) Pushing and Pulling. Two forces are especially important in bridges. Compression is a squeezing force that pushes things together. Tension is a stretching force that pulls things apart.
+
+(4) When you stand on a plank across a stream, the top of the plank is squeezed, which is compression, and the bottom is stretched, which is tension. Good bridges are designed to handle both forces safely.
+
+(5) Beam Bridges. The simplest type is the beam bridge. It is a long, strong beam resting on supports at each end. Many highway overpasses are beam bridges.
+
+(6) They are easy and cheap to build. However, the longer the beam, the more it bends in the middle. So long beam bridges need many supports, called piers, placed along the way.
+
+(7) Arch Bridges. An arch bridge uses a curved shape to carry weight. When weight presses down on an arch, the curve spreads the force outward and down into the supports at each end, called abutments. The stones or materials in the arch are squeezed together, so arches use compression.
+
+(8) The ancient Romans built many stone arch bridges and aqueducts, and some are still standing after almost 2,000 years.
+
+(9) Suspension Bridges. Suspension bridges can cross very long distances. They have tall towers and huge main cables that hang between them and are anchored firmly into the ground at each end. Smaller cables called suspenders hang down from the main cables and hold up the road deck.
+
+(10) The cables are in tension. The Golden Gate Bridge in San Francisco, which opened in 1937, is one of the most famous suspension bridges in the world.
+
+(11) Cable-Stayed Bridges. Cable-stayed bridges look a little like suspension bridges, but they work differently. Instead of hanging from long main cables, the road deck is held up by many straight cables that connect directly to one or more tall towers. The cables often form a fan or harp shape.
+
+(12) Cable-stayed bridges are popular today because they can be built quickly and look elegant. Korea has many of them.
+
+(13) Bridges in Korea. Korea, with its many rivers and islands, has some impressive bridges. Seoul alone has more than thirty bridges crossing the Han River. In Busan, Gwangan Bridge stretches across the bay and lights up in colors at night.
+
+(14) In the southwest of the country, long bridges connect islands to the mainland, so people can travel by car where they once needed boats.
+
+(15) Challenges for Engineers. Building a bridge isn't only about holding up weight. Engineers must think about wind, which can make bridges sway. They study earthquakes and design bridges that can move a little without breaking.
+
+(16) They choose materials that won't rust or crack easily in rain and salty sea air. They also plan for temperature changes, because metal and concrete expand in heat and shrink in cold.
+
+(17) Learning from Failure. Sometimes, engineers learn important lessons from bridges that failed. In 1940, the Tacoma Narrows Bridge in the United States twisted and collapsed in strong wind just months after it opened. Nobody was killed, but the failure taught engineers how wind can make a bridge move in dangerous ways.
+
+(18) Since then, bridges have been tested in wind tunnels before they are built.
+
+(19) Connecting People. Bridges are more than structures of steel and concrete. They connect towns, help people get to school and work, and carry goods from place to place. They can also be beautiful landmarks.
+
+(20) The next time you cross a bridge, look at its shape. Can you tell what kind of bridge it is, and how it's holding you up?
+
+[낱말]
+- stretch: 뻗다, 이어지다
+- valley: 골짜기
+- traffic: 교통량
+- compression: 압축
+- tension: 인장, 당기는 힘
+- plank: 널빤지
+- beam: 들보
+- overpass: 고가 도로
+- pier: 교각
+- abutment: 교대
+- aqueduct: 수로교
+- anchor: 고정하다
+- elegant: 우아한
+- sway: 흔들리다
+- collapse: 무너지다
+
+[퀴즈]
+1. (내용 이해) What is compression?
+   ① a stretching force / ② a squeezing force that pushes things together / ③ a type of bridge / ④ a kind of cable  → 정답 a squeezing force that pushes things together
+2. (내용 이해) Why do long beam bridges need many piers?
+   ① to look nice / ② because long beams bend in the middle / ③ to stop boats / ④ to hold lights  → 정답 because long beams bend in the middle
+3. (내용 이해) Which force do arch bridges mainly use?
+   ① tension / ② compression / ③ wind / ④ magnetism  → 정답 compression
+4. (내용 이해) How is a cable-stayed bridge different from a suspension bridge?
+   ① It has no towers. / ② Its cables connect directly to the towers instead of hanging from main cables. / ③ It is made of stone. / ④ It can't hold cars.  → 정답 Its cables connect directly to the towers instead of hanging from main cables.
+5. (내용 이해) What did engineers learn from the Tacoma Narrows Bridge?
+   ① Bridges don't need cables. / ② Wind can make a bridge move in dangerous ways. / ③ Stone is better than steel. / ④ Bridges should be short.  → 정답 Wind can make a bridge move in dangerous ways.
+6. (어휘) 'collapse'의 뜻은?
+   ① 세우다 / ② 무너지다 / ③ 흔들리다 / ④ 연결하다  → 정답 무너지다
+7. (어휘) 'sway'의 뜻은?
+   ① 흔들리다 / ② 녹슬다 / ③ 늘어나다 / ④ 줄어들다  → 정답 흔들리다
+8. (어휘) 'elegant'의 뜻은?
+   ① 튼튼한 / ② 낡은 / ③ 우아한 / ④ 위험한  → 정답 우아한
+
+[생각해 보기]
+- 다리의 종류별 특징과 원리를 표로 정리해 보세요.
+- 내가 다리를 설계한다면 어디에 어떤 다리를 만들고 싶은지 써 보세요.
+
+[독후 활동 예시 답]
+- bridges
+- Arch bridges carry weight by compression.
+- Suspension bridges hang the road from cables between tall towers.
+- Engineers test bridges in wind tunnels after the Tacoma Narrows Bridge collapsed.
+- how different bridges hold up weight
+- bridges must handle compression and tension
+- the Golden Gate Bridge is a famous suspension bridge
+- long bridges in Korea connect islands to the mainland
+- how engineers build bridge piers in deep water

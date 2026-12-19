@@ -1,0 +1,89 @@
+How Airplanes Fly  (L5-050)
+============================================================
+Level 5 ·  · nonfiction · Machines & Tools · 483 words · 18 pages
+학습 초점: 설명문(과학) : 비행의 원리
+
+[줄거리]
+무거운 비행기가 어떻게 하늘에 뜰 수 있는지, 양력, 추력, 항력, 중력 네 가지 힘으로 설명하는 글이에요.
+
+[본문]
+(1) A big passenger airplane can weigh more than 400,000 kilograms. That's as heavy as about 70 elephants! So how can something so heavy fly through the air?
+
+(2) The answer is that four forces work on an airplane while it flies. They are called lift, weight, thrust and drag.
+
+(3) Weight is the force of gravity pulling the airplane down toward the Earth. Everything has weight, including the plane, the fuel, the passengers and their bags.
+
+(4) To fly, an airplane must have a force that pushes it up, and that force must be stronger than its weight.
+
+(5) That upward force is called lift. Lift comes from the wings. If you look at an airplane wing from the side, you will see that it is curved on top and flatter on the bottom.
+
+(6) The wing is also tilted up slightly at the front. As the plane moves forward, the wing pushes air down. When the wing pushes air down, the air pushes the wing up.
+
+(7) You can feel this yourself. When you are riding in a car, carefully hold your hand out the window, flat like a wing. Tilt the front of your hand up a little.
+
+(8) You will feel the air push your hand upward. That's lift! The faster the car goes, the stronger the push.
+
+(9) But wings only make lift when air is moving over them quickly. That's why a plane needs thrust. Thrust is the force that pushes the plane forward.
+
+(10) It comes from the engines. Jet engines suck in air, mix it with fuel and burn it. The hot gas shoots out the back of the engine very fast, pushing the plane forward.
+
+(11) The fourth force is drag. Drag is the force of the air pushing against the plane as it moves. It slows the plane down.
+
+(12) Engineers design airplanes with smooth, pointed shapes to reduce drag. That's why airplanes look long and sleek, a little like a fish or a bird.
+
+(13) When a plane takes off, the engines make lots of thrust. The plane speeds down the runway, faster and faster. When it's going fast enough, the wings make more lift than the plane's weight, and the plane rises into the sky.
+
+(14) A big jet needs to go about 280 kilometers per hour to take off.
+
+(15) Pilots can control the plane using moving parts on the wings and tail. These parts change the way air flows around the plane. They help the plane turn left or right, climb up or go down.
+
+(16) To land, the pilot slows the plane down. With less speed, there is less lift, and the plane gently comes back down to the ground.
+
+(17) The first airplane flight was made by Orville and Wilbur Wright in 1903. It lasted only 12 seconds. Today, more than 100,000 flights take off every day around the world.
+
+(18) Every one of them uses the same four forces that helped the Wright brothers fly for the very first time.
+
+[낱말]
+- passenger: 승객
+- force: 힘
+- lift: 양력
+- weight: 무게
+- thrust: 추력
+- drag: 항력
+- gravity: 중력
+- curved: 굽은
+- tilt: 기울이다
+- engine: 엔진
+- runway: 활주로
+- pilot: 조종사
+
+[퀴즈]
+1. (내용 이해) What are the four forces on an airplane?
+   ① speed, height, wind and fuel / ② lift, weight, thrust and drag / ③ push, pull, up and down  → 정답 lift, weight, thrust and drag
+2. (내용 이해) Where does lift come from?
+   ① the engines / ② the wings / ③ the tail  → 정답 the wings
+3. (내용 이해) What does thrust do?
+   ① It pulls the plane down. / ② It pushes the plane forward. / ③ It slows the plane down.  → 정답 It pushes the plane forward.
+4. (내용 이해) How long was the first airplane flight?
+   ① 12 minutes / ② 12 seconds / ③ 12 hours  → 정답 12 seconds
+5. (어휘) 'gravity'의 뜻은?
+   ① 바람 / ② 중력 / ③ 속도  → 정답 중력
+6. (어휘) 'passenger'의 뜻은?
+   ① 조종사 / ② 승객 / ③ 정비사  → 정답 승객
+7. (어휘) 'runway'의 뜻은?
+   ① 활주로 / ② 공항 / ③ 하늘  → 정답 활주로
+
+[생각해 보기]
+- 손을 창밖으로 내밀어 양력을 느껴 본 적이 있나요?
+- 비행기가 뜨기 위해 꼭 필요한 조건은 무엇인가요?
+
+[독후 활동 예시 답]
+- how airplanes fly
+- Wings make lift.
+- Engines make thrust.
+- Drag and gravity pull against the plane.
+- how airplanes fly
+- four forces act on a plane
+- wings make lift
+- engines push it forward
+- how helicopters fly

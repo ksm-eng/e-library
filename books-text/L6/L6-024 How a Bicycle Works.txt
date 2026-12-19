@@ -1,0 +1,96 @@
+How a Bicycle Works  (L6-024)
+============================================================
+Level 6 ·  · nonfiction · Machines & Tools · 664 words · 19 pages
+학습 초점: 설명문(기계) : 부분과 전체, 작동 원리
+
+[줄거리]
+매일 타는 자전거가 어떻게 앞으로 나아가고, 멈추고, 쓰러지지 않는지 페달, 체인, 기어, 브레이크의 원리와 자전거의 역사를 함께 알려 주는 글이에요.
+
+[본문]
+(1) A Simple, Amazing Machine. A bicycle might look simple, but it is one of the most efficient machines ever invented. A person on a bicycle can travel about four times faster than walking while using the same amount of energy. There are more than a billion bicycles in the world.
+
+(2) Let's find out how this amazing machine turns the power of your legs into motion.
+
+(3) The Frame. The frame is the skeleton of the bicycle. Most frames are shaped like two triangles joined together, which is called a diamond frame. Triangles are very strong shapes that don't bend easily.
+
+(4) Frames can be made of steel, aluminum, carbon fiber or even bamboo. Lighter frames make a bike faster and easier to carry, but they can be more expensive.
+
+(5) Pedals and Cranks. When you push down on the pedals, you turn the cranks, which are the arms connecting the pedals to the center of the bike. The cranks turn a toothed wheel called the chainring. The longer the crank, the more leverage you have, just like using a long wrench makes it easier to turn a bolt.
+
+(6) The Chain. The chain is a loop of metal links that wraps around the chainring in the front and a smaller toothed wheel, called a cog, on the back wheel. When the chainring turns, it pulls the chain, and the chain turns the cog. This makes the back wheel spin and pushes the bike forward.
+
+(7) A chain needs oil so it can move smoothly and doesn't rust.
+
+(8) Gears. Many bikes have several cogs of different sizes on the back wheel and sometimes more than one chainring. These are the gears. When you ride up a hill, you shift to a low gear.
+
+(9) Your pedals turn easily, but the bike moves more slowly. On flat roads or downhill, you shift to a high gear. Pedaling is harder, but each turn of the pedals moves you much farther.
+
+(10) Wheels and Tires. Bicycle wheels have a hub in the center, a rim on the outside and thin spokes connecting them. Spokes are pulled tight, so the wheel is very strong but light. Tires are filled with air, which absorbs bumps and makes the ride smoother.
+
+(11) Wide, bumpy tires are good for dirt trails. Thin, smooth tires are best for fast riding on roads.
+
+(12) Brakes. To stop, you squeeze the brake levers on the handlebars. This pulls a cable that presses brake pads against the wheel rim or a metal disc near the hub. The pads rub against the moving metal and create friction.
+
+(13) Friction slows the wheel by turning motion into heat. That is why brakes can feel warm after you ride down a long hill.
+
+(14) Why Bicycles Don't Fall Over. It seems strange that a bike can balance on two thin wheels. When a bike is moving, it steers itself a little to stay upright. If the bike starts to lean, the front wheel turns slightly in that direction, bringing the wheels back under the rider.
+
+(15) Riders also make tiny steering corrections without even thinking about it. That is why it is easier to balance when you are moving than when you are standing still.
+
+(16) A Short History. The first bicycle-like machine was built in Germany in 1817. It had no pedals, and riders pushed it along with their feet. Later came the penny-farthing, with a giant front wheel and a tiny back one.
+
+(17) It was fast but dangerous. In the 1880s, the safety bicycle appeared, with two wheels of the same size and a chain. It looked much like bikes today.
+
+(18) Bicycles and the Future. Today, bicycles are more popular than ever. Many cities are building bike lanes so people can ride safely. Riding a bike is good exercise, and it doesn't pollute the air.
+
+(19) Electric bikes with small motors help people ride longer distances and up steep hills. So the next time you hop on a bike, remember the clever engineering under you, and don't forget your helmet!
+
+[낱말]
+- efficient: 효율적인
+- motion: 움직임
+- frame: 뼈대
+- triangle: 삼각형
+- leverage: 지렛대 힘
+- loop: 고리
+- link: 고리, 마디
+- rust: 녹슬다
+- shift: 바꾸다
+- absorb: 흡수하다
+- squeeze: 꽉 쥐다
+- friction: 마찰
+- upright: 똑바로 선
+- correction: 수정
+- pollute: 오염시키다
+
+[퀴즈]
+1. (내용 이해) Why are bicycle frames often made of triangles?
+   ① Triangles look nice. / ② Triangles are very strong and don't bend easily. / ③ Triangles are light. / ④ Triangles are cheap.  → 정답 Triangles are very strong and don't bend easily.
+2. (내용 이해) What does the chain do?
+   ① It stops the bike. / ② It holds the seat. / ③ It connects the chainring to the cog and turns the back wheel. / ④ It fills the tires with air.  → 정답 It connects the chainring to the cog and turns the back wheel.
+3. (내용 이해) When should you use a low gear?
+   ① when riding fast downhill / ② when riding up a hill / ③ when stopping / ④ when parking the bike  → 정답 when riding up a hill
+4. (내용 이해) How do brakes slow a bicycle?
+   ① They let air out of the tires. / ② Pads rub against metal and create friction. / ③ They turn off the motor. / ④ They lift the back wheel.  → 정답 Pads rub against metal and create friction.
+5. (내용 이해) What was special about the safety bicycle?
+   ① It had no pedals. / ② It had a giant front wheel. / ③ It had two wheels of the same size and a chain. / ④ It had an electric motor.  → 정답 It had two wheels of the same size and a chain.
+6. (어휘) 'friction'의 뜻은?
+   ① 바람 / ② 마찰 / ③ 속도 / ④ 무게  → 정답 마찰
+7. (어휘) 'efficient'의 뜻은?
+   ① 효율적인 / ② 위험한 / ③ 오래된 / ④ 무거운  → 정답 효율적인
+8. (어휘) 'pollute'의 뜻은?
+   ① 청소하다 / ② 측정하다 / ③ 오염시키다 / ④ 보호하다  → 정답 오염시키다
+
+[생각해 보기]
+- 페달을 밟을 때부터 바퀴가 굴러가기까지 힘이 전달되는 순서를 정리해 보세요.
+- 자전거를 안전하게 타기 위해 지켜야 할 규칙을 써 보세요.
+
+[독후 활동 예시 답]
+- bicycles
+- Pedals turn the chainring, and the chain turns the back wheel.
+- Gears make it easier to ride up hills or go faster on flat roads.
+- Brakes use friction to slow the wheels.
+- how a bicycle works
+- a bicycle turns leg power into motion
+- low gears help on hills and high gears help on flat roads
+- a moving bike steers itself a little to stay upright
+- how electric bikes work
