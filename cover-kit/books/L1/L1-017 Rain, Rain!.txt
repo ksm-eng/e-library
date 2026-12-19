@@ -1,0 +1,34 @@
+Rain, Rain! (L1-017) 그림 요청문 · 표지 1장 + 내지 8장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-017.png
+Story: "Rain, Rain!". Main characters: Ana. Setting: outside on a rainy day. Show this moment from the beginning of the story: It was raining, and Ana wanted to play outside. Match these details from the first page: "Look at the rain!" Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-017-p01.png   (쪽 글: Look at the rain!)
+Picture-book page illustration for "Rain, Rain!", page 1. Characters in this book: Ana. Setting: outside on a rainy day. Illustrate exactly what this page says: "Look at the rain!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-017-p02.png   (쪽 글: It is raining.)
+Picture-book page illustration for "Rain, Rain!", page 2. Characters in this book: Ana. Setting: outside on a rainy day. Illustrate exactly what this page says: "It is raining." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-017-p03.png   (쪽 글: Ana puts on her boots.)
+Picture-book page illustration for "Rain, Rain!", page 3. Characters in this book: Ana. Setting: outside on a rainy day. Illustrate exactly what this page says: "Ana puts on her boots." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-017-p04.png   (쪽 글: Ana puts on her coat.)
+Picture-book page illustration for "Rain, Rain!", page 4. Characters in this book: Ana. Setting: outside on a rainy day. Illustrate exactly what this page says: "Ana puts on her coat." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-017-p05.png   (쪽 글: Ana gets her umbrella.)
+Picture-book page illustration for "Rain, Rain!", page 5. Characters in this book: Ana. Setting: outside on a rainy day. Illustrate exactly what this page says: "Ana gets her umbrella." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-017-p06.png   (쪽 글: Ana jumps in a puddle.)
+Picture-book page illustration for "Rain, Rain!", page 6. Characters in this book: Ana. Setting: outside on a rainy day. Illustrate exactly what this page says: "Ana jumps in a puddle." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-017-p07.png   (쪽 글: Splash!)
+Picture-book page illustration for "Rain, Rain!", page 7. Characters in this book: Ana. Setting: outside on a rainy day. Illustrate exactly what this page says: "Splash!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-017-p08.png   (쪽 글: Ana is wet and happy.)
+Picture-book page illustration for "Rain, Rain!", page 8. Characters in this book: Ana. Setting: outside on a rainy day. Illustrate exactly what this page says: "Ana is wet and happy." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

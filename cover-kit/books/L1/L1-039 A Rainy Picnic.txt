@@ -1,0 +1,40 @@
+A Rainy Picnic (L1-039) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-039.png
+Story: "A Rainy Picnic". Main characters: Emma, Mom, Dad. Setting: at home on a rainy day. Show this moment from the beginning of the story: It rained, so the family could not have a picnic in the park. Match these details from the first page: "Emma's family has a plan. They will have a picnic in the park." Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-039-p01.png   (쪽 글: Emma's family has a plan. They will have a picnic in the park.)
+Picture-book page illustration for "A Rainy Picnic", page 1. Characters in this book: Emma, Mom, Dad. Setting: at home on a rainy day. Illustrate exactly what this page says: "Emma's family has a plan. They will have a picnic in the park." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-039-p02.png   (쪽 글: Mom makes sandwiches. Emma packs the fruit.)
+Picture-book page illustration for "A Rainy Picnic", page 2. Characters in this book: Emma, Mom, Dad. Setting: at home on a rainy day. Illustrate exactly what this page says: "Mom makes sandwiches. Emma packs the fruit." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-039-p03.png   (쪽 글: Dad gets the big blanket. They are ready to go!)
+Picture-book page illustration for "A Rainy Picnic", page 3. Characters in this book: Emma, Mom, Dad. Setting: at home on a rainy day. Illustrate exactly what this page says: "Dad gets the big blanket. They are ready to go!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-039-p04.png   (쪽 글: Then Emma looks out the window. Drip, drop, drip.)
+Picture-book page illustration for "A Rainy Picnic", page 4. Characters in this book: Emma, Mom, Dad. Setting: at home on a rainy day. Illustrate exactly what this page says: "Then Emma looks out the window. Drip, drop, drip." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-039-p05.png   (쪽 글: It is raining hard. The park is wet.)
+Picture-book page illustration for "A Rainy Picnic", page 5. Characters in this book: Emma, Mom, Dad. Setting: at home on a rainy day. Illustrate exactly what this page says: "It is raining hard. The park is wet." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-039-p06.png   (쪽 글: Emma is sad. "No picnic today," she says.)
+Picture-book page illustration for "A Rainy Picnic", page 6. Characters in this book: Emma, Mom, Dad. Setting: at home on a rainy day. Illustrate exactly what this page says: "Emma is sad. "No picnic today," she says." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-039-p07.png   (쪽 글: Then Dad has an idea. He puts the blanket on the floor.)
+Picture-book page illustration for "A Rainy Picnic", page 7. Characters in this book: Emma, Mom, Dad. Setting: at home on a rainy day. Illustrate exactly what this page says: "Then Dad has an idea. He puts the blanket on the floor." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-039-p08.png   (쪽 글: "Let's have a picnic inside!" says Dad.)
+Picture-book page illustration for "A Rainy Picnic", page 8. Characters in this book: Emma, Mom, Dad. Setting: at home on a rainy day. Illustrate exactly what this page says: ""Let's have a picnic inside!" says Dad." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-039-p09.png   (쪽 글: They eat sandwiches and fruit on the blanket.)
+Picture-book page illustration for "A Rainy Picnic", page 9. Characters in this book: Emma, Mom, Dad. Setting: at home on a rainy day. Illustrate exactly what this page says: "They eat sandwiches and fruit on the blanket." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-039-p10.png   (쪽 글: The rain taps on the window. It is the best picnic!)
+Picture-book page illustration for "A Rainy Picnic", page 10. Characters in this book: Emma, Mom, Dad. Setting: at home on a rainy day. Illustrate exactly what this page says: "The rain taps on the window. It is the best picnic!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

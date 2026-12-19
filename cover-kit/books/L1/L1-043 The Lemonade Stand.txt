@@ -1,0 +1,40 @@
+The Lemonade Stand (L1-043) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-043.png
+Story: "The Lemonade Stand". Main characters: Mia, Leo, Mr. Park. Setting: at a lemonade stand on a hot day. Show this moment from the beginning of the story: Their first lemonade was too sour. Match these details from the first page: "It is a hot day. Mia and Leo want to sell lemonade." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-043-p01.png   (쪽 글: It is a hot day. Mia and Leo want to sell lemonade.)
+Picture-book page illustration for "The Lemonade Stand", page 1. Characters in this book: Mia, Leo, Mr. Park. Setting: at a lemonade stand on a hot day. Illustrate exactly what this page says: "It is a hot day. Mia and Leo want to sell lemonade." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-043-p02.png   (쪽 글: They squeeze ten lemons. They add cold water.)
+Picture-book page illustration for "The Lemonade Stand", page 2. Characters in this book: Mia, Leo, Mr. Park. Setting: at a lemonade stand on a hot day. Illustrate exactly what this page says: "They squeeze ten lemons. They add cold water." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-043-p03.png   (쪽 글: Leo makes a sign. Mia sets up the table.)
+Picture-book page illustration for "The Lemonade Stand", page 3. Characters in this book: Mia, Leo, Mr. Park. Setting: at a lemonade stand on a hot day. Illustrate exactly what this page says: "Leo makes a sign. Mia sets up the table." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-043-p04.png   (쪽 글: Mr. Park stops and gets a cup.)
+Picture-book page illustration for "The Lemonade Stand", page 4. Characters in this book: Mia, Leo, Mr. Park. Setting: at a lemonade stand on a hot day. Illustrate exactly what this page says: "Mr. Park stops and gets a cup." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-043-p05.png   (쪽 글: He takes a sip. "Ooh, it is sour!" he says.)
+Picture-book page illustration for "The Lemonade Stand", page 5. Characters in this book: Mia, Leo, Mr. Park. Setting: at a lemonade stand on a hot day. Illustrate exactly what this page says: "He takes a sip. "Ooh, it is sour!" he says." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-043-p06.png   (쪽 글: Mia tastes it. It is very sour!)
+Picture-book page illustration for "The Lemonade Stand", page 6. Characters in this book: Mia, Leo, Mr. Park. Setting: at a lemonade stand on a hot day. Illustrate exactly what this page says: "Mia tastes it. It is very sour!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-043-p07.png   (쪽 글: "We need sugar," says Leo. They add a lot of sugar.)
+Picture-book page illustration for "The Lemonade Stand", page 7. Characters in this book: Mia, Leo, Mr. Park. Setting: at a lemonade stand on a hot day. Illustrate exactly what this page says: ""We need sugar," says Leo. They add a lot of sugar." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-043-p08.png   (쪽 글: Mr. Park takes a new sip. "Yum! Now it is just right.")
+Picture-book page illustration for "The Lemonade Stand", page 8. Characters in this book: Mia, Leo, Mr. Park. Setting: at a lemonade stand on a hot day. Illustrate exactly what this page says: "Mr. Park takes a new sip. "Yum! Now it is just right."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-043-p09.png   (쪽 글: More people come. Soon all the lemonade is gone.)
+Picture-book page illustration for "The Lemonade Stand", page 9. Characters in this book: Mia, Leo, Mr. Park. Setting: at a lemonade stand on a hot day. Illustrate exactly what this page says: "More people come. Soon all the lemonade is gone." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-043-p10.png   (쪽 글: Mia and Leo give Mr. Park a free cup. "Thank you!")
+Picture-book page illustration for "The Lemonade Stand", page 10. Characters in this book: Mia, Leo, Mr. Park. Setting: at a lemonade stand on a hot day. Illustrate exactly what this page says: "Mia and Leo give Mr. Park a free cup. "Thank you!"" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

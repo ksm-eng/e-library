@@ -1,0 +1,43 @@
+Theo's Train Ride (L1-058) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-058.png
+Story: "Theo's Train Ride". Main characters: Theo, Mom, Aunt Joy. Setting: on a train. Show this moment from the beginning of the story: Theo and Mom took a long train ride to see Aunt Joy. Match these details from the first page: "Theo and Mom are going to see Aunt Joy. They are going by train." Do not show the ending. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-058-p01.png   (쪽 글: Theo and Mom are going to see Aunt Joy. They are going by train.)
+Picture-book page illustration for "Theo's Train Ride", page 1. Characters in this book: Theo, Mom, Aunt Joy. Setting: on a train. Illustrate exactly what this page says: "Theo and Mom are going to see Aunt Joy. They are going by train." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-058-p02.png   (쪽 글: At the station, Mom buys two tickets. The big train comes in.)
+Picture-book page illustration for "Theo's Train Ride", page 2. Characters in this book: Theo, Mom, Aunt Joy. Setting: on a train. Illustrate exactly what this page says: "At the station, Mom buys two tickets. The big train comes in." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-058-p03.png   (쪽 글: Theo gets a seat by the window. The train starts to move.)
+Picture-book page illustration for "Theo's Train Ride", page 3. Characters in this book: Theo, Mom, Aunt Joy. Setting: on a train. Illustrate exactly what this page says: "Theo gets a seat by the window. The train starts to move." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-058-p04.png   (쪽 글: Chug, chug! The train goes faster and faster.)
+Picture-book page illustration for "Theo's Train Ride", page 4. Characters in this book: Theo, Mom, Aunt Joy. Setting: on a train. Illustrate exactly what this page says: "Chug, chug! The train goes faster and faster." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-058-p05.png   (쪽 글: Theo sees cows on a farm. He sees a long river.)
+Picture-book page illustration for "Theo's Train Ride", page 5. Characters in this book: Theo, Mom, Aunt Joy. Setting: on a train. Illustrate exactly what this page says: "Theo sees cows on a farm. He sees a long river." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-058-p06.png   (쪽 글: The train goes into a dark tunnel. Then it comes out into the sun!)
+Picture-book page illustration for "Theo's Train Ride", page 6. Characters in this book: Theo, Mom, Aunt Joy. Setting: on a train. Illustrate exactly what this page says: "The train goes into a dark tunnel. Then it comes out into the sun!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-058-p07.png   (쪽 글: Next, Theo sees tall mountains with snow on top.)
+Picture-book page illustration for "Theo's Train Ride", page 7. Characters in this book: Theo, Mom, Aunt Joy. Setting: on a train. Illustrate exactly what this page says: "Next, Theo sees tall mountains with snow on top." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-058-p08.png   (쪽 글: The train rocks gently. Theo's eyes close. He falls asleep.)
+Picture-book page illustration for "Theo's Train Ride", page 8. Characters in this book: Theo, Mom, Aunt Joy. Setting: on a train. Illustrate exactly what this page says: "The train rocks gently. Theo's eyes close. He falls asleep." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-058-p09.png   (쪽 글: "Wake up, Theo. We are here," says Mom.)
+Picture-book page illustration for "Theo's Train Ride", page 9. Characters in this book: Theo, Mom, Aunt Joy. Setting: on a train. Illustrate exactly what this page says: ""Wake up, Theo. We are here," says Mom." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-058-p10.png   (쪽 글: Theo looks out. Aunt Joy is waving on the platform.)
+Picture-book page illustration for "Theo's Train Ride", page 10. Characters in this book: Theo, Mom, Aunt Joy. Setting: on a train. Illustrate exactly what this page says: "Theo looks out. Aunt Joy is waving on the platform." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L1-058-p11.png   (쪽 글: Theo runs to give her a big hug. "I love trains!" he says.)
+Picture-book page illustration for "Theo's Train Ride", page 11. Characters in this book: Theo, Mom, Aunt Joy. Setting: on a train. Illustrate exactly what this page says: "Theo runs to give her a big hug. "I love trains!" he says." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
