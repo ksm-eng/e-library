@@ -4684,7 +4684,7 @@ async function x6Info(id) {
     m = x6Modal(`<div class="infobox" aria-labelledby="infot"><div class="infohd"><h2 id="infot" class="en">📖 ${b(bk.title)}</h2><button class="infox" data-close aria-label="닫기">×</button></div>
     <div class="infobd"><div class="infocov"><span>Level ${bk.level}</span>${s(bk, l.color)}<span class="stars" aria-label="${n} / ${de.length}단계 끝">${de.map(([k]) => (st[k] ? `★` : `☆`)).join(``)}</span></div>
      <div class="infomain"><dl><dt>Type</dt><dd>${bk.genre === `nonfiction` ? `Nonfiction 정보책` : `Fiction 이야기책`}</dd><dt>Theme</dt><dd><span class="en">${b(tp[0])}</span> · ${b(tp[1])}</dd><dt>Skill</dt><dd class="en">${bk.genre === `nonfiction` ? `Main Idea &amp; Details` : `Story Map`}</dd></dl>
-      <div class="circles"><div><small>DRA</small><b>${b((l.dra || ``).split(`,`)[0])}</b></div><div><small>Word Count</small><b>${x6Wc(bk)}</b></div><div><small>Page</small><b>${bk.pages.length}</b></div><div><small>New Words</small><b>${bk.vocab.length}</b></div></div>
+      <div class="circles"><div><small>DRA</small><b>${b(bk.band ? bk.band.replace(/^DRA\s*/, ``) : (l.dra || ``).split(`,`)[0])}</b></div><div><small>Word Count</small><b>${x6Wc(bk)}</b></div><div><small>Page</small><b>${bk.pages.length}</b></div><div><small>New Words</small><b>${bk.vocab.length}</b></div></div>
       <p class="kicker">Introduction</p><p>${b(bk.summary_ko || ``)}</p></div></div>
     <div class="infoft"><button class="btn acc" id="infogo">${n ? `이어서 공부하기` : `학습 시작`} →</button><button class="btn graybtn" data-close>닫기</button></div></div>`, `infowrap`);
   m.o.querySelector(`#infogo`).onclick = () => { let r0 = m.o.querySelector(`.infobox`)?.getBoundingClientRect(); m.close(); Pe(bk.id); swGrow(r0); };
@@ -4693,7 +4693,7 @@ async function x6Info(id) {
 function x6LvTable() {
   let m = x6Modal(`<div class="infobox" aria-labelledby="lvt"><div class="infohd"><h2 id="lvt">레벨 기준표</h2><button class="infox" data-close aria-label="닫기">×</button></div>
    <div class="lvtwrap"><table class="lvtab"><thead><tr><th>레벨</th><th>DRA</th><th>Lexile</th><th>단어 수</th><th>미국 학제</th><th>권장 학년</th><th>앱 수록</th></tr></thead><tbody>${w.levels.map((l) => `<tr class="${l.id >= 6 ? `hi` : ``}"><th><span class="lvtag2">LEVEL ${l.id}</span></th><td>${b(l.dra || ``)}</td><td>${b(l.lexile)}</td><td>${b(l.words)}</td><td>${b(l.us)}</td><td>${b(l.grade)}</td><td>${w.index.filter((x) => x.level === l.id).length || `—`}</td></tr>`).join(``)}</tbody></table></div>
-   <p class="note" style="padding:0 20px">한 쪽에 들어가는 문장 수는 1단계 1문장, 2–3단계 2문장, 4–5단계 3문장, 6–7단계 4문장까지로 나눴어요.</p>
+   <p class="note" style="padding:0 20px">한 쪽에 들어가는 문장 수는 1단계 1–2문장(DRA A는 1문장), 2–3단계 2문장, 4–5단계 3문장, 6–7단계 4문장까지로 나눴어요.</p>
    <div class="infoft"><button class="btn graybtn" data-close>닫기</button></div></div>`, `infowrap`);
   m.o.querySelector(`.infox`).focus();
 }
