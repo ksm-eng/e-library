@@ -1,0 +1,94 @@
+=== The Wind Chime | star | fiction
+S: 그웬은 숟가락과 조개로 풍경을 만들어요. 바람이 불자 아름다운 소리가 나서 이웃들이 모두 듣고 즐거워해요.
+F: ch, nd, sh : chime, wind, string, shell, spoon
+P: Gwen wants to make a wind chime. She gets a stick, a ball of string and a box of things.
+P: She has three spoons, two shells, a bell and a tin lid. 
+P: Gwen ties the string to the spoons. She ties the string to the shells, the bell and the lid. Then she hangs them on the stick.
+P: She hangs the chime on the porch. She waits. No wind. Not a thing.
+P: Then a soft wind drifts past. Ting! Clink! Ding! Chime! The spoons and shells swing and ring.
+P: Gwen's neighbor, Mrs. Finch, steps out. "What a sweet sound!" The kids on the block stop to listen.
+P: Gwen grins. That night, the wind sings her to sleep. Ting, clink, ding.
+V: chime=풍경, 종소리; wind=바람; string=끈; spoon=숟가락; shell=조개껍데기; tie=묶다; hang=매달다; porch=현관; neighbor=이웃; listen=듣다
+Q: c | What did Gwen use to make the chime? | glass | *spoons, shells, a bell and a lid | rocks
+Q: c | Where did she hang it? | in her room | *on the porch | in a tree
+Q: c | Who came out to listen? | Gwen's dad | *Mrs. Finch | a cat
+Q: v | 'neighbor'의 뜻은? | *이웃 | 선생님 | 할머니
+Q: v | 'spoon'의 뜻은? | 포크 | *숟가락 | 접시
+Q: v | 'listen'의 뜻은? | 보다 | 말하다 | *듣다
+T: 그웬의 풍경은 어떤 소리를 냈나요? || 집에 있는 물건으로 악기를 만든다면 무엇을 만들까요?
+
+=== The Sticky Trap | bug | fiction
+S: 거미 스팅크는 거미줄을 쳐 놓고 기다려요. 거미줄에 걸린 나비를 놓아주고 나비가 고마움으로 친구가 돼요.
+F: st, tr, ck : sticky, trap, stuck, strand, check
+P: Stink is a spider. She spins a web on the gate. Strand, strand, strand. It is a sticky trap.
+P: Stink sits and waits. Then a flap! A small orange moth is stuck in the web. 
+P: The moth flaps and flaps. "Help! I am stuck!" 
+P: Stink checks the moth. It has big, kind eyes. It is so scared. Stink thinks. 
+P: "I do not want to munch you," Stink tells the moth. She snips the sticky strands. Snip, snip! 
+P: The moth is free. It flaps off. Stink thinks it will not be back.
+P: But the next day, the moth lands on the gate. "Thank you," it says. "Can I sit with you?" Stink grins. "Yes, but not on the web!"
+V: spider=거미; spin=(거미줄을) 치다; web=거미줄; strand=가닥; sticky=끈적끈적한; trap=덫; moth=나방; scared=겁먹은; snip=싹둑 자르다; free=자유로운
+Q: c | Where did Stink spin her web? | in a tree | *on the gate | in the shed
+Q: c | What got stuck in the web? | a fly | *a moth | a bee
+Q: c | What did Stink do? | ate it | *set it free | yelled at it
+Q: v | 'web'의 뜻은? | *거미줄 | 날개 | 덫
+Q: v | 'scared'의 뜻은? | 기쁜 | *겁먹은 | 졸린
+Q: v | 'free'의 뜻은? | 갇힌 | 배고픈 | *자유로운
+T: 스팅크는 왜 나방을 놓아주었을까요? || 친절을 베풀었더니 좋은 일이 생긴 적이 있나요?
+
+=== The Cranky Crab | fish | fiction
+S: 심술궂은 게 크랭크는 모두에게 화를 내요. 바위 틈에 집게발이 끼자 친구들이 도와주고, 크랭크는 친절해지기로 해요.
+F: cr, cl, nk : crab, cranky, claw, crack, thank
+P: Crank is a crab. He is a cranky crab. "Get off my rock!" he snaps at the fish.
+P: "Do not splash!" he snaps at the clams.
+P: One day, Crank sticks his claw in a crack. Click! His claw is stuck!
+P: Crank tugs and tugs. It will not budge. "Help!" he yells. But who will help a cranky crab?
+P: The fish swim up. The clams shuffle up. A gull flaps down. They push the rock. They tug Crank's legs.
+P: Pop! The claw slips out. Crank is free! "You helped me. But I was cranky."
+P: "You can thank us," the gull grins. Crank thinks. "Thank you," he says. Then, "Come and sit on my rock!" Crank is not so cranky now.
+V: crab=게; cranky=심술궂은; snap=톡 쏘아붙이다; clam=조개; gull=갈매기; claw=집게발; crack=틈; stuck=끼인; shuffle=발을 끌며 걷다; budge=꿈쩍하다
+Q: c | What kind of crab is Crank at first? | kind | *cranky | sleepy
+Q: c | Where did Crank's claw get stuck? | in a net | *in a crack | in a shell
+Q: c | What did Crank do at the end? | went off | *asked them to sit on his rock | snapped at them
+Q: v | 'cranky'의 뜻은? | *심술궂은 | 친절한 | 용감한
+Q: v | 'claw'의 뜻은? | 껍데기 | *집게발 | 꼬리
+Q: v | 'gull'의 뜻은? | 물고기 | 조개 | *갈매기
+T: 친구들은 왜 심술궂은 크랭크를 도와주었을까요? || 나에게 친절하지 않았던 사람을 도운 적이 있나요?
+
+=== Plink, Plonk, Plunk | house | fiction
+S: 피아노 수업이 지루한 플린은 혼자 소리를 탐구해요. 냄비, 병, 컵을 두드려 자신만의 음악을 만들고 피아노도 좋아하게 돼요.
+F: pl, nk : plink, plonk, plunk, think, drink
+P: Flint has a piano lesson. Plink, plink, plink. He must play the same thing six times. "This is so dull," Flint thinks.
+P: After the lesson, Flint gets a glass of milk. He taps the glass with a spoon.
+P: He taps a jug. Plonk! He taps a pot. Plunk! "Each thing has its own sound!"
+P: Flint sets out a row of glasses. He fills them with a bit of drink, then more, then more.
+P: Plink, plink, plonk! Each glass rings a different note. Flint plays a song on the glasses!
+P: Then Flint runs to the piano. He finds the same notes.
+P: Mom claps. "You made that?" Flint grins. "Yes! Can I have a lesson on my song next week?"
+V: piano=피아노; lesson=수업; same=같은; dull=지루한; glass=유리컵; tap=두드리다; sound=소리; row=줄; note=음; different=다른
+Q: c | Why did Flint think the lesson was dull? | It was too fast. | *He had to play the same thing six times. | It was too loud.
+Q: c | What did Flint fill the glasses with? | sand | *drink | rocks
+Q: c | What did Flint do at the end? | quit piano | *played his song on the piano | broke a glass
+Q: v | 'dull'의 뜻은? | *지루한 | 재미있는 | 어려운
+Q: v | 'note'의 뜻은? | 편지 | *음 | 노래
+Q: v | 'different'의 뜻은? | 같은 | 큰 | *다른
+T: 플린이 피아노를 다시 좋아하게 된 이유는 무엇일까요? || 내가 소리로 놀아 본 경험이 있나요?
+
+=== Swim Class | duck | fiction
+S: 스와니는 수영 수업에서 물에 얼굴을 넣는 게 무서워요. 선생님과 작은 단계부터 연습해서 마침내 물속에서 눈을 떠요.
+F: sw, sn, sp : swim, Swanny, snorkel, splash, spot
+P: Swanny has a swim class at the pool. The kids splash and kick. But Swanny will not dip her face in.
+P: "It is wet. It stings," Swanny says. She sits on the steps.
+P: Miss Snell swims to her. "Let's do it step by step."
+P: Step 1: Blow bubbles. Swanny puts her lips in the water. Blub, blub! She grins.
+P: Step 2: Dip your chin. Then your nose. Swanny holds her breath.
+P: Step 3: Swanny puts on swim goggles. She dips her whole face in. She opens her eyes. She spots Miss Snell's toes and a stripy band on the floor!
+P: Swanny pops up. "I can see in the water!" The kids cheer. Next week, Swanny will swim to the end of the pool.
+V: pool=수영장; splash=물을 튀기다; face=얼굴; sting=따갑다; bubble=거품, 방울; lip=입술; breath=숨; goggles=물안경; whole=전체의; toe=발가락
+Q: c | What is Swanny afraid to do? | jump | *dip her face in | kick
+Q: c | What is Step 1? | Dip your chin. | *Blow bubbles. | Swim to the end.
+Q: c | What did Swanny see under the water? | a fish | *Miss Snell's toes and a stripy band | a ball
+Q: v | 'breath'의 뜻은? | *숨 | 물 | 거품
+Q: v | 'goggles'의 뜻은? | 모자 | *물안경 | 수영복
+Q: v | 'toe'의 뜻은? | 손가락 | 무릎 | *발가락
+T: 스와니가 무서움을 이겨 낸 방법은 무엇이었나요? || 무서운 일을 작은 단계로 나눠서 해 본 적이 있나요?

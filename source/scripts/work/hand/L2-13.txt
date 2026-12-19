@@ -1,0 +1,94 @@
+=== Chomp the Lunch Box | robot | fiction
+S: 칩의 도시락 통은 사실 배고픈 로봇이에요. 점심을 다 먹어 버리자 칩은 로봇에게 따로 간식을 챙겨 주기로 해요.
+F: ch : Chomp, lunch, chip, munch, which
+P: Chip has a lunch box. It is a robot lunch box. Its name is Chomp. 
+P: At lunch, Chip flips the lid. No sandwich! No chips! Just crumbs. "Chomp! Did you munch my lunch?"
+P: Chomp's lights blink. "Chomp... hungry," it beeps. 
+P: The next day, Chip packs a big lunch. At lunch, he flips the lid. Crumbs! Chomp munched it again!
+P: Chip thinks. "Which thing can I do?" Then he has a plan.
+P: The next day, Chip packs his lunch. He packs a bag of bolts and a can of oil for Chomp.
+P: At lunch, Chomp munches the bolts. Crunch! Chip munches his sandwich. Munch! "Lunch for two!" Chomp beeps a happy beep.
+V: lunch=점심; lunch box=도시락 통; lid=뚜껑; crumb=부스러기; hungry=배고픈; blink=깜박이다; beep=삐 소리를 내다; pack=싸다; bolt=볼트; oil=기름
+Q: c | Who ate Chip's lunch? | a dog | *Chomp the lunch box | a kid
+Q: c | What did Chip pack for Chomp? | chips | *bolts and oil | a sandwich
+Q: c | How did Chomp feel at the end? | cross | *happy | sleepy
+Q: v | 'hungry'의 뜻은? | *배고픈 | 졸린 | 화난
+Q: v | 'crumb'의 뜻은? | 뚜껑 | *부스러기 | 볼트
+Q: v | 'oil'의 뜻은? | 물 | 우유 | *기름
+T: 칩은 왜 로봇을 혼내지 않고 간식을 챙겨 주었을까요? || 내 도시락에는 무엇을 넣고 싶나요?
+
+=== The Big Splash Contest | duck | fiction
+S: 수영장에서 누가 가장 큰 물보라를 만드는지 대회를 해요. 몸집이 작은 브래드는 기발한 방법으로 우승해요.
+F: spl, str, nd : splash, contest, strong, end, stand
+P: It is the Big Splash Contest at the pool! Which kid can make the best splash?
+P: Big Trent jumps. The kids clap.
+P: Strong Frida jumps. The splash is bigger! The kids clap and stamp.
+P: Then it is Brad's turn. Brad is small and thin. The kids grin. "Brad's splash will be a drip!"
+P: Brad stands on the end of the board. He thinks. Then he grabs a big inflatable whale and jumps on it!
+P: KA-SPLOOSH! The whale smacks the pool. A wave splashes past the end of the pool. It splashes the judge!
+P: The judge drips. Then she grins. "Brad wins the Big Splash Contest!" The kids cheer. Brad and the whale get a gold ribbon.
+V: contest=대회; pool=수영장; splash=물보라; strong=힘센; stamp=발을 구르다; turn=차례; board=다이빙대; inflatable=공기를 넣어 부풀린; smack=세게 치다; judge=심판
+Q: c | Who made the first splash? | Brad | *Trent | Frida
+Q: c | What did Brad jump on? | a board | *an inflatable whale | a raft
+Q: c | Who got splashed at the end? | Trent | *the judge | Mom
+Q: v | 'contest'의 뜻은? | *대회 | 수영장 | 고래
+Q: v | 'turn'의 뜻은? | 물 | *차례 | 상
+Q: v | 'judge'의 뜻은? | 선수 | 관객 | *심판
+T: 브래드는 어떻게 작은 몸으로 이길 수 있었나요? || 남들과 다른 방법으로 문제를 풀어 본 적이 있나요?
+
+=== Frog and Toad Swap | frog | fiction
+S: 개구리와 두꺼비가 하루 동안 집을 바꿔 살아 봐요. 서로의 집이 불편해서 결국 자기 집이 최고라는 걸 깨달아요.
+F: fr, sw, nd : frog, swap, pond, land, fresh
+P: Fred the frog has a home in the pond. Trudy the toad has a home on land, by a stump.
+P: "Let's swap homes for a day!" says Fred. "Yes!" says Trudy.
+P: Fred hops to the stump. It is dry and dusty. He gets thirsty. His skin gets dry. "I miss my wet pond!"
+P: Trudy hops in the pond. It is wet and cold. Splash! She gets a gulp of pond water.
+P: At dusk, Fred hops back. They meet on the path.
+P: "Your home is grand," says Fred. "But my pond is best for me."
+P: "Your pond is grand," says Trudy. "But my stump is best for me." They grin and hop back to their own homes.
+V: frog=개구리; toad=두꺼비; pond=연못; land=땅; stump=그루터기; swap=바꾸다; dry=마른; dusty=먼지투성이의; thirsty=목마른; gulp=꿀꺽 삼킴
+Q: c | Where does Trudy the toad live? | in the pond | *on land by a stump | in a tree
+Q: c | How did Fred feel at the stump? | wet | *dry and thirsty | cold
+Q: c | What did they learn? | Swapping is the best. | *Their own homes are best for them. | Ponds are bad.
+Q: v | 'toad'의 뜻은? | *두꺼비 | 개구리 | 도마뱀
+Q: v | 'thirsty'의 뜻은? | 배고픈 | *목마른 | 졸린
+Q: v | 'dry'의 뜻은? | 젖은 | 차가운 | *마른
+T: 개구리와 두꺼비는 집을 바꿔 보고 무엇을 알게 되었나요? || 우리 집에서 내가 가장 좋아하는 곳은 어디인가요?
+
+=== The Bell in the Shell | fish | fiction
+S: 바닷가에서 종소리가 나는 조개껍데기를 발견해요. 그 소리를 따라가 보니 바다표범 새끼가 목걸이 종을 달고 있었어요.
+F: sh, ll, nk : shell, bell, sand, think, spell
+P: Nell and her dad stroll on the sand. Then Nell hears a ding.
+P: "Dad, I think a shell can ring like a bell!" Dad grins.
+P: Ding! They follow the ding past the rocks. They follow it past a pile of kelp.
+P: There, on a flat rock, sits a seal pup. It has a red strap on its neck with a small bell!
+P: The seal pup is stuck. The strap has a snag on a crack in the rock.
+P: Dad tugs the strap off the snag. Nell sets the strap and bell on the sand.
+P: The pup slips into the sea. Splash! Nell picks up the bell. Ding! "It was not a shell that rang," she grins. "It was a seal!"
+V: stroll=산책하다; sand=모래; ring=울리다; follow=따라가다; rock=바위; kelp=다시마; seal pup=새끼 바다표범; strap=끈; snag=걸림; crack=틈
+Q: c | What did Nell hear? | a song | *a bell | a dog
+Q: c | Where was the seal pup? | in the sea | *on a flat rock | in the sand
+Q: c | Why was the pup stuck? | It was sick. | *Its strap was snagged on a crack. | It was asleep.
+Q: v | 'stroll'의 뜻은? | *산책하다 | 수영하다 | 달리다
+Q: v | 'strap'의 뜻은? | 종 | *끈 | 바위
+Q: v | 'crack'의 뜻은? | 모래 | 물 | *틈
+T: 바다표범의 목에 끈이 걸리면 왜 위험할까요? || 바다에 쓰레기를 버리면 어떤 일이 생길까요?
+
+=== Chick, Chick, Where Are You? | farm | fiction
+S: 엄마 닭이 병아리를 찾아다녀요. 농장 여기저기 찾다가 강아지 옆에서 자고 있는 병아리를 발견해요.
+F: ch, wh, sh : chick, which, where, shed, check
+P: Hen has six chicks. She checks them. One, two, three, four, five... where is Chip?
+P: "Chick, chick! Where are you?" Hen checks the shed. She spots a sack and a shovel. No Chip.
+P: Hen checks the patch of grass. She spots a slug and a stick. No Chip.
+P: Hen checks the pigpen. The pigs are in the mud. "Which way did Chip go?" The pigs shrug.
+P: Hen is upset. Then she hears a tiny cheep. It is by the doghouse!
+P: Hen peeks in. Chip is tucked in the soft fluff of Rex the dog. Rex is snoring. Chip is snoring!
+P: Hen grins. She will not wake them. She sits by the doghouse and waits. Rex is the best chick-sitter!
+V: chick=병아리; check=살펴보다; shed=헛간; shovel=삽; patch=작은 땅; pigpen=돼지우리; shrug=어깨를 으쓱하다; cheep=삐악; tucked=쏙 들어간; snore=코를 골다
+Q: c | How many chicks does Hen have? | five | *six | ten
+Q: c | Where did Hen look first? | the pigpen | *the shed | the doghouse
+Q: c | Where was Chip? | in the mud | *with Rex the dog | in a sack
+Q: v | 'shovel'의 뜻은? | *삽 | 자루 | 막대기
+Q: v | 'shrug'의 뜻은? | 웃다 | *어깨를 으쓱하다 | 짖다
+Q: v | 'snore'의 뜻은? | 울다 | 먹다 | *코를 골다
+T: 암탉은 왜 병아리를 깨우지 않았을까요? || 잃어버린 것을 찾을 때 나는 어디부터 찾나요?

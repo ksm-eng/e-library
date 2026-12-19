@@ -1,0 +1,75 @@
+=== Spring Picnic | sun | fiction
+S: 가족이 봄 소풍을 가요. 개미들이 음식을 노리지만 함께 나눠 먹기로 해요.
+F: spr, pl, nd : spring, picnic, blanket, plum, sandwich
+P: It is spring! The sun is bright. Mom, Dad and Trent pack a picnic basket.
+P: They spread a big blanket on the grass. Trent sets out the sandwiches, plums and a jug of milk.
+P: Then Trent spots an ant. Then ten ants. Then a long line of ants! 
+P: The ants march to the blanket. One ant grabs a crumb. One ant grabs a bit of plum.
+P: "Stop!" yells Trent. Dad grins. "They want a picnic, too."
+P: Trent thinks. He sets a crust and a plum skin on a flat stone. The ants march to the stone. 
+P: The ants have a picnic on the stone. Trent and his mom and dad have a picnic on the blanket. Spring is the best!
+V: spring=봄; bright=밝은; picnic=소풍; basket=바구니; spread=펼치다; blanket=담요; sandwich=샌드위치; ant=개미; march=행진하다; crumb=부스러기
+Q: c | What season is it? | winter | *spring | fall
+Q: c | What came to the blanket? | bees | *ants | birds
+Q: c | Where did Trent put food for the ants? | in a cup | *on a flat stone | on the blanket
+Q: v | 'spread'의 뜻은? | *펼치다 | 접다 | 버리다
+Q: v | 'crumb'의 뜻은? | 바구니 | *부스러기 | 담요
+Q: v | 'march'의 뜻은? | 날다 | 수영하다 | *행진하다
+T: 트렌트는 개미 문제를 어떻게 해결했나요? || 소풍에 가면 무엇을 먹고 싶나요?
+
+=== The Lost Truck | bus | fiction
+S: 트래비스는 장난감 트럭을 잃어버려요. 어제 한 일을 차례로 떠올리며 찾아다니다 모래밭에서 찾아요.
+F: tr, ck, st : truck, Travis, track, lost, stuck
+P: Travis has a red truck. It is his best truck. But it is lost! 
+P: Travis thinks back. "When did I have it last?" 
+P: At lunch, Travis had his truck on the bench. Travis checks the bench. No truck.
+P: At bath time, the truck was in the tub. Travis checks the tub. No truck.
+P: Then Travis spots tracks in the dirt. They are truck tracks! He follows the tracks to the sandbox. 
+P: The tracks stop at a hump of sand. Travis digs. Clunk! It is the red truck, stuck in the sand.
+P: Travis's little brother Stan grins. "I took it to dig." Travis grins back. "Let's dig with it!" 
+V: truck=트럭; lost=잃어버린; think back=되돌아 생각하다; lunch=점심; bench=긴 의자; tub=욕조; track=바퀴 자국; follow=따라가다; sandbox=모래 놀이터; stuck=박힌
+Q: c | Where did Travis look first? | the tub | *the bench | the sandbox
+Q: c | What helped Travis find the truck? | a dog | *truck tracks | Mom
+Q: c | Who took the truck? | Dad | a cat | *his little brother Stan
+Q: v | 'track'의 뜻은? | *바퀴 자국 | 모래 | 트럭
+Q: v | 'follow'의 뜻은? | 숨다 | *따라가다 | 던지다
+Q: v | 'sandbox'의 뜻은? | 욕조 | 의자 | *모래 놀이터
+T: 트래비스는 화를 내지 않고 어떻게 했나요? || 물건을 잃어버리면 어떤 방법으로 찾나요?
+
+=== The Moth and the Lamp | moon | fiction
+S: 나방은 밝은 등불에 끌려 계속 부딪혀요. 친구 반딧불이가 달빛을 따라 날아가는 법을 알려 줘요.
+F: th : moth, path, thin, thump, Seth
+P: Seth is a moth. Seth has thin wings. Seth flaps in the dusk.
+P: Then Seth spots a lamp on a porch. It is so bright! Seth flaps to it. Thump! 
+P: Seth bumps the lamp. Thump! Thump! Seth can not stop. The lamp is too bright.
+P: Beth the firefly zips up. Blink, blink. "Seth, stop! The lamp is not the moon."
+P: "Then which thing is the moon?" asks Seth. Beth points up. The moon shines past the trees.
+P: Seth flaps up. He follows the moon. The path is long, but it is soft and still.
+P: Seth and Beth flit in the moonlight. Blink, flap, blink, flap. It is the best night.
+V: moth=나방; thin=얇은; wing=날개; porch=현관; bright=밝은; thump=쿵 부딪히다; firefly=반딧불이; blink=깜박이다; path=길; moonlight=달빛
+Q: c | What did Seth keep bumping into? | a tree | *a lamp | the moon
+Q: c | Who helped Seth? | a bat | *Beth the firefly | a frog
+Q: c | What did Seth follow at the end? | the lamp | *the moon | a bird
+Q: v | 'moth'의 뜻은? | *나방 | 나비 | 벌
+Q: v | 'blink'의 뜻은? | 날다 | *깜박이다 | 부딪히다
+Q: v | 'porch'의 뜻은? | 지붕 | 정원 | *현관
+T: 베스는 세스에게 어떤 도움을 주었나요? || 친구가 실수를 반복할 때 나는 어떻게 도와줄 수 있을까요?
+
+=== Clock Shop | star | fiction
+S: 시계 가게의 시계들이 모두 다른 시간을 가리켜요. 주인 할아버지와 손녀가 시계를 하나씩 맞춰요.
+F: cl, ck : clock, click, tick, block, check
+P: Gramps has a clock shop. It has big clocks and small clocks. Tick, tock! Tick, tock!
+P: One day, the clocks are all mixed up. The big clock is at ten. The black clock is at six. The small clock is at two!
+P: "Which clock is the right clock?" Gramps scratches his chin.
+P: Gwen has a plan. She checks the bell on the church on the block. Bong! Bong! Bong! It is three!
+P: Gwen and Gramps fix the clocks. Click, click! The big clock is at three. Click! The black clock is at three.
+P: Click! All the clocks are at three. 
+P: Tick, tock! Tick, tock! Then all the clocks chime. Ding, dong! Gwen and Gramps clap. "The shop is in sync!"
+V: clock=시계; shop=가게; mixed up=뒤죽박죽인; right=맞는; scratch=긁다; chin=턱; check=확인하다; church=교회; chime=울리다; block=블록, 구역
+Q: c | What was wrong with the clocks? | They were broken. | *They all showed different times. | They were too loud.
+Q: c | How did Gwen find the right time? | She asked Mom. | *She listened to the church bell. | She looked at the sun.
+Q: c | What time was it? | two | six | *three
+Q: v | 'chime'의 뜻은? | *울리다 | 멈추다 | 깨지다
+Q: v | 'right'의 뜻은? | 왼쪽 | *맞는 | 큰
+Q: v | 'scratch'의 뜻은? | 웃다 | 씻다 | *긁다
+T: 그웬은 어떻게 올바른 시간을 알아냈나요? || 시간을 지키는 것은 왜 중요할까요?

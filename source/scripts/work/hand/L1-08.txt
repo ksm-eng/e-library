@@ -1,0 +1,107 @@
+=== A Nest in a Hat | bird | fiction
+S: 바람에 날아간 모자가 나무에 걸려요. 새가 그 모자에 둥지를 틀자 멕은 모자를 새에게 양보해요.
+F: 단모음 e, a : nest, hat, Meg, wind, left
+P: Meg has a red hat. The wind gets the hat!
+P: The hat is up on a stem. Meg can not get it.
+P: A hen bird sits in the hat. It is a nest!
+P: The bird sets six eggs in the hat.
+P: Meg gets a cap.
+P: Meg checks the nest. Six chicks! Peep, peep! The hat is the best nest.
+V: hat=모자; wind=바람; stem=줄기, 나뭇가지; nest=둥지; egg=알; cap=야구 모자; check=살펴보다; chick=새끼 새
+Q: c | What took Meg's hat? | a dog | *the wind | a bird
+Q: c | What did the bird do with the hat? | ate it | *made a nest in it | gave it back
+Q: c | What did Meg get to wear? | a new hat | *a cap | a vest
+Q: v | 'nest'의 뜻은? | *둥지 | 모자 | 알
+Q: v | 'check'의 뜻은? | 버리다 | *살펴보다 | 고치다
+Q: v | 'wind'의 뜻은? | 비 | 해 | *바람
+T: 멕은 왜 모자를 새에게 양보했을까요? || 내 물건을 다른 사람이나 동물을 위해 양보한 적이 있나요?
+
+=== The Duck and the Truck | duck | fiction
+S: 오리는 트럭 뒤에 타고 시장에 가요. 트럭이 덜컹거릴 때마다 오리가 꽥꽥거려요.
+F: 단모음 u : duck, truck, bump, jump, stuck
+P: A duck is on a truck. Quack!
+P: The truck runs up a hill. Bump! The duck jumps.
+P: The truck runs past a pond. Quack, quack!
+P: The truck is stuck in mud. The duck hops off.
+P: The duck tugs. Gus tugs. The truck is not stuck.
+P: The duck hops on the truck. Bump! Bump! "Quack!" It is fun on a truck.
+V: duck=오리; truck=트럭; hill=언덕; bump=덜컹하다; past=~을 지나; stuck=꼼짝 못하는; mud=진흙; tug=잡아당기다
+Q: c | Where is the duck? | in a pond | *on a truck | on a bus
+Q: c | Why did the truck stop? | It was lost. | *It was stuck in mud. | The duck hopped.
+Q: c | Who helped with the truck? | *the duck and Gus | a pig | Mom
+Q: v | 'stuck'의 뜻은? | *꼼짝 못하는 | 빠른 | 젖은
+Q: v | 'truck'의 뜻은? | 버스 | *트럭 | 배
+Q: v | 'past'의 뜻은? | 위에 | 안에 | *~을 지나
+T: 오리는 왜 트럭에서 내려서 도왔을까요? || 친구가 곤란할 때 나는 어떻게 하나요?
+
+=== Fix the Hut | house | fiction
+S: 바람이 오두막의 지붕을 날려 버려요. 친구들이 막대기와 천으로 오두막을 다시 고쳐요.
+F: 단모음 u, i : hut, fix, stick, rug, fun
+P: Ted and Kim have a hut.
+P: The wind huffs. The wind puffs. The top of the hut is off!
+P: Ted gets six sticks. Kim gets a rug.
+P: Ted sets the sticks up.
+P: Tap, tap! Snip, snip! The hut is fixed!
+P: The wind huffs and puffs. The hut is not hit. Ted and Kim sit in the snug hut.
+V: hut=오두막; wind=바람; huff=훅 불다; top=지붕, 위; stick=막대기; rug=깔개; fix=고치다; snug=아늑한
+Q: c | What did the wind do? | It made the hut big. | *It blew the top off. | It hid the hut.
+Q: c | What did Kim get? | sticks | *a rug | a box
+Q: c | What happened when the wind came back? | The hut fell. | *The hut was fine. | Ted ran.
+Q: v | 'hut'의 뜻은? | *오두막 | 깔개 | 막대기
+Q: v | 'fix'의 뜻은? | 부수다 | *고치다 | 날리다
+Q: v | 'stick'의 뜻은? | 바위 | 천 | *막대기
+T: 테드와 킴은 어떻게 힘을 합쳤나요? || 망가진 것을 함께 고쳐 본 적이 있나요?
+
+=== Nell's Big Bell | star | fiction
+S: 벨라는 커다란 종을 가지고 있어요. 종을 울리면 친구들이 모여서 함께 놀아요.
+F: 단모음 e : bell, Nell, tell, yell, red
+P: Nell has a bell. It is a big bell.
+P: Nell can tell the kids. Ding, dong!
+P: Ben runs to Nell. Ted runs to Nell.
+P: "Let us get the ball!" said Nell. The kids kick and yell.
+P: It is dusk. The sun is red. Nell gets the bell.
+P: Ding, dong! The kids run to bed. The big bell is the best.
+V: bell=종; big=큰; tell=알리다; run=달리다; kick=차다; yell=소리치다; dusk=해질녘; bed=잠자리, 침대
+Q: c | What does Nell have? | a ball | *a bell | a box
+Q: c | What did the kids do after the first bell? | went to bed | *played ball | had a snack
+Q: c | What does the bell tell the kids at dusk? | Come and play. | *Go to bed. | Get a snack.
+Q: v | 'bell'의 뜻은? | *종 | 공 | 침대
+Q: v | 'yell'의 뜻은? | 속삭이다 | *소리치다 | 자다
+Q: v | 'tell'의 뜻은? | 듣다 | 차다 | *알리다
+T: 넬의 종은 어떤 일을 했나요? || 우리 반이나 집에서 무언가를 알리는 소리는 무엇이 있나요?
+
+=== Fran and the Crab | fish | fiction
+S: 프랜은 바닷가에서 게를 만나요. 게가 프랜의 모래성에 들어가 살자 프랜은 성을 게에게 줘요.
+F: 단모음 a : Fran, crab, sand, flag, grab
+P: Fran is on the sand. Fran has a pal. It is a crab!
+P: The crab can not run fast.
+P: Fran has a sand fort. It has a flag.
+P: The crab naps in the fort.
+P: Mom yells, "Fran, it is dusk!" Fran can not grab the fort.
+P: "The fort is for the crab," said Fran. Fran is glad.
+V: sand=모래; crab=게; fast=빠르게; fort=성, 요새; flag=깃발; nap=낮잠 자다; grab=잡다, 가져가다; glad=기쁜
+Q: c | Where is Fran? | in a van | *on the sand | in a shop
+Q: c | Where did the crab nap? | *in the sand fort | in a cup | on Fran
+Q: c | What did Fran do with the fort? | She broke it. | *She left it for the crab. | She took it home.
+Q: v | 'crab'의 뜻은? | 물고기 | *게 | 개구리
+Q: v | 'sand'의 뜻은? | *모래 | 물 | 돌
+Q: v | 'flag'의 뜻은? | 성 | 모자 | *깃발
+T: 프랜은 왜 모래성을 게에게 주었을까요? || 바닷가에 가면 무엇을 만들고 싶나요?
+
+=== Six Pigs Dig | farm | fiction
+S: 돼지 여섯 마리가 땅을 파서 감자를 찾아요. 농부 아저씨와 감자를 나눠 먹어요.
+F: 단모음 i : six, pigs, dig, big, tip
+P: Six pigs sit in a pen. The pigs want a snack.
+P: The pigs dig. The pigs dig a pit.
+P: It is a big pit. A pig tips in!
+P: The pig is in the pit. The pig has a spud!
+P: Six pigs dig and dig.
+P: Jim is glad. Jim has a spud. The pigs and Jim munch.
+V: six=6, 여섯; pig=돼지; pen=우리; dig=파다; pit=구덩이; tip=넘어지다; spud=감자; munch=우적우적 먹다
+Q: c | How many pigs are there? | ten | *six | two
+Q: c | What did the pig find in the pit? | a bug | *a spud | a rock
+Q: c | Who ate with the pigs? | a cat | *Jim | Mom
+Q: v | 'spud'의 뜻은? | *감자 | 돼지 | 구덩이
+Q: v | 'munch'의 뜻은? | 파다 | *우적우적 먹다 | 자다
+Q: v | 'dig'의 뜻은? | 먹다 | 앉다 | *파다
+T: 돼지들은 왜 땅을 팠을까요? || 땅에서 자라는 채소에는 무엇이 있을까요?

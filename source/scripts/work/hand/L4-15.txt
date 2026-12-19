@@ -1,0 +1,104 @@
+=== The Turkey Who Would Not Hurry | bird | fiction
+S: 칠면조 거티는 무엇이든 천천히 해요. 하지만 여우가 나타났을 때 침착하게 주변을 살펴서 모두를 구해요.
+F: er/ir/ur : turkey, hurry, Gertie, first, burst, alert
+P: On a farm, there is a turkey named Gertie. Gertie does everything slowly. She walks slowly. She eats slowly. She even gobbles slowly. "Gobble... gobble... gobble." The other birds are always telling her to hurry up.
+P: "Gertie, hurry! The farmer is giving out corn!" says the rooster. By the time Gertie gets there, the corn is gone. "Gertie, hurry! The gate is closing!" say the ducks. Gertie gets stuck outside in the rain.
+P: But Gertie does not mind being slow. While the other birds rush around, she looks at everything carefully. She sees the shape of the clouds. She hears the wind in the grass. She notices things that no one else does.
+P: One evening, all the birds are in the yard. They are busy pecking at seeds. Gertie is walking slowly by the fence. She stops. She sees two orange ears in the bushes. She sees a bushy tail. It is a fox!
+P: The other birds do not see it. They are too busy. Gertie does not panic. She does not run. She thinks. If she screams, the birds will run every which way, and the fox will catch one. She needs a plan.
+P: Slowly, Gertie walks to the barn. She pushes the big door open with her beak. Then she turns to the birds and says, in a calm, clear voice, "Everyone, walk into the barn. Right now. Do not run."
+P: The birds are surprised. Gertie never gives orders. But there is something about her calm voice. They walk into the barn, one by one. When the last duck is inside, Gertie walks in and kicks the door shut. Bam! A moment later, the fox bursts out of the bushes. But the yard is empty!
+P: The fox sniffs around the barn and gives up. Inside, the birds look at Gertie. "How did you know?" asks the rooster. "Because I was not in a hurry," says Gertie. "When you go slow, you see more." From then on, Gertie is the farm's lookout. She is always alert, and no one ever tells her to hurry again.
+V: turkey=칠면조; gobble=골골 울다; rush=서두르다; notice=알아차리다; evening=저녁; peck=쪼다; bushy=털이 숱 많은; panic=당황하다; calm=침착한; order=명령; burst=불쑥 튀어나오다; alert=경계하는
+Q: c | What happened when Gertie was slow at the gate? | She got corn. | *She got stuck outside in the rain. | She found a fox.
+Q: c | What did Gertie see in the bushes? | a cat | *two orange ears and a bushy tail | a dog
+Q: c | Why didn't Gertie scream? | She was too scared. | *The birds would run every way and the fox would catch one. | She did not see the fox.
+Q: c | What job does Gertie have now? | farmer | *the farm's lookout | the rooster
+Q: v | 'notice'의 뜻은? | *알아차리다 | 무시하다 | 잊다
+Q: v | 'calm'의 뜻은? | 시끄러운 | *침착한 | 화난
+Q: v | 'alert'의 뜻은? | 졸린 | *경계하는 | 느린
+T: 거티가 느린 것이 어떻게 도움이 되었나요? || 천천히 주변을 살펴서 발견한 것이 있나요?
+
+=== The Clever Crow and the Cheese | bird | fiction
+S: 여우가 까마귀를 칭찬해 치즈를 빼앗아요. 다음 날 까마귀는 꾀를 내어 여우에게 교훈을 줘요.
+F: 복습 (ow, ee, oi, ar) : crow, cheese, voice, clever, fox, tree
+P: A black crow finds a big piece of cheese on a picnic table. She grabs it in her beak and flies up into a tall tree. She is very proud. "This will be a delicious lunch," she thinks.
+P: A hungry fox is walking by. He smells the cheese. He looks up and sees the crow. "I must get that cheese," he thinks. But he cannot climb trees. So he comes up with a sneaky plan.
+P: "Good afternoon, Miss Crow!" says the fox. "What shiny black feathers you have! What bright eyes! You are the most beautiful bird in the forest." The crow fluffs her feathers. She likes hearing this.
+P: "I bet you have a beautiful voice too," says the fox. "Won't you sing me a song? I would love to hear it." The crow is so pleased. She opens her beak wide to sing. "Caw! Caw!" And the cheese falls right out of her mouth!
+P: The fox catches the cheese and gobbles it up. "Thank you, Miss Crow," he laughs. "Here is some advice. Do not trust someone who says only sweet things to you." He trots away, licking his lips. The crow feels very foolish.
+P: The next day, the crow finds another piece of cheese. She flies up into the same tree. Soon, the fox comes by. "Good afternoon, Miss Crow," he says. "What a lovely..." But this time, the crow puts the cheese down on the branch and holds it with her foot.
+P: "Thank you, Mr. Fox!" says the crow. "And you have such a lovely bushy tail! I bet you can run very fast. Can you show me?" The fox is proud of his speed. He runs in a big circle around the tree. "Faster!" says the crow. The fox runs faster and faster until he is dizzy and falls down.
+P: While the fox lies dizzy on the ground, the crow eats every bite of her cheese. Then she calls down, "Here is some advice, Mr. Fox. A trick only works once on a clever bird!" The fox slinks away. And the crow never falls for sweet words again.
+V: grab=움켜잡다; proud=뽐내는; delicious=맛있는; sneaky=교활한; fluff=부풀리다; pleased=기쁜; gobble=게걸스럽게 먹다; advice=충고; trust=믿다; foolish=어리석은; dizzy=어지러운; clever=영리한
+Q: c | Why couldn't the fox get the cheese himself? | He was full. | *He could not climb trees. | The crow was too fast.
+Q: c | How did the crow drop the cheese the first time? | She sneezed. | *She opened her beak to sing. | She fell asleep.
+Q: c | Where did the crow put the cheese the second time? | in her nest | *on the branch, under her foot | in a hole
+Q: c | What did the crow ask the fox to do? | sing | *run fast around the tree | climb the tree
+Q: v | 'advice'의 뜻은? | 선물 | *충고 | 노래
+Q: v | 'foolish'의 뜻은? | 똑똑한 | *어리석은 | 행복한
+Q: v | 'dizzy'의 뜻은? | *어지러운 | 배고픈 | 빠른
+T: 까마귀는 첫날 실수에서 무엇을 배웠나요? || 듣기 좋은 말만 하는 사람을 조심해야 하는 이유는 무엇일까요?
+
+=== The Storm Drain Boat | boat | fiction
+S: 비 오는 날 남매가 종이배를 띄웠는데 배수구로 빠져 사라져요. 빗물이 어디로 가는지 알아보며 환경에 대해 배워요.
+F: 복습 (or, ai, oa, ou) : storm, drain, boat, float, gutter, around
+P: It is a rainy Saturday. Cory and his sister Rhonda put on their raincoats and boots. They fold paper boats from old newspapers. "Let's see whose boat goes the farthest!" says Cory.
+P: They put their boats in the gutter by the street. Rainwater is rushing down the gutter like a little river. The boats float away fast. Cory and Rhonda run after them, splashing in the puddles.
+P: The boats race down the street. Cory's boat is in the lead. Then, at the corner, there is a big storm drain. Whoosh! Cory's boat goes down the drain. Then Rhonda's boat goes down too. They are gone!
+P: "Where do they go?" asks Rhonda. "Where does all the rain go?" Cory does not know. They go home and ask Dad. Dad gets out his laptop. "Let's find out," he says.
+P: Dad shows them a map of their town. "When rain goes into the storm drain, it flows through big pipes under the street," he says. He traces a line with his finger. "The pipes go all the way to the river. Then the river goes to the ocean."
+P: Rhonda's eyes go wide. "So our paper boats are going to the ocean?" she asks. "Maybe," says Dad. "And so does everything else that goes in the drain. Trash, oil from cars and plastic bags all wash down there too."
+P: Cory feels bad. "Our boats are trash in the river now," he says. Dad nods. "The paper will break down. But plastic does not. That is why we should never throw trash in the street. It can end up hurting fish and turtles in the ocean."
+P: The next day, the rain stops. Cory and Rhonda make a sign. It says, "Only Rain Down the Drain!" They tape it near the storm drain on the corner. Then they pick up all the trash on their street. "Now the river will be a little cleaner," says Rhonda.
+V: fold=접다; newspaper=신문; gutter=도랑, 배수로; rush=세차게 흐르다; puddle=웅덩이; lead=선두; storm drain=빗물 배수구; flow=흐르다; pipe=관; trace=따라 그리다; trash=쓰레기; end up=결국 ~하게 되다
+Q: c | What did they make the boats from? | plastic | *old newspapers | leaves
+Q: c | Where did the boats go? | into the river directly | *down a storm drain | into a pond
+Q: c | Where does the rain in the storm drain end up? | in houses | *in the river and then the ocean | under the ground forever
+Q: c | What did the sign say? | No Boats Allowed | *Only Rain Down the Drain! | Clean the River
+Q: v | 'flow'의 뜻은? | 멈추다 | *흐르다 | 얼다
+Q: v | 'trash'의 뜻은? | *쓰레기 | 배 | 신문
+Q: v | 'fold'의 뜻은? | 자르다 | *접다 | 붙이다
+T: 배수구로 들어간 쓰레기는 어떤 문제를 일으키나요? || 바다를 깨끗하게 지키기 위해 할 수 있는 일은 무엇인가요?
+
+=== The Unicorn Who Lost Her Horn | star | fiction
+S: 유니콘 스텔라는 뿔이 빠져 마법을 잃었다고 슬퍼해요. 친구들을 도우며 진짜 마법은 마음에 있다는 걸 깨달아요.
+F: 복습 (or, ar, ea, ou) : horn, star, unicorn, heart, found, magic
+P: In a valley full of flowers, there lives a unicorn named Stella. She has a white coat, a rainbow mane and a golden horn that sparkles like a star. With her horn, she makes magic. She heals sick plants and makes rainbows after storms.
+P: One morning, Stella wakes up and feels something strange. She looks in the pond. Her horn is gone! It fell off in the night. She searches the whole meadow, but she cannot find it anywhere.
+P: "Without my horn, I have no magic," Stella says. She feels very sad. She hides in the woods. "I am not special anymore," she cries. "I am just a plain white horse."
+P: While she is hiding, she hears a little sound. A baby bird has fallen out of its nest. It is crying on the ground. Stella does not have magic, but she cannot leave it there. She gently picks it up with her teeth and lifts it back into its nest.
+P: Then she hears another sound. A rabbit's foot is caught under a log. Stella pushes the log with her strong shoulder. The rabbit hops free. "Thank you, Stella!" it says.
+P: Then a little girl from the village comes into the woods. She is lost and scared. "I cannot find my way home," she sobs. Stella kneels down. "Climb on my back," she says. She carries the girl all the way to the edge of the village.
+P: When Stella gets back to the meadow, the bird, the rabbit and many other animals are waiting for her. "We heard what you did today," they say. "You helped all of us without any magic." Stella stops. She thinks about it.
+P: That night, under the stars, a new horn starts to grow on Stella's head. It is small, but it sparkles. The wise old owl says, "Your horn grows back for one reason. The real magic was never in your horn. It was in your heart." Stella smiles. She feels special again, horn or no horn.
+V: valley=골짜기; unicorn=유니콘; mane=갈기; horn=뿔; sparkle=반짝이다; heal=치료하다; meadow=초원; plain=평범한; gently=부드럽게; sob=흐느끼다; kneel=무릎을 꿇다; reason=이유
+Q: c | What could Stella do with her horn? | fly | *heal plants and make rainbows | talk to people
+Q: c | How did Stella help the baby bird? | with magic | *she lifted it back into its nest with her teeth | she called its mother
+Q: c | Who did Stella carry home? | a rabbit | *a lost little girl | the owl
+Q: c | Where does the owl say the real magic was? | in her horn | *in her heart | in the stars
+Q: v | 'heal'의 뜻은? | *치료하다 | 부수다 | 숨기다
+Q: v | 'plain'의 뜻은? | 특별한 | *평범한 | 무서운
+Q: v | 'sob'의 뜻은? | 웃다 | *흐느끼다 | 노래하다
+T: 스텔라는 마법 없이 어떻게 친구들을 도왔나요? || '진짜 마법은 마음에 있다'는 말은 무슨 뜻일까요?
+
+=== Fern's First Garden | flower | fiction
+S: 펀은 처음으로 텃밭을 가꿔요. 벌레, 날씨, 잡초와 싸우며 마침내 자신이 키운 채소로 샐러드를 만들어요.
+F: 복습 (er, ar, oo, ea) : Fern, garden, first, soil, weed, harvest
+P: This spring, Fern's mom gives her a small corner of the backyard. "This is your garden," Mom says. "You can grow anything you want." Fern is so excited. It is her very first garden.
+P: Fern decides to grow lettuce, carrots, peas and tomatoes. She digs up the soil with a little shovel. She makes neat rows. She plants the seeds and pats the dirt down gently. Then she waters them every morning.
+P: After a week, tiny green sprouts poke out of the dirt. Fern dances around the yard. "They are growing!" she shouts. But the next morning, half the lettuce sprouts are gone. Something has eaten them!
+P: Fern looks closely. She sees a slimy trail. "Slugs!" says Mom. "They love lettuce." Fern finds an old trick in a book. She puts eggshells around the plants. Slugs do not like to crawl over the sharp shells. The trick works!
+P: Next, there is no rain for two weeks. The soil gets dry and hard. The plants start to droop. Fern carries buckets of water from the house every day. Her arms ache, but her plants perk up again.
+P: Then the weeds come. They grow faster than anything else. They try to take over the whole garden. Every Saturday, Fern pulls weeds for an hour. It is her least favorite job. But she knows her vegetables need room to grow.
+P: By summer, Fern's garden is full. The peas hang in fat green pods. The carrots have bushy tops. The tomatoes are turning red. Fern picks a little of everything. It is her first harvest!
+P: Fern makes a big salad for dinner. She washes the lettuce, slices the tomatoes and chops the carrots. Her family takes a bite. "This is the best salad I have ever eaten," says Dad. Fern beams. She knows it tastes extra good because she worked so hard for it.
+V: corner=구석; excited=신이 난; lettuce=상추; row=줄; sprout=새싹; slimy=끈적끈적한; slug=민달팽이; eggshell=달걀껍데기; droop=축 처지다; perk up=기운을 되찾다; weed=잡초; harvest=수확
+Q: c | What ate the lettuce sprouts? | birds | *slugs | rabbits
+Q: c | What did Fern put around the plants? | salt | *eggshells | rocks
+Q: c | What is Fern's least favorite job? | watering | *pulling weeds | picking vegetables
+Q: c | What did Fern make for dinner? | soup | *a big salad | a pie
+Q: v | 'harvest'의 뜻은? | 씨앗 | *수확 | 잡초
+Q: v | 'droop'의 뜻은? | 자라다 | *축 처지다 | 꽃이 피다
+Q: v | 'weed'의 뜻은? | *잡초 | 상추 | 열매
+T: 펀은 텃밭에서 어떤 어려움들을 겪었나요? || 내가 직접 키운 것을 먹어 본 적이 있나요?

@@ -1,0 +1,87 @@
+=== The Boy Who Collected Words | book | fiction
+S: 단어를 모으는 취미가 있는 소년 피터는 말을 더듬어서 말하기를 두려워해요. 단어 수집 노트 덕분에 학교 낭독 대회에서 용기를 내요.
+F: 성장, 자신감 : 두려움 극복하기
+P: Some kids collect stamps. Some collect rocks or baseball cards. Peter collected words. He kept them in a green notebook that he carried everywhere. Whenever he heard or read a word he loved, he wrote it down. Words like "marvelous," "whisper," "thunderstruck" and "giggle."
+P: Peter loved words, but he had trouble saying them out loud. He had a stutter. Sometimes, when he tried to talk, a word got stuck. "M-m-m-my name is P-P-Peter." Some kids at school laughed at him. So Peter stopped raising his hand in class. He kept his words safe inside his notebook instead.
+P: One day, his teacher, Mr. Banks, announced a poetry contest. Each student would write a poem and read it aloud in front of the whole school. Peter's stomach dropped. Writing a poem would be easy. He had hundreds of beautiful words. But reading it aloud? That was impossible.
+P: After class, Peter told Mr. Banks that he could not do it. Mr. Banks sat down next to him. "I had a stutter when I was your age," he said. Peter looked up in surprise. "Really?" Mr. Banks nodded. "I still do, sometimes. Can I tell you some things that helped me?"
+P: Mr. Banks taught Peter some tricks. He showed him how to take a slow, deep breath before speaking. He taught him to say words a little more softly at the start. "And remember," he said, "the people who matter will wait for your words. Your words are worth waiting for."
+P: For two weeks, Peter worked on his poem. He used his favorite words from the green notebook. The poem was about a boy who collected words like a squirrel collecting acorns, saving them for the winter. Every night, he practiced reading it in front of the mirror, and then in front of his family.
+P: On the day of the contest, the gym was packed. Peter's hands were shaking. When it was his turn, he walked up to the microphone. He took a slow, deep breath. "My p-poem is called 'The W-Word Squirrel,'" he said. A few kids snickered. Peter's face got hot. He almost ran off the stage.
+P: Then he looked at Mr. Banks, who smiled and nodded. Peter took another breath. He read his poem. He stuttered on some words. Sometimes he had to stop and start again. But he kept going. And as he read, the gym got quieter and quieter. Everyone was listening to his marvelous, thunderstruck, whispering words.
+P: When Peter finished, there was a moment of silence. Then the whole gym burst into applause. He did not win first place. But afterward, a little girl with a stutter came up to him. "I want to read a poem next year," she said shyly. Peter smiled. He opened his green notebook and wrote down a new word: "brave."
+V: collect=모으다; stamp=우표; marvelous=놀라운; giggle=킥킥 웃다; stutter=말을 더듬다; poetry=시; contest=대회; impossible=불가능한; matter=중요하다; acorn=도토리; snicker=킬킥거리다; applause=박수
+Q: c | What did Peter collect? | stamps | rocks | *words
+Q: c | Why did Peter stop raising his hand in class? | He was bored. | *Some kids laughed at his stutter. | He did not know the answers.
+Q: c | Who helped Peter get ready for the contest? | his big sister | *Mr. Banks | a speech doctor
+Q: c | What new word did Peter write at the end? | marvelous | *brave | squirrel
+Q: v | 'impossible'의 뜻은? | 쉬운 | *불가능한 | 재미있는
+Q: v | 'applause'의 뜻은? | 웃음 | *박수 | 야유
+Q: v | 'collect'의 뜻은? | 버리다 | *모으다 | 팔다
+T: 피터는 어떻게 두려움을 이겨냈나요? || 내가 가장 좋아하는 영어 단어는 무엇인가요?
+
+=== The Race to the South Pole | snow | nonfiction
+S: 1911년 남극점에 먼저 도달하기 위해 경쟁한 아문센과 스콧 탐험대의 이야기예요. 준비와 계획의 차이가 결과를 어떻게 바꾸었는지 알아봐요.
+F: 설명문(역사) : 탐험과 준비의 중요성
+P: About a hundred years ago, no person had ever stood at the South Pole. It was one of the last unexplored places on Earth. In 1911, two teams set out to be the first to reach it. One was led by Roald Amundsen from Norway. The other was led by Robert Falcon Scott from Britain. It became one of the most famous races in history.
+P: Antarctica is the coldest, windiest and driest continent on Earth. Temperatures can drop below minus 60 degrees Celsius. Fierce winds called blizzards can blow for days. The South Pole is in the middle of a huge, icy plateau, about 1,300 kilometers from the coast. Getting there and back meant a trip of more than 2,500 kilometers on foot.
+P: Amundsen had spent years learning how to survive in the cold. He had lived with the Inuit people in the Arctic. He learned from them to wear loose fur clothing that kept him warm and dry. He also learned how to use dog sleds. He brought 52 strong sled dogs with him to Antarctica.
+P: Scott chose a different plan. He brought motor sleds, ponies and some dogs. But the motor sleds broke down in the cold after only a few days. The ponies were not suited to the snow. They sank into it and could not stay warm. Soon, Scott's men had to pull their heavy sleds themselves.
+P: Amundsen planned very carefully. Before the race began, his team left supplies of food and fuel along the route. They marked each supply spot with flags so they could find it on the way back. They skied, while the dogs pulled the sleds. They traveled a set distance each day, even when the weather was good, so they would not get too tired.
+P: On December 14, 1911, Amundsen and four men reached the South Pole. They put up a small tent and the flag of Norway. They left a letter for Scott. Then they headed back. They reached their base safely in January, healthy and in good spirits.
+P: Scott and four men reached the South Pole on January 17, 1912, more than a month later. They found Amundsen's tent and flag. They were heartbroken. They had worked so hard, but they were not first. Then they began the long, terrible journey back.
+P: Sadly, Scott's team never made it home. They ran short of food and fuel. The weather was terrible, and they were exhausted. Scott and his men died in their tent, only 18 kilometers from a big supply of food. Scott kept a diary until the very end. His brave words later made him a hero in Britain.
+P: Today, people still study this race. It teaches us that courage is important, but so are knowledge and careful planning. Amundsen once said, "Victory awaits him who has everything in order." Both men were brave explorers. But the one who prepared best was the one who came home.
+V: unexplored=탐험되지 않은; continent=대륙; temperature=온도; fierce=맹렬한; blizzard=눈보라; plateau=고원; survive=살아남다; sled=썰매; supplies=보급품; route=경로; exhausted=기진맥진한; victory=승리
+Q: c | Who reached the South Pole first? | Scott | *Amundsen | They arrived together.
+Q: c | What did Amundsen learn from the Inuit people? | how to build boats | *how to wear fur clothing and use dog sleds | how to fish under the ice
+Q: c | What happened to Scott's motor sleds? | They worked perfectly. | *They broke down in the cold. | They were stolen.
+Q: c | What is the main lesson of the story? | Dogs are faster than ponies. | *Careful planning and knowledge are as important as courage. | Never go to cold places.
+Q: v | 'survive'의 뜻은? | 포기하다 | *살아남다 | 여행하다
+Q: v | 'exhausted'의 뜻은? | 신난 | *기진맥진한 | 배부른
+Q: v | 'continent'의 뜻은? | *대륙 | 섬 | 바다
+T: 아문센과 스콧의 준비는 어떻게 달랐나요? || 무언가를 할 때 계획이 중요했던 경험이 있나요?
+
+=== Two Brothers and the Treehouse | tree | fiction
+S: 형제가 함께 나무 위 집을 지으며 자주 다퉈요. 각자 다른 방식을 고집하다가, 서로의 장점을 합쳐 멋진 나무 집을 완성해요.
+F: 가족 : 형제 간의 협동
+P: Jack and Ben were brothers, but they were as different as night and day. Jack, who was twelve, liked to plan everything. He made lists and drew diagrams. Ben, who was nine, liked to jump right in. He never read the instructions. He just started building and figured it out as he went.
+P: That summer, their grandfather gave them a pile of old wood, a box of nails and two hammers. "There's a big oak tree in the backyard," he said. "Why don't you two build a treehouse?" The boys looked at each other with excitement. Then they both started talking at the same time.
+P: "First, we need a plan," said Jack. He took out a notebook and started drawing. He measured the tree. He counted the boards. He made a list of every step. "This will take three days just to plan," he said proudly. Ben groaned. "Three days? I want to start building now!"
+P: Ben grabbed a hammer and some boards. He climbed into the tree and started nailing boards to the branches. By lunch, he had built a platform. But it was crooked, and one side was much lower than the other. When he stood on it, it creaked and wobbled. "Get down!" shouted Jack. "That's dangerous!"
+P: The brothers argued all afternoon. "Your way is too slow!" Ben said. "Your way is going to get you hurt!" Jack said. Finally, they decided to split the tree. Jack would build on one side, and Ben would build on the other. They did not speak to each other for two days.
+P: By the end of the week, Jack had a beautiful plan, but he had built almost nothing. He kept changing his drawings. Ben had built a lot, but it was all a mess. The walls leaned. The roof leaked when Grandpa sprayed the hose on it. Both brothers sat in the grass, frustrated.
+P: Grandpa came out with two glasses of lemonade. "Jack," he said, "you are a great planner. Ben, you are a great builder. Each of you is trying to do the whole job alone. What if you worked together?" The boys looked at each other. They both felt a little silly.
+P: The next morning, they started over. Jack checked his plans and told Ben which boards to cut. Ben did the hammering and the climbing, fast and fearless. When Ben had a new idea, like a rope ladder or a trapdoor, Jack figured out how to make it work safely. They argued sometimes, but they listened to each other.
+P: In two weeks, the treehouse was finished. It had a strong, flat floor, a roof that did not leak and a window that looked out over the whole neighborhood. There was a rope ladder and a secret trapdoor. On the door, they painted a sign: "Jack and Ben's. Planners and Builders Welcome." Grandpa was the first guest.
+V: diagram=도표, 설계도; pile=더미; nail=못, 못을 박다; hammer=망치; measure=재다; board=판자; platform=발판; crooked=비뚤어진; creak=삐걱거리다; argue=다투다; lean=기울다; trapdoor=바닥 문
+Q: c | How were Jack and Ben different? | Jack was fast and Ben was slow. | *Jack liked to plan and Ben liked to jump right in. | Jack liked sports and Ben liked books.
+Q: c | What was wrong with Ben's first platform? | It was too high. | *It was crooked and wobbled. | It was painted the wrong color.
+Q: c | What advice did Grandpa give them? | Give up on the treehouse. | *Work together using each person's strengths. | Ask a carpenter for help.
+Q: c | What did they add to the treehouse? | a slide and a swing | *a rope ladder and a secret trapdoor | a pool
+Q: v | 'argue'의 뜻은? | 칭찬하다 | *다투다 | 웃다
+Q: v | 'crooked'의 뜻은? | 곧은 | *비뚤어진 | 튼튼한
+Q: v | 'measure'의 뜻은? | *재다 | 자르다 | 칠하다
+T: 잭과 벤이 처음에 실패한 이유는 무엇인가요? || 나는 계획형인가요, 실행형인가요?
+
+=== The Monarch Butterfly's Journey | bug | nonfiction
+S: 제왕나비는 매년 캐나다와 미국에서 멕시코까지 수천 킬로미터를 이동해요. 작은 나비가 어떻게 길을 찾는지 알아보는 글이에요.
+F: 설명문 : 동물의 이동
+P: Every fall, something amazing happens in North America. Millions of orange and black butterflies begin a long journey south. They are monarch butterflies. Some fly almost 5,000 kilometers, from Canada all the way to the mountains of Mexico. It is one of the longest migrations of any insect in the world.
+P: Monarch butterflies are easy to recognize. Their wings are bright orange with black lines and white spots. These bright colors are a warning. Monarch caterpillars eat only one kind of plant, called milkweed. Milkweed has poison in it. The poison stays in the butterfly's body, so birds that try to eat a monarch get sick.
+P: A monarch's life starts as a tiny egg on a milkweed leaf. A caterpillar hatches and eats and eats. In about two weeks, it grows to almost 3,000 times its starting size! Then it makes a hard, green case called a chrysalis. Inside, its body changes completely. After about ten days, a butterfly comes out.
+P: Most monarch butterflies live only two to six weeks. But the butterflies born at the end of summer are different. They are called the super generation. They can live for up to eight months. Instead of laying eggs right away, they save their energy for the long trip south.
+P: Why do monarchs migrate? Monarchs cannot survive cold winters. In the north, the milkweed dies in the fall, and the weather becomes freezing. So the butterflies fly south to a warmer place. They spend the winter in fir forests high in the mountains of central Mexico.
+P: The most amazing thing is that no monarch has ever made the trip before. The butterflies that fly south have never been to Mexico. Their great-grandparents were the last ones to make the journey. So how do they find their way? Scientists think they use the sun as a compass. They may also sense the Earth's magnetic field.
+P: In Mexico, the monarchs gather in huge groups. They cover the trees so thickly that the branches bend under their weight. A single tree can hold thousands of butterflies. The forest looks like it is covered in orange leaves. When the sun comes out, the air fills with fluttering wings.
+P: In the spring, the monarchs fly north again. Along the way, they lay eggs on milkweed plants. Then they die. Their children continue the trip north. It takes three or four generations to get all the way back to Canada. Then, at the end of summer, a new super generation is born, and the journey begins again.
+P: Today, monarch butterflies are in danger. Their forests in Mexico are being cut down, and there is less milkweed growing in fields. Many people are helping by planting milkweed in their gardens. Each small patch of milkweed is like a rest stop on the butterflies' amazing journey.
+V: migration=이주; recognize=알아보다; warning=경고; caterpillar=애벌레; milkweed=밀크위드(식물); poison=독; hatch=부화하다; chrysalis=번데기; generation=세대; compass=나침반; magnetic field=자기장; flutter=펄럭이다
+Q: c | What is the only plant monarch caterpillars eat? | roses | *milkweed | oak leaves
+Q: c | Why don't birds like to eat monarchs? | They are too small. | *The poison from milkweed makes birds sick. | They fly too fast.
+Q: c | What is special about the super generation? | It is bigger. | *It can live up to eight months and makes the trip south. | It is a different color.
+Q: c | How many generations does it take to fly back north to Canada? | one | *three or four | ten
+Q: v | 'hatch'의 뜻은? | 날다 | *부화하다 | 죽다
+Q: v | 'poison'의 뜻은? | 꿀 | *독 | 약
+Q: v | 'recognize'의 뜻은? | *알아보다 | 잊다 | 숨기다
+T: 한 번도 가 본 적 없는 멕시코를 제왕나비는 어떻게 찾아갈까요? || 제왕나비를 보호하려면 어떻게 해야 할까요?

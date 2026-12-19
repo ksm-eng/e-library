@@ -1,0 +1,87 @@
+=== The Tortoise's Second Race | rabbit | fiction
+S: 토끼와 거북이의 경주 이후, 토끼는 재대결을 신청해요. 이번에는 둘 다 서로의 장점을 인정하고 함께 결승선을 넘어요.
+F: 우화 : 서로의 장점을 인정하기
+P: Everyone in the forest knew the story. Hare, the fastest animal around, had raced Tortoise, the slowest. Hare was so sure he would win that he took a nap in the middle of the race. Tortoise kept going, slow and steady, and won. The animals still talked about it.
+P: Hare was tired of hearing about it. Every time he walked by, the squirrels whispered, "There goes the hare who lost to a tortoise." The birds sang songs about it. Even the baby rabbits teased him. Hare decided he needed a rematch.
+P: "Tortoise," said Hare, "I challenge you to another race. This time, I will not take a nap." Tortoise blinked slowly. "All right," he said. "But this time, I choose the path." Hare agreed right away. "Any path you like. I'll still win."
+P: Tortoise chose a path that went through the meadow, over the hill and across the river to the big oak tree. On race day, all the animals gathered to watch. Owl raised her wing. "Ready... set... go!" Hare shot off like an arrow. Tortoise began to crawl.
+P: Hare zoomed across the meadow and over the hill. He did not stop. He did not nap. He laughed as he ran. "This race is mine!" But when he got to the river, he skidded to a stop. The river was wide and deep and fast. Hare could not swim. There was no bridge.
+P: Hare paced back and forth on the bank. He tried jumping from rock to rock, but the rocks were too far apart. He almost fell in. He sat down, panting and frustrated. Hours went by. Then he heard a slow sound behind him. Shuffle, shuffle. It was Tortoise.
+P: Tortoise walked right into the river and began to swim. He was a very good swimmer. Hare watched him with his mouth open. Then Tortoise stopped and turned around. "Hare," he called, "climb on my shell. I'll carry you across."
+P: Hare was surprised. "Why would you help me? I'm your opponent." Tortoise smiled. "We're both good at different things. You're fast on land. I'm good in the water. Why not use both?" Hare thought about it. Then he hopped onto Tortoise's shell. Tortoise carried him across the river.
+P: On the other side, Hare said, "Now it's my turn." He let Tortoise climb on his back, and he ran all the way to the oak tree. They crossed the finish line at the same time. The animals cheered louder than they ever had before. Nobody won, and everybody won. And from then on, the squirrels whispered a new story about the hare and the tortoise who became best friends.
+V: steady=꾸준한; tease=놀리다; rematch=재대결; challenge=도전하다; path=길; gather=모이다; arrow=화살; skidded=미끄러졌다; pace=왔다 갔다 하다; frustrated=답답한; shell=등딱지; opponent=상대
+Q: c | Why did Hare want a rematch? | He wanted a prize. | *Everyone teased him about losing. | Tortoise asked him.
+Q: c | Who chose the path for the second race? | Hare | *Tortoise | Owl
+Q: c | What stopped Hare? | a tall hill | *a wide, deep river | a fox
+Q: c | How did the race end? | Hare won. | Tortoise won. | *They crossed the finish line together.
+Q: v | 'tease'의 뜻은? | 칭찬하다 | *놀리다 | 돕다
+Q: v | 'opponent'의 뜻은? | 친구 | *상대 | 심판
+Q: v | 'frustrated'의 뜻은? | 기쁜 | *답답한 | 졸린
+T: 두 번째 경주에서 토끼와 거북이는 무엇을 배웠나요? || 친구와 서로의 장점을 합쳐 무언가를 해낸 적이 있나요?
+
+=== The Secret of the Old Clock | house | fiction
+S: 할아버지 댁의 오래된 괘종시계가 멈춰 있어요. 손자가 시계를 고치려다 시계 안에서 할아버지의 어린 시절 보물 지도를 발견해요.
+F: 미스터리, 가족 : 오래된 물건 속 비밀
+P: In the hallway of Grandpa's house stood a tall grandfather clock. It was made of dark wood and had a round face with golden numbers. A long brass pendulum hung inside behind a glass door. But the clock had not ticked in many years. Its hands were frozen at 3:15.
+P: "Why doesn't it work?" asked Owen. He was spending the summer at Grandpa's house. Grandpa shrugged. "It stopped when I was a boy," he said. "My father tried to fix it, but he never could. After a while, we just left it alone."
+P: Owen loved fixing things. At home, he had fixed his bike, the toaster and the neighbor's lawnmower. "Can I try to fix it?" he asked. Grandpa laughed. "Go ahead. But be gentle. It's very old." He gave Owen a small box of tools.
+P: Owen opened the glass door. He looked at the pendulum. He looked at the chains and the heavy weights. Everything seemed fine. Then he opened a small door on the back of the clock. Inside were dozens of tiny gears. And stuck between two of the gears was a folded piece of yellow paper.
+P: Very carefully, Owen pulled the paper out. As soon as it was free, the gears clicked. The pendulum began to swing. Tick, tock, tick, tock. The clock was working! Grandpa came running from the kitchen. "You fixed it!" he shouted. "How did you do it?"
+P: Owen held up the paper. "This was stuck in the gears." Grandpa unfolded it. His eyes went wide. It was a map, drawn in pencil by a child. It showed Grandpa's backyard, the old barn and the creek. There was a big X near a crooked tree. At the bottom, it said: "Treasure of Captain Walt. Age 9."
+P: "Walt was my name when I was a boy," Grandpa said slowly. "I made this map! I buried a treasure box when I was nine. I hid the map in the clock so my sister wouldn't find it. I must have pushed it in too far and stopped the clock. Then I forgot all about it!"
+P: Owen and Grandpa grabbed a shovel and ran outside. The crooked tree was still there, by the creek. They dug and dug. About two feet down, the shovel hit something hard. It was a rusty metal lunch box. Grandpa's hands shook as he opened it.
+P: Inside were a marble shooter, three baseball cards, a toy soldier and a note. The note said, "To whoever finds this: I hope you have a good life. Love, Captain Walt." Grandpa laughed and wiped his eyes. "Seventy years," he said. "I waited seventy years to find my own treasure." That night, the clock ticked in the hallway, and Owen fell asleep to the sound, dreaming of the treasure he would bury someday.
+V: hallway=복도; brass=놋쇠; pendulum=추; frozen=멈춘, 얼어붙은; shrug=어깨를 으쓱하다; gentle=조심스러운; weight=추, 무게; dozens=수십 개; gear=톱니바퀴; unfold=펼치다; creek=개울; bury=묻다
+Q: c | What time were the clock's hands stopped at? | 12:00 | *3:15 | 9:30
+Q: c | What was stuck in the gears? | a coin | *a folded piece of yellow paper | a key
+Q: c | Who made the map? | Owen | Grandpa's father | *Grandpa as a boy
+Q: c | What was in the lunch box? | gold coins | *a marble shooter, baseball cards, a toy soldier and a note | old photos
+Q: v | 'gear'의 뜻은? | *톱니바퀴 | 추 | 사슬
+Q: v | 'unfold'의 뜻은? | 접다 | *펼치다 | 찢다
+Q: v | 'bury'의 뜻은? | 파내다 | *묻다 | 숨 쉬다
+T: 시계가 멈춘 진짜 이유는 무엇이었나요? || 나만의 보물 상자를 묻는다면 무엇을 넣고 싶나요?
+
+=== Volcanoes: Mountains of Fire | mountain | nonfiction
+S: 화산이 어떻게 만들어지고 폭발하는지, 화산의 종류와 화산이 지구에 주는 영향을 알려 주는 글이에요.
+F: 설명문 : 지구의 구조와 화산
+P: Imagine a mountain that shakes and rumbles. Smoke and ash shoot out of the top. Then red-hot, melted rock pours down its sides. This is a volcano! Volcanoes are some of the most powerful and amazing things on Earth.
+P: To understand volcanoes, you need to know what is under our feet. The Earth is made of layers. We live on the top layer, called the crust. It is made of hard rock. Under the crust is the mantle. The mantle is so hot that some of the rock there is melted. This melted rock is called magma.
+P: The crust is not one solid piece. It is broken into giant pieces called plates. These plates move very slowly, about as fast as your fingernails grow. In some places, the plates pull apart. In other places, they push together. Volcanoes often form where plates meet.
+P: Magma is lighter than the solid rock around it, so it slowly rises toward the surface. It collects in a big underground pool called a magma chamber. When too much magma and gas build up, the pressure gets very strong. Finally, it bursts out through cracks in the crust. That is an eruption!
+P: When magma comes out of the ground, it has a new name: lava. Lava can be hotter than 1,000 degrees Celsius. That is about ten times hotter than boiling water! Some lava is thin and runny and flows like a river. Other lava is thick and sticky and moves very slowly.
+P: Not all volcanoes look the same. Shield volcanoes are wide with gentle slopes. They are made by runny lava that spreads out far. The volcanoes in Hawaii are shield volcanoes. Stratovolcanoes are tall and cone-shaped, with steep sides. They often have big, explosive eruptions. Mount Fuji in Japan is a stratovolcano.
+P: Volcanoes can be very dangerous. Eruptions can destroy towns and forests. Clouds of ash can make it hard to breathe and can block out the sun. That is why scientists called volcanologists study volcanoes closely. They use special tools to measure shaking and gas. This helps them warn people before an eruption.
+P: But volcanoes are not only destructive. They also help our planet. Volcanic ash makes soil very rich, which is great for farming. Many islands, like Iceland and Hawaii, were made by volcanoes. Some countries use the heat from volcanoes to make electricity.
+P: Right now, there are about 1,500 active volcanoes around the world. Many of them are under the ocean! Some are quiet for hundreds of years before they wake up again. Volcanoes remind us that the Earth under our feet is alive and always changing.
+V: ash=재; layer=층; crust=지각; mantle=맨틀; magma=마그마; plate=판; chamber=방, 공간; pressure=압력; eruption=분화, 폭발; lava=용암; destroy=파괴하다; active=활동 중인
+Q: c | What is magma called when it comes out of the ground? | crust | *lava | ash
+Q: c | Where do volcanoes often form? | in deserts | *where plates meet | at the North Pole
+Q: c | What kind of volcano is Mount Fuji? | shield volcano | *stratovolcano | underwater volcano
+Q: c | How do volcanoes help the planet? | They make it colder. | *They make soil rich and create islands. | They stop earthquakes.
+Q: v | 'eruption'의 뜻은? | *분화 | 지진 | 홍수
+Q: v | 'destroy'의 뜻은? | 만들다 | *파괴하다 | 고치다
+Q: v | 'active'의 뜻은? | 잠자는 | *활동 중인 | 오래된
+T: 화산은 어떤 점에서 위험하고, 어떤 점에서 도움이 되나요? || 화산을 직접 본다면 어떤 기분일까요?
+
+=== Mabel and the Bully | dog | fiction
+S: 동네 큰 개 브루저가 작은 개들을 괴롭혀요. 작은 개 메이블은 브루저가 사실 외롭다는 것을 알고 친구가 되어 줘요.
+F: 우정 : 괴롭힘 이해하고 대처하기
+P: At the dog park on Elm Street, all the dogs played together. There was Biscuit the beagle, Pepper the poodle and a tiny brown dog named Mabel. They chased balls, dug in the sand and splashed in the water bowl. Everyone had fun. That is, until Bruiser came.
+P: Bruiser was a huge gray dog with a deep, loud bark. The first day he came to the park, he knocked Biscuit over and took his ball. The next day, he growled at Pepper until she ran and hid under a bench. Soon, all the small dogs were afraid of him.
+P: "Bruiser is a bully," Biscuit whispered. "Let's stay away from him." So that is what they did. Whenever Bruiser came, the small dogs ran to the other side of the park. Bruiser stood alone in the middle of the grass. Sometimes he barked loudly. Sometimes he just lay down.
+P: Mabel watched Bruiser from behind a tree. She noticed something the other dogs did not. When Bruiser lay down alone, his ears drooped. His tail did not wag. He watched the other dogs play, and he looked sad. "Maybe Bruiser is not mean," Mabel thought. "Maybe he is lonely."
+P: The next day, Mabel did something brave. When Bruiser came into the park, she did not run away. She walked right up to him. The other dogs gasped. Bruiser looked down at the tiny dog. "Grrr," he growled. "Aren't you scared of me?"
+P: Mabel's legs were shaking, but she stood still. "A little," she said. "But I think you're lonely. Why do you take everyone's toys?" Bruiser stopped growling. He sat down. "At my old house, there were no other dogs," he said quietly. "I don't know how to play. When I try, everyone runs away."
+P: Mabel thought about this. "Taking toys and growling isn't the way to make friends," she said. "But I can show you how to play. You don't take the ball. You wait for someone to throw it, and then you bring it back." She dropped her ball at Bruiser's feet.
+P: Bruiser picked up the ball very gently. He dropped it in front of Mabel. Mabel threw it. Bruiser ran after it and brought it back. His tail started to wag. Then it wagged faster and faster. The other dogs watched from across the park with their mouths open.
+P: Slowly, one by one, the other dogs came over. Bruiser learned to share. He learned to play chase without knocking anyone over. He even let Pepper ride on his back. And whenever a new dog came to the park and looked scared and alone, Bruiser was the first one to go say hello.
+V: chase=뒤쫓다; splash=첨벙거리다; knock over=넘어뜨리다; growl=으르렁거리다; bench=벤치; bully=괴롭히는 사람; alone=혼자; notice=알아차리다; droop=축 처지다; mean=심술궂은; lonely=외로운; gently=살살
+Q: c | What kind of dog is Biscuit? | a poodle | *a beagle | a bulldog
+Q: c | What did Mabel notice about Bruiser? | He was hungry. | *He looked sad and lonely. | He was hurt.
+Q: c | Why didn't Bruiser know how to play? | He was too old. | *There were no other dogs at his old house. | He did not like toys.
+Q: c | What does Bruiser do now when a new dog comes? | He growls. | *He is the first to go say hello. | He takes its toy.
+Q: v | 'bully'의 뜻은? | 친구 | *괴롭히는 사람 | 주인
+Q: v | 'lonely'의 뜻은? | *외로운 | 행복한 | 화난
+Q: v | 'notice'의 뜻은? | 무시하다 | *알아차리다 | 잊다
+T: 메이블은 왜 브루저가 나쁜 개가 아니라고 생각했나요? || 다른 친구를 괴롭히는 친구를 보면 어떻게 해야 할까요?

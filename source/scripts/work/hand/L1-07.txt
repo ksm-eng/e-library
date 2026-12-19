@@ -1,0 +1,107 @@
+=== Tim and the Big Fish | fish | fiction
+S: 팀은 할아버지와 낚시를 해요. 큰 물고기가 걸리지만 놓아주고 작은 물고기를 잡아요.
+F: 단모음 i : Tim, fish, big, tug, lift
+P: Tim and Gramps sit on a dock. Tim has a rod.
+P: Tim sits and sits. It is not quick.
+P: Tug! It is a fish!
+P: Tim tugs. Tim slips on the dock!
+P: Gramps grabs Tim. Snap! The big fish swims off.
+P: Tim is not sad. Tim gets a fish. It is not big. It is a fish!
+V: dock=부두; rod=낚싯대; quick=빠른; tug=잡아당기다; slip=미끄러지다; grab=붙잡다; snap=툭 끊어지다; swim off=헤엄쳐 가 버리다
+Q: c | Where do Tim and Gramps sit? | on a log | *on a dock | in a van
+Q: c | What happened to the big fish? | Tim got it. | *It swam off. | Gramps ate it.
+Q: c | How does Tim feel at the end? | sad | mad | *not sad
+Q: v | 'rod'의 뜻은? | 배 | *낚싯대 | 그물
+Q: v | 'grab'의 뜻은? | *붙잡다 | 놓다 | 던지다
+Q: v | 'quick'의 뜻은? | 느린 | 큰 | *빠른
+T: 큰 물고기를 놓쳤는데도 팀은 왜 슬퍼하지 않았을까요? || 원하던 것을 못 얻었지만 괜찮았던 적이 있나요?
+
+=== Dot Is Sick | house | fiction
+S: 도트는 감기에 걸려 침대에 누워 있어요. 가족과 친구들이 차례로 와서 돌봐 주고 도트는 금방 나아요.
+F: 단모음 o, i : Dot, sick, hot, cot, pop
+P: Dot is sick. Dot is hot. Dot is on a cot.
+P: Mom gets a cup. Sip, Dot, sip.
+P: Bob gets a pom-pom. Bob sets it on top of the cot.
+P: Dad gets a rag. Dad dabs Dot.
+P: Dot naps and naps. Tick, tock.
+P: Dot pops up! Dot is not sick. Dot is not hot. "Can I run?"
+V: sick=아픈; hot=뜨거운, 열이 나는; cot=간이침대; sip=홀짝 마시다; rag=수건, 천; dab=톡톡 두드리다; nap=낮잠 자다; pop up=벌떡 일어나다
+Q: c | What is wrong with Dot? | She is sad. | *She is sick. | She is lost.
+Q: c | What did Dad do? | He got a cup. | *He dabbed Dot with a rag. | He sang.
+Q: c | How is Dot at the end? | still sick | *not sick | cold
+Q: v | 'sick'의 뜻은? | *아픈 | 배고픈 | 행복한
+Q: v | 'sip'의 뜻은? | 먹다 | *홀짝 마시다 | 뱉다
+Q: v | 'dab'의 뜻은? | 때리다 | 던지다 | *톡톡 두드리다
+T: 도트가 빨리 나은 이유는 무엇이라고 생각하나요? || 아플 때 누가 나를 돌봐 주었나요?
+
+=== Run, Gus, Run | ball | fiction
+S: 거스는 달리기 경주에 나가요. 넘어졌지만 다시 일어나 끝까지 달려요.
+F: 단모음 u : Gus, run, fun, bump, up
+P: Gus is in a run.
+P: "Get set! Run!" Gus runs and runs. It is fun!
+P: Bump! Gus trips on a rut. Gus is in the mud.
+P: Gus is sad. Gus has mud on his leg.
+P: Gus gets up. Gus is last, but Gus runs.
+P: Mom hugs Gus. "Gus, you did not stop. You are a big hit!"
+V: run=달리기 경주, 달리다; fun=재미있는; trip=걸려 넘어지다; rut=움푹 팬 곳; mud=진흙; leg=다리; last=꼴찌, 마지막; hug=안아 주다
+Q: c | What made Gus fall? | a cat | *a rut | a kid
+Q: c | Where did Gus finish? | first | *last | second
+Q: c | Why is Mom proud? | Gus won. | *Gus did not stop. | Gus had fun.
+Q: v | 'trip'의 뜻은? | *걸려 넘어지다 | 뛰다 | 이기다
+Q: v | 'last'의 뜻은? | 처음 | *꼴찌 | 중간
+Q: v | 'leg'의 뜻은? | 팔 | 머리 | *다리
+T: 꼴찌였는데도 엄마는 왜 거스를 칭찬했을까요? || 끝까지 포기하지 않은 일이 있나요?
+
+=== Sam's Jam | cake | fiction
+S: 샘은 처음으로 잼을 만들어요. 냄비를 젓다가 넘쳐 엉망이 되지만 빵에 발라 맛있게 먹어요.
+F: 단모음 a : Sam, jam, pan, mash, splat
+P: Sam has a lot of plums. Sam wants jam.
+P: Sam mashes the plums in a pan. Mash, mash, mash!
+P: Mom sets the pan on the hob.
+P: The jam bubbles. Splat!
+P: Sam and Mom mop and mop. It is a sticky mess.
+P: A bit of jam is in the pan. Sam has jam on a bun. "Yum! Sam's jam!"
+V: plum=자두; jam=잼; mash=으깨다; pan=냄비; hob=가스레인지 위판; splat=철퍼덕; sticky=끈적끈적한; mess=엉망
+Q: c | What fruit did Sam use? | figs | *plums | nuts
+Q: c | What happened when the jam got hot? | It froze. | *It spilled out. | It was lost.
+Q: c | What did Sam eat at the end? | a plum | *jam on a bun | a muffin
+Q: v | 'mash'의 뜻은? | *으깨다 | 자르다 | 굽다
+Q: v | 'sticky'의 뜻은? | 미끄러운 | *끈적끈적한 | 차가운
+Q: v | 'mess'의 뜻은? | 잼 | 빵 | *엉망
+T: 잼이 넘쳤을 때 샘과 엄마는 어떻게 했나요? || 요리를 하다 실수한 적이 있나요?
+
+=== The Big Red Bus | bus | fiction
+S: 커다란 빨간 버스에 동물들이 하나둘 타요. 버스가 꽉 차자 모두 함께 노래하며 언덕을 올라가요.
+F: 단모음 u, e : bus, red, up, hen, pup
+P: The big red bus stops. A hen gets on.
+P: The bus stops. A pup gets on.
+P: The bus stops. It is a snug bus.
+P: The bus stops. A big elk gets on.
+P: Huff and puff! The bus can not go up the hill.
+P: The elk gets off. The elk pushes. Up, up, up! The big red bus is on top!
+V: bus=버스; stop=멈추다; hen=암탉; pup=강아지; snug=꽉 끼는; elk=엘크(큰 사슴); huff and puff=헉헉거리다; push=밀다
+Q: c | Who got on the bus first? | a pup | *a hen | a pig
+Q: c | Why couldn't the bus go up the hill? | It was wet. | *It was too full. | It was lost.
+Q: c | How did the bus get up the hill? | The hen flew. | *The elk pushed it. | The pup ran.
+Q: v | 'snug'의 뜻은? | *꽉 끼는 | 빈 | 빠른
+Q: v | 'push'의 뜻은? | 당기다 | *밀다 | 잡다
+Q: v | 'elk'의 뜻은? | 돼지 | 암탉 | *큰 사슴
+T: 엘크가 버스에서 내린 것은 좋은 생각이었나요? 왜 그런가요? || 친구를 위해 내가 양보한 적이 있나요?
+
+=== Pip and the Mitt | ball | fiction
+S: 핍은 야구 장갑이 너무 커서 공을 잡지 못해요. 아빠와 연습한 끝에 공을 잡아요.
+F: 단모음 i : Pip, mitt, big, hit, quick
+P: Pip has a mitt. It is Dad's mitt.
+P: Dad tips the ball. It hits Pip's leg.
+P: Dad tips it. It hits the mitt and drops.
+P: Pip is sad. "It is a big mitt. Can I quit?"
+P: "Not yet," said Dad. "Lift it up. Fix on the ball."
+P: Dad tips it. Pip lifts the mitt. Thwack! Pip did it!
+V: mitt=야구 장갑; big=큰; hit=맞다, 치다; drop=떨어지다; quit=그만두다; yet=아직; lift=들어 올리다; fix on=집중하다
+Q: c | Whose mitt is it? | *Dad's | Mom's | Pip's
+Q: c | What does Pip want to do when he is sad? | sleep | *quit | eat
+Q: c | Did Pip catch the ball at the end? | *Yes. | No. | It hit his leg.
+Q: v | 'quit'의 뜻은? | 시작하다 | *그만두다 | 이기다
+Q: v | 'mitt'의 뜻은? | *야구 장갑 | 모자 | 공
+Q: v | 'yet'의 뜻은? | 벌써 | 매일 | *아직
+T: 아빠는 핍에게 어떤 도움말을 주었나요? || 포기하고 싶을 때 나에게 힘이 되는 말은 무엇인가요?

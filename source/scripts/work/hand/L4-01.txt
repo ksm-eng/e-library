@@ -1,0 +1,104 @@
+=== The Star Farm | farm | fiction
+S: 마크는 시골 농장에 머물며 처음으로 쏟아지는 별을 봐요. 도시에서 볼 수 없던 밤하늘의 아름다움을 알게 돼요.
+F: ar : farm, star, dark, Mark, barn, far
+P: Mark lives in a big city. This summer, he is going to stay at his aunt's farm. It is far away, past the hills and the river. He rides in the car for five hours.
+P: The farm is very different from the city. There is a red barn with a tall roof. There are cows, pigs and a big yard full of chickens. Mark's aunt, Marta, gives him a pair of boots. "Farm work starts early," she says.
+P: The next morning, Mark helps feed the animals. He throws corn to the chickens. He carries hay to the barn. He even milks a cow. It is hard work, and his arms hurt.
+P: In the afternoon, Mark sits in the garden. He picks carrots and peas. He sees a frog in the pond and a hawk high in the sky. "There is so much to see here," he thinks.
+P: That night, Aunt Marta says, "Come outside. I want to show you something." Mark follows her into the yard. It is very dark. There are no street lamps on the farm.
+P: Mark looks up. He gasps. The sky is full of stars! There are thousands of them. Some are bright and some are faint. They sparkle like sugar on a dark blanket.
+P: "In the city, I can only see a few stars," says Mark. "The city lights are too bright," says Aunt Marta. "Here on the farm, the dark lets the stars shine." She points to a group of stars. "That is the Big Dipper. It looks like a big spoon."
+P: Mark lies on the grass for a long time. He sees a shooting star zoom across the sky. He makes a wish. "I wish I could come back to the star farm every summer," he whispers. Aunt Marta smiles. Mark's wish might come true.
+V: farm=농장; aunt=이모, 고모; barn=헛간; roof=지붕; yard=마당; early=일찍; carry=나르다; hawk=매; faint=희미한; sparkle=반짝이다; point=가리키다; wish=소원
+Q: c | Where does Mark live? | on a farm | *in a big city | by the sea
+Q: c | What did Mark do in the morning? | He went swimming. | *He fed the animals. | He slept late.
+Q: c | Why can Mark see more stars on the farm? | The farm is closer to the sky. | *There are no bright city lights. | It is summer.
+Q: c | What did Mark wish for? | a new bike | *to come back every summer | to live in the city
+Q: v | 'faint'의 뜻은? | 밝은 | *희미한 | 커다란
+Q: v | 'sparkle'의 뜻은? | *반짝이다 | 떨어지다 | 사라지다
+Q: v | 'wish'의 뜻은? | 꿈 | *소원 | 별
+T: 도시에서는 왜 별이 잘 보이지 않을까요? || 밤하늘에서 별을 본 기억을 이야기해 보세요.
+
+=== Carla's Art Cart | book | fiction
+S: 칼라는 동네 공원에서 미술 수레를 열어 아이들과 그림을 그려요. 비 오는 날에도 아이들이 찾아와 함께 벽화를 완성해요.
+F: ar : art, cart, Carla, park, start, chart
+P: Carla loves art. She draws and paints every day. Her room is full of pictures. One day, she has a big idea. "I will start an art cart!"
+P: Carla finds an old cart in the garage. She paints it with stars and hearts. She fills it with paper, markers, crayons and paint. She puts a sign on the front. It says, "Free Art for All!"
+P: On Saturday, Carla pulls the cart to the park. She parks it under a large tree. At first, nobody comes. Carla sits and draws by herself.
+P: Then a small boy walks over. "What are you making?" he asks. "A picture of a shark," says Carla. "Do you want to make one too?" The boy grabs a marker and starts to draw.
+P: Soon more kids come. A girl paints a garden. Two brothers draw a car race. A grandma makes a card for her grandson. The art cart is a big hit!
+P: The next Saturday, dark clouds fill the sky. It starts to rain hard. "Oh no," says Carla. "No one will come to the art cart today."
+P: But the kids do come! They bring umbrellas. They stand under the park shelter. "We want to make art!" they shout. Carla has an idea. She rolls out a long sheet of paper.
+P: Everyone paints together on the long sheet. They paint the park, the trees, the rain and the art cart. When it is done, they hang it on the wall of the library. Now everyone in town can see the art from Carla's cart.
+V: art=미술; cart=수레; garage=차고; marker=마커펜; sign=간판; free=무료의; large=큰; shark=상어; hit=인기 있는 것; shelter=쉼터, 지붕 있는 곳; sheet=(종이) 한 장; library=도서관
+Q: c | What is on the sign? | Art for Sale | *Free Art for All! | Carla's Shop
+Q: c | What did the small boy want to know? | where Carla lived | *what Carla was making | how old Carla was
+Q: c | What happened the next Saturday? | It was sunny. | *It rained hard. | It snowed.
+Q: c | Where did they hang the long painting? | in the park | *on the library wall | in Carla's room
+Q: v | 'shelter'의 뜻은? | *쉼터 | 수레 | 도서관
+Q: v | 'large'의 뜻은? | 작은 | *큰 | 오래된
+Q: v | 'free'의 뜻은? | *무료의 | 비싼 | 새로운
+T: 비 오는 날 칼라는 어떤 아이디어를 냈나요? || 이웃과 함께할 수 있는 활동을 만들어 본다면?
+
+=== The Shark Who Was Smart | fish | fiction
+S: 바닷속 상어 마고는 무서워 보여서 친구가 없어요. 똑똑한 마고는 그물에 걸린 물고기들을 구해 친구가 돼요.
+F: ar : shark, smart, sharp, Margo, part, dark
+P: Deep in the sea, there is a shark named Margo. She is big and gray, with a fin like a sail. Her teeth are very sharp. When the other fish see her, they swim away fast.
+P: "Why does everyone run from me?" Margo asks. An old sea turtle swims by. "They think you will eat them," he says. "But I only eat seaweed and shrimp," says Margo sadly.
+P: Margo is not just big. She is also very smart. She knows every part of the reef. She knows where the currents go and where the dark caves are. But no one asks her anything.
+P: One day, a boat comes. It drops a huge net into the water. The net sinks down and down. It traps a big group of fish. They cannot get out!
+P: The fish cry for help. The crabs try to cut the net with their claws. But the net is too thick. The fish are pulled up toward the boat.
+P: Margo hears the cries. She swims as fast as she can. She uses her sharp teeth to bite the net. Snap! Snap! She makes a big hole. The fish swim out. They are free!
+P: Margo leads them to a dark cave where the boat cannot find them. They hide there until the boat goes away. "Thank you, Margo," they say. "You saved our lives."
+P: From that day on, the fish do not run from Margo. They come to her with questions. "Where is the best food?" "Which way is safe?" Margo is happy. Now she has lots of friends in the deep blue sea.
+V: shark=상어; fin=지느러미; sail=돛; sharp=날카로운; seaweed=해초; shrimp=새우; smart=똑똑한; reef=암초; current=해류; trap=가두다; claw=집게발; lead=이끌다
+Q: c | What does Margo really eat? | fish | *seaweed and shrimp | crabs
+Q: c | What trapped the fish? | a cave | *a huge net | a rock
+Q: c | How did Margo free the fish? | She pulled the boat. | *She bit a hole in the net. | She called the crabs.
+Q: c | Where did Margo lead the fish? | to the beach | *to a dark cave | to the boat
+Q: v | 'sharp'의 뜻은? | 무딘 | *날카로운 | 작은
+Q: v | 'trap'의 뜻은? | 풀어 주다 | *가두다 | 먹이다
+Q: v | 'lead'의 뜻은? | 따라가다 | *이끌다 | 숨다
+T: 물고기들은 왜 마고를 오해했나요? || 겉모습 때문에 오해받은 적이 있나요?
+
+=== Arthur's Garden Party | flower | fiction
+S: 아서는 할머니의 정원에서 파티를 준비해요. 정원 곳곳을 가꾸며 할머니가 정원을 얼마나 사랑하는지 알게 돼요.
+F: ar : Arthur, garden, party, part, card, hard
+P: Arthur's grandma has a big garden. It is her favorite place in the world. Next week is her seventieth birthday. "Let's have a garden party for Grandma!" says Arthur.
+P: But there is a problem. Grandma has been sick, and the garden is a mess. The weeds are tall. The roses are dry. The path is covered with leaves.
+P: Arthur and his dad start to work. They pull the weeds. It is hard work. Arthur's hands get dirty, and his back gets sore. But he keeps going.
+P: Next, they water the plants. They rake the leaves off the path. Dad fixes the old wooden bench. Arthur plants new flowers in a pot by the gate.
+P: In the shed, Arthur finds a box of old photos. There is one of Grandma when she was young. She is standing in the garden, holding a tiny tree. "That is the big apple tree!" says Dad. "Grandma planted it fifty years ago."
+P: On the day of the party, the garden looks beautiful. Arthur hangs paper lanterns in the trees. He makes a big card that says, "Happy Birthday, Grandma!" He puts the old photo on the table.
+P: Grandma comes out. She stops and puts her hand on her heart. "My garden!" she says. "It looks just like it did when I was young." Then she sees the photo. Her eyes fill with happy tears.
+P: Everyone eats cake under the apple tree. Grandma tells stories about each plant in the garden. "Every part of this garden is a memory," she says. Arthur listens to every word. He decides he will help in the garden every week.
+V: garden=정원; favorite=가장 좋아하는; seventieth=일흔 번째의; problem=문제; weed=잡초; mess=엉망; sore=아픈; rake=갈퀴로 긁다; bench=벤치; shed=창고; lantern=등; memory=추억
+Q: c | Why did they have a party? | It was Arthur's birthday. | *It was Grandma's seventieth birthday. | It was summer.
+Q: c | Why was the garden a mess? | A storm hit it. | *Grandma had been sick. | Dogs dug it up.
+Q: c | What did Arthur find in the shed? | a shovel | *a box of old photos | a cake
+Q: c | Who planted the big apple tree? | Arthur | Dad | *Grandma
+Q: v | 'weed'의 뜻은? | *잡초 | 장미 | 열매
+Q: v | 'memory'의 뜻은? | 사진 | *추억 | 선물
+Q: v | 'sore'의 뜻은? | 깨끗한 | *아픈 | 강한
+T: 할머니는 왜 눈물을 흘렸을까요? || 가족에게 특별한 장소가 있나요?
+
+=== Why Do Cars Need Gas? | bus | nonfiction
+S: 자동차가 어떻게 움직이는지, 연료와 엔진의 역할, 전기차의 차이를 쉽게 설명하는 글이에요.
+F: ar : car, start, part, hard, far, smart
+P: Cars take us far. They take us to school, to the park and to the market. But how do cars move? They need energy, just like you need food.
+P: Most cars use gas. Gas is a fuel. A fuel is something that burns to make power. The gas is kept in a tank at the back of the car.
+P: The most important part of the car is the engine. The engine is under the hood at the front. Inside the engine, the gas mixes with air. Then a tiny spark makes it burn. Bang! The burning pushes parts of the engine very hard.
+P: These parts turn and turn. They are connected to the wheels. When the engine parts turn, the wheels turn too. That is how the car moves forward.
+P: When you start a car, you turn a key or push a button. This makes the first spark. Then the engine keeps going on its own, as long as there is gas.
+P: When the tank is empty, the car stops. So drivers must go to a gas station to fill the tank. Burning gas also makes smoke that can make the air dirty.
+P: Now, many people drive electric cars. Electric cars do not use gas. They use a big battery. You charge the battery by plugging the car into the wall, like a phone. Electric cars are quiet, and they do not make smoke.
+P: Scientists are working hard to make cars even smarter and cleaner. Some cars can even park by themselves! Who knows what the cars of the future will be like? Maybe you will invent one.
+V: energy=에너지; fuel=연료; burn=타다; power=힘, 동력; tank=통, 탱크; engine=엔진; hood=(자동차) 덮개; spark=불꽃; connect=연결하다; electric=전기의; battery=배터리; charge=충전하다
+Q: c | Where is the engine in most cars? | in the trunk | *under the hood at the front | under the seats
+Q: c | What makes the gas burn in the engine? | water | *a tiny spark | the wheels
+Q: c | What happens when the gas tank is empty? | The car goes faster. | *The car stops. | The car makes smoke.
+Q: c | What do electric cars use instead of gas? | wood | *a big battery | sunlight only
+Q: v | 'fuel'의 뜻은? | *연료 | 바퀴 | 엔진
+Q: v | 'charge'의 뜻은? | 운전하다 | *충전하다 | 고치다
+Q: v | 'connect'의 뜻은? | 끊다 | *연결하다 | 태우다
+T: 전기차는 휘발유 차와 무엇이 다른가요? || 미래의 자동차를 상상해서 설명해 보세요.

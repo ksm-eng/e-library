@@ -1,0 +1,107 @@
+=== Jill on the Hill | mountain | fiction
+S: 질은 언덕 꼭대기에 올라가고 싶어요. 힘들지만 쉬어 가며 끝까지 올라가 멋진 경치를 봐요.
+F: 단모음 i : Jill, hill, top, stop, sit
+P: Jill is at the hill. It is a big hill.
+P: Jill can see the top. Jill runs up.
+P: Huff, puff! Jill has to stop. Jill sits on a rock.
+P: Jill sips from a cup. Up, up, up!
+P: Jill is at the top! Jill can see a hut.
+P: Jill can see Mom. Jill yells, "I did it!" Mom claps.
+V: hill=언덕; top=꼭대기; huff=헉헉거리다; stop=멈추다; rock=바위; sip=홀짝 마시다; hut=오두막; yell=외치다
+Q: c | What does Jill want to get to? | the pond | *the top of the hill | the hut
+Q: c | What did Jill do when she was tired? | She went home. | *She sat on a rock. | She cried.
+Q: c | What did Jill yell at the top? | Help! | *I did it! | Stop!
+Q: v | 'hill'의 뜻은? | *언덕 | 연못 | 바위
+Q: v | 'top'의 뜻은? | 바닥 | *꼭대기 | 가운데
+Q: v | 'yell'의 뜻은? | 속삭이다 | 웃다 | *외치다
+T: 질은 어떻게 꼭대기까지 올라갈 수 있었나요? || 힘들었지만 끝까지 해낸 일이 있나요?
+
+=== The Lost Mitten | snow | fiction
+S: 켄은 장갑 한 짝을 잃어버려요. 눈 속을 찾다가 강아지가 장갑을 물고 오는 것을 봐요.
+F: 단모음 e, i : mitten, left, red, wet, best
+P: Ken has red mittens. Ken has a mitten on his left hand.
+P: The mitten on his left hand is lost!
+P: Ken digs in the wet sand.
+P: Ken checks the bus. It is not on the bus.
+P: Yip! Ken's pup runs up. The pup has a red mitten!
+P: The mitten is wet. Ken hugs the pup. "Best pup!"
+V: mitten=벙어리장갑; red=빨간; left=왼쪽의; hand=손; lost=잃어버린; dig=파다; check=살펴보다; pup=강아지
+Q: c | What color are the mittens? | blue | *red | tan
+Q: c | Where did Ken look first? | on the bus | *in the sand | in bed
+Q: c | Who found the mitten? | Mom | Ken | *the pup
+Q: v | 'mitten'의 뜻은? | *벙어리장갑 | 모자 | 양말
+Q: v | 'left'의 뜻은? | 오른쪽의 | *왼쪽의 | 빨간
+Q: v | 'lost'의 뜻은? | 찾은 | 젖은 | *잃어버린
+T: 강아지는 어떻게 장갑을 찾았을까요? || 물건을 잃어버렸다가 다시 찾은 적이 있나요?
+
+=== Hop on Pop's Lap | rabbit | fiction
+S: 아기 토끼들이 아빠 무릎에 올라타요. 아빠는 피곤하지만 함께 웃으며 이야기를 해 줘요.
+F: 단모음 o, a : hop, Pop, lap, flop, nap
+P: Pop has a nap on the cot.
+P: Kit hops on Pop's lap. Hop, hop!
+P: Dot hops on Pop's lap. Tom hops on Pop's lap.
+P: Flop! Pop flops off the cot. Kit, Dot and Tom flop on Pop.
+P: Pop is not mad. Pop grins. "Can I tell a tale?"
+P: Pop tells a tale. Kit, Dot and Tom nap on Pop's lap.
+V: Pop=아빠; nap=낮잠; cot=간이침대; lap=무릎; hop=깡충 뛰다; flop=털썩 떨어지다; grin=활짝 웃다; tale=이야기
+Q: c | What was Pop doing first? | eating | *napping | running
+Q: c | What happened to Pop? | He ran off. | *He flopped off the cot. | He was mad.
+Q: c | What did Pop do at the end? | went to the shop | *told a tale | hopped
+Q: v | 'lap'의 뜻은? | *무릎 | 침대 | 등
+Q: v | 'tale'의 뜻은? | 노래 | *이야기 | 꼬리
+Q: v | 'grin'의 뜻은? | 화내다 | 울다 | *활짝 웃다
+T: 아빠는 왜 화를 내지 않았을까요? || 가족과 함께 보내는 시간 중 좋아하는 때는 언제인가요?
+
+=== Gum on the Rug | house | fiction
+S: 거스의 껌이 깔개에 붙어 버렸어요. 얼음으로 껌을 떼어 내는 방법을 배워요.
+F: 단모음 u : gum, rug, stuck, ugh, rub
+P: Gus has gum. Gus chomps and chomps.
+P: Plop! The gum is on the rug. "Ugh!" said Gus.
+P: Gus tugs. The gum is stuck. Gus rubs.
+P: Mom gets ice. Mom sets the ice on the gum.
+P: Tap, tap! The gum is hard. Pop! The gum is off the rug.
+P: "No gum on the rug!" Gus nods. Gus gets a bin.
+V: gum=껌; chomp=쩝쩝 씹다; rug=깔개; stuck=붙어 있는; rub=문지르다; ice=얼음; hard=딱딱한; bin=쓰레기통
+Q: c | Where did the gum land? | on the bed | *on the rug | on Mom
+Q: c | What did Mom use? | a mop | *ice | a pan
+Q: c | What did Gus get at the end? | more gum | *a bin | a new rug
+Q: v | 'stuck'의 뜻은? | *붙어 있는 | 떨어진 | 깨끗한
+Q: v | 'bin'의 뜻은? | 깔개 | *쓰레기통 | 상자
+Q: v | 'chomp'의 뜻은? | 뱉다 | 마시다 | *쩝쩝 씹다
+T: 엄마는 왜 얼음을 썼을까요? || 다 쓴 껌은 어떻게 버려야 할까요?
+
+=== Dan the Van Man | bus | fiction
+S: 댄은 밴으로 마을 사람들에게 물건을 배달해요. 비가 오는 날에도 모든 물건을 무사히 전해요.
+F: 단모음 a : Dan, van, man, map, pack
+P: Dan is a van man. Dan has a big tan van.
+P: Dan has a pack for Pam. Dan has a pack for Max.
+P: Dan has a map. Dan zips to Pam.
+P: It is wet.
+P: Dan zips to Max.
+P: The sun is up. Dan has a snack in the van. It is a fab job.
+V: van=밴, 승합차; tan=황갈색의; pack=소포; zip=쌩 가다; map=지도; wet=젖은; snack=간식; job=일
+Q: c | What is Dan's job? | He fixes vans. | *He takes packs to people. | He sells hats.
+Q: c | What color is the van? | red | *tan | black
+Q: c | What did Dan do when the sun came up? | went home | *had a snack | took a nap
+Q: v | 'job'의 뜻은? | *일 | 간식 | 지도
+Q: v | 'pack'의 뜻은? | 모자 | *소포 | 비
+Q: v | 'zip'의 뜻은? | 멈추다 | 쉬다 | *쌩 가다
+T: 댄은 비가 와도 왜 배달을 멈추지 않았을까요? || 우리 동네에서 일하는 사람들에게 고마운 점은 무엇인가요?
+
+=== Pet the Pig | farm | fiction
+S: 밸은 농장에 가서 동물을 만져 보고 싶어요. 농부의 말을 듣고 동물마다 알맞게 대해요.
+F: 단모음 e, i : pet, pig, hen, yes, sit
+P: Val is at a farm. Val wants to pet a pig.
+P: "Yes. Pet the pig," said Ned. Ned has the farm.
+P: Val pets the pig. The pig is glad.
+P: Val runs to a hen.
+P: "Not the hen," said Ned. Peck, peck!
+P: Val gets a cup of grub. Val sets it in the pen. The hen is glad. Val is glad.
+V: farm=농장; pet=쓰다듬다; pig=돼지; glad=기쁜; hen=암탉; peck=쪼다; grub=먹이; pen=우리
+Q: c | Who has the farm? | Val | *Ned | Dad
+Q: c | Why can't Val pet the hen? | It is sick. | *It pecks. | It runs.
+Q: c | What did Val give the hen? | a hug | *a cup of grub | a hat
+Q: v | 'peck'의 뜻은? | *쪼다 | 핥다 | 뛰다
+Q: v | 'grub'의 뜻은? | 우리 | 컵 | *먹이
+Q: v | 'pet'의 뜻은? | 때리다 | *쓰다듬다 | 부르다
+T: 농부 네드는 왜 닭을 만지지 말라고 했을까요? || 동물을 만날 때 지켜야 할 규칙은 무엇일까요?

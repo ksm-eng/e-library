@@ -1,0 +1,104 @@
+=== The Cook Book | book | fiction
+S: 브룩은 할머니의 오래된 요리책으로 가족 저녁을 준비해요. 실수 끝에 할머니의 비밀 재료를 알아내요.
+F: oo (짧은 소리) : cook, book, look, took, good, wood
+P: In Brooke's kitchen, there is an old cook book. Its cover is brown and soft. The pages are stained with sauce and flour. It was her grandma's book. Grandma wrote all her best recipes in it.
+P: Tonight, Brooke wants to cook dinner for her family. She opens the book and looks for Grandma's famous soup. "Grandma's Good Soup," it says at the top of the page. Brooke smiles.
+P: Brooke gets out a big pot. She chops carrots, onions and potatoes. She adds water and chicken. She stirs the soup with a wooden spoon. The kitchen starts to smell good.
+P: When the soup is ready, Brooke tastes it. Hmm. It is good, but it does not taste like Grandma's soup. Something is missing. Brooke looks at the page again. She reads every word. She did everything right.
+P: Brooke calls her grandma on the phone. "Grandma, I made your soup, but it does not taste the same. What did I do wrong?" Grandma laughs. "Look at the bottom of the page, dear. Under the stain."
+P: Brooke looks closely. Under a big brown stain, there are tiny words. She holds the book up to the light. It says, "A pinch of nutmeg and a lot of love."
+P: Brooke finds the nutmeg in the cupboard. She adds a tiny pinch. Then she stirs it slowly and thinks about her family. She tastes it again. It is perfect! It tastes just like Grandma's.
+P: At dinner, everyone loves the soup. "This tastes just like Grandma's," says Dad. Brooke smiles. "I took a look at the secret part of the book." Now she knows that the best recipes have a little bit of love in them.
+V: cover=표지; stain=얼룩; recipe=요리법; famous=유명한; chop=썰다; stir=젓다; wooden=나무로 된; taste=맛보다; missing=빠진; pinch=한 꼬집; cupboard=찬장; perfect=완벽한
+Q: c | Whose cook book is it? | Mom's | *Grandma's | Brooke's teacher's
+Q: c | What did Brooke stir the soup with? | a fork | *a wooden spoon | a metal spoon
+Q: c | Where were the secret words? | on the cover | *under a stain at the bottom of the page | on the back page
+Q: c | What was the secret ingredient? | salt | *a pinch of nutmeg and love | sugar
+Q: v | 'recipe'의 뜻은? | *요리법 | 재료 | 냄비
+Q: v | 'stir'의 뜻은? | 자르다 | *젓다 | 붓다
+Q: v | 'missing'의 뜻은? | 많은 | *빠진 | 맛있는
+T: 할머니의 수프가 특별했던 이유는 무엇인가요? || 우리 가족만의 특별한 음식이 있나요?
+
+=== Hook the Fishing Cat | cat | fiction
+S: 낚시를 좋아하는 고양이 후크는 물고기를 잡지 못해 친구들에게 놀림을 받아요. 결국 물고기와 친구가 되는 방법을 배워요.
+F: oo (짧은 소리) : Hook, brook, look, good, stood, took
+P: Hook is a cat who loves to fish. Every day, he takes his rod and his hat down to the brook. He sits on a rock and waits. But he never catches a thing.
+P: The other cats laugh at him. "Hook, you are no good at fishing," they say. "You should just eat food from a can like us." But Hook loves the brook. He loves the sound of the water and the green trees.
+P: One day, Hook looks into the water. He sees a little silver fish. It swims round and round his hook. It looks at the worm, but it does not bite. "Why won't you bite?" asks Hook.
+P: To his surprise, the fish pops its head out of the water. "Because I know it is a trap," it says. "Why do you want to catch me?" Hook does not know what to say. He has never talked to a fish before.
+P: "I just like being here," says Hook. "I like the brook." The fish swims closer. "My name is Gill," it says. "I like the brook too. It is my home."
+P: Hook and Gill talk all afternoon. Gill tells him about the frogs, the snails and the turtle who lives under the log. Hook tells Gill about the town and the other cats. They laugh at each other's stories.
+P: When the sun goes down, Hook stood up. He took the hook off his rod and put it in his pocket. "I do not think I will fish anymore," he says. "But can I still come and visit?" Gill flips its tail. "Every day!"
+P: Now Hook goes to the brook every day. He does not bring his rod. He brings a book and reads stories to Gill. The other cats think he is silly. But Hook has never been happier.
+V: rod=낚싯대; brook=시냇물; catch=잡다; worm=지렁이; bite=물다; surprise=놀라움; pop=불쑥 나오다; trap=함정; closer=더 가까이; log=통나무; flip=휙 뒤집다; silly=어리석은
+Q: c | Where does Hook go fishing? | the sea | *the brook | the lake
+Q: c | What is the fish's name? | Hook | *Gill | Brook
+Q: c | Why wouldn't the fish bite? | It was full. | *It knew it was a trap. | It did not like worms.
+Q: c | What does Hook bring to the brook now? | his rod | *a book | food
+Q: v | 'trap'의 뜻은? | 선물 | *함정 | 먹이
+Q: v | 'surprise'의 뜻은? | *놀라움 | 슬픔 | 지루함
+Q: v | 'catch'의 뜻은? | 놓다 | *잡다 | 먹다
+T: 후크는 왜 낚시를 그만두었나요? || 뜻밖의 친구를 사귄 적이 있나요?
+
+=== The Hawk and the Straw | bird | fiction
+S: 매는 둥지를 짓기 위해 지푸라기를 찾아다녀요. 농장 아이가 지푸라기를 나눠 주고 매가 들쥐를 잡아 보답해요.
+F: aw/au : hawk, straw, saw, Paul, autumn, draw
+P: In autumn, a hawk circles high above a farm. She needs straw to build a nest for the winter. But the fields are bare. The farmer has cut all the hay.
+P: A boy named Paul is sitting by the barn. He likes to draw birds in his notebook. He looks up and sees the hawk. "What a beautiful bird," he says. He draws her wings and her sharp claws.
+P: The hawk lands on the fence near Paul. She looks at the big pile of straw by the barn door. Paul sees her looking. "Do you want some straw?" he asks softly.
+P: Paul walks slowly to the pile. He takes a big handful of straw. He puts it on the fence post and walks away. The hawk watches him. Then she flies down, grabs the straw and flies off to a tall tree.
+P: Every day, Paul leaves straw on the fence post. Every day, the hawk takes it. Soon she has built a big, strong nest at the top of the tree. Paul draws a picture of it.
+P: But there is a problem on the farm. Field mice are getting into the barn. They chew the bags of grain. They make holes in the walls. Paul's dad is very upset. "We will lose all our grain," he says.
+P: One morning, Paul sees the hawk swoop down. She catches a mouse in her claws! The next day, she catches another. And another. Soon, there are no more mice in the barn.
+P: "That hawk has saved our grain," says Paul's dad. Paul smiles. "She is paying us back for the straw," he says. He opens his notebook and draws the hawk one more time. Under the picture he writes, "My friend."
+V: autumn=가을; circle=빙빙 돌다; straw=짚, 지푸라기; nest=둥지; bare=텅 빈; claw=발톱; pile=더미; handful=한 줌; post=기둥; grain=곡식; upset=속상한; swoop=급강하하다
+Q: c | What does the hawk need? | food | *straw for a nest | water
+Q: c | What does Paul like to do? | fish | *draw birds | ride horses
+Q: c | What problem did the farm have? | no rain | *field mice in the barn | a broken fence
+Q: c | What did Paul write under his last picture? | The Hawk | *My friend | Thank you
+Q: v | 'straw'의 뜻은? | *짚 | 곡식 | 깃털
+Q: v | 'swoop'의 뜻은? | 날아오르다 | *급강하하다 | 앉다
+Q: v | 'grain'의 뜻은? | 짚 | *곡식 | 흙
+T: 매와 폴은 서로 어떻게 도왔나요? || 친절을 베풀었더니 돌아온 경험이 있나요?
+
+=== Why Do Leaves Change in Autumn? | tree | nonfiction
+S: 가을에 나뭇잎이 왜 빨갛고 노랗게 변하고 떨어지는지 과학적으로 쉽게 설명하는 글이에요.
+F: aw/au : autumn, because, cause, saw, fall, draw
+P: In autumn, many trees put on a big show. Their green leaves turn red, orange, yellow and brown. Then the leaves fall to the ground. But why does this happen? The answer is hidden inside each leaf.
+P: In spring and summer, leaves are green because they are full of something called chlorophyll. Chlorophyll is very important. It helps the leaf use sunlight to make food for the tree.
+P: Leaves also have yellow and orange colors in them all year long. But in summer, there is so much green chlorophyll that we cannot see the other colors. The green covers them up.
+P: In autumn, the days get shorter. There is less sunlight. The air gets cooler. This causes the tree to get ready for winter. It stops making chlorophyll.
+P: Without the chlorophyll, the green color fades away. Now we can see the yellow and orange that were hiding there all along! Some trees, like maples, also make a bright red color in autumn.
+P: Next, the tree grows a thin wall where the leaf stem meets the branch. This wall cuts the leaf off from the tree. The leaf dries out. Then a gust of wind blows, and the leaf falls. That is why autumn is also called "fall."
+P: Why do trees drop their leaves? Because in winter, there is not enough sunlight or water to keep them. Dropping their leaves helps trees save energy. They rest all winter, like a long sleep.
+P: In spring, the trees wake up. New green leaves come out, and the trees start making food again. So the next time you see a pile of colorful leaves, you will know the secret of autumn!
+V: autumn=가을; hidden=숨겨진; chlorophyll=엽록소; important=중요한; sunlight=햇빛; cause=일으키다; fade=흐려지다; maple=단풍나무; stem=줄기; gust=돌풍; enough=충분한; energy=에너지
+Q: c | What makes leaves green? | water | *chlorophyll | the sun
+Q: c | What happens to the days in autumn? | They get longer. | *They get shorter. | They stay the same.
+Q: c | Which tree makes a bright red color? | pine | *maple | oak
+Q: c | Why do trees drop their leaves? | to make the ground soft | *to save energy in winter | to feed animals
+Q: v | 'fade'의 뜻은? | 밝아지다 | *흐려지다 | 자라다
+Q: v | 'hidden'의 뜻은? | *숨겨진 | 밝은 | 새로운
+Q: v | 'gust'의 뜻은? | 비 | *돌풍 | 눈
+T: 노란색과 주황색은 여름에 어디에 있었을까요? || 가을에 가장 좋아하는 것은 무엇인가요?
+
+=== Paul's Jaw and the Big Yawn | dog | fiction
+S: 하품이 전염된다는 사실로 교실에 소동이 일어나요. 선생님이 하품의 이유를 알려 주며 모두 웃어요.
+F: aw/au : yawn, jaw, Paul, saw, awful, because
+P: It is a sleepy Monday morning. In Mrs. Shaw's class, Paul sits at his desk. He was up late last night. He opens his mouth wide, wider, widest. He yawns a huge yawn. His jaw almost pops!
+P: Dawn sits next to Paul. She saw his yawn. Suddenly, she yawns too. Then Shawn, who sits behind Dawn, yawns. Then the whole row of kids yawns, one after another!
+P: Mrs. Shaw turns around from the board. She sees twenty kids with their mouths wide open. "What is going on?" she asks. Then she yawns too! The kids laugh so hard.
+P: "Why does everyone yawn when someone else yawns?" asks Paul. "That is a great question," says Mrs. Shaw. "Scientists call it a contagious yawn. Contagious means it spreads from person to person."
+P: Mrs. Shaw explains more. "Nobody knows for sure why yawns spread. But many scientists think it is because we care about each other. When we see a friend yawn, our brain copies it, like a smile."
+P: "Do animals yawn too?" asks Dawn. "Yes!" says Mrs. Shaw. "Dogs, cats, lions and even fish yawn. And some dogs yawn when they see their owners yawn!"
+P: Paul thinks about his dog, Pal. Last night, when Paul yawned in bed, Pal yawned too. "So that means Pal cares about me," says Paul with a big grin.
+P: "I think so," says Mrs. Shaw. "Now, let's try something. Everyone, look at each other and try not to yawn." The class stares at each other. Ten seconds later, Paul yawns. And it starts all over again!
+V: sleepy=졸린; wide=넓게; yawn=하품(하다); jaw=턱; pop=빠지다, 튀어나오다; row=줄; board=칠판; scientist=과학자; contagious=전염되는; spread=퍼지다; brain=뇌; copy=따라 하다
+Q: c | Why is Paul sleepy? | He was sick. | *He was up late last night. | He ran to school.
+Q: c | Who yawned first after Paul? | Shawn | *Dawn | Mrs. Shaw
+Q: c | What does "contagious" mean? | very loud | *spreads from person to person | very tired
+Q: c | What is the name of Paul's dog? | Shaw | *Pal | Dawn
+Q: v | 'jaw'의 뜻은? | 목 | *턱 | 코
+Q: v | 'copy'의 뜻은? | *따라 하다 | 멈추다 | 잊다
+Q: v | 'sleepy'의 뜻은? | *졸린 | 배고픈 | 신난
+T: 하품이 옮는 이유는 무엇이라고 생각하나요? || 다른 사람을 따라 하게 되는 행동이 또 있나요?

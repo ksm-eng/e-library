@@ -1,0 +1,119 @@
+=== Rain on the Train | rain | fiction
+S: 기차를 타고 할머니 댁에 가는 날 비가 와요. 케이는 창밖을 보며 비가 그친 뒤 무지개를 발견해요.
+F: ai/ay : rain, train, wait, day, gray, play
+P: Today Kay and Mom take the train to see Gran. Kay waits on the platform with her bag.
+P: The sky is gray. Then it starts to rain. Drip, drop! The rain taps on the roof.
+P: The train comes. Kay and Mom get on. Kay sits by the window. She sees the rain trail down the glass.
+P: The train goes past farms and hills. Kay sees cows in the rain. They stand under a tree.
+P: "Will it rain all day?" Kay asks. "Wait and see," says Mom. She hands Kay a snack.
+P: Kay draws a face on the foggy window. She plays a game of I Spy with Mom.
+P: Then the rain stops. The sun peeks out. Kay sees a rainbow over the hills!
+P: When the train stops, Gran is waiting. "Did you see the rainbow?" asks Gran. "Yes!" says Kay. "It was the best part of the day."
+V: platform=승강장; gray=회색의; roof=지붕; trail=자국을 남기며 흐르다; snack=간식; draw=그리다; foggy=김이 서린; peek=살짝 내다보다; rainbow=무지개; wait=기다리다
+Q: c | Where are Kay and Mom going? | to school | *to see Gran | to the farm
+Q: c | What did Kay see when the rain stopped? | a cloud | *a rainbow | a plane
+Q: c | What game did Kay play with Mom? | *I Spy | tag | cards
+Q: v | 'gray'의 뜻은? | *회색의 | 파란 | 빨간
+Q: v | 'wait'의 뜻은? | 달리다 | *기다리다 | 말하다
+Q: v | 'foggy'의 뜻은? | 깨끗한 | *김이 서린 | 깨진
+T: 비 오는 날 기차 여행은 어땠을까요? || 비 오는 날 무엇을 하며 보내나요?
+
+=== The Snail's Tail | bug | fiction
+S: 달팽이 게일은 느려서 경주에 끼지 못해요. 하지만 비 오는 날 길을 잃은 친구들을 안전하게 안내해요.
+F: ai/ay : snail, trail, Gail, rain, stay, way
+P: Gail is a snail. She is very slow. When the bugs play a race, they say, "Stay out, Gail. You are too slow."
+P: Gail feels sad. She goes along her trail by herself. Her trail shines in the sun.
+P: One day, a big rain comes. The bugs are far from home. Water fills the paths.
+P: The bugs cannot find their way. "Which way is home?" cries Ant. "We are lost!" cries Beetle.
+P: Then they see a shiny trail. It is Gail's trail! It leads all the way home.
+P: "Follow my trail," says Gail. "It always takes me home." She goes slow, and the bugs follow.
+P: At last, they get home safe and dry. "Thank you, Gail," say the bugs. "You are slow, but you saved us."
+P: From that day, the bugs ask Gail to play every day. Gail is the one who shows the way.
+V: snail=달팽이; slow=느린; race=경주; trail=흔적, 지나간 길; shine=빛나다; path=길; lost=길을 잃은; follow=따라가다; safe=안전한; save=구하다
+Q: c | Why did the bugs leave Gail out? | She was mean. | *She was too slow. | She was sleepy.
+Q: c | What helped the bugs find their way? | the sun | *Gail's shiny trail | a map
+Q: c | What do the bugs do with Gail at the end? | race her | *ask her to play every day | send her away
+Q: v | 'follow'의 뜻은? | *따라가다 | 앞서가다 | 멈추다
+Q: v | 'path'의 뜻은? | 집 | *길 | 비
+Q: v | 'lost'의 뜻은? | 배고픈 | *길을 잃은 | 행복한
+T: 게일의 느린 점이 어떻게 도움이 되었나요? || 나만의 장점은 무엇이라고 생각하나요?
+
+=== Ray's Clay Day | house | fiction
+S: 레이는 미술 시간에 찰흙으로 엄마에게 줄 그릇을 만들어요. 금이 갔지만 엄마는 소중하게 써요.
+F: ai/ay : Ray, clay, day, tray, paint, gray
+P: Today is clay day in Ray's class. Mr. Gray puts a lump of clay on each tray.
+P: "Make something for a person you love," says Mr. Gray. Ray wants to make a bowl for Mom.
+P: Ray rolls the clay into a ball. He pushes his thumbs into the middle. He pinches the sides.
+P: The bowl is a bit lumpy. "That is OK," says Mr. Gray. "Handmade things are not perfect."
+P: The bowl must dry for three days. Then Ray paints it yellow with blue dots.
+P: But when Ray takes it home, he sees a crack on the side. His face falls. "It is broken," he says.
+P: Mom holds the bowl like a treasure. "It is not broken. It is special," she says. "I will use it every day."
+P: Now Mom keeps her rings and keys in the yellow bowl. Ray smiles when he sees it.
+V: clay=찰흙; lump=덩어리; tray=쟁반; thumb=엄지손가락; pinch=꼬집다, 집다; lumpy=울퉁불퉁한; handmade=손으로 만든; perfect=완벽한; crack=금, 갈라진 틈; treasure=보물
+Q: c | What did Ray make? | a cup | *a bowl | a plate
+Q: c | What colors did Ray paint it? | red and white | *yellow with blue dots | green
+Q: c | What does Mom keep in the bowl? | candy | *rings and keys | flowers
+Q: v | 'perfect'의 뜻은? | *완벽한 | 망가진 | 무거운
+Q: v | 'treasure'의 뜻은? | 쓰레기 | *보물 | 장난감
+Q: v | 'crack'의 뜻은? | 색깔 | 구멍 | *금, 갈라진 틈
+T: 엄마는 왜 금 간 그릇을 좋아했을까요? || 누군가 만들어 준 소중한 물건이 있나요?
+
+=== Hay for the Horse | farm | fiction
+S: 데이지는 농장에서 말에게 건초를 주는 일을 맡아요. 폭풍이 오는 날 말을 마구간에 안전하게 데려가요.
+F: ai/ay : hay, Daisy, day, rain, stay, gray
+P: Daisy lives on a farm. Every day she feeds hay to Bay, the big brown horse.
+P: Bay waits for her by the gate. He neighs when he sees her. "Here is your hay, Bay," she says.
+P: One day, the sky turns gray. The wind blows hard. Thunder rumbles far away.
+P: "A storm is coming," says Dad. "We must get Bay into the barn." But Bay is scared. He will not move.
+P: Daisy takes a bunch of hay. She holds it out. "Come, Bay. Stay with me," she says in a soft voice.
+P: Bay sniffs the hay. He takes one step, then two. Daisy walks slowly to the barn. Bay follows her.
+P: Just as Bay gets in, the rain pours down. Daisy shuts the barn door. Bay is safe and dry.
+P: Dad pats Daisy on the back. "You did a great job today," he says. Bay munches his hay.
+V: hay=건초; feed=먹이를 주다; neigh=말이 울다; thunder=천둥; rumble=우르르 울리다; storm=폭풍; barn=헛간, 마구간; voice=목소리; pour=쏟아지다; munch=우적우적 먹다
+Q: c | What is the horse's name? | Daisy | *Bay | Gray
+Q: c | How did Daisy get Bay to move? | She pulled him. | *She held out hay. | She yelled.
+Q: c | What happened just as Bay got into the barn? | The sun came out. | *The rain poured down. | Dad fell.
+Q: v | 'storm'의 뜻은? | 무지개 | *폭풍 | 햇빛
+Q: v | 'barn'의 뜻은? | *헛간 | 연못 | 울타리
+Q: v | 'feed'의 뜻은? | 씻기다 | *먹이를 주다 | 타다
+T: 데이지는 어떻게 겁먹은 말을 진정시켰나요? || 동물을 돌봐 본 경험이 있나요?
+
+=== The Mail Came Late | house | fiction
+S: 레이나는 펜팔 친구의 편지를 기다려요. 오지 않아 실망하지만, 늦게 도착한 편지에는 깜짝 선물이 들어 있어요.
+F: ai/ay : mail, wait, day, Rayna, say, plain
+P: Rayna has a pen pal in Spain. Her name is Paula. They send letters every month.
+P: Rayna waits for the mail every day. She runs to the mailbox. But there is no letter from Paula.
+P: A week goes by. Then two weeks. "Maybe Paula forgot me," Rayna says. She feels sad.
+P: Mom gives her a hug. "The mail can be slow," says Mom. "Wait a few more days."
+P: On Saturday, the mail truck stops. The mail carrier hands Rayna a big box. It is from Spain!
+P: Inside is a long letter. Paula says, "Sorry it is late. I made you something." There is a plain white scarf with red flowers on it.
+P: "Paula did not forget me!" says Rayna. She puts on the scarf. It is soft and warm.
+P: That night, Rayna writes back. "Thank you, Paula! I will wear it every day."
+V: pen pal=펜팔 친구; letter=편지; mailbox=우편함; forgot=잊었다; truck=트럭; carrier=배달원; inside=안에; plain=무늬 없는, 평범한; scarf=스카프, 목도리; wear=입다, 두르다
+Q: c | Where does Paula live? | France | *Spain | China
+Q: c | What did Paula send? | a book | *a scarf | a doll
+Q: c | What day did the box come? | Monday | Sunday | *Saturday
+Q: v | 'forgot'의 뜻은? | *잊었다 | 기억했다 | 보냈다
+Q: v | 'wear'의 뜻은? | 팔다 | *입다, 두르다 | 빨다
+Q: v | 'inside'의 뜻은? | 밖에 | *안에 | 위에
+T: 레이나는 왜 슬펐다가 기뻐졌나요? || 멀리 사는 친구에게 편지를 써 본 적이 있나요?
+
+=== Play Day in May | sun | fiction
+S: 5월 운동회 날, 제이는 줄다리기에서 지지만 팀원들과 함께한 것이 즐거웠다는 것을 깨달아요.
+F: ai/ay : play, day, May, team, way, gain
+P: It is Play Day in May. The sun is hot. Jay's class plays games on the grass all day.
+P: First there is the sack race. Jay hops in a sack. He trips, but he gets up and keeps going.
+P: Next, there is the egg race. Jay holds an egg on a spoon. Plop! It falls on the grass.
+P: Then there is the big game, the tug of war. Jay's team grabs one end of the rope. The other team grabs the other end.
+P: "Pull!" yells Jay. His team pulls and pulls. They lean back. Their faces turn red.
+P: But the other team is strong. They pull Jay's team over the line. Jay's team falls in a heap.
+P: Jay laughs. His friends laugh too. They are all in a big pile on the grass.
+P: "We did not win a single game," says Jay. "But this was the best day in May!"
+V: sack=자루; hop=깡충 뛰다; spoon=숟가락; plop=퐁당, 툭(떨어지는 소리); tug of war=줄다리기; rope=밧줄; lean=기대다, 몸을 기울이다; heap=더미; pile=무더기; single=단 하나의
+Q: c | What fell during the egg race? | Jay's hat | *the egg | the spoon
+Q: c | Who won the tug of war? | Jay's team | *the other team | nobody
+Q: c | How did Jay feel at the end? | angry | *happy | sleepy
+Q: v | 'rope'의 뜻은? | *밧줄 | 자루 | 숟가락
+Q: v | 'lean'의 뜻은? | 뛰다 | *몸을 기울이다 | 누르다
+Q: v | 'single'의 뜻은? | 많은 | *단 하나의 | 큰
+T: 제이는 왜 한 번도 이기지 못했는데 행복했나요? || 기억에 남는 운동회가 있나요?

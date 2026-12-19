@@ -1,0 +1,1392 @@
+[
+  {
+    "id": "L1-000",
+    "level": 1,
+    "title": "Sam the Cat",
+    "motif": "cat",
+    "genre": "fiction",
+    "focus": "단모음 a · i · u · o : cat, hat, bug, box",
+    "summary_ko": "",
+    "pages": [
+      "Sam is a fat cat in a red hat.",
+      "A bug ran on the mat.",
+      "Sam ran to the bug. The bug hid in a box.",
+      "Sam sat by the box. Tap, tap, tap!",
+      "Sam had a nap in the sun. The bug ran up a log.",
+      "The bug sat on Sam's hat. The bug is Sam's pal. Fun!"
+    ],
+    "vocab": [
+      {
+        "word": "cat",
+        "meaning_ko": "고양이"
+      },
+      {
+        "word": "fat",
+        "meaning_ko": "통통한"
+      },
+      {
+        "word": "hat",
+        "meaning_ko": "모자"
+      },
+      {
+        "word": "red",
+        "meaning_ko": "빨간"
+      },
+      {
+        "word": "mat",
+        "meaning_ko": "매트, 깔개"
+      },
+      {
+        "word": "bug",
+        "meaning_ko": "벌레"
+      },
+      {
+        "word": "ran",
+        "meaning_ko": "달렸다 (run의 과거)"
+      },
+      {
+        "word": "hid",
+        "meaning_ko": "숨었다 (hide의 과거)"
+      },
+      {
+        "word": "box",
+        "meaning_ko": "상자"
+      },
+      {
+        "word": "tap",
+        "meaning_ko": "톡톡 두드리다"
+      },
+      {
+        "word": "nap",
+        "meaning_ko": "낮잠"
+      },
+      {
+        "word": "sun",
+        "meaning_ko": "해, 햇볕"
+      },
+      {
+        "word": "log",
+        "meaning_ko": "통나무"
+      },
+      {
+        "word": "pal",
+        "meaning_ko": "친구"
+      },
+      {
+        "word": "fun",
+        "meaning_ko": "재미"
+      }
+    ],
+    "quiz": [
+      {
+        "type": "comprehension",
+        "question": "What color is Sam's hat?",
+        "options": [
+          "red",
+          "blue",
+          "black"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "comprehension",
+        "question": "Where did the bug hide?",
+        "options": [
+          "in a hat",
+          "in a box",
+          "in the sun"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "comprehension",
+        "question": "Where is the bug at the end?",
+        "options": [
+          "on a log",
+          "on the mat",
+          "on Sam's hat"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "vocabulary",
+        "question": "'nap'의 뜻은?",
+        "options": [
+          "낮잠",
+          "모자",
+          "상자"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "vocabulary",
+        "question": "'hid'의 뜻은?",
+        "options": [
+          "달렸다",
+          "숨었다",
+          "앉았다"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "vocabulary",
+        "question": "'pal'의 뜻은?",
+        "options": [
+          "벌레",
+          "통나무",
+          "친구"
+        ],
+        "answer": 2
+      }
+    ],
+    "think_ko": [
+      "Sam은 왜 벌레를 쫓아갔을까요?",
+      "내가 Sam이라면 벌레에게 무슨 말을 할까요?"
+    ],
+    "handwritten": true
+  },
+  {
+    "id": "L2-000",
+    "level": 2,
+    "title": "Fish on a Ship",
+    "motif": "fish",
+    "genre": "fiction",
+    "focus": "sh · ch · th · fl · sp : ship, chip, think, flat, splash",
+    "summary_ko": "",
+    "pages": [
+      "Chad has a ship. The ship is big and red. Chad and his dog, Chip, sit on the deck.",
+      "Chad has a net. \"Let's catch a fish!\" said Chad. Splash! The net went into the sea.",
+      "The net shook. \"I think we got a fish!\" said Chad. Chip did a big jump.",
+      "Chad and Chip pull and pull. Out came a fish. It was a thin, black fish with a flat tail.",
+      "The fish went flip, flop, flip. \"This fish wants to swim,\" said Chad.",
+      "Chad let the fish go. Splash! The fish swam back to its mom. Chad and Chip had lunch on the ship."
+    ],
+    "vocab": [
+      {
+        "word": "ship",
+        "meaning_ko": "배"
+      },
+      {
+        "word": "deck",
+        "meaning_ko": "갑판"
+      },
+      {
+        "word": "net",
+        "meaning_ko": "그물"
+      },
+      {
+        "word": "catch",
+        "meaning_ko": "잡다"
+      },
+      {
+        "word": "fish",
+        "meaning_ko": "물고기"
+      },
+      {
+        "word": "splash",
+        "meaning_ko": "첨벙"
+      },
+      {
+        "word": "sea",
+        "meaning_ko": "바다"
+      },
+      {
+        "word": "shook",
+        "meaning_ko": "흔들렸다 (shake의 과거)"
+      },
+      {
+        "word": "think",
+        "meaning_ko": "생각하다"
+      },
+      {
+        "word": "jump",
+        "meaning_ko": "점프, 뛰다"
+      },
+      {
+        "word": "pull",
+        "meaning_ko": "당기다"
+      },
+      {
+        "word": "thin",
+        "meaning_ko": "얇은, 가는"
+      },
+      {
+        "word": "flat",
+        "meaning_ko": "납작한"
+      },
+      {
+        "word": "tail",
+        "meaning_ko": "꼬리"
+      },
+      {
+        "word": "flip",
+        "meaning_ko": "퍼덕 뒤집히다"
+      },
+      {
+        "word": "swim",
+        "meaning_ko": "헤엄치다"
+      },
+      {
+        "word": "swam",
+        "meaning_ko": "헤엄쳤다 (swim의 과거)"
+      },
+      {
+        "word": "lunch",
+        "meaning_ko": "점심"
+      }
+    ],
+    "quiz": [
+      {
+        "type": "comprehension",
+        "question": "Who is Chip?",
+        "options": [
+          "Chad's dog",
+          "a fish",
+          "Chad's mom"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "comprehension",
+        "question": "What did the fish look like?",
+        "options": [
+          "big and red",
+          "thin and black",
+          "fat and blue"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "comprehension",
+        "question": "What did Chad do with the fish?",
+        "options": [
+          "He ate it.",
+          "He let it go.",
+          "He kept it in a box."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "vocabulary",
+        "question": "'pull'의 뜻은?",
+        "options": [
+          "밀다",
+          "당기다",
+          "던지다"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "vocabulary",
+        "question": "'tail'의 뜻은?",
+        "options": [
+          "꼬리",
+          "그물",
+          "갑판"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "vocabulary",
+        "question": "'thin'의 뜻은?",
+        "options": [
+          "두꺼운",
+          "얇은",
+          "납작한"
+        ],
+        "answer": 1
+      }
+    ],
+    "think_ko": [
+      "Chad는 왜 물고기를 놓아주었을까요?",
+      "내가 Chad라면 어떻게 했을까요?"
+    ],
+    "handwritten": true
+  },
+  {
+    "id": "L3-000",
+    "level": 3,
+    "title": "The Kite Race",
+    "motif": "kite",
+    "genre": "fiction",
+    "focus": "매직 e · ee · ue · igh : kite, race, green, blue, high",
+    "summary_ko": "",
+    "pages": [
+      "It is a fine day. Jade has a kite. Her kite is blue and white.",
+      "Pete has a kite, too. His kite has a long tail. \"Let's race!\" said Pete.",
+      "Jade and Pete run up the green hill. The wind is strong. Up go the kites!",
+      "Pete's kite goes up high. Then it dives down! It is stuck in a tree.",
+      "Jade stops. She will not leave Pete. She helps him with the kite. They pull the string with care.",
+      "The kite is free. \"You did not win the race,\" said Pete. \"I did not need to,\" said Jade with a smile. \"Now we can fly them side by side.\""
+    ],
+    "vocab": [
+      {
+        "word": "fine",
+        "meaning_ko": "맑은, 좋은"
+      },
+      {
+        "word": "kite",
+        "meaning_ko": "연"
+      },
+      {
+        "word": "blue",
+        "meaning_ko": "파란"
+      },
+      {
+        "word": "white",
+        "meaning_ko": "하얀"
+      },
+      {
+        "word": "race",
+        "meaning_ko": "경주"
+      },
+      {
+        "word": "green",
+        "meaning_ko": "초록색의"
+      },
+      {
+        "word": "hill",
+        "meaning_ko": "언덕"
+      },
+      {
+        "word": "wind",
+        "meaning_ko": "바람"
+      },
+      {
+        "word": "strong",
+        "meaning_ko": "강한"
+      },
+      {
+        "word": "high",
+        "meaning_ko": "높이"
+      },
+      {
+        "word": "dives",
+        "meaning_ko": "급강하하다"
+      },
+      {
+        "word": "stuck",
+        "meaning_ko": "걸린, 꼼짝 못하는"
+      },
+      {
+        "word": "tree",
+        "meaning_ko": "나무"
+      },
+      {
+        "word": "leave",
+        "meaning_ko": "두고 가다"
+      },
+      {
+        "word": "string",
+        "meaning_ko": "줄"
+      },
+      {
+        "word": "care",
+        "meaning_ko": "조심, 주의"
+      },
+      {
+        "word": "free",
+        "meaning_ko": "풀려난, 자유로운"
+      },
+      {
+        "word": "smile",
+        "meaning_ko": "미소"
+      },
+      {
+        "word": "side",
+        "meaning_ko": "옆"
+      }
+    ],
+    "quiz": [
+      {
+        "type": "comprehension",
+        "question": "What color is Jade's kite?",
+        "options": [
+          "red and green",
+          "blue and white",
+          "black and yellow"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "comprehension",
+        "question": "Where did Pete's kite get stuck?",
+        "options": [
+          "in a tree",
+          "in the sea",
+          "on a hill"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "comprehension",
+        "question": "Why did Jade stop?",
+        "options": [
+          "She was tired.",
+          "She wanted to help Pete.",
+          "Her kite broke."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "vocabulary",
+        "question": "'stuck'의 뜻은?",
+        "options": [
+          "걸린",
+          "빠른",
+          "높은"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "vocabulary",
+        "question": "'string'의 뜻은?",
+        "options": [
+          "바람",
+          "줄",
+          "언덕"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "vocabulary",
+        "question": "'leave'의 뜻은?",
+        "options": [
+          "돕다",
+          "날다",
+          "두고 가다"
+        ],
+        "answer": 2
+      }
+    ],
+    "think_ko": [
+      "Jade는 경주보다 무엇이 더 중요하다고 생각했나요?",
+      "친구를 도와준 경험을 적어 보세요."
+    ],
+    "handwritten": true
+  },
+  {
+    "id": "L4-000",
+    "level": 4,
+    "title": "Stars Over the Farm",
+    "motif": "star",
+    "genre": "fiction",
+    "focus": "ar · or · ou · ow : farm, horse, loud, down",
+    "summary_ko": "",
+    "pages": [
+      "Carmen lives on a farm. There is a red barn, a big cow, and a horse named Storm.",
+      "One night, Carmen heard a loud sound. \"Moo! Moo!\" The cow was out of the barn!",
+      "Carmen put on her boots and ran out. The stars were bright. She found the cow by the corn.",
+      "\"Are you scared?\" asked Carmen. The cow just turned around and looked up at the sky.",
+      "Carmen looked up, too. A shooting star flew across the dark sky. It was the best thing she ever saw.",
+      "Carmen and the cow walked back to the barn. \"Good night, cow,\" she said. \"Thank you for the stars.\""
+    ],
+    "vocab": [
+      {
+        "word": "farm",
+        "meaning_ko": "농장"
+      },
+      {
+        "word": "barn",
+        "meaning_ko": "헛간"
+      },
+      {
+        "word": "cow",
+        "meaning_ko": "소"
+      },
+      {
+        "word": "horse",
+        "meaning_ko": "말"
+      },
+      {
+        "word": "storm",
+        "meaning_ko": "폭풍"
+      },
+      {
+        "word": "heard",
+        "meaning_ko": "들었다 (hear의 과거)"
+      },
+      {
+        "word": "loud",
+        "meaning_ko": "시끄러운, 큰 소리의"
+      },
+      {
+        "word": "sound",
+        "meaning_ko": "소리"
+      },
+      {
+        "word": "boots",
+        "meaning_ko": "장화"
+      },
+      {
+        "word": "stars",
+        "meaning_ko": "별들"
+      },
+      {
+        "word": "star",
+        "meaning_ko": "별"
+      },
+      {
+        "word": "bright",
+        "meaning_ko": "밝은"
+      },
+      {
+        "word": "found",
+        "meaning_ko": "찾았다 (find의 과거)"
+      },
+      {
+        "word": "corn",
+        "meaning_ko": "옥수수"
+      },
+      {
+        "word": "scared",
+        "meaning_ko": "무서워하는"
+      },
+      {
+        "word": "turned",
+        "meaning_ko": "돌았다"
+      },
+      {
+        "word": "sky",
+        "meaning_ko": "하늘"
+      },
+      {
+        "word": "shooting",
+        "meaning_ko": "쏘는, 떨어지는 (shooting star: 별똥별)"
+      },
+      {
+        "word": "flew",
+        "meaning_ko": "날아갔다 (fly의 과거)"
+      },
+      {
+        "word": "across",
+        "meaning_ko": "가로질러"
+      },
+      {
+        "word": "dark",
+        "meaning_ko": "어두운"
+      }
+    ],
+    "quiz": [
+      {
+        "type": "comprehension",
+        "question": "What woke Carmen up?",
+        "options": [
+          "a loud sound",
+          "a bright light",
+          "her mom"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "comprehension",
+        "question": "Where did Carmen find the cow?",
+        "options": [
+          "in the barn",
+          "by the corn",
+          "on the hill"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "comprehension",
+        "question": "What did Carmen and the cow see?",
+        "options": [
+          "a kite",
+          "a shooting star",
+          "a storm"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "vocabulary",
+        "question": "'barn'의 뜻은?",
+        "options": [
+          "헛간",
+          "장화",
+          "옥수수"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "vocabulary",
+        "question": "'bright'의 뜻은?",
+        "options": [
+          "어두운",
+          "밝은",
+          "시끄러운"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "vocabulary",
+        "question": "'scared'의 뜻은?",
+        "options": [
+          "무서워하는",
+          "행복한",
+          "배고픈"
+        ],
+        "answer": 0
+      }
+    ],
+    "think_ko": [
+      "Carmen은 왜 소에게 고맙다고 했을까요?",
+      "밤하늘에서 본 것 중 기억에 남는 것을 적어 보세요."
+    ],
+    "handwritten": true
+  },
+  {
+    "id": "L5-000",
+    "level": 5,
+    "title": "Mina's Lost Mitten",
+    "motif": "mitten",
+    "genre": "fiction",
+    "focus": "과거형 -ed · 복합어 : played, looked, snowman, afternoon",
+    "summary_ko": "",
+    "pages": [
+      "Mina had a pair of yellow mittens. Her grandma made them. Mina wore them every day in winter.",
+      "One cold afternoon, Mina played in the snow at the park. She built a snowman with a carrot nose.",
+      "When she got home, she looked at her hands. One mitten was missing! Mina felt like crying.",
+      "The next morning, Mina went back to the park. She looked under the bench and behind the slide. No mitten.",
+      "Then she saw the snowman. Something yellow was on its stick arm. It was her mitten! \"You kept it warm for me,\" Mina laughed.",
+      "Mina took her mitten. Then she gave the snowman her old red scarf instead. \"Now we are both warm,\" she said."
+    ],
+    "vocab": [
+      {
+        "word": "pair",
+        "meaning_ko": "한 쌍, 켤레"
+      },
+      {
+        "word": "yellow",
+        "meaning_ko": "노란"
+      },
+      {
+        "word": "mittens",
+        "meaning_ko": "벙어리장갑들"
+      },
+      {
+        "word": "mitten",
+        "meaning_ko": "벙어리장갑"
+      },
+      {
+        "word": "grandma",
+        "meaning_ko": "할머니"
+      },
+      {
+        "word": "wore",
+        "meaning_ko": "입었다, 꼈다 (wear의 과거)"
+      },
+      {
+        "word": "winter",
+        "meaning_ko": "겨울"
+      },
+      {
+        "word": "afternoon",
+        "meaning_ko": "오후"
+      },
+      {
+        "word": "snow",
+        "meaning_ko": "눈"
+      },
+      {
+        "word": "park",
+        "meaning_ko": "공원"
+      },
+      {
+        "word": "built",
+        "meaning_ko": "만들었다 (build의 과거)"
+      },
+      {
+        "word": "snowman",
+        "meaning_ko": "눈사람"
+      },
+      {
+        "word": "carrot",
+        "meaning_ko": "당근"
+      },
+      {
+        "word": "missing",
+        "meaning_ko": "없어진"
+      },
+      {
+        "word": "crying",
+        "meaning_ko": "울기"
+      },
+      {
+        "word": "morning",
+        "meaning_ko": "아침"
+      },
+      {
+        "word": "bench",
+        "meaning_ko": "벤치"
+      },
+      {
+        "word": "behind",
+        "meaning_ko": "~의 뒤에"
+      },
+      {
+        "word": "slide",
+        "meaning_ko": "미끄럼틀"
+      },
+      {
+        "word": "stick",
+        "meaning_ko": "막대기"
+      },
+      {
+        "word": "warm",
+        "meaning_ko": "따뜻한"
+      },
+      {
+        "word": "laughed",
+        "meaning_ko": "웃었다"
+      },
+      {
+        "word": "scarf",
+        "meaning_ko": "목도리"
+      },
+      {
+        "word": "instead",
+        "meaning_ko": "대신에"
+      }
+    ],
+    "quiz": [
+      {
+        "type": "comprehension",
+        "question": "Who made Mina's mittens?",
+        "options": [
+          "her mom",
+          "her grandma",
+          "her friend"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "comprehension",
+        "question": "Where was the lost mitten?",
+        "options": [
+          "under the bench",
+          "on the snowman's arm",
+          "behind the slide"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "comprehension",
+        "question": "What did Mina give the snowman?",
+        "options": [
+          "her red scarf",
+          "her yellow mitten",
+          "a carrot"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "vocabulary",
+        "question": "'missing'의 뜻은?",
+        "options": [
+          "없어진",
+          "따뜻한",
+          "노란"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "vocabulary",
+        "question": "'behind'의 뜻은?",
+        "options": [
+          "~의 위에",
+          "~의 뒤에",
+          "~의 안에"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "vocabulary",
+        "question": "'instead'의 뜻은?",
+        "options": [
+          "대신에",
+          "함께",
+          "다시"
+        ],
+        "answer": 0
+      }
+    ],
+    "think_ko": [
+      "Mina는 왜 눈사람에게 목도리를 주었을까요?",
+      "소중한 물건을 잃어버렸던 경험을 적어 보세요."
+    ],
+    "handwritten": true
+  },
+  {
+    "id": "L6-000",
+    "level": 6,
+    "title": "The Robot Who Loved Rain",
+    "motif": "robot",
+    "genre": "fiction",
+    "focus": "챕터북 · 인물의 선택과 감정 변화를 따라가며 읽기",
+    "summary_ko": "",
+    "pages": [
+      "Bolt was a small robot who lived in a bright, busy city. Every morning, he swept the sidewalks and watered the flowers in the park. Bolt was good at his job, but there was one thing he was told never to do: go out in the rain. \"Water and robots do not mix,\" said Mr. Park, the engineer who built him.",
+      "Bolt always listened. When dark clouds rolled in, he hurried back to his little shed. From the window, he watched the rain dance on the puddles. Children splashed and laughed in their bright raincoats. Bolt wondered what rain felt like. Was it cold? Did it tickle?",
+      "One afternoon, Bolt was cleaning near the pond when the sky turned gray. He started to roll home. Then he heard a tiny cry. A kitten was stuck on a branch that hung over the water. The branch was bending lower and lower.",
+      "Bolt looked at the clouds. He looked at the kitten. The first raindrops began to fall. \"Water and robots do not mix,\" he remembered. But the kitten was shaking with fear. Bolt made his choice. He stretched his long metal arm toward the branch.",
+      "Rain tapped on his head. It ran down his face and into his gears. His arm creaked, but it kept moving. Gently, he lifted the kitten and held it close to his warm chest. Then, slowly, he rolled toward home. His wheels felt heavy, and his lights began to blink.",
+      "Mr. Park was waiting at the shed. \"Bolt! What happened?\" he cried. Bolt opened his arms, and the kitten peeked out. Mr. Park's frown turned into a smile. \"You were very brave,\" he said. \"Now let's dry you off before you rust.\"",
+      "That night, Mr. Park worked late. He gave Bolt a new coat of special paint that kept water out. \"There,\" he said. \"Now you can go out in any weather.\" The kitten, now named Spark, curled up on Bolt's lap and purred.",
+      "The next time it rained, Bolt did not hurry home. He rolled into the middle of the park and lifted his face to the sky. The rain was cool. It tickled. Spark watched from under a bench, and the children cheered. At last, Bolt knew what rain felt like."
+    ],
+    "vocab": [
+      {
+        "word": "robot",
+        "meaning_ko": "로봇"
+      },
+      {
+        "word": "busy",
+        "meaning_ko": "붐비는, 바쁜"
+      },
+      {
+        "word": "swept",
+        "meaning_ko": "쓸었다 (sweep의 과거)"
+      },
+      {
+        "word": "sidewalks",
+        "meaning_ko": "보도, 인도"
+      },
+      {
+        "word": "watered",
+        "meaning_ko": "물을 주었다"
+      },
+      {
+        "word": "mix",
+        "meaning_ko": "섞이다, 어울리다"
+      },
+      {
+        "word": "engineer",
+        "meaning_ko": "기술자, 엔지니어"
+      },
+      {
+        "word": "clouds",
+        "meaning_ko": "구름들"
+      },
+      {
+        "word": "hurried",
+        "meaning_ko": "서둘렀다"
+      },
+      {
+        "word": "shed",
+        "meaning_ko": "창고, 오두막"
+      },
+      {
+        "word": "puddles",
+        "meaning_ko": "물웅덩이들"
+      },
+      {
+        "word": "raincoats",
+        "meaning_ko": "비옷들"
+      },
+      {
+        "word": "wondered",
+        "meaning_ko": "궁금해했다"
+      },
+      {
+        "word": "tickle",
+        "meaning_ko": "간지럽히다"
+      },
+      {
+        "word": "tickled",
+        "meaning_ko": "간지러웠다"
+      },
+      {
+        "word": "pond",
+        "meaning_ko": "연못"
+      },
+      {
+        "word": "gray",
+        "meaning_ko": "회색의"
+      },
+      {
+        "word": "tiny",
+        "meaning_ko": "아주 작은"
+      },
+      {
+        "word": "kitten",
+        "meaning_ko": "새끼 고양이"
+      },
+      {
+        "word": "branch",
+        "meaning_ko": "나뭇가지"
+      },
+      {
+        "word": "bending",
+        "meaning_ko": "휘어지는"
+      },
+      {
+        "word": "raindrops",
+        "meaning_ko": "빗방울들"
+      },
+      {
+        "word": "remembered",
+        "meaning_ko": "기억했다"
+      },
+      {
+        "word": "fear",
+        "meaning_ko": "두려움"
+      },
+      {
+        "word": "choice",
+        "meaning_ko": "선택"
+      },
+      {
+        "word": "stretched",
+        "meaning_ko": "뻗었다"
+      },
+      {
+        "word": "metal",
+        "meaning_ko": "금속의"
+      },
+      {
+        "word": "toward",
+        "meaning_ko": "~을 향하여"
+      },
+      {
+        "word": "gears",
+        "meaning_ko": "톱니바퀴들"
+      },
+      {
+        "word": "creaked",
+        "meaning_ko": "삐걱거렸다"
+      },
+      {
+        "word": "gently",
+        "meaning_ko": "부드럽게"
+      },
+      {
+        "word": "lifted",
+        "meaning_ko": "들어 올렸다"
+      },
+      {
+        "word": "chest",
+        "meaning_ko": "가슴"
+      },
+      {
+        "word": "wheels",
+        "meaning_ko": "바퀴들"
+      },
+      {
+        "word": "heavy",
+        "meaning_ko": "무거운"
+      },
+      {
+        "word": "blink",
+        "meaning_ko": "깜빡이다"
+      },
+      {
+        "word": "peeked",
+        "meaning_ko": "살짝 내다보았다"
+      },
+      {
+        "word": "frown",
+        "meaning_ko": "찡그린 얼굴"
+      },
+      {
+        "word": "brave",
+        "meaning_ko": "용감한"
+      },
+      {
+        "word": "rust",
+        "meaning_ko": "녹슬다"
+      },
+      {
+        "word": "coat",
+        "meaning_ko": "(페인트) 칠, 겉옷"
+      },
+      {
+        "word": "special",
+        "meaning_ko": "특별한"
+      },
+      {
+        "word": "weather",
+        "meaning_ko": "날씨"
+      },
+      {
+        "word": "curled",
+        "meaning_ko": "몸을 웅크렸다"
+      },
+      {
+        "word": "lap",
+        "meaning_ko": "무릎"
+      },
+      {
+        "word": "purred",
+        "meaning_ko": "가르랑거렸다"
+      },
+      {
+        "word": "cheered",
+        "meaning_ko": "환호했다"
+      }
+    ],
+    "quiz": [
+      {
+        "type": "comprehension",
+        "question": "Why didn't Bolt go out in the rain?",
+        "options": [
+          "He didn't like water.",
+          "Mr. Park told him water and robots do not mix.",
+          "He was too busy."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "comprehension",
+        "question": "What did Bolt see near the pond?",
+        "options": [
+          "a kitten on a branch",
+          "a broken robot",
+          "a child in a raincoat"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "comprehension",
+        "question": "How did Mr. Park help Bolt at the end?",
+        "options": [
+          "He built a new shed.",
+          "He gave Bolt special paint that kept water out.",
+          "He gave Bolt an umbrella."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "comprehension",
+        "question": "What did Bolt learn at the end?",
+        "options": [
+          "what rain felt like",
+          "how to swim",
+          "how to paint"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "vocabulary",
+        "question": "'brave'의 뜻은?",
+        "options": [
+          "무서운",
+          "용감한",
+          "무거운"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "vocabulary",
+        "question": "'choice'의 뜻은?",
+        "options": [
+          "선택",
+          "날씨",
+          "두려움"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "vocabulary",
+        "question": "'peeked'의 뜻은?",
+        "options": [
+          "뛰었다",
+          "살짝 내다보았다",
+          "울었다"
+        ],
+        "answer": 1
+      }
+    ],
+    "think_ko": [
+      "Bolt가 규칙을 어긴 것은 옳은 선택이었을까요? 이유를 적어 보세요.",
+      "Bolt의 마음은 이야기 처음과 끝에 어떻게 달라졌나요?"
+    ],
+    "handwritten": true
+  },
+  {
+    "id": "L7-000",
+    "level": 7,
+    "title": "The Lighthouse Letters",
+    "motif": "lighthouse",
+    "genre": "fiction",
+    "focus": "소설 입문 · 시간의 흐름과 인물의 성장 읽기",
+    "summary_ko": "",
+    "pages": [
+      "Ella had never liked moving. When her family arrived at the small island town of Gullport, she thought it was the quietest place on Earth. There was one bakery, one school, and one old lighthouse standing at the end of a rocky path. Her mother said the lighthouse had been empty for twenty years.",
+      "On her first Saturday, Ella explored the path. The lighthouse door was locked, but beside it she noticed a rusty mailbox. Out of curiosity, she lifted the lid. Inside was an envelope, yellow with age. On the front, in neat handwriting, it said: To whoever finds this.",
+      "Ella sat on a rock and opened it carefully. \"My name is Thomas,\" the letter began. \"I am the lighthouse keeper's son. I am twelve years old, and I am lonely. If you are reading this, please write back. Leave your letter in this box.\" The date at the top was from 1985.",
+      "Ella read the letter three times. Thomas would be an adult now, probably older than her parents. Still, something about his words felt familiar. She was twelve too, and she was lonely in Gullport. That evening, she wrote a reply, describing her new town, her old friends, and how strange everything felt.",
+      "The next morning, she put her letter in the mailbox. She did not expect an answer, of course. But a week later, when she returned, there was a new envelope inside. This one was crisp and white. Ella's heart pounded as she tore it open.",
+      "\"Dear Ella,\" it read. \"Your letter surprised me more than anything has in years. I am Thomas, now fifty-three. My mother still lives in Gullport, and she found your letter while walking her dog. She mailed it to me in the city. I never imagined anyone would answer.\"",
+      "Thomas explained that he had felt just like her as a boy. He wrote about the storms he watched from the top of the lighthouse and the ships he counted. Then he gave her some advice: \"Look for the people who notice the same small things you do. That is how you find friends.\"",
+      "Ella thought about his words at school the next day. During lunch, she noticed a girl drawing seagulls in a notebook. Ella sat down beside her. \"I saw those gulls at the lighthouse,\" she said. The girl looked up and smiled. Soon they were talking as if they had known each other for years. That afternoon, Ella wrote another letter. This time, she had good news to share."
+    ],
+    "vocab": [
+      {
+        "word": "moving",
+        "meaning_ko": "이사"
+      },
+      {
+        "word": "arrived",
+        "meaning_ko": "도착했다"
+      },
+      {
+        "word": "island",
+        "meaning_ko": "섬"
+      },
+      {
+        "word": "quietest",
+        "meaning_ko": "가장 조용한"
+      },
+      {
+        "word": "bakery",
+        "meaning_ko": "빵집"
+      },
+      {
+        "word": "lighthouse",
+        "meaning_ko": "등대"
+      },
+      {
+        "word": "rocky",
+        "meaning_ko": "바위가 많은"
+      },
+      {
+        "word": "path",
+        "meaning_ko": "길, 오솔길"
+      },
+      {
+        "word": "empty",
+        "meaning_ko": "비어 있는"
+      },
+      {
+        "word": "explored",
+        "meaning_ko": "탐험했다"
+      },
+      {
+        "word": "locked",
+        "meaning_ko": "잠긴"
+      },
+      {
+        "word": "beside",
+        "meaning_ko": "~의 옆에"
+      },
+      {
+        "word": "noticed",
+        "meaning_ko": "알아챘다"
+      },
+      {
+        "word": "rusty",
+        "meaning_ko": "녹슨"
+      },
+      {
+        "word": "mailbox",
+        "meaning_ko": "우편함"
+      },
+      {
+        "word": "curiosity",
+        "meaning_ko": "호기심"
+      },
+      {
+        "word": "lid",
+        "meaning_ko": "뚜껑"
+      },
+      {
+        "word": "envelope",
+        "meaning_ko": "봉투"
+      },
+      {
+        "word": "neat",
+        "meaning_ko": "단정한"
+      },
+      {
+        "word": "handwriting",
+        "meaning_ko": "손글씨"
+      },
+      {
+        "word": "whoever",
+        "meaning_ko": "누구든지"
+      },
+      {
+        "word": "carefully",
+        "meaning_ko": "조심스럽게"
+      },
+      {
+        "word": "keeper",
+        "meaning_ko": "관리인 (lighthouse keeper: 등대지기)"
+      },
+      {
+        "word": "lonely",
+        "meaning_ko": "외로운"
+      },
+      {
+        "word": "adult",
+        "meaning_ko": "어른"
+      },
+      {
+        "word": "probably",
+        "meaning_ko": "아마도"
+      },
+      {
+        "word": "familiar",
+        "meaning_ko": "익숙한, 낯익은"
+      },
+      {
+        "word": "reply",
+        "meaning_ko": "답장"
+      },
+      {
+        "word": "describing",
+        "meaning_ko": "묘사하며"
+      },
+      {
+        "word": "strange",
+        "meaning_ko": "낯선, 이상한"
+      },
+      {
+        "word": "expect",
+        "meaning_ko": "기대하다"
+      },
+      {
+        "word": "returned",
+        "meaning_ko": "돌아왔다"
+      },
+      {
+        "word": "crisp",
+        "meaning_ko": "빳빳한"
+      },
+      {
+        "word": "heart",
+        "meaning_ko": "심장, 마음"
+      },
+      {
+        "word": "pounded",
+        "meaning_ko": "쿵쾅거렸다"
+      },
+      {
+        "word": "tore",
+        "meaning_ko": "찢었다 (tear의 과거)"
+      },
+      {
+        "word": "surprised",
+        "meaning_ko": "놀라게 했다"
+      },
+      {
+        "word": "mailed",
+        "meaning_ko": "우편으로 보냈다"
+      },
+      {
+        "word": "imagined",
+        "meaning_ko": "상상했다"
+      },
+      {
+        "word": "explained",
+        "meaning_ko": "설명했다"
+      },
+      {
+        "word": "counted",
+        "meaning_ko": "세었다"
+      },
+      {
+        "word": "advice",
+        "meaning_ko": "조언"
+      },
+      {
+        "word": "notice",
+        "meaning_ko": "알아차리다"
+      },
+      {
+        "word": "seagulls",
+        "meaning_ko": "갈매기들"
+      },
+      {
+        "word": "gulls",
+        "meaning_ko": "갈매기들"
+      },
+      {
+        "word": "notebook",
+        "meaning_ko": "공책"
+      },
+      {
+        "word": "share",
+        "meaning_ko": "나누다"
+      }
+    ],
+    "quiz": [
+      {
+        "type": "comprehension",
+        "question": "How did Ella feel when she arrived in Gullport?",
+        "options": [
+          "excited",
+          "lonely",
+          "angry"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "comprehension",
+        "question": "Where did Ella find the first letter?",
+        "options": [
+          "in a mailbox by the lighthouse",
+          "in her school desk",
+          "at the bakery"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "comprehension",
+        "question": "How did Thomas get Ella's letter?",
+        "options": [
+          "He lived in the lighthouse.",
+          "His mother found it and mailed it to him.",
+          "Ella sent it by email."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "comprehension",
+        "question": "What advice did Thomas give Ella?",
+        "options": [
+          "Move back to the city.",
+          "Look for people who notice the same small things.",
+          "Stay away from the lighthouse."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "vocabulary",
+        "question": "'familiar'의 뜻은?",
+        "options": [
+          "낯익은",
+          "외로운",
+          "빳빳한"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "vocabulary",
+        "question": "'curiosity'의 뜻은?",
+        "options": [
+          "두려움",
+          "호기심",
+          "조언"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "vocabulary",
+        "question": "'advice'의 뜻은?",
+        "options": [
+          "답장",
+          "봉투",
+          "조언"
+        ],
+        "answer": 2
+      }
+    ],
+    "think_ko": [
+      "Ella가 마지막 편지에 쓴 '좋은 소식'은 무엇일까요?",
+      "Thomas의 조언처럼, 나와 같은 것을 좋아하는 친구를 만난 경험을 적어 보세요."
+    ],
+    "handwritten": true
+  }
+]

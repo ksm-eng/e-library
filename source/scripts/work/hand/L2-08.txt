@@ -1,0 +1,94 @@
+=== Skunk Stink | fox | fiction
+S: 숲속 동물들이 냄새 나는 스컹크를 피해요. 스컹크가 꽃밭에서 목욕하고 좋은 향기를 풍기자 모두 친구가 돼요.
+F: nk, sk : skunk, stink, think, pink, drink
+P: Hank is a skunk. Hank has a black and white tail. But Hank has a big stink!
+P: The fox sniffs. "Ick! Stink!" The fox runs. The frog sniffs. "Ick! Stink!" The frog hops off.
+P: Hank sits by the pond. He is sad. "I think I will not get a pal."
+P: Then Hank spots a patch of pink plants. They smell sweet. 
+P: Hank rolls in the pink plants. Then he jumps in the pond. Splash! Scrub, scrub!
+P: Hank sniffs his tail. It smells like pink plants! 
+P: The fox sniffs. "Mmm!" The frog sniffs. "Mmm!" They sit with Hank and drink from the pond. Hank has two pals!
+V: skunk=스컹크; tail=꼬리; stink=악취; sniff=킁킁 맡다; pond=연못; patch=작은 땅, 밭; sweet=달콤한, 향기로운; roll=뒹굴다; scrub=문질러 씻다; smell=냄새가 나다
+Q: c | Why did the animals run from Hank? | He was mean. | *He had a big stink. | He was big.
+Q: c | What did Hank roll in? | mud | *pink plants | sand
+Q: c | How many pals did Hank get? | one | *two | six
+Q: v | 'stink'의 뜻은? | *악취 | 향기 | 꼬리
+Q: v | 'sweet'의 뜻은? | 쓴 | *향기로운 | 시끄러운
+Q: v | 'roll'의 뜻은? | 날다 | 달리다 | *뒹굴다
+T: 행크는 친구를 사귀기 위해 어떤 노력을 했나요? || 친구를 사귈 때 중요한 것은 무엇일까요?
+
+=== Gran's Plant Stand | flower | fiction
+S: 할머니는 시장에서 화분을 팔아요. 비바람에 화분이 쓰러지지만 손녀와 함께 다시 세우고 장사를 해요.
+F: pl, gr, nd : Gran, plant, stand, grand, blend
+P: Gran has a plant stand at the market. She has pots of mint, ferns and pink plants.
+P: Glen helps Gran. Glen sets the pots on the stand. Glen hands plants to the kids and moms.
+P: Then the wind gets strong. Black clouds drift in. Drip, drop! 
+P: Crash! The stand tips. The pots drop. Dirt and plants are on the ground!
+P: Gran is sad. Glen grabs a broom. "We can fix it, Gran!" 
+P: Glen and Gran sweep and scoop and plant. They set the pots back on the stand. The rain stops.
+P: The sun pops out. The plants are wet and green and grand. A long line of moms and dads stops at the stand!
+V: plant=식물, 심다; stand=가판대; market=시장; mint=박하; fern=고사리; strong=강한; crash=와장창; ground=땅; broom=빗자루; sweep=쓸다
+Q: c | What does Gran sell? | fish | *plants | bread
+Q: c | What made the stand tip over? | a dog | *strong wind | a kid
+Q: c | What happened when the sun came out? | Gran went home. | *Lots of people came to the stand. | The plants died.
+Q: v | 'broom'의 뜻은? | *빗자루 | 화분 | 삽
+Q: v | 'market'의 뜻은? | 학교 | *시장 | 공원
+Q: v | 'sweep'의 뜻은? | 심다 | 팔다 | *쓸다
+T: 글렌은 할머니를 어떻게 위로했나요? || 어려운 일이 생겼을 때 가족을 도운 적이 있나요?
+
+=== Shark Splash | fish | fiction
+S: 작은 상어 샬롯은 다른 물고기들이 자기를 무서워해서 외로워요. 물고기들이 그물에 걸리자 이빨로 그물을 끊어 구해 줘요.
+F: sh, spl : shark, splash, fish, shell, shy
+P: Sharla is a small shark. She swims past the shells and the kelp. 
+P: The fish spot Sharla. "A shark!" Swish! The fish dash off.
+P: Sharla is sad. "I am not a bad shark. I just want to play."
+P: Then Sharla hears a yell. A big net has the fish in it! The net drifts to a ship.
+P: Sharla swims fast. Splash! She snaps at the net with her sharp teeth. Snap! Snip! Snap!
+P: The net splits. The fish swim out. They are safe!
+P: The fish swim back to Sharla. "Thank you, Sharla!" Now Sharla has lots of fish pals. They play splash and chase.
+V: shark=상어; shell=조개껍데기; kelp=다시마; dash=쏜살같이 가다; net=그물; drift=떠가다; sharp=날카로운; split=찢어지다; safe=안전한; chase=술래잡기, 쫓다
+Q: c | Why did the fish swim off at first? | They were hungry. | *They were afraid of a shark. | They saw a net.
+Q: c | What did Sharla use to cut the net? | a shell | *her sharp teeth | her tail
+Q: c | What do Sharla and the fish play at the end? | tag in the ship | *splash and chase | hide in kelp
+Q: v | 'sharp'의 뜻은? | *날카로운 | 부드러운 | 둥근
+Q: v | 'safe'의 뜻은? | 위험한 | *안전한 | 젖은
+Q: v | 'split'의 뜻은? | 묶이다 | 떠다니다 | *찢어지다
+T: 물고기들이 샬라를 보는 마음은 어떻게 바뀌었나요? || 겉모습만 보고 누군가를 오해한 적이 있나요?
+
+=== The Thin Thread | house | fiction
+S: 세스의 단추가 떨어져요. 엄마와 함께 바늘과 실로 단추를 다는 법을 배워요.
+F: th, thr : thread, thin, Seth, thumb, three
+P: Seth has a shirt with three buttons. Then, plink! A button drops off.
+P: "Mom, can you fix it?" Seth asks. Mom grins. "You can fix it. I will help."
+P: Mom gets a thin needle and a spool of thread. "Snip the thread. Then put it in the hole of the needle."
+P: Seth squints. Seth pokes. Miss! Miss! Then, zip! The thread is in.
+P: Seth sets the button on the shirt. In, out. In, out. "Watch your thumb!" says Mom.
+P: Seth stitches and stitches. Then Mom shows him how to knot it. Snip! 
+P: Seth puts on his shirt. Three buttons! "I did it!" Seth is so glad. "Thank you, Mom."
+V: shirt=셔츠; button=단추; needle=바늘; spool=실패; thread=실; hole=구멍; squint=눈을 가늘게 뜨다; thumb=엄지손가락; stitch=바느질하다; knot=매듭짓다
+Q: c | What dropped off Seth's shirt? | a pocket | *a button | a thread
+Q: c | Who fixed the shirt? | Mom | *Seth, with Mom's help | Dad
+Q: c | What did Mom tell Seth to watch? | the clock | *his thumb | the dog
+Q: v | 'needle'의 뜻은? | *바늘 | 실 | 단추
+Q: v | 'thumb'의 뜻은? | 발가락 | *엄지손가락 | 손목
+Q: v | 'knot'의 뜻은? | 자르다 | 꿰매다 | *매듭짓다
+T: 엄마는 왜 바로 고쳐 주지 않고 세스가 직접 하게 했을까요? || 스스로 해내서 뿌듯했던 일이 있나요?
+
+=== Wheels and Whistles | bus | fiction
+S: 휘트는 자전거를 처음 배워요. 넘어질 때마다 할아버지가 호루라기를 불며 응원해 줘요.
+F: wh : wheel, whistle, Whit, when, while
+P: Whit has a bike. It has two wheels. Whit can not ride it yet.
+P: Gramps has a whistle. "When I whistle, push the pedals!" 
+P: Tweet! Whit pushes. The bike wobbles. Crash! Whit is on the grass.
+P: "Get up, Whit!" Tweet! Whit pushes. Wobble, wobble. Crash! 
+P: Whit is cross. "When will I ride it?" Gramps pats him. "Try one more time."
+P: Tweet! Whit pushes and pushes. The wheels spin. Whit is riding! Whoosh!
+P: Whit rides past the pond. He rides past the shops. Gramps whistles and whistles. Whit rings his bell back. Ding, ding!
+V: bike=자전거; wheel=바퀴; ride=타다; whistle=호루라기, 휘파람을 불다; push=밀다; pedal=페달; wobble=비틀거리다; crash=쾅 넘어짐; cross=짜증 난; spin=돌다
+Q: c | What did Gramps use to cheer Whit on? | a bell | *a whistle | a drum
+Q: c | How did Whit feel after he fell twice? | glad | *cross | sleepy
+Q: c | What did Whit do at the end? | fell again | *rode past the pond and shops | went home
+Q: v | 'wheel'의 뜻은? | *바퀴 | 페달 | 종
+Q: v | 'wobble'의 뜻은? | 날다 | *비틀거리다 | 멈추다
+Q: v | 'ride'의 뜻은? | 걷다 | 고치다 | *타다
+T: 휘트가 자전거를 탈 수 있게 된 비결은 무엇인가요? || 처음 배울 때 여러 번 넘어진 것이 있나요?

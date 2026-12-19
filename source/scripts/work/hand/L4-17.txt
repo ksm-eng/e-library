@@ -1,0 +1,104 @@
+=== The Spoiled Prince | star | fiction
+S: 버릇없는 왕자 로이는 원하는 것은 뭐든 가지려 해요. 길을 잃고 마을 사람들의 도움을 받으며 감사를 배워요.
+F: oi/oy : Roy, royal, spoiled, voice, choice, enjoy
+P: In a royal castle, there lives a prince named Roy. Roy is very spoiled. He has a thousand toys, but he always wants more. If he does not get what he wants, he stomps his feet and shouts in a loud voice.
+P: One day, Prince Roy goes for a ride in the forest. He wants to chase a white deer. "Stay here!" he tells his guards. He rides off alone, deeper and deeper into the trees. When he stops, he is lost.
+P: Night comes. It is cold and dark. Roy's horse runs away. Roy is hungry and scared. He sits under a tree and shivers. For the first time in his life, there is no one to give him what he wants.
+P: In the morning, a girl from the village finds him. She is carrying a basket of firewood. "Are you lost?" she asks. Roy wants to say, "I am a prince! Take me home at once!" But he is too tired. He just nods.
+P: The girl's name is Joy. She takes Roy to her small house. Her family is poor. They have only one room and one small pot of soup. But they share it with Roy. They give him the warmest spot by the fire.
+P: Roy watches Joy's family. They do not have many things. But they laugh, sing and help each other. The little brother gives Roy his only blanket. The grandma tells funny stories. Roy has never felt so welcome.
+P: The next day, Joy walks Roy back to the castle. The king and queen run out. "Roy! We were so worried!" Roy hugs them. Then he turns to Joy. "Thank you for helping me," he says. "You had so little, and you shared everything."
+P: From that day, Prince Roy is different. He gives many of his toys to the village children. He visits Joy's family often. He learns that the best things are not the things you own, but the people you share them with. Making that choice brings him more joy than any toy ever did.
+V: royal=왕실의; castle=성; prince=왕자; spoiled=버릇없는; stomp=쿵쿵 구르다; chase=뒤쫓다; guard=경비병; shiver=떨다; firewood=장작; poor=가난한; welcome=환영받는; choice=선택
+Q: c | Why did Roy ride into the forest? | to find wood | *to chase a white deer | to visit the village
+Q: c | Who found Roy? | a guard | *a girl named Joy | his father
+Q: c | What did the little brother give Roy? | soup | *his only blanket | a toy
+Q: c | What did Roy do with his toys at the end? | He broke them. | *He gave many to the village children. | He kept them all.
+Q: v | 'spoiled'의 뜻은? | *버릇없는 | 착한 | 똑똑한
+Q: v | 'poor'의 뜻은? | 부유한 | *가난한 | 행복한
+Q: v | 'welcome'의 뜻은? | 외로운 | *환영받는 | 무서운
+T: 로이 왕자는 무엇을 배웠나요? || 가진 것이 적어도 행복할 수 있는 이유는 무엇일까요?
+
+=== Pooh the Brook Raccoon | fish | fiction
+S: 너구리 푸는 시냇가에서 먹이를 씻어 먹어요. 장난꾸러기지만 시냇물이 오염되자 친구들과 함께 깨끗하게 만들어요.
+F: oo : brook, look, food, cool, took, smooth
+P: By a cool, clear brook, there lives a raccoon named Pooh. Pooh has a black mask around his eyes and a fluffy striped tail. He likes to wash his food in the brook before he eats it. He rubs it between his paws until it is clean and smooth.
+P: Every day, Pooh finds food along the brook. He finds crayfish under rocks. He finds berries on the bushes. He washes everything in the cool water. "Clean food is the best food," he says.
+P: One day, Pooh goes to the brook to wash a crayfish. He looks at the water. Something is wrong. The water is brown and cloudy. It smells bad. There are bottles, cans and plastic bags floating in it.
+P: Pooh looks upstream. He sees a pile of trash on the bank. Someone had a picnic and left everything behind. The wind blew the trash into the brook. "My brook!" cries Pooh. "Who would do this?"
+P: Pooh's friends come to see. There is Otter, who swims in the brook. There is Heron, who fishes in the brook. And there is Beaver, who builds her home in the brook. They are all upset. "We need clean water too!" they say.
+P: "Let's clean it up together," says Pooh. Otter dives down and brings up cans from the bottom. Heron uses her long beak to pick up bags. Beaver uses her strong teeth to drag the big trash out. Pooh uses his clever paws to grab everything else.
+P: It takes all day. When they are done, there is a huge pile of trash on the bank. The next morning, a park ranger sees it. "Wow, someone cleaned the brook!" she says. She puts the trash in her truck and puts up a sign. It says, "Take Your Trash With You."
+P: Slowly, the brook gets clean again. The water turns clear and cool. Pooh goes back to washing his food. He looks at his friends splashing in the water. "A clean brook is good for everyone," he says. And he took a big, happy bite of a clean crayfish.
+V: brook=시냇물; mask=가면, 얼굴 무늬; striped=줄무늬가 있는; rub=문지르다; smooth=매끄러운; crayfish=가재; cloudy=흐린; upstream=상류로; bank=둑; heron=왜가리; clever=영리한; ranger=관리원
+Q: c | What does Pooh do before he eats? | sleeps | *washes his food in the brook | climbs a tree
+Q: c | Why was the brook dirty? | A storm came. | *Someone left picnic trash that blew into it. | A factory was built.
+Q: c | Who used her strong teeth to drag trash? | Heron | Otter | *Beaver
+Q: c | What did the ranger's sign say? | No Swimming | *Take Your Trash With You | Raccoons Live Here
+Q: v | 'clever'의 뜻은? | 게으른 | *영리한 | 느린
+Q: v | 'cloudy'의 뜻은? | 맑은 | *흐린 | 깊은
+Q: v | 'smooth'의 뜻은? | *매끄러운 | 거친 | 끈적한
+T: 동물 친구들은 시냇물을 어떻게 깨끗하게 만들었나요? || 자연을 깨끗하게 지키기 위해 우리가 할 수 있는 일은?
+
+=== How Honey Is Made | bug | nonfiction
+S: 꿀벌이 꽃에서 꿀을 모아 벌집에서 꿀로 만드는 과정을 단계별로 알려 주는 글이에요.
+F: 복습 (ar, ow, ee, ur) : flower, nectar, hive, worker, store, turn
+P: Honey is sweet, sticky and golden. People have been eating honey for thousands of years. But did you know that bees work very hard to make it? Let's find out how honey is made.
+P: It all starts with flowers. Flowers make a sweet juice called nectar. Worker bees fly from flower to flower to collect it. A bee sucks up the nectar with its long tongue, which works like a straw.
+P: A bee stores the nectar in a special stomach called a honey stomach. It is separate from the stomach the bee uses for its own food. A bee must visit hundreds of flowers to fill its honey stomach just once!
+P: When its honey stomach is full, the bee flies back to the hive. There, it passes the nectar to another bee. That bee chews the nectar for about half an hour. Chewing mixes special juices into the nectar and starts to turn it into honey.
+P: Next, the bees spread the nectar into the wax cells of the honeycomb. Each cell has six sides. The nectar is still very watery. So the bees fan it with their wings. The wind from their wings dries out the water. Slowly, the nectar gets thicker.
+P: When the honey is thick enough, the bees cover each cell with a lid of wax. The honey is now sealed inside. It will stay fresh for a very long time. In fact, honey found in old tombs thousands of years old was still good to eat!
+P: Why do bees make honey? They store it as food for the winter, when there are no flowers. A hive full of bees eats a lot of honey to stay warm and alive until spring.
+P: Beekeepers take some of the extra honey from the hive. They are careful to leave enough for the bees. So the next time you taste honey on your toast, think about all the busy bees and all the flowers it took to make it!
+V: sticky=끈적끈적한; collect=모으다; nectar=꽃꿀; tongue=혀; stomach=위; separate=분리된; chew=씹다; wax=밀랍; cell=칸; honeycomb=벌집; seal=봉하다; beekeeper=양봉가
+Q: c | What is nectar? | a kind of bee | *a sweet juice that flowers make | wax
+Q: c | Where does a bee store nectar while flying? | in its mouth | *in its honey stomach | on its legs
+Q: c | How do bees dry out the nectar? | They put it in the sun. | *They fan it with their wings. | They chew it.
+Q: c | Why do bees make honey? | to sell it | *to eat in winter | to build the hive
+Q: v | 'collect'의 뜻은? | 버리다 | *모으다 | 먹다
+Q: v | 'seal'의 뜻은? | 열다 | *봉하다 | 녹이다
+Q: v | 'separate'의 뜻은? | *분리된 | 같은 | 큰
+T: 꿀이 만들어지는 과정을 순서대로 말해 보세요. || 꿀벌에게 고맙다고 말한다면 무엇에 대해 고마워할 건가요?
+
+=== The Shark Tooth Hunt | fish | fiction
+S: 남매는 바닷가에서 상어 이빨 화석을 찾는 대회에 참여해요. 경쟁 대신 협력하며 가장 큰 화석을 함께 찾아요.
+F: 복습 (ar, oo, or, ur) : shark, tooth, shore, hunt, fossil, search
+P: Every summer, the beach town of Sharkport has a shark tooth hunt. Kids search the shore for old shark teeth. Some of them are millions of years old. They are called fossils. The kid who finds the biggest tooth wins a prize.
+P: Marcus and his sister Darla are in the hunt this year. They each have a little shovel and a screen to sift the sand. "I am going to find the biggest tooth ever," says Marcus. "No, I am!" says Darla. They run off in different directions.
+P: Marcus digs near the water. He sifts the sand through his screen. He finds shells, pebbles and a bottle cap. But no shark teeth. Darla digs by the dunes. She finds a crab, a piece of glass and some seaweed. But no teeth either.
+P: After an hour, Marcus and Darla meet in the middle. They are both hot, sandy and tired. Neither of them has found a single tooth. "This is hard," says Darla. "Maybe we should work together," says Marcus.
+P: They sit down and look at the beach. "Where do shark teeth wash up?" asks Darla. Marcus remembers something from a book. "Fossil teeth are heavy. They wash up where the waves leave lots of shells and small rocks."
+P: They find a spot where the waves have left a long line of shells and gravel. Darla digs, and Marcus sifts. Darla sifts, and Marcus digs. Then Marcus sees something black and shiny in the screen. It is shaped like a triangle. "A tooth!" he shouts.
+P: They keep going. They find one tooth, then five, then twelve. Then Darla's shovel hits something big. She brushes away the sand. It is a giant tooth, as big as her hand! It is gray and has tiny, sharp edges. "Is that a megalodon tooth?" whispers Marcus.
+P: The judge looks at the tooth. "Yes! This is from a megalodon, a giant shark that lived millions of years ago!" she says. "It is the biggest tooth found in ten years!" Marcus and Darla win the prize together. They split it fifty-fifty, just like they split the work.
+V: hunt=찾기, 사냥; search=찾다; shore=해안; fossil=화석; prize=상; screen=체; sift=체로 거르다; direction=방향; dune=모래 언덕; gravel=자갈; triangle=삼각형; megalodon=메갈로돈(거대 상어)
+Q: c | What are very old shark teeth called? | shells | *fossils | rocks
+Q: c | What did Marcus find near the water at first? | a tooth | *shells, pebbles and a bottle cap | a crab
+Q: c | Where do fossil teeth wash up? | in deep water | *where the waves leave shells and small rocks | under the dunes
+Q: c | How big was Darla's tooth? | as big as a coin | *as big as her hand | as big as a book
+Q: v | 'fossil'의 뜻은? | *화석 | 조개 | 모래
+Q: v | 'sift'의 뜻은? | 파다 | *체로 거르다 | 던지다
+Q: v | 'search'의 뜻은? | 숨기다 | *찾다 | 버리다
+T: 남매가 함께 일하니 무엇이 달라졌나요? || 경쟁보다 협력이 더 좋았던 경험이 있나요?
+
+=== The Noisy Night Market | moon | fiction
+S: 처음 야시장에 간 소녀가 소리와 냄새에 압도되어 가족을 잃어버려요. 침착하게 약속 장소를 기억해 가족을 다시 만나요.
+F: 복습 (oi, igh, ar, ou) : noisy, night, market, crowd, around, sound
+P: Tonight, Ivy goes to the night market for the first time. Her family walks through the crowded streets. Lanterns glow overhead. Music plays. People shout and laugh. Everything is noisy and bright.
+P: There are so many stalls! One sells noodles that sizzle in big pans. One sells shiny jewelry. One sells toys that light up and spin. The smells of spices, smoke and sweet candy fill the air. Ivy's eyes dart around. She does not know where to look first.
+P: Before they go into the crowd, Mom kneels down. "Ivy, this market is very big. If we get separated, go to the big red lantern by the fountain. That is our meeting spot. Do you understand?" Ivy nods. "The big red lantern."
+P: Ivy holds Dad's hand. They walk past a man making cotton candy. He spins pink sugar into a giant fluffy cloud. Ivy stops to watch. She lets go of Dad's hand for just a second. When she turns around, Dad is gone!
+P: Ivy looks around. There are people everywhere. Tall people, short people, people with bags. She cannot see Mom or Dad. Her heart pounds. She wants to cry. The noise of the market sounds louder and scarier now.
+P: Then Ivy remembers. "The big red lantern by the fountain." She takes a deep breath. She looks up above the crowd. Far away, she sees a big red lantern glowing. She walks toward it, step by step, keeping her eyes on the light.
+P: Ivy reaches the fountain. She stands right under the big red lantern. She waits. One minute. Two minutes. Then she hears, "Ivy!" Mom and Dad push through the crowd. They wrap her in a huge hug.
+P: "You remembered the meeting spot!" says Mom. "I am so proud of you." Dad buys Ivy a big pink cotton candy. "For the bravest girl in the market," he says. For the rest of the night, Ivy holds Dad's hand very tight. And she enjoys every sound and smell of the night market.
+V: lantern=등불; overhead=머리 위에; stall=가판대; sizzle=지글지글하다; jewelry=보석류; spice=향신료; dart=휙 움직이다; separated=떨어진; meeting spot=만나는 장소; fountain=분수; pound=쿵쿵 뛰다; bravest=가장 용감한
+Q: c | Where was the meeting spot? | by the noodle stall | *the big red lantern by the fountain | at the car
+Q: c | Why did Ivy let go of Dad's hand? | She saw a friend. | *She stopped to watch the cotton candy man. | She was tired.
+Q: c | How did Ivy find the meeting spot? | She asked a man. | *She looked up above the crowd for the red lantern. | She followed the music.
+Q: c | What did Dad buy Ivy? | noodles | *a big pink cotton candy | a toy
+Q: v | 'separated'의 뜻은? | 함께 있는 | *떨어진 | 행복한
+Q: v | 'crowded'의 뜻은? | *붐비는 | 조용한 | 어두운
+Q: v | 'sizzle'의 뜻은? | 얼다 | *지글지글하다 | 반짝이다
+T: 아이비가 가족을 다시 만날 수 있었던 이유는 무엇인가요? || 사람이 많은 곳에서 가족과 떨어지면 어떻게 해야 할까요?

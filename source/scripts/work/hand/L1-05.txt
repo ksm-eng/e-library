@@ -1,0 +1,143 @@
+=== Bob and the Blocks | house | fiction
+S: 밥은 블록으로 높은 탑을 쌓아요. 탑이 무너지자 친구와 함께 다시 더 높이 쌓아요.
+F: 단모음 o : Bob, block, top, drop, lot
+P: Bob has a box of blocks. Bob has a lot of blocks.
+P: Bob sets a block on a block. On top!
+P: It is a big stack.
+P: Plop! A block drops.
+P: Rob gets a block. "Can I help?" Bob and Rob stack the blocks.
+P: It is a big, big stack. Bob and Rob clap. "On top! On top!"
+V: block=블록; box=상자; lot=많음; top=맨 위; stack=더미, 쌓다; drop=떨어지다; help=돕다; clap=손뼉 치다
+Q: c | What does Bob have? | a box of pots | *a box of blocks | a box of socks
+Q: c | What happened to the stack? | It got wet. | *It dropped. | It got red.
+Q: c | Who helps Bob? | Mom | *Rob | a dog
+Q: v | 'stack'의 뜻은? | *쌓은 더미 | 상자 | 바닥
+Q: v | 'drop'의 뜻은? | 올라가다 | *떨어지다 | 멈추다
+Q: v | 'clap'의 뜻은? | 울다 | 걷다 | *손뼉 치다
+T: 탑이 무너졌을 때 밥은 어떤 기분이었을까요? || 친구와 함께해서 더 잘된 일이 있나요?
+
+=== The Bug on the Rug | bug | fiction
+S: 깔개 위에 벌레가 있어요. 가족은 벌레를 잡지 않고 컵에 담아 밖으로 내보내 줘요.
+F: 단모음 u : bug, rug, cup, run, sun
+P: A bug is on the rug. It is a big bug!
+P: Gus is up on the bed. "A bug! A bug!"
+P: Mom runs. Dad runs.
+P: Mom gets a cup. Dad gets a lid.
+P: Gus and Mom and Dad run to the sun.
+P: The bug runs up a stump. "Bye, bug!" The bug has fun in the sun.
+V: bug=벌레; rug=깔개, 러그; bed=침대; run=달리다; cup=컵; lid=뚜껑; sun=햇볕; stump=그루터기
+Q: c | Where is the bug? | in the bed | *on the rug | on the sun
+Q: c | What did Mom get? | a lid | *a cup | a mop
+Q: c | Where did the bug go at the end? | in a box | back to the rug | *up a stump
+Q: v | 'rug'의 뜻은? | 침대 | *깔개 | 벌레
+Q: v | 'stump'의 뜻은? | *그루터기 | 바위 | 컵
+Q: v | 'lid'의 뜻은? | 컵 | 상자 | *뚜껑
+T: 가족은 왜 벌레를 밖으로 데려갔을까요? || 집 안에 벌레가 들어오면 나는 어떻게 하나요?
+
+=== Hats, Hats, Hats | cat | fiction
+S: 잭은 모자 가게에서 여러 모자를 써 봐요. 너무 크고 너무 작은 모자를 지나 딱 맞는 모자를 찾아요.
+F: 단모음 a : hat, cap, Jack, flat, glad
+P: Jack is in a hat shop.
+P: Jack can tap a cap. It is not a fit.
+P: Jack has a flat hat.
+P: Jack has a tan hat. It has a flap. It is a bit fat.
+P: Jack has a red cap. It fits!
+P: Jack is glad. Jack has a cap. Jack and his cap can go!
+V: hat=모자; shop=가게; cap=야구 모자; fit=꼭 맞는 것; flat=납작한; flap=덮개, 날개; tan=황갈색의; glad=기쁜
+Q: c | Where is Jack? | at a pet shop | *at a hat shop | at a bus stop
+Q: c | Which one fits Jack? | the flat hat | the tan hat | *the red cap
+Q: c | How does Jack feel at the end? | sad | *glad | mad
+Q: v | 'shop'의 뜻은? | *가게 | 집 | 학교
+Q: v | 'glad'의 뜻은? | 슬픈 | *기쁜 | 화난
+Q: v | 'flat'의 뜻은? | 큰 | 빨간 | *납작한
+T: 잭은 어떻게 딱 맞는 모자를 찾았나요? || 옷이나 신발을 살 때 나는 무엇을 보고 고르나요?
+
+=== Hen and Ten Eggs | farm | fiction
+S: 암탉이 알 열 개를 품어요. 알이 하나씩 깨지고 병아리들이 태어나요.
+F: 단모음 e : hen, ten, egg, nest, rest
+P: A hen sits on a nest. The nest has ten eggs.
+P: The hen can not get up. The hen can rest.
+P: Peck! An egg cracks. Then the next egg cracks.
+P: Ten eggs crack. Ten chicks get up!
+P: Ten chicks peck and peck. The hen is fed.
+P: The hen and ten chicks sit in the nest. It is a snug nest.
+V: hen=암탉; nest=둥지; egg=알; rest=쉬다; peck=쪼다; crack=금이 가다, 깨지다; next=다음; snug=아늑한
+Q: c | How many eggs are in the nest? | six | *ten | two
+Q: c | What came out of the eggs? | ducks | *chicks | frogs
+Q: c | Where are the hen and chicks at the end? | in a box | *in the nest | in the pond
+Q: v | 'peck'의 뜻은? | *쪼다 | 날다 | 앉다
+Q: v | 'next'의 뜻은? | 처음 | *다음 | 마지막
+Q: v | 'nest'의 뜻은? | 알 | 닭 | *둥지
+T: 암탉은 왜 둥지에서 일어나지 않았을까요? || 동물이 새끼를 돌보는 모습을 본 적이 있나요?
+
+=== Lin Has a Gift | cake | fiction
+S: 린은 할머니께 드릴 선물을 준비해요. 직접 만든 카드와 머핀을 드리자 할머니가 기뻐해요.
+F: 단모음 i : Lin, gift, list, mix, pink
+P: It is Gran's big day. Lin wants a gift.
+P: Lin has a list. A pin? A mitt?
+P: Lin has a pad. Lin can sketch a big pink pig on it.
+P: Lin sets six buns in a tin. Lin mixes and mixes.
+P: Lin and Mom visit Gran.
+P: Gran grins. "It is the best gift!" Gran and Lin sit and munch the buns.
+V: gift=선물; list=목록; pin=브로치, 핀; pad=메모장; sketch=그리다; tin=틀, 통; mix=섞다; grin=활짝 웃다
+Q: c | Who is the gift for? | Mom | *Gran | Dad
+Q: c | What did Lin make? | a hat and a mitt | *a sketch and buns | a pin and a box
+Q: c | How did Gran feel? | sad | *very happy | mad
+Q: v | 'gift'의 뜻은? | *선물 | 목록 | 빵
+Q: v | 'mix'의 뜻은? | 자르다 | *섞다 | 먹다
+Q: v | 'list'의 뜻은? | 그림 | 핀 | *목록
+T: 린은 왜 선물을 사지 않고 직접 만들었을까요? || 내가 누군가에게 직접 만든 선물을 준다면 무엇을 만들까요?
+
+=== Fox Gets Wet | fox | fiction
+S: 여우는 비를 싫어해요. 비가 오자 바위 밑에 숨지만, 결국 친구들과 웅덩이에서 놀며 비를 좋아하게 돼요.
+F: 단모음 o : fox, rock, pond, hop, not
+P: Fox is on a rock. Plip, plop! It is wet.
+P: Fox is not glad. Fox hops in a box.
+P: Plip, plop! The box is wet. Fox hops to a log.
+P: Frog is in the pond. "Hop in, Fox!" Frog hops and flops.
+P: Fox hops in the pond. Splash!
+P: Fox and Frog hop and flop. Plip, plop! Wet is fun!
+V: fox=여우; rock=바위; wet=젖은; glad=기쁜; hop=깡충 뛰다; log=통나무; pond=연못; flop=털썩 떨어지다
+Q: c | What is the weather like? | hot | *wet | windy
+Q: c | Who asks Fox to hop in? | a duck | *Frog | a dog
+Q: c | How does Fox feel about rain at the end? | It is bad. | *It is fun. | It is cold.
+Q: v | 'wet'의 뜻은? | *젖은 | 마른 | 뜨거운
+Q: v | 'pond'의 뜻은? | 바위 | *연못 | 상자
+Q: v | 'flop'의 뜻은? | 날다 | 노래하다 | *털썩 떨어지다
+T: 여우의 생각이 어떻게 바뀌었나요? || 싫어했다가 좋아하게 된 것이 있나요?
+
+=== Muff the Pup | dog | fiction
+S: 강아지 머프는 공을 땅에 묻어요. 다음 날 공을 찾으려고 마당을 다 파헤쳐요.
+F: 단모음 u : Muff, pup, dug, mud, fun
+P: Muff is a pup. Muff has a ball. Muff hid the ball in the mud.
+P: Muff dug and dug. Muff had a nap.
+P: Muff got up. "The ball! Is it in the mud?"
+P: Muff dug a pit.
+P: Dug, dug, dug! Lots of pits!
+P: Plunk! The ball is in a pit. Muff runs and runs. Mom hugs the mud pup.
+V: pup=강아지; hid=숨겼다 (hide의 과거); mud=진흙, 흙; dug=팠다 (dig의 과거); nap=낮잠; pit=구덩이; lots=많은 것; plunk=쿵, 톡
+Q: c | Where did Muff hide the ball? | in a box | *in the mud | in a bed
+Q: c | Why is Mom not glad? | Muff ran off. | *There are lots of pits. | Muff is wet.
+Q: c | Did Muff find the ball? | *Yes. | No. | We do not know.
+Q: v | 'dug'의 뜻은? | 숨었다 | *팠다 | 잤다
+Q: v | 'hid'의 뜻은? | *숨겼다 | 찾았다 | 던졌다
+Q: v | 'pit'의 뜻은? | 공 | 진흙 | *구덩이
+T: 머프가 공을 찾기 어려웠던 이유는 무엇인가요? || 물건을 잘 찾으려면 어떻게 두면 좋을까요?
+
+=== Dad and the Map | map | fiction
+S: 아빠와 아이들이 지도를 보며 공원을 걸어요. 길을 잃을 뻔하지만 지도의 X 표시를 따라 간식을 찾아요.
+F: 단모음 a : Dad, map, path, camp, snack
+P: Dad has a map. "Get your packs!"
+P: Max and Pam get packs. The path is long.
+P: Dad can not see the camp. Is it a bad map?
+P: Pam taps the map. "An X on the map!"
+P: They run to the X. It is a big rock.
+P: A bag is on the rock. It has a snack! "It is a fab map!"
+V: map=지도; pack=배낭; path=길; camp=캠프장; bad=나쁜; rock=바위; snack=간식; fab=멋진
+Q: c | What does Dad have? | a snack | *a map | a rock
+Q: c | What did Pam see on the map? | a cat | *an X | a camp
+Q: c | What was in the bag? | a hat | a map | *a snack
+Q: v | 'path'의 뜻은? | *길 | 바위 | 배낭
+Q: v | 'snack'의 뜻은? | 지도 | *간식 | 가방
+Q: v | 'camp'의 뜻은? | 학교 | 강 | *캠프장
+T: 지도의 X는 무엇을 알려 주었나요? || 지도를 보고 찾아가 본 곳이 있나요?

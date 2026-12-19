@@ -1,0 +1,7864 @@
+[
+ {
+  "id": "L1-000",
+  "level": 1,
+  "title": "I Like Snacks",
+  "motif": "cake",
+  "genre": "nonfiction",
+  "focus": "반복 문장: I like ___. (음식 낱말)",
+  "summary_ko": "아이는 사과, 우유, 빵, 달걀, 당근, 치즈를 좋아해요. 그래서 간식 시간을 제일 좋아해요.",
+  "pages": [
+   "I like apples.",
+   "I like milk.",
+   "I like bread.",
+   "I like eggs.",
+   "I like carrots.",
+   "I like cheese.",
+   "I like snack time!"
+  ],
+  "vocab": [
+   {
+    "word": "like",
+    "meaning_ko": "좋아하다"
+   },
+   {
+    "word": "milk",
+    "meaning_ko": "우유"
+   },
+   {
+    "word": "bread",
+    "meaning_ko": "빵"
+   },
+   {
+    "word": "eggs",
+    "meaning_ko": "달걀들"
+   },
+   {
+    "word": "carrots",
+    "meaning_ko": "당근들"
+   },
+   {
+    "word": "cheese",
+    "meaning_ko": "치즈"
+   },
+   {
+    "word": "snack",
+    "meaning_ko": "간식"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'like'의 뜻은?",
+    "options": [
+     "좋아하다",
+     "우유",
+     "빵"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'milk'의 뜻은?",
+    "options": [
+     "당근들",
+     "우유",
+     "치즈"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'bread'의 뜻은?",
+    "options": [
+     "좋아하다",
+     "우유",
+     "빵"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'eggs'의 뜻은?",
+    "options": [
+     "달걀들",
+     "당근들",
+     "치즈"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'carrots'의 뜻은?",
+    "options": [
+     "좋아하다",
+     "당근들",
+     "우유"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'cheese'의 뜻은?",
+    "options": [
+     "달걀들",
+     "당근들",
+     "치즈"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "내가 좋아하는 간식은 무엇인가요?",
+   "책에 나온 음식 중 몸에 좋은 음식을 골라 보세요."
+  ],
+  "words": 22,
+  "answer": [
+   "food I like to eat",
+   "I like apples and milk.",
+   "I like bread and eggs.",
+   "I like carrots and cheese.",
+   "my favorite snacks",
+   "I like apples and milk",
+   "I like carrots and cheese",
+   "I like snack time",
+   "there are many good snacks"
+  ],
+  "topic": "Cooking & Food",
+  "band": "DRA A"
+ },
+ {
+  "id": "L1-001",
+  "level": 1,
+  "title": "Wash, Wash, Wash",
+  "motif": "house",
+  "genre": "nonfiction",
+  "focus": "반복 문장: I wash my ___. (몸 낱말)",
+  "summary_ko": "아이가 손, 얼굴, 발, 머리를 깨끗이 씻어요. 마지막에는 강아지까지 씻기다가 물이 첨벙 튀어요.",
+  "pages": [
+   "I wash my hands.",
+   "I wash my face.",
+   "I wash my feet.",
+   "I wash my hair.",
+   "I wash my dog!",
+   "Splash, splash!"
+  ],
+  "vocab": [
+   {
+    "word": "wash",
+    "meaning_ko": "씻다"
+   },
+   {
+    "word": "hands",
+    "meaning_ko": "손"
+   },
+   {
+    "word": "face",
+    "meaning_ko": "얼굴"
+   },
+   {
+    "word": "feet",
+    "meaning_ko": "발"
+   },
+   {
+    "word": "hair",
+    "meaning_ko": "머리카락"
+   },
+   {
+    "word": "splash",
+    "meaning_ko": "첨벙"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'wash'의 뜻은?",
+    "options": [
+     "씻다",
+     "손",
+     "얼굴"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'hands'의 뜻은?",
+    "options": [
+     "머리카락",
+     "손",
+     "첨벙"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'face'의 뜻은?",
+    "options": [
+     "손",
+     "발",
+     "얼굴"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'feet'의 뜻은?",
+    "options": [
+     "발",
+     "첨벙",
+     "씻다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'hair'의 뜻은?",
+    "options": [
+     "얼굴",
+     "머리카락",
+     "발"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'splash'의 뜻은?",
+    "options": [
+     "씻다",
+     "손",
+     "첨벙"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "나는 하루에 손을 몇 번 씻나요?",
+   "왜 몸을 깨끗이 씻어야 할까요?"
+  ],
+  "words": 22,
+  "answer": [
+   "keeping my body clean",
+   "I wash my hands.",
+   "I wash my face and my feet.",
+   "I wash my hair.",
+   "washing",
+   "I wash my hands and my face",
+   "I wash my feet and my hair",
+   "I wash my dog",
+   "washing keeps us clean"
+  ],
+  "topic": "Health & Body",
+  "band": "DRA A"
+ },
+ {
+  "id": "L1-002",
+  "level": 1,
+  "title": "I Can Move",
+  "motif": "ball",
+  "genre": "nonfiction",
+  "focus": "반복 문장: I can ___. (움직임 낱말)",
+  "summary_ko": "아이는 달리고, 뛰고, 깡충 뛰고, 헤엄치고, 공을 차고, 손뼉도 쳐요. 몸으로 할 수 있는 일이 아주 많아요.",
+  "pages": [
+   "I can run.",
+   "I can jump.",
+   "I can hop.",
+   "I can swim.",
+   "I can kick.",
+   "I can clap.",
+   "I can do it all!"
+  ],
+  "vocab": [
+   {
+    "word": "run",
+    "meaning_ko": "달리다"
+   },
+   {
+    "word": "jump",
+    "meaning_ko": "뛰다, 점프하다"
+   },
+   {
+    "word": "hop",
+    "meaning_ko": "깡충 뛰다"
+   },
+   {
+    "word": "swim",
+    "meaning_ko": "헤엄치다"
+   },
+   {
+    "word": "kick",
+    "meaning_ko": "차다"
+   },
+   {
+    "word": "clap",
+    "meaning_ko": "손뼉을 치다"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'run'의 뜻은?",
+    "options": [
+     "달리다",
+     "뛰다, 점프하다",
+     "깡충 뛰다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'jump'의 뜻은?",
+    "options": [
+     "차다",
+     "뛰다, 점프하다",
+     "손뼉을 치다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'hop'의 뜻은?",
+    "options": [
+     "뛰다, 점프하다",
+     "헤엄치다",
+     "깡충 뛰다"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'swim'의 뜻은?",
+    "options": [
+     "헤엄치다",
+     "손뼉을 치다",
+     "달리다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'kick'의 뜻은?",
+    "options": [
+     "깡충 뛰다",
+     "차다",
+     "헤엄치다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'clap'의 뜻은?",
+    "options": [
+     "달리다",
+     "뛰다, 점프하다",
+     "손뼉을 치다"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "나는 몸으로 무엇을 잘할 수 있나요?",
+   "책에 나온 움직임을 직접 따라 해 보세요."
+  ],
+  "words": 23,
+  "answer": [
+   "ways my body can move",
+   "I can run and jump.",
+   "I can swim.",
+   "I can kick and clap.",
+   "things I can do",
+   "I can run and jump",
+   "I can swim and kick",
+   "I can do it all",
+   "my body can move in many ways"
+  ],
+  "topic": "Health & Body",
+  "band": "DRA A"
+ },
+ {
+  "id": "L1-003",
+  "level": 1,
+  "title": "What Is the Weather?",
+  "motif": "sun",
+  "genre": "nonfiction",
+  "focus": "반복 문장: It is ___. (날씨 낱말)",
+  "summary_ko": "해가 쨍쨍한 날, 비 오는 날, 바람 부는 날, 흐린 날, 눈 오는 날이 있어요. 아이는 모든 날씨를 다 좋아해요.",
+  "pages": [
+   "It is sunny.",
+   "It is rainy.",
+   "It is windy.",
+   "It is cloudy.",
+   "It is snowy.",
+   "It is hot.",
+   "It is cold.",
+   "I like every day!"
+  ],
+  "vocab": [
+   {
+    "word": "sunny",
+    "meaning_ko": "화창한"
+   },
+   {
+    "word": "rainy",
+    "meaning_ko": "비가 오는"
+   },
+   {
+    "word": "windy",
+    "meaning_ko": "바람이 부는"
+   },
+   {
+    "word": "cloudy",
+    "meaning_ko": "흐린"
+   },
+   {
+    "word": "snowy",
+    "meaning_ko": "눈이 오는"
+   },
+   {
+    "word": "hot",
+    "meaning_ko": "더운"
+   },
+   {
+    "word": "cold",
+    "meaning_ko": "추운"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'sunny'의 뜻은?",
+    "options": [
+     "화창한",
+     "비가 오는",
+     "바람이 부는"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'rainy'의 뜻은?",
+    "options": [
+     "눈이 오는",
+     "비가 오는",
+     "더운"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'windy'의 뜻은?",
+    "options": [
+     "화창한",
+     "비가 오는",
+     "바람이 부는"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'cloudy'의 뜻은?",
+    "options": [
+     "흐린",
+     "눈이 오는",
+     "더운"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'snowy'의 뜻은?",
+    "options": [
+     "화창한",
+     "눈이 오는",
+     "비가 오는"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'hot'의 뜻은?",
+    "options": [
+     "흐린",
+     "눈이 오는",
+     "더운"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "오늘 날씨는 어떤가요?",
+   "어떤 날씨를 가장 좋아하나요? 왜 그런가요?"
+  ],
+  "words": 25,
+  "answer": [
+   "kinds of weather",
+   "It can be sunny or rainy.",
+   "It can be windy or cloudy.",
+   "It can be hot or cold.",
+   "the weather",
+   "it is sunny and rainy",
+   "it is snowy and cold",
+   "I like every day",
+   "every day can have new weather"
+  ],
+  "topic": "Seasons & Weather",
+  "band": "DRA A"
+ },
+ {
+  "id": "L1-004",
+  "level": 1,
+  "title": "In My Bag",
+  "motif": "book",
+  "genre": "nonfiction",
+  "focus": "반복 문장: Here is my ___. (학용품 낱말)",
+  "summary_ko": "아이가 학교 가방에서 책, 연필, 지우개, 자, 크레용, 도시락을 하나씩 꺼내 보여 줘요.",
+  "pages": [
+   "Here is my book.",
+   "Here is my pencil.",
+   "Here is my eraser.",
+   "Here is my ruler.",
+   "Here is my crayon.",
+   "Here is my lunch.",
+   "Here is my bag!"
+  ],
+  "vocab": [
+   {
+    "word": "book",
+    "meaning_ko": "책"
+   },
+   {
+    "word": "pencil",
+    "meaning_ko": "연필"
+   },
+   {
+    "word": "eraser",
+    "meaning_ko": "지우개"
+   },
+   {
+    "word": "ruler",
+    "meaning_ko": "자"
+   },
+   {
+    "word": "crayon",
+    "meaning_ko": "크레용"
+   },
+   {
+    "word": "lunch",
+    "meaning_ko": "점심, 도시락"
+   },
+   {
+    "word": "bag",
+    "meaning_ko": "가방"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'book'의 뜻은?",
+    "options": [
+     "책",
+     "연필",
+     "지우개"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'pencil'의 뜻은?",
+    "options": [
+     "크레용",
+     "연필",
+     "점심, 도시락"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'eraser'의 뜻은?",
+    "options": [
+     "책",
+     "연필",
+     "지우개"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'ruler'의 뜻은?",
+    "options": [
+     "자",
+     "크레용",
+     "점심, 도시락"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'crayon'의 뜻은?",
+    "options": [
+     "책",
+     "크레용",
+     "연필"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'lunch'의 뜻은?",
+    "options": [
+     "자",
+     "크레용",
+     "점심, 도시락"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "내 가방에는 무엇이 들어 있나요?",
+   "학교에 꼭 가져가야 하는 물건은 무엇인가요?"
+  ],
+  "words": 28,
+  "answer": [
+   "things in my school bag",
+   "My book and my pencil are in my bag.",
+   "My eraser and my ruler are in my bag.",
+   "My lunch is in my bag too.",
+   "my school bag",
+   "here is my book and my pencil",
+   "here is my crayon and my lunch",
+   "here is my bag",
+   "a bag can hold many things"
+  ],
+  "topic": "School & Friends",
+  "band": "DRA A"
+ },
+ {
+  "id": "L1-005",
+  "level": 1,
+  "title": "Up in the Sky",
+  "motif": "kite",
+  "genre": "nonfiction",
+  "focus": "반복 문장: The ___ is up. (하늘 낱말)",
+  "summary_ko": "새, 연, 비행기, 풍선, 해, 달이 하늘 높이 떠 있어요. 밤이 되자 아이는 위층 침대로 올라가 잠을 자요.",
+  "pages": [
+   "The bird is up.",
+   "The kite is up.",
+   "The plane is up.",
+   "The balloon is up.",
+   "The sun is up.",
+   "The moon is up.",
+   "I go up to bed!"
+  ],
+  "vocab": [
+   {
+    "word": "up",
+    "meaning_ko": "위로, 위에"
+   },
+   {
+    "word": "bird",
+    "meaning_ko": "새"
+   },
+   {
+    "word": "kite",
+    "meaning_ko": "연"
+   },
+   {
+    "word": "balloon",
+    "meaning_ko": "풍선"
+   },
+   {
+    "word": "sun",
+    "meaning_ko": "해"
+   },
+   {
+    "word": "moon",
+    "meaning_ko": "달"
+   },
+   {
+    "word": "bed",
+    "meaning_ko": "침대"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'up'의 뜻은?",
+    "options": [
+     "위로, 위에",
+     "새",
+     "연"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'bird'의 뜻은?",
+    "options": [
+     "해",
+     "새",
+     "달"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'kite'의 뜻은?",
+    "options": [
+     "위로, 위에",
+     "새",
+     "연"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'balloon'의 뜻은?",
+    "options": [
+     "풍선",
+     "해",
+     "달"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'sun'의 뜻은?",
+    "options": [
+     "위로, 위에",
+     "해",
+     "새"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'moon'의 뜻은?",
+    "options": [
+     "풍선",
+     "해",
+     "달"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "하늘에서 볼 수 있는 것을 더 말해 보세요.",
+   "마지막 쪽에서 아이는 어디로 올라갔나요?"
+  ],
+  "words": 29,
+  "answer": [
+   "things up in the sky",
+   "A bird and a kite can be up in the sky.",
+   "A plane and a balloon can be up in the sky.",
+   "The sun and the moon are up in the sky.",
+   "the sky",
+   "the bird and the kite are up",
+   "the sun and the moon are up",
+   "I go up to bed",
+   "many things are up in the sky"
+  ],
+  "topic": "Everyday Life",
+  "band": "DRA A"
+ },
+ {
+  "id": "L1-006",
+  "level": 1,
+  "title": "Hello, Friends!",
+  "motif": "map",
+  "genre": "nonfiction",
+  "focus": "반복 문장: I am from ___. (나라 이름과 인사말)",
+  "summary_ko": "한국, 멕시코, 프랑스, 케냐, 일본에서 온 친구들이 자기 나라 말로 인사해요. 마지막에는 모두 친구가 돼요.",
+  "pages": [
+   "Annyeong! I am from Korea.",
+   "Hola! I am from Mexico.",
+   "Bonjour! I am from France.",
+   "Jambo! I am from Kenya.",
+   "Konnichiwa! I am from Japan.",
+   "Hello! We are friends."
+  ],
+  "vocab": [
+   {
+    "word": "hello",
+    "meaning_ko": "안녕"
+   },
+   {
+    "word": "from",
+    "meaning_ko": "~에서 온"
+   },
+   {
+    "word": "Korea",
+    "meaning_ko": "한국"
+   },
+   {
+    "word": "Mexico",
+    "meaning_ko": "멕시코"
+   },
+   {
+    "word": "France",
+    "meaning_ko": "프랑스"
+   },
+   {
+    "word": "Kenya",
+    "meaning_ko": "케냐"
+   },
+   {
+    "word": "Japan",
+    "meaning_ko": "일본"
+   },
+   {
+    "word": "friends",
+    "meaning_ko": "친구들"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'hello'의 뜻은?",
+    "options": [
+     "안녕",
+     "~에서 온",
+     "한국"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'from'의 뜻은?",
+    "options": [
+     "프랑스",
+     "~에서 온",
+     "케냐"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'Korea'의 뜻은?",
+    "options": [
+     "친구들",
+     "안녕",
+     "한국"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'Mexico'의 뜻은?",
+    "options": [
+     "멕시코",
+     "한국",
+     "프랑스"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'France'의 뜻은?",
+    "options": [
+     "일본",
+     "프랑스",
+     "친구들"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'Kenya'의 뜻은?",
+    "options": [
+     "~에서 온",
+     "한국",
+     "케냐"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "다른 나라 말로 아는 인사말이 있나요?",
+   "가 보고 싶은 나라는 어디인가요?"
+  ],
+  "words": 29,
+  "answer": [
+   "friends from many countries",
+   "A friend is from Korea.",
+   "A friend is from Mexico.",
+   "A friend is from Kenya.",
+   "friends from around the world",
+   "I am from Korea",
+   "I am from France and Kenya",
+   "we are friends",
+   "we can say hello in many ways"
+  ],
+  "topic": "World & Culture",
+  "band": "DRA A"
+ },
+ {
+  "id": "L1-007",
+  "level": 1,
+  "title": "My Family",
+  "motif": "house",
+  "genre": "nonfiction",
+  "focus": "반복 문장: This is my ___. (가족 낱말)",
+  "summary_ko": "아이가 아빠, 엄마, 누나, 동생, 할머니, 할아버지를 차례로 소개해요. 마지막에는 강아지까지 온 가족이 함께 있어요.",
+  "pages": [
+   "This is my dad.",
+   "This is my mom.",
+   "This is my sister.",
+   "This is my brother.",
+   "This is my grandma.",
+   "This is my grandpa.",
+   "This is my dog.",
+   "This is my family!"
+  ],
+  "vocab": [
+   {
+    "word": "dad",
+    "meaning_ko": "아빠"
+   },
+   {
+    "word": "mom",
+    "meaning_ko": "엄마"
+   },
+   {
+    "word": "sister",
+    "meaning_ko": "언니, 누나, 여동생"
+   },
+   {
+    "word": "brother",
+    "meaning_ko": "형, 오빠, 남동생"
+   },
+   {
+    "word": "grandma",
+    "meaning_ko": "할머니"
+   },
+   {
+    "word": "grandpa",
+    "meaning_ko": "할아버지"
+   },
+   {
+    "word": "dog",
+    "meaning_ko": "개"
+   },
+   {
+    "word": "family",
+    "meaning_ko": "가족"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'dad'의 뜻은?",
+    "options": [
+     "아빠",
+     "엄마",
+     "언니, 누나, 여동생"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'mom'의 뜻은?",
+    "options": [
+     "할머니",
+     "엄마",
+     "할아버지"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'sister'의 뜻은?",
+    "options": [
+     "가족",
+     "아빠",
+     "언니, 누나, 여동생"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'brother'의 뜻은?",
+    "options": [
+     "형, 오빠, 남동생",
+     "언니, 누나, 여동생",
+     "할머니"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'grandma'의 뜻은?",
+    "options": [
+     "개",
+     "할머니",
+     "가족"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'grandpa'의 뜻은?",
+    "options": [
+     "엄마",
+     "언니, 누나, 여동생",
+     "할아버지"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "우리 가족은 모두 몇 명인가요?",
+   "우리 가족을 한 사람씩 소개해 보세요."
+  ],
+  "words": 32,
+  "answer": [
+   "the people in my family",
+   "My dad and my mom are in my family.",
+   "My sister and my brother are in my family.",
+   "My dog is in my family too.",
+   "my family",
+   "this is my dad and my mom",
+   "this is my grandma and my grandpa",
+   "this is my dog",
+   "a family can have many people"
+  ],
+  "topic": "Family and Me",
+  "band": "DRA A"
+ },
+ {
+  "id": "L1-008",
+  "level": 1,
+  "title": "At the Zoo",
+  "motif": "bear",
+  "genre": "nonfiction",
+  "focus": "반복 문장: Look at the ___. (동물 낱말)",
+  "summary_ko": "동물원에서 사자, 얼룩말, 원숭이, 기린, 코끼리, 곰을 차례로 봐요. 마지막에는 아이가 \"나를 봐요!\" 하고 웃어요.",
+  "pages": [
+   "We are at the zoo.",
+   "Look at the lion.",
+   "Look at the zebra.",
+   "Look at the monkey.",
+   "Look at the giraffe.",
+   "Look at the elephant.",
+   "Look at the bear.",
+   "Look at me!"
+  ],
+  "vocab": [
+   {
+    "word": "look",
+    "meaning_ko": "보다"
+   },
+   {
+    "word": "lion",
+    "meaning_ko": "사자"
+   },
+   {
+    "word": "zebra",
+    "meaning_ko": "얼룩말"
+   },
+   {
+    "word": "monkey",
+    "meaning_ko": "원숭이"
+   },
+   {
+    "word": "giraffe",
+    "meaning_ko": "기린"
+   },
+   {
+    "word": "elephant",
+    "meaning_ko": "코끼리"
+   },
+   {
+    "word": "bear",
+    "meaning_ko": "곰"
+   },
+   {
+    "word": "zoo",
+    "meaning_ko": "동물원"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'look'의 뜻은?",
+    "options": [
+     "보다",
+     "사자",
+     "얼룩말"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'lion'의 뜻은?",
+    "options": [
+     "기린",
+     "사자",
+     "코끼리"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'zebra'의 뜻은?",
+    "options": [
+     "동물원",
+     "보다",
+     "얼룩말"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'monkey'의 뜻은?",
+    "options": [
+     "원숭이",
+     "얼룩말",
+     "기린"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'giraffe'의 뜻은?",
+    "options": [
+     "곰",
+     "기린",
+     "동물원"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'elephant'의 뜻은?",
+    "options": [
+     "사자",
+     "얼룩말",
+     "코끼리"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "동물원에서 가장 보고 싶은 동물은 무엇인가요?",
+   "마지막 쪽에서 아이는 왜 \"Look at me!\"라고 했을까요?"
+  ],
+  "words": 32,
+  "answer": [
+   "animals at the zoo",
+   "We can look at a lion.",
+   "We can look at a giraffe.",
+   "We can look at an elephant.",
+   "animals at the zoo",
+   "look at the lion and the zebra",
+   "look at the giraffe and the elephant",
+   "look at me",
+   "a zoo has many animals"
+  ],
+  "topic": "Animals",
+  "band": "DRA A"
+ },
+ {
+  "id": "L1-009",
+  "level": 1,
+  "title": "How We Go",
+  "motif": "bus",
+  "genre": "nonfiction",
+  "focus": "반복 문장: I go in/on a ___. (탈것 낱말)",
+  "summary_ko": "자동차, 버스, 자전거, 기차, 배, 비행기를 타고 여러 곳에 가요. 마지막에는 집으로 돌아와요.",
+  "pages": [
+   "I go in a car.",
+   "I go on a bus.",
+   "I go on a bike.",
+   "I go on a train.",
+   "I go on a boat.",
+   "I go in a plane.",
+   "I go home!"
+  ],
+  "vocab": [
+   {
+    "word": "car",
+    "meaning_ko": "자동차"
+   },
+   {
+    "word": "bus",
+    "meaning_ko": "버스"
+   },
+   {
+    "word": "bike",
+    "meaning_ko": "자전거"
+   },
+   {
+    "word": "train",
+    "meaning_ko": "기차"
+   },
+   {
+    "word": "boat",
+    "meaning_ko": "배"
+   },
+   {
+    "word": "plane",
+    "meaning_ko": "비행기"
+   },
+   {
+    "word": "home",
+    "meaning_ko": "집"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'car'의 뜻은?",
+    "options": [
+     "자동차",
+     "버스",
+     "자전거"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'bus'의 뜻은?",
+    "options": [
+     "배",
+     "버스",
+     "비행기"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'bike'의 뜻은?",
+    "options": [
+     "자동차",
+     "버스",
+     "자전거"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'train'의 뜻은?",
+    "options": [
+     "기차",
+     "배",
+     "비행기"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'boat'의 뜻은?",
+    "options": [
+     "자동차",
+     "배",
+     "버스"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'plane'의 뜻은?",
+    "options": [
+     "기차",
+     "배",
+     "비행기"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "나는 무엇을 타 본 적이 있나요?",
+   "가장 타 보고 싶은 탈것은 무엇인가요?"
+  ],
+  "words": 33,
+  "answer": [
+   "ways we can go places",
+   "We can go in a car or on a bus.",
+   "We can go on a train.",
+   "We can go on a boat or in a plane.",
+   "things we can ride",
+   "I go in a car and on a bus",
+   "I go on a boat and in a plane",
+   "I go home",
+   "there are many ways to go"
+  ],
+  "topic": "Machines & Tools",
+  "band": "DRA A"
+ },
+ {
+  "id": "L1-010",
+  "level": 1,
+  "title": "Who Is in the Box?",
+  "motif": "cat",
+  "genre": "fiction",
+  "focus": "반복 문장: Is it a ___? No. (질문과 대답)",
+  "summary_ko": "상자 안에서 무언가 움직여요. 개일까, 토끼일까, 오리일까? 하나씩 맞혀 보다가 마침내 고양이가 나와요.",
+  "pages": [
+   "What is in the box?",
+   "Is it a dog? No.",
+   "Is it a rabbit? No.",
+   "Is it a duck? No.",
+   "Is it a fox? No.",
+   "Is it a cat? Yes!",
+   "Hello, little cat!"
+  ],
+  "vocab": [
+   {
+    "word": "dog",
+    "meaning_ko": "개"
+   },
+   {
+    "word": "rabbit",
+    "meaning_ko": "토끼"
+   },
+   {
+    "word": "duck",
+    "meaning_ko": "오리"
+   },
+   {
+    "word": "fox",
+    "meaning_ko": "여우"
+   },
+   {
+    "word": "cat",
+    "meaning_ko": "고양이"
+   },
+   {
+    "word": "box",
+    "meaning_ko": "상자"
+   },
+   {
+    "word": "little",
+    "meaning_ko": "작은"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'dog'의 뜻은?",
+    "options": [
+     "개",
+     "토끼",
+     "오리"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'rabbit'의 뜻은?",
+    "options": [
+     "고양이",
+     "토끼",
+     "상자"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'duck'의 뜻은?",
+    "options": [
+     "개",
+     "토끼",
+     "오리"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'fox'의 뜻은?",
+    "options": [
+     "여우",
+     "고양이",
+     "상자"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'cat'의 뜻은?",
+    "options": [
+     "개",
+     "고양이",
+     "토끼"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'box'의 뜻은?",
+    "options": [
+     "여우",
+     "고양이",
+     "상자"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "상자 안에 무엇이 있을지 처음에 어떻게 생각했나요?",
+   "내가 상자에 숨는다면 어떤 동물로 숨고 싶나요?"
+  ],
+  "words": 33,
+  "answer": [
+   "a girl, a little cat",
+   "in a garden at home",
+   "Something was moving in a box.",
+   "It was a little cat in the box.",
+   "a little cat in a box",
+   "is it a dog or a rabbit",
+   "it is not a duck or a fox",
+   "it is a little cat",
+   "fun because I wanted to guess"
+  ],
+  "topic": "Animals",
+  "band": "DRA A"
+ },
+ {
+  "id": "L1-011",
+  "level": 1,
+  "title": "I See Colors",
+  "motif": "flower",
+  "genre": "nonfiction",
+  "focus": "반복 문장: I see a ___. (색깔 낱말)",
+  "summary_ko": "빨간 사과, 노란 바나나, 초록 잎처럼 주변에서 여러 가지 색깔을 찾아봐요. 마지막에는 무지개를 만나요.",
+  "pages": [
+   "I see a red apple.",
+   "I see a yellow banana.",
+   "I see a green leaf.",
+   "I see a blue bird.",
+   "I see a pink pig.",
+   "I see a purple grape.",
+   "I see a rainbow!"
+  ],
+  "vocab": [
+   {
+    "word": "red",
+    "meaning_ko": "빨간"
+   },
+   {
+    "word": "yellow",
+    "meaning_ko": "노란"
+   },
+   {
+    "word": "green",
+    "meaning_ko": "초록색의"
+   },
+   {
+    "word": "blue",
+    "meaning_ko": "파란"
+   },
+   {
+    "word": "apple",
+    "meaning_ko": "사과"
+   },
+   {
+    "word": "banana",
+    "meaning_ko": "바나나"
+   },
+   {
+    "word": "leaf",
+    "meaning_ko": "나뭇잎"
+   },
+   {
+    "word": "rainbow",
+    "meaning_ko": "무지개"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'red'의 뜻은?",
+    "options": [
+     "빨간",
+     "노란",
+     "초록색의"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'yellow'의 뜻은?",
+    "options": [
+     "사과",
+     "노란",
+     "바나나"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'green'의 뜻은?",
+    "options": [
+     "무지개",
+     "빨간",
+     "초록색의"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'blue'의 뜻은?",
+    "options": [
+     "파란",
+     "초록색의",
+     "사과"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'apple'의 뜻은?",
+    "options": [
+     "나뭇잎",
+     "사과",
+     "무지개"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'banana'의 뜻은?",
+    "options": [
+     "노란",
+     "초록색의",
+     "바나나"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "무지개에서 볼 수 있는 색깔을 말해 보세요.",
+   "내가 가장 좋아하는 색깔은 무엇인가요?"
+  ],
+  "words": 34,
+  "answer": [
+   "colors all around us",
+   "An apple can be red.",
+   "A banana can be yellow.",
+   "A leaf can be green.",
+   "colors we can see",
+   "I see a red apple",
+   "I see a blue bird and a pink pig",
+   "I see a rainbow",
+   "a rainbow has many colors"
+  ],
+  "topic": "Everyday Life",
+  "band": "DRA A"
+ },
+ {
+  "id": "L1-012",
+  "level": 1,
+  "title": "People Who Help",
+  "motif": "bus",
+  "genre": "nonfiction",
+  "focus": "반복 문장: The ___ helps me. (직업 낱말)",
+  "summary_ko": "의사, 선생님, 요리사, 소방관, 버스 기사님이 우리를 도와줘요. 아이도 엄마를 도와요.",
+  "pages": [
+   "The doctor helps me.",
+   "The teacher helps me.",
+   "The cook helps me.",
+   "The firefighter helps me.",
+   "The bus driver helps me.",
+   "I help my mom!"
+  ],
+  "vocab": [
+   {
+    "word": "help",
+    "meaning_ko": "돕다"
+   },
+   {
+    "word": "doctor",
+    "meaning_ko": "의사"
+   },
+   {
+    "word": "teacher",
+    "meaning_ko": "선생님"
+   },
+   {
+    "word": "cook",
+    "meaning_ko": "요리사"
+   },
+   {
+    "word": "firefighter",
+    "meaning_ko": "소방관"
+   },
+   {
+    "word": "driver",
+    "meaning_ko": "운전기사"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'help'의 뜻은?",
+    "options": [
+     "돕다",
+     "의사",
+     "선생님"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'doctor'의 뜻은?",
+    "options": [
+     "소방관",
+     "의사",
+     "운전기사"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'teacher'의 뜻은?",
+    "options": [
+     "의사",
+     "요리사",
+     "선생님"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'cook'의 뜻은?",
+    "options": [
+     "요리사",
+     "운전기사",
+     "돕다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'firefighter'의 뜻은?",
+    "options": [
+     "선생님",
+     "소방관",
+     "요리사"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'driver'의 뜻은?",
+    "options": [
+     "돕다",
+     "의사",
+     "운전기사"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "나를 도와주는 사람은 누가 있나요?",
+   "나는 누구를 어떻게 도울 수 있나요?"
+  ],
+  "words": 25,
+  "answer": [
+   "people who help us",
+   "A doctor helps us.",
+   "A teacher helps us.",
+   "A firefighter helps us.",
+   "helpers in our town",
+   "the doctor and the teacher help me",
+   "the firefighter and the bus driver help me",
+   "I help my mom",
+   "we can all help each other"
+  ],
+  "topic": "Everyday Life",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-013",
+  "level": 1,
+  "title": "Count the Bugs",
+  "motif": "bug",
+  "genre": "nonfiction",
+  "focus": "반복 문장: I see ___ ___. (숫자와 곤충 낱말)",
+  "summary_ko": "정원에서 무당벌레 한 마리, 개미 두 마리, 벌 세 마리, 지렁이 네 마리, 나비 다섯 마리를 세어 봐요.",
+  "pages": [
+   "I see one ladybug.",
+   "I see two ants.",
+   "I see three bees.",
+   "I see four worms.",
+   "I see five butterflies.",
+   "That is a lot of bugs!"
+  ],
+  "vocab": [
+   {
+    "word": "one",
+    "meaning_ko": "하나"
+   },
+   {
+    "word": "ladybug",
+    "meaning_ko": "무당벌레"
+   },
+   {
+    "word": "ants",
+    "meaning_ko": "개미들"
+   },
+   {
+    "word": "bees",
+    "meaning_ko": "벌들"
+   },
+   {
+    "word": "worms",
+    "meaning_ko": "지렁이들"
+   },
+   {
+    "word": "butterflies",
+    "meaning_ko": "나비들"
+   },
+   {
+    "word": "bugs",
+    "meaning_ko": "벌레들"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'one'의 뜻은?",
+    "options": [
+     "하나",
+     "무당벌레",
+     "개미들"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'ladybug'의 뜻은?",
+    "options": [
+     "지렁이들",
+     "무당벌레",
+     "나비들"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'ants'의 뜻은?",
+    "options": [
+     "하나",
+     "무당벌레",
+     "개미들"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'bees'의 뜻은?",
+    "options": [
+     "벌들",
+     "지렁이들",
+     "나비들"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'worms'의 뜻은?",
+    "options": [
+     "하나",
+     "지렁이들",
+     "무당벌레"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'butterflies'의 뜻은?",
+    "options": [
+     "벌들",
+     "지렁이들",
+     "나비들"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "책에 나온 벌레는 모두 몇 마리인가요?",
+   "내가 본 적 있는 벌레를 말해 보세요."
+  ],
+  "words": 26,
+  "answer": [
+   "bugs in a garden",
+   "I see one ladybug and two ants.",
+   "I see three bees.",
+   "I see five butterflies.",
+   "counting bugs",
+   "I see one ladybug and two ants",
+   "I see four worms and five butterflies",
+   "that is a lot of bugs",
+   "many bugs live in a garden"
+  ],
+  "topic": "Animals",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-014",
+  "level": 1,
+  "title": "On the Farm",
+  "motif": "farm",
+  "genre": "nonfiction",
+  "focus": "반복 문장: The ___ says ___. (동물 울음소리)",
+  "summary_ko": "농장의 소는 음매, 돼지는 꿀꿀, 오리는 꽥꽥, 양은 매애 하고 울어요. 밤이 되면 농부가 모두에게 잘 자라고 인사해요.",
+  "pages": [
+   "This is the farm.",
+   "The cow says moo.",
+   "The pig says oink.",
+   "The duck says quack.",
+   "The sheep says baa.",
+   "The hen says cluck.",
+   "The farmer says, \"Good night!\""
+  ],
+  "vocab": [
+   {
+    "word": "farm",
+    "meaning_ko": "농장"
+   },
+   {
+    "word": "cow",
+    "meaning_ko": "소"
+   },
+   {
+    "word": "pig",
+    "meaning_ko": "돼지"
+   },
+   {
+    "word": "duck",
+    "meaning_ko": "오리"
+   },
+   {
+    "word": "sheep",
+    "meaning_ko": "양"
+   },
+   {
+    "word": "hen",
+    "meaning_ko": "암탉"
+   },
+   {
+    "word": "farmer",
+    "meaning_ko": "농부"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'farm'의 뜻은?",
+    "options": [
+     "농장",
+     "소",
+     "돼지"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'cow'의 뜻은?",
+    "options": [
+     "양",
+     "소",
+     "암탉"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'pig'의 뜻은?",
+    "options": [
+     "농장",
+     "소",
+     "돼지"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'duck'의 뜻은?",
+    "options": [
+     "오리",
+     "양",
+     "암탉"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'sheep'의 뜻은?",
+    "options": [
+     "농장",
+     "양",
+     "소"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'hen'의 뜻은?",
+    "options": [
+     "오리",
+     "양",
+     "암탉"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "농장에 사는 동물을 더 말해 보세요.",
+   "동물 울음소리를 흉내 내 보세요."
+  ],
+  "words": 29,
+  "answer": [
+   "animals on a farm",
+   "A cow says moo.",
+   "A pig says oink.",
+   "A duck says quack.",
+   "farm animals and their sounds",
+   "the cow says moo and the pig says oink",
+   "the sheep says baa and the hen says cluck",
+   "the farmer says good night",
+   "every farm animal makes a sound"
+  ],
+  "topic": "Animals",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-015",
+  "level": 1,
+  "title": "Penguins",
+  "motif": "bird",
+  "genre": "nonfiction",
+  "focus": "반복 문장: Penguins can ___. (펭귄이 하는 일)",
+  "summary_ko": "펭귄은 새이지만 날지 못해요. 대신 헤엄치고, 잠수하고, 얼음 위를 미끄러져요. 펭귄 아빠는 알을 따뜻하게 지켜요.",
+  "pages": [
+   "Penguins are birds.",
+   "But penguins cannot fly.",
+   "Penguins can swim.",
+   "Penguins can dive.",
+   "Penguins eat fish.",
+   "Penguins can slide on the ice.",
+   "A penguin dad keeps the egg warm."
+  ],
+  "vocab": [
+   {
+    "word": "penguins",
+    "meaning_ko": "펭귄들"
+   },
+   {
+    "word": "birds",
+    "meaning_ko": "새들"
+   },
+   {
+    "word": "fly",
+    "meaning_ko": "날다"
+   },
+   {
+    "word": "swim",
+    "meaning_ko": "헤엄치다"
+   },
+   {
+    "word": "dive",
+    "meaning_ko": "잠수하다"
+   },
+   {
+    "word": "fish",
+    "meaning_ko": "물고기"
+   },
+   {
+    "word": "slide",
+    "meaning_ko": "미끄러지다"
+   },
+   {
+    "word": "egg",
+    "meaning_ko": "알"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'penguins'의 뜻은?",
+    "options": [
+     "펭귄들",
+     "새들",
+     "날다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'birds'의 뜻은?",
+    "options": [
+     "잠수하다",
+     "새들",
+     "물고기"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'fly'의 뜻은?",
+    "options": [
+     "알",
+     "펭귄들",
+     "날다"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'swim'의 뜻은?",
+    "options": [
+     "헤엄치다",
+     "날다",
+     "잠수하다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'dive'의 뜻은?",
+    "options": [
+     "미끄러지다",
+     "잠수하다",
+     "알"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'fish'의 뜻은?",
+    "options": [
+     "새들",
+     "날다",
+     "물고기"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "펭귄은 날지 못하는 대신 무엇을 잘하나요?",
+   "펭귄에 대해 새로 알게 된 사실을 말해 보세요."
+  ],
+  "words": 29,
+  "answer": [
+   "penguins",
+   "Penguins are birds, but they cannot fly.",
+   "Penguins can swim and dive for fish.",
+   "A penguin dad keeps the egg warm.",
+   "penguins",
+   "penguins are birds that cannot fly",
+   "penguins swim, dive and slide",
+   "a penguin dad keeps the egg warm",
+   "penguins can slide on the ice"
+  ],
+  "topic": "Animals",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-016",
+  "level": 1,
+  "title": "My Five Senses",
+  "motif": "flower",
+  "genre": "nonfiction",
+  "focus": "반복 문장: I ___ with my ___. (감각과 몸 낱말)",
+  "summary_ko": "눈으로 보고, 귀로 듣고, 코로 냄새 맡고, 혀로 맛보고, 손으로 만져요. 그리고 두 팔로는 꼭 안아 줘요.",
+  "pages": [
+   "I see with my eyes.",
+   "I hear with my ears.",
+   "I smell with my nose.",
+   "I taste with my tongue.",
+   "I touch with my hands.",
+   "I hug with my arms!"
+  ],
+  "vocab": [
+   {
+    "word": "see",
+    "meaning_ko": "보다"
+   },
+   {
+    "word": "eyes",
+    "meaning_ko": "눈"
+   },
+   {
+    "word": "hear",
+    "meaning_ko": "듣다"
+   },
+   {
+    "word": "ears",
+    "meaning_ko": "귀"
+   },
+   {
+    "word": "smell",
+    "meaning_ko": "냄새를 맡다"
+   },
+   {
+    "word": "nose",
+    "meaning_ko": "코"
+   },
+   {
+    "word": "taste",
+    "meaning_ko": "맛보다"
+   },
+   {
+    "word": "touch",
+    "meaning_ko": "만지다"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'see'의 뜻은?",
+    "options": [
+     "보다",
+     "눈",
+     "듣다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'eyes'의 뜻은?",
+    "options": [
+     "냄새를 맡다",
+     "눈",
+     "코"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'hear'의 뜻은?",
+    "options": [
+     "만지다",
+     "보다",
+     "듣다"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'ears'의 뜻은?",
+    "options": [
+     "귀",
+     "듣다",
+     "냄새를 맡다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'smell'의 뜻은?",
+    "options": [
+     "맛보다",
+     "냄새를 맡다",
+     "만지다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'nose'의 뜻은?",
+    "options": [
+     "눈",
+     "듣다",
+     "코"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "지금 내 귀에 들리는 소리는 무엇인가요?",
+   "가장 좋아하는 냄새나 맛은 무엇인가요?"
+  ],
+  "words": 30,
+  "answer": [
+   "the five senses",
+   "I see with my eyes and hear with my ears.",
+   "I smell with my nose.",
+   "I taste with my tongue and touch with my hands.",
+   "my five senses",
+   "I see with my eyes",
+   "I smell with my nose and taste with my tongue",
+   "I hug with my arms",
+   "my body helps me know the world"
+  ],
+  "topic": "Health & Body",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-017",
+  "level": 1,
+  "title": "Big and Small",
+  "motif": "fish",
+  "genre": "nonfiction",
+  "focus": "반복 문장: A ___ is big. A ___ is small. (반대말)",
+  "summary_ko": "고래는 크고 물고기는 작아요. 코끼리는 크고 생쥐는 작아요. 아빠는 크고 나는 작지만 둘은 서로 꼭 안아요.",
+  "pages": [
+   "A whale is big.",
+   "A fish is small.",
+   "An elephant is big.",
+   "A mouse is small.",
+   "A tree is big.",
+   "A bug is small.",
+   "Dad is big. I am small."
+  ],
+  "vocab": [
+   {
+    "word": "big",
+    "meaning_ko": "큰"
+   },
+   {
+    "word": "small",
+    "meaning_ko": "작은"
+   },
+   {
+    "word": "whale",
+    "meaning_ko": "고래"
+   },
+   {
+    "word": "fish",
+    "meaning_ko": "물고기"
+   },
+   {
+    "word": "elephant",
+    "meaning_ko": "코끼리"
+   },
+   {
+    "word": "mouse",
+    "meaning_ko": "생쥐"
+   },
+   {
+    "word": "tree",
+    "meaning_ko": "나무"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'big'의 뜻은?",
+    "options": [
+     "큰",
+     "작은",
+     "고래"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'small'의 뜻은?",
+    "options": [
+     "코끼리",
+     "작은",
+     "생쥐"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'whale'의 뜻은?",
+    "options": [
+     "큰",
+     "작은",
+     "고래"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'fish'의 뜻은?",
+    "options": [
+     "물고기",
+     "코끼리",
+     "생쥐"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'elephant'의 뜻은?",
+    "options": [
+     "큰",
+     "코끼리",
+     "작은"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'mouse'의 뜻은?",
+    "options": [
+     "물고기",
+     "코끼리",
+     "생쥐"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "교실에서 큰 것과 작은 것을 찾아보세요.",
+   "나보다 큰 것과 나보다 작은 것을 말해 보세요."
+  ],
+  "words": 30,
+  "answer": [
+   "big things and small things",
+   "A whale is big, but a fish is small.",
+   "An elephant is big, but a mouse is small.",
+   "A tree is big, but a bug is small.",
+   "big and small",
+   "a whale is big and a fish is small",
+   "an elephant is big and a mouse is small",
+   "Dad is big and I am small",
+   "things can be big or small"
+  ],
+  "topic": "Animals",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-018",
+  "level": 1,
+  "title": "A Day at the Beach",
+  "motif": "sun",
+  "genre": "nonfiction",
+  "focus": "반복 문장: I ___ the ___. (다섯 가지 감각)",
+  "summary_ko": "바닷가에서 파란 바다를 보고, 파도 소리를 듣고, 짠 냄새를 맡고, 따뜻한 모래를 만지고, 달콤한 수박을 맛봐요.",
+  "pages": [
+   "I see the blue sea.",
+   "I hear the waves.",
+   "I smell the salty air.",
+   "I touch the warm sand.",
+   "I taste a sweet watermelon.",
+   "The beach is fun for my senses!"
+  ],
+  "vocab": [
+   {
+    "word": "beach",
+    "meaning_ko": "해변"
+   },
+   {
+    "word": "sea",
+    "meaning_ko": "바다"
+   },
+   {
+    "word": "hear",
+    "meaning_ko": "듣다"
+   },
+   {
+    "word": "waves",
+    "meaning_ko": "파도"
+   },
+   {
+    "word": "salty",
+    "meaning_ko": "짠"
+   },
+   {
+    "word": "sand",
+    "meaning_ko": "모래"
+   },
+   {
+    "word": "watermelon",
+    "meaning_ko": "수박"
+   },
+   {
+    "word": "sweet",
+    "meaning_ko": "달콤한"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'beach'의 뜻은?",
+    "options": [
+     "해변",
+     "바다",
+     "듣다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'sea'의 뜻은?",
+    "options": [
+     "짠",
+     "바다",
+     "모래"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'hear'의 뜻은?",
+    "options": [
+     "달콤한",
+     "해변",
+     "듣다"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'waves'의 뜻은?",
+    "options": [
+     "파도",
+     "듣다",
+     "짠"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'salty'의 뜻은?",
+    "options": [
+     "수박",
+     "짠",
+     "달콤한"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'sand'의 뜻은?",
+    "options": [
+     "바다",
+     "듣다",
+     "모래"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "바닷가에서 들을 수 있는 소리는 무엇인가요?",
+   "내가 좋아하는 곳을 다섯 가지 감각으로 말해 보세요."
+  ],
+  "words": 31,
+  "answer": [
+   "using my senses at the beach",
+   "I can see the blue sea.",
+   "I can hear the waves.",
+   "I can touch the warm sand.",
+   "the beach and my senses",
+   "I see the sea and hear the waves",
+   "I smell the air and touch the sand",
+   "I taste a sweet watermelon",
+   "we learn about the world with our senses"
+  ],
+  "topic": "Health & Body",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-019",
+  "level": 1,
+  "title": "Jun's Lunch Box",
+  "motif": "cake",
+  "genre": "fiction",
+  "focus": "반복 문장: He sees a ___. (음식 낱말)",
+  "summary_ko": "준이 도시락을 열자 샌드위치, 사과, 쿠키, 주스가 나와요. 맨 아래에는 엄마가 쓴 사랑의 쪽지가 있어요.",
+  "pages": [
+   "Jun opens his lunch box.",
+   "He sees a sandwich.",
+   "He sees an apple.",
+   "He sees a cookie.",
+   "He sees a juice box.",
+   "He sees a note.",
+   "\"I love you, Jun! Love, Mom.\""
+  ],
+  "vocab": [
+   {
+    "word": "lunch",
+    "meaning_ko": "점심"
+   },
+   {
+    "word": "opens",
+    "meaning_ko": "열다"
+   },
+   {
+    "word": "sandwich",
+    "meaning_ko": "샌드위치"
+   },
+   {
+    "word": "apple",
+    "meaning_ko": "사과"
+   },
+   {
+    "word": "cookie",
+    "meaning_ko": "쿠키"
+   },
+   {
+    "word": "juice",
+    "meaning_ko": "주스"
+   },
+   {
+    "word": "note",
+    "meaning_ko": "쪽지"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'lunch'의 뜻은?",
+    "options": [
+     "점심",
+     "열다",
+     "샌드위치"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'opens'의 뜻은?",
+    "options": [
+     "쿠키",
+     "열다",
+     "주스"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'sandwich'의 뜻은?",
+    "options": [
+     "점심",
+     "열다",
+     "샌드위치"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'apple'의 뜻은?",
+    "options": [
+     "사과",
+     "쿠키",
+     "주스"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'cookie'의 뜻은?",
+    "options": [
+     "점심",
+     "쿠키",
+     "열다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'juice'의 뜻은?",
+    "options": [
+     "사과",
+     "쿠키",
+     "주스"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "내 도시락에 넣고 싶은 음식은 무엇인가요?",
+   "쪽지를 읽은 준이의 기분은 어땠을까요?"
+  ],
+  "words": 32,
+  "answer": [
+   "Jun, Mom",
+   "at school at lunch time",
+   "Jun wanted to see what was in his lunch box.",
+   "He found good food and a note from Mom.",
+   "Jun's lunch box",
+   "Jun opens his lunch box",
+   "he sees a sandwich, an apple and a cookie",
+   "he sees a note from Mom",
+   "warm because Mom loves Jun"
+  ],
+  "topic": "Cooking & Food",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-020",
+  "level": 1,
+  "title": "Rain, Rain!",
+  "motif": "rain",
+  "genre": "fiction",
+  "focus": "반복 문장: Ana puts on her ___. (옷 낱말)",
+  "summary_ko": "비가 와요. 아나는 장화와 비옷을 입고 우산을 챙겨 밖에 나가요. 물웅덩이에서 첨벙 뛰고 나니 흠뻑 젖었지만 행복해요.",
+  "pages": [
+   "Look at the rain!",
+   "It is raining.",
+   "Ana puts on her boots.",
+   "Ana puts on her coat.",
+   "Ana gets her umbrella.",
+   "Ana jumps in a puddle.",
+   "Splash!",
+   "Ana is wet and happy."
+  ],
+  "vocab": [
+   {
+    "word": "rain",
+    "meaning_ko": "비"
+   },
+   {
+    "word": "boots",
+    "meaning_ko": "장화"
+   },
+   {
+    "word": "coat",
+    "meaning_ko": "외투"
+   },
+   {
+    "word": "umbrella",
+    "meaning_ko": "우산"
+   },
+   {
+    "word": "puddle",
+    "meaning_ko": "물웅덩이"
+   },
+   {
+    "word": "wet",
+    "meaning_ko": "젖은"
+   },
+   {
+    "word": "happy",
+    "meaning_ko": "행복한"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'rain'의 뜻은?",
+    "options": [
+     "비",
+     "장화",
+     "외투"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'boots'의 뜻은?",
+    "options": [
+     "물웅덩이",
+     "장화",
+     "젖은"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'coat'의 뜻은?",
+    "options": [
+     "비",
+     "장화",
+     "외투"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'umbrella'의 뜻은?",
+    "options": [
+     "우산",
+     "물웅덩이",
+     "젖은"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'puddle'의 뜻은?",
+    "options": [
+     "비",
+     "물웅덩이",
+     "장화"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'wet'의 뜻은?",
+    "options": [
+     "우산",
+     "물웅덩이",
+     "젖은"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "비 오는 날 무엇을 하고 싶나요?",
+   "아나는 왜 젖었는데도 행복했을까요?"
+  ],
+  "words": 32,
+  "answer": [
+   "Ana",
+   "outside on a rainy day",
+   "It was raining, and Ana wanted to play outside.",
+   "Ana put on her boots and coat and played in a puddle.",
+   "Ana on a rainy day",
+   "it is raining",
+   "Ana puts on her boots and coat",
+   "Ana jumps in a puddle",
+   "fun because Ana is wet and happy"
+  ],
+  "topic": "Seasons & Weather",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-021",
+  "level": 1,
+  "title": "Clean Up, Max!",
+  "motif": "robot",
+  "genre": "fiction",
+  "focus": "반복 문장: Max has a ___. (장난감 낱말)",
+  "summary_ko": "맥스는 로봇, 공, 자동차, 블록을 가지고 놀아요. 장난감이 바닥에 가득하자 엄마가 치우라고 하고, 맥스는 장난감을 상자에 넣어요.",
+  "pages": [
+   "Max has a robot.",
+   "Max has a ball.",
+   "Max has a car.",
+   "Max has blocks.",
+   "The toys are on the floor.",
+   "Mom says, \"Clean up!\"",
+   "Max puts the toys in the box."
+  ],
+  "vocab": [
+   {
+    "word": "toys",
+    "meaning_ko": "장난감들"
+   },
+   {
+    "word": "robot",
+    "meaning_ko": "로봇"
+   },
+   {
+    "word": "ball",
+    "meaning_ko": "공"
+   },
+   {
+    "word": "blocks",
+    "meaning_ko": "블록들"
+   },
+   {
+    "word": "floor",
+    "meaning_ko": "바닥"
+   },
+   {
+    "word": "clean",
+    "meaning_ko": "청소하다, 깨끗한"
+   },
+   {
+    "word": "puts",
+    "meaning_ko": "놓다, 넣다"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'toys'의 뜻은?",
+    "options": [
+     "장난감들",
+     "로봇",
+     "공"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'robot'의 뜻은?",
+    "options": [
+     "바닥",
+     "로봇",
+     "청소하다, 깨끗한"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'ball'의 뜻은?",
+    "options": [
+     "장난감들",
+     "로봇",
+     "공"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'blocks'의 뜻은?",
+    "options": [
+     "블록들",
+     "바닥",
+     "청소하다, 깨끗한"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'floor'의 뜻은?",
+    "options": [
+     "장난감들",
+     "바닥",
+     "로봇"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'clean'의 뜻은?",
+    "options": [
+     "블록들",
+     "바닥",
+     "청소하다, 깨끗한"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "나는 놀고 난 뒤에 장난감을 어떻게 정리하나요?",
+   "방이 깨끗하면 어떤 점이 좋을까요?"
+  ],
+  "words": 32,
+  "answer": [
+   "Max, Mom",
+   "in Max's room",
+   "Max's toys were all over the floor.",
+   "Max put the toys in the box.",
+   "Max and his toys",
+   "Max has a robot, a ball and a car",
+   "the toys are on the floor",
+   "Max puts the toys in the box",
+   "good because Max cleans up"
+  ],
+  "topic": "Everyday Life",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-022",
+  "level": 1,
+  "title": "Little Frog Jumps",
+  "motif": "frog",
+  "genre": "fiction",
+  "focus": "반복 문장: Little Frog jumps on a ___.",
+  "summary_ko": "작은 개구리가 바위, 통나무, 나뭇잎, 연잎 위로 폴짝폴짝 뛰어요. 마지막에는 큰 개구리 위로 뛰어 버려요!",
+  "pages": [
+   "Little Frog jumps on a rock.",
+   "Little Frog jumps on a log.",
+   "Little Frog jumps on a leaf.",
+   "Little Frog jumps on a lily pad.",
+   "Little Frog jumps on Big Frog!",
+   "Oops! Splash!"
+  ],
+  "vocab": [
+   {
+    "word": "frog",
+    "meaning_ko": "개구리"
+   },
+   {
+    "word": "jumps",
+    "meaning_ko": "뛰다"
+   },
+   {
+    "word": "rock",
+    "meaning_ko": "바위"
+   },
+   {
+    "word": "log",
+    "meaning_ko": "통나무"
+   },
+   {
+    "word": "leaf",
+    "meaning_ko": "나뭇잎"
+   },
+   {
+    "word": "lily pad",
+    "meaning_ko": "연잎"
+   },
+   {
+    "word": "oops",
+    "meaning_ko": "앗, 이런"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'frog'의 뜻은?",
+    "options": [
+     "개구리",
+     "뛰다",
+     "바위"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'jumps'의 뜻은?",
+    "options": [
+     "나뭇잎",
+     "뛰다",
+     "연잎"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'rock'의 뜻은?",
+    "options": [
+     "개구리",
+     "뛰다",
+     "바위"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'log'의 뜻은?",
+    "options": [
+     "통나무",
+     "나뭇잎",
+     "연잎"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'leaf'의 뜻은?",
+    "options": [
+     "개구리",
+     "나뭇잎",
+     "뛰다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'lily pad'의 뜻은?",
+    "options": [
+     "통나무",
+     "나뭇잎",
+     "연잎"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "작은 개구리는 어디 어디로 뛰었나요?",
+   "큰 개구리는 기분이 어땠을까요?"
+  ],
+  "words": 33,
+  "answer": [
+   "Little Frog, Big Frog",
+   "at a pond",
+   "Little Frog jumped on everything at the pond.",
+   "Little Frog jumped on Big Frog and fell in the water.",
+   "a little frog that jumps",
+   "Little Frog jumps on a rock and a log",
+   "Little Frog jumps on a leaf and a lily pad",
+   "Little Frog jumps on Big Frog",
+   "funny because Little Frog went splash"
+  ],
+  "topic": "Animals",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-023",
+  "level": 1,
+  "title": "Ella and the Goat",
+  "motif": "farm",
+  "genre": "fiction",
+  "focus": "반복 문장: She feeds the ___. (농장 동물)",
+  "summary_ko": "엘라는 할아버지 농장에서 암탉, 돼지, 염소에게 먹이를 줘요. 그런데 염소가 엘라의 모자를 먹어 버려서 할아버지가 새 모자를 줘요.",
+  "pages": [
+   "Ella is on Grandpa's farm.",
+   "She feeds the hens.",
+   "She feeds the pigs.",
+   "She feeds the goat.",
+   "Chomp! The goat eats her hat!",
+   "\"Stop, goat!\" says Ella.",
+   "Grandpa gives Ella a new hat."
+  ],
+  "vocab": [
+   {
+    "word": "farm",
+    "meaning_ko": "농장"
+   },
+   {
+    "word": "feeds",
+    "meaning_ko": "먹이를 주다"
+   },
+   {
+    "word": "hens",
+    "meaning_ko": "암탉들"
+   },
+   {
+    "word": "pigs",
+    "meaning_ko": "돼지들"
+   },
+   {
+    "word": "goat",
+    "meaning_ko": "염소"
+   },
+   {
+    "word": "hat",
+    "meaning_ko": "모자"
+   },
+   {
+    "word": "stop",
+    "meaning_ko": "멈추다"
+   },
+   {
+    "word": "new",
+    "meaning_ko": "새로운"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'farm'의 뜻은?",
+    "options": [
+     "농장",
+     "먹이를 주다",
+     "암탉들"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'feeds'의 뜻은?",
+    "options": [
+     "염소",
+     "먹이를 주다",
+     "모자"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'hens'의 뜻은?",
+    "options": [
+     "새로운",
+     "농장",
+     "암탉들"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'pigs'의 뜻은?",
+    "options": [
+     "돼지들",
+     "암탉들",
+     "염소"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'goat'의 뜻은?",
+    "options": [
+     "멈추다",
+     "염소",
+     "새로운"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'hat'의 뜻은?",
+    "options": [
+     "먹이를 주다",
+     "암탉들",
+     "모자"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "엘라는 어떤 동물에게 먹이를 주었나요?",
+   "염소가 모자를 먹었을 때 엘라의 기분은 어땠을까요?"
+  ],
+  "words": 33,
+  "answer": [
+   "Ella, Grandpa, the goat",
+   "on Grandpa's farm",
+   "The goat ate Ella's hat.",
+   "Grandpa gave Ella a new hat.",
+   "Ella at Grandpa's farm",
+   "Ella feeds the hens and the pigs",
+   "the goat eats her hat",
+   "Grandpa gives her a new hat",
+   "funny because the goat ate the hat"
+  ],
+  "topic": "Animals",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-024",
+  "level": 1,
+  "title": "Trucks at Work",
+  "motif": "bus",
+  "genre": "nonfiction",
+  "focus": "반복 문장: A ___ ___s. (트럭과 하는 일)",
+  "summary_ko": "굴착기는 땅을 파고, 덤프트럭은 흙을 나르고, 크레인은 물건을 들어 올려요. 쓰레기차와 견인차도 저마다 일을 해요.",
+  "pages": [
+   "A digger digs.",
+   "A dump truck carries dirt.",
+   "A crane lifts things up.",
+   "A mixer turns and turns.",
+   "A garbage truck picks up trash.",
+   "A tow truck pulls a car.",
+   "Trucks work hard!"
+  ],
+  "vocab": [
+   {
+    "word": "digger",
+    "meaning_ko": "굴착기"
+   },
+   {
+    "word": "digs",
+    "meaning_ko": "파다"
+   },
+   {
+    "word": "carries",
+    "meaning_ko": "나르다"
+   },
+   {
+    "word": "dirt",
+    "meaning_ko": "흙"
+   },
+   {
+    "word": "crane",
+    "meaning_ko": "크레인"
+   },
+   {
+    "word": "lifts",
+    "meaning_ko": "들어 올리다"
+   },
+   {
+    "word": "trash",
+    "meaning_ko": "쓰레기"
+   },
+   {
+    "word": "pulls",
+    "meaning_ko": "끌다"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'digger'의 뜻은?",
+    "options": [
+     "굴착기",
+     "파다",
+     "나르다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'digs'의 뜻은?",
+    "options": [
+     "크레인",
+     "파다",
+     "들어 올리다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'carries'의 뜻은?",
+    "options": [
+     "끌다",
+     "굴착기",
+     "나르다"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'dirt'의 뜻은?",
+    "options": [
+     "흙",
+     "나르다",
+     "크레인"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'crane'의 뜻은?",
+    "options": [
+     "쓰레기",
+     "크레인",
+     "끌다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'lifts'의 뜻은?",
+    "options": [
+     "파다",
+     "나르다",
+     "들어 올리다"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "가장 멋지다고 생각하는 트럭은 무엇인가요?",
+   "우리 동네에서 본 트럭은 어떤 일을 하고 있었나요?"
+  ],
+  "words": 33,
+  "answer": [
+   "trucks that work",
+   "A digger digs.",
+   "A crane lifts things up.",
+   "A garbage truck picks up trash.",
+   "trucks at work",
+   "a digger digs and a dump truck carries dirt",
+   "a crane lifts and a mixer turns",
+   "a tow truck pulls a car",
+   "every truck has a job"
+  ],
+  "topic": "Machines & Tools",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-025",
+  "level": 1,
+  "title": "Hello, Snowman",
+  "motif": "snow",
+  "genre": "fiction",
+  "focus": "반복 문장: They put on ___. (만드는 순서)",
+  "summary_ko": "레오와 릴리가 눈사람을 만들어요. 큰 공과 작은 공을 굴리고 눈, 당근 코, 모자를 붙이니 멋진 눈사람이 완성돼요.",
+  "pages": [
+   "Leo and Lily make a snowman.",
+   "They roll a big ball.",
+   "They roll a small ball.",
+   "They put on two eyes.",
+   "They put on a carrot nose.",
+   "They put on a hat.",
+   "Hello, Snowman!"
+  ],
+  "vocab": [
+   {
+    "word": "snowman",
+    "meaning_ko": "눈사람"
+   },
+   {
+    "word": "make",
+    "meaning_ko": "만들다"
+   },
+   {
+    "word": "roll",
+    "meaning_ko": "굴리다"
+   },
+   {
+    "word": "ball",
+    "meaning_ko": "공"
+   },
+   {
+    "word": "eyes",
+    "meaning_ko": "눈"
+   },
+   {
+    "word": "carrot",
+    "meaning_ko": "당근"
+   },
+   {
+    "word": "nose",
+    "meaning_ko": "코"
+   },
+   {
+    "word": "hat",
+    "meaning_ko": "모자"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'snowman'의 뜻은?",
+    "options": [
+     "눈사람",
+     "만들다",
+     "굴리다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'make'의 뜻은?",
+    "options": [
+     "눈",
+     "만들다",
+     "당근"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'roll'의 뜻은?",
+    "options": [
+     "모자",
+     "눈사람",
+     "굴리다"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'ball'의 뜻은?",
+    "options": [
+     "공",
+     "굴리다",
+     "눈"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'eyes'의 뜻은?",
+    "options": [
+     "코",
+     "눈",
+     "모자"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'carrot'의 뜻은?",
+    "options": [
+     "만들다",
+     "굴리다",
+     "당근"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "눈사람을 만들어 본 적이 있나요?",
+   "내가 만든 눈사람에게는 무엇을 달아 주고 싶나요?"
+  ],
+  "words": 34,
+  "answer": [
+   "Leo, Lily",
+   "outside on a snowy day",
+   "Leo and Lily wanted to make a snowman.",
+   "They rolled two balls and put on eyes, a nose and a hat.",
+   "making a snowman",
+   "Leo and Lily make a snowman",
+   "they roll a big ball and a small ball",
+   "they put on a carrot nose and a hat",
+   "fun because the snowman looks happy"
+  ],
+  "topic": "Seasons & Weather",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-026",
+  "level": 1,
+  "title": "Noah Is Brave",
+  "motif": "house",
+  "genre": "fiction",
+  "focus": "짧은 이야기: 무서운 마음 이겨 내기 (scared, brave)",
+  "summary_ko": "노아는 병원에서 주사를 맞아야 해서 무서워요. 아빠 손을 잡고 숨을 크게 쉬자 금방 끝나고, 의사 선생님이 용감하다며 스티커를 줘요.",
+  "pages": [
+   "Noah has to get a shot.",
+   "Noah is scared.",
+   "Dad holds his hand.",
+   "\"Take a big breath,\" says Dad.",
+   "One, two, three!",
+   "It is over!",
+   "The doctor gives Noah a sticker.",
+   "\"You are brave!\""
+  ],
+  "vocab": [
+   {
+    "word": "shot",
+    "meaning_ko": "주사"
+   },
+   {
+    "word": "scared",
+    "meaning_ko": "무서워하는"
+   },
+   {
+    "word": "holds",
+    "meaning_ko": "잡다"
+   },
+   {
+    "word": "hand",
+    "meaning_ko": "손"
+   },
+   {
+    "word": "breath",
+    "meaning_ko": "숨"
+   },
+   {
+    "word": "doctor",
+    "meaning_ko": "의사"
+   },
+   {
+    "word": "sticker",
+    "meaning_ko": "스티커"
+   },
+   {
+    "word": "brave",
+    "meaning_ko": "용감한"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'shot'의 뜻은?",
+    "options": [
+     "주사",
+     "무서워하는",
+     "잡다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'scared'의 뜻은?",
+    "options": [
+     "숨",
+     "무서워하는",
+     "의사"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'holds'의 뜻은?",
+    "options": [
+     "용감한",
+     "주사",
+     "잡다"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'hand'의 뜻은?",
+    "options": [
+     "손",
+     "잡다",
+     "숨"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'breath'의 뜻은?",
+    "options": [
+     "스티커",
+     "숨",
+     "용감한"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'doctor'의 뜻은?",
+    "options": [
+     "무서워하는",
+     "잡다",
+     "의사"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "노아는 무서운 마음을 어떻게 이겨 냈나요?",
+   "무서웠지만 용기를 낸 적이 있나요?"
+  ],
+  "words": 34,
+  "answer": [
+   "Noah, Dad, the doctor",
+   "at the doctor's office",
+   "Noah was scared to get a shot.",
+   "Dad held his hand, and Noah took a big breath.",
+   "Noah at the doctor",
+   "Noah is scared of the shot",
+   "Dad holds his hand",
+   "Noah gets a sticker for being brave",
+   "good because Noah was brave"
+  ],
+  "topic": "Health & Body",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-027",
+  "level": 1,
+  "title": "The Big Box",
+  "motif": "robot",
+  "genre": "fiction",
+  "focus": "반복 문장: The box is a ___. (상상 놀이)",
+  "summary_ko": "미아는 커다란 상자 하나로 놀아요. 상자는 자동차가 되고, 배가 되고, 로켓이 되고, 마지막에는 집이 돼요.",
+  "pages": [
+   "Mia has a big box.",
+   "The box is a car. Beep, beep!",
+   "The box is a boat. Row, row!",
+   "The box is a rocket. Zoom!",
+   "The box is a house.",
+   "Mia naps in the box."
+  ],
+  "vocab": [
+   {
+    "word": "big",
+    "meaning_ko": "큰"
+   },
+   {
+    "word": "box",
+    "meaning_ko": "상자"
+   },
+   {
+    "word": "car",
+    "meaning_ko": "자동차"
+   },
+   {
+    "word": "boat",
+    "meaning_ko": "배"
+   },
+   {
+    "word": "rocket",
+    "meaning_ko": "로켓"
+   },
+   {
+    "word": "house",
+    "meaning_ko": "집"
+   },
+   {
+    "word": "naps",
+    "meaning_ko": "낮잠을 자다"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'big'의 뜻은?",
+    "options": [
+     "큰",
+     "상자",
+     "자동차"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'box'의 뜻은?",
+    "options": [
+     "로켓",
+     "상자",
+     "집"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'car'의 뜻은?",
+    "options": [
+     "큰",
+     "상자",
+     "자동차"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'boat'의 뜻은?",
+    "options": [
+     "배",
+     "로켓",
+     "집"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'rocket'의 뜻은?",
+    "options": [
+     "큰",
+     "로켓",
+     "상자"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'house'의 뜻은?",
+    "options": [
+     "배",
+     "로켓",
+     "집"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "상자로 무엇을 만들어 보고 싶나요?",
+   "미아는 왜 상자 안에서 낮잠을 잤을까요?"
+  ],
+  "words": 35,
+  "answer": [
+   "Mia",
+   "at home with a big box",
+   "Mia had only a big box to play with.",
+   "Mia made the box a car, a boat, a rocket and a house.",
+   "Mia and her big box",
+   "Mia has a big box",
+   "the box is a car, a boat and a rocket",
+   "Mia naps in the box house",
+   "fun because one box can be many things"
+  ],
+  "topic": "Fun Adventures",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-028",
+  "level": 1,
+  "title": "Where Is My Hat?",
+  "motif": "house",
+  "genre": "fiction",
+  "focus": "반복 문장: It is not in/on/under the ___. (위치 낱말)",
+  "summary_ko": "벤은 모자를 찾아 상자 안, 침대 위, 의자 밑, 가방 속을 살펴요. 모자는 바로 아빠 머리 위에 있었어요!",
+  "pages": [
+   "Where is my hat?",
+   "It is not in the box.",
+   "It is not on the bed.",
+   "It is not under the chair.",
+   "It is not in the bag.",
+   "Here it is!",
+   "It is on Dad!"
+  ],
+  "vocab": [
+   {
+    "word": "hat",
+    "meaning_ko": "모자"
+   },
+   {
+    "word": "where",
+    "meaning_ko": "어디에"
+   },
+   {
+    "word": "box",
+    "meaning_ko": "상자"
+   },
+   {
+    "word": "bed",
+    "meaning_ko": "침대"
+   },
+   {
+    "word": "under",
+    "meaning_ko": "~ 아래에"
+   },
+   {
+    "word": "chair",
+    "meaning_ko": "의자"
+   },
+   {
+    "word": "bag",
+    "meaning_ko": "가방"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'hat'의 뜻은?",
+    "options": [
+     "모자",
+     "어디에",
+     "상자"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'where'의 뜻은?",
+    "options": [
+     "~ 아래에",
+     "어디에",
+     "의자"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'box'의 뜻은?",
+    "options": [
+     "모자",
+     "어디에",
+     "상자"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'bed'의 뜻은?",
+    "options": [
+     "침대",
+     "~ 아래에",
+     "의자"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'under'의 뜻은?",
+    "options": [
+     "모자",
+     "~ 아래에",
+     "어디에"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'chair'의 뜻은?",
+    "options": [
+     "침대",
+     "~ 아래에",
+     "의자"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "물건을 잃어버린 적이 있나요? 어디에서 찾았나요?",
+   "아빠는 왜 모자를 쓰고 있었을까요?"
+  ],
+  "words": 35,
+  "answer": [
+   "Ben, Dad",
+   "at home",
+   "Ben could not find his hat.",
+   "Ben found his hat on Dad's head.",
+   "Ben looking for his hat",
+   "Ben asks where his hat is",
+   "it is not in the box or on the bed",
+   "the hat is on Dad",
+   "funny because Dad had the hat"
+  ],
+  "topic": "Family and Me",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-029",
+  "level": 1,
+  "title": "Dumplings with Grandma",
+  "motif": "house",
+  "genre": "fiction",
+  "focus": "짧은 이야기: 설날 만두 빚기 (fold, try again)",
+  "summary_ko": "설날에 민지는 할머니와 만두를 빚어요. 처음엔 만두가 터지지만, 천천히 다시 해 보니 하트 모양 만두가 완성돼요.",
+  "pages": [
+   "It is New Year's Day.",
+   "Minji and Grandma make dumplings.",
+   "Grandma folds a dumpling.",
+   "Minji folds one too. Oops! It falls apart.",
+   "\"Go slowly,\" says Grandma.",
+   "Minji tries again.",
+   "Look! It is a heart dumpling!"
+  ],
+  "vocab": [
+   {
+    "word": "day",
+    "meaning_ko": "날"
+   },
+   {
+    "word": "dumplings",
+    "meaning_ko": "만두"
+   },
+   {
+    "word": "grandma",
+    "meaning_ko": "할머니"
+   },
+   {
+    "word": "folds",
+    "meaning_ko": "접다"
+   },
+   {
+    "word": "falls",
+    "meaning_ko": "무너지다, 떨어지다"
+   },
+   {
+    "word": "slowly",
+    "meaning_ko": "천천히"
+   },
+   {
+    "word": "tries",
+    "meaning_ko": "해 보다"
+   },
+   {
+    "word": "heart",
+    "meaning_ko": "하트, 마음"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'day'의 뜻은?",
+    "options": [
+     "날",
+     "만두",
+     "할머니"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'dumplings'의 뜻은?",
+    "options": [
+     "무너지다, 떨어지다",
+     "만두",
+     "천천히"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'grandma'의 뜻은?",
+    "options": [
+     "하트, 마음",
+     "날",
+     "할머니"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'folds'의 뜻은?",
+    "options": [
+     "접다",
+     "할머니",
+     "무너지다, 떨어지다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'falls'의 뜻은?",
+    "options": [
+     "해 보다",
+     "무너지다, 떨어지다",
+     "하트, 마음"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'slowly'의 뜻은?",
+    "options": [
+     "만두",
+     "할머니",
+     "천천히"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "설날에 우리 가족은 어떤 음식을 먹나요?",
+   "처음엔 잘 안 되던 일을 다시 해서 성공한 적이 있나요?"
+  ],
+  "words": 35,
+  "answer": [
+   "Minji, Grandma",
+   "at Grandma's house on New Year's Day",
+   "Minji's first dumpling fell apart.",
+   "Minji went slowly, tried again and made a heart dumpling.",
+   "making dumplings for New Year",
+   "Minji and Grandma make dumplings",
+   "Minji's dumpling falls apart",
+   "Minji makes a heart dumpling",
+   "warm because they cooked together"
+  ],
+  "topic": "World & Culture",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-030",
+  "level": 1,
+  "title": "All About Apples",
+  "motif": "tree",
+  "genre": "nonfiction",
+  "focus": "반복 문장: Apples can be ___. / We can make ___.",
+  "summary_ko": "사과는 나무에서 자라요. 빨간 사과, 초록 사과, 노란 사과가 있고 안에는 씨가 있어요. 사과로 주스와 파이를 만들 수 있어요.",
+  "pages": [
+   "Apples grow on trees.",
+   "Apples can be red.",
+   "Apples can be green.",
+   "Apples can be yellow.",
+   "An apple has seeds inside.",
+   "We can make apple juice.",
+   "We can make apple pie.",
+   "Apples are good to eat!"
+  ],
+  "vocab": [
+   {
+    "word": "apples",
+    "meaning_ko": "사과들"
+   },
+   {
+    "word": "grow",
+    "meaning_ko": "자라다"
+   },
+   {
+    "word": "trees",
+    "meaning_ko": "나무들"
+   },
+   {
+    "word": "red",
+    "meaning_ko": "빨간"
+   },
+   {
+    "word": "green",
+    "meaning_ko": "초록색의"
+   },
+   {
+    "word": "yellow",
+    "meaning_ko": "노란"
+   },
+   {
+    "word": "seeds",
+    "meaning_ko": "씨앗들"
+   },
+   {
+    "word": "juice",
+    "meaning_ko": "주스"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'apples'의 뜻은?",
+    "options": [
+     "사과들",
+     "자라다",
+     "나무들"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'grow'의 뜻은?",
+    "options": [
+     "초록색의",
+     "자라다",
+     "노란"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'trees'의 뜻은?",
+    "options": [
+     "주스",
+     "사과들",
+     "나무들"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'red'의 뜻은?",
+    "options": [
+     "빨간",
+     "나무들",
+     "초록색의"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'green'의 뜻은?",
+    "options": [
+     "씨앗들",
+     "초록색의",
+     "주스"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'yellow'의 뜻은?",
+    "options": [
+     "자라다",
+     "나무들",
+     "노란"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "나는 어떤 색 사과를 좋아하나요?",
+   "사과로 만들 수 있는 음식을 더 말해 보세요."
+  ],
+  "words": 36,
+  "answer": [
+   "apples",
+   "Apples grow on trees.",
+   "Apples can be red, green or yellow.",
+   "We can make juice and pie with apples.",
+   "all about apples",
+   "apples grow on trees",
+   "apples can be red, green or yellow",
+   "we can make apple juice and pie",
+   "an apple has seeds inside"
+  ],
+  "topic": "Cooking & Food",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-031",
+  "level": 1,
+  "title": "A Rainy Picnic",
+  "motif": "rain",
+  "genre": "fiction",
+  "focus": "짧은 이야기: 계획이 바뀌었을 때 (picnic, rain, inside)",
+  "summary_ko": "가족이 공원으로 소풍을 가려는데 비가 와요. 아빠가 거실 바닥에 담요를 깔아서 집 안에서 소풍을 즐겨요.",
+  "pages": [
+   "We want to have a picnic.",
+   "Mom makes sandwiches.",
+   "I get the blanket.",
+   "Oh no! It is raining.",
+   "We cannot go to the park.",
+   "Dad puts the blanket on the floor.",
+   "We have a picnic inside!"
+  ],
+  "vocab": [
+   {
+    "word": "picnic",
+    "meaning_ko": "소풍"
+   },
+   {
+    "word": "sandwiches",
+    "meaning_ko": "샌드위치들"
+   },
+   {
+    "word": "blanket",
+    "meaning_ko": "담요"
+   },
+   {
+    "word": "raining",
+    "meaning_ko": "비가 오는"
+   },
+   {
+    "word": "park",
+    "meaning_ko": "공원"
+   },
+   {
+    "word": "floor",
+    "meaning_ko": "바닥"
+   },
+   {
+    "word": "inside",
+    "meaning_ko": "안에서"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'picnic'의 뜻은?",
+    "options": [
+     "소풍",
+     "샌드위치들",
+     "담요"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'sandwiches'의 뜻은?",
+    "options": [
+     "공원",
+     "샌드위치들",
+     "바닥"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'blanket'의 뜻은?",
+    "options": [
+     "소풍",
+     "샌드위치들",
+     "담요"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'raining'의 뜻은?",
+    "options": [
+     "비가 오는",
+     "공원",
+     "바닥"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'park'의 뜻은?",
+    "options": [
+     "소풍",
+     "공원",
+     "샌드위치들"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'floor'의 뜻은?",
+    "options": [
+     "비가 오는",
+     "공원",
+     "바닥"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "비가 와서 계획이 바뀐 적이 있나요?",
+   "집 안에서 할 수 있는 재미있는 놀이는 무엇인가요?"
+  ],
+  "words": 36,
+  "answer": [
+   "a girl, Mom, Dad",
+   "at home on a rainy day",
+   "It was raining, so the family could not go to the park.",
+   "Dad put the blanket on the floor, and they had a picnic inside.",
+   "a picnic on a rainy day",
+   "the family wants to have a picnic",
+   "it is raining and they cannot go to the park",
+   "they have a picnic inside",
+   "happy because Dad had a good idea"
+  ],
+  "topic": "Seasons & Weather",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-032",
+  "level": 1,
+  "title": "The Lemonade Stand",
+  "motif": "sun",
+  "genre": "fiction",
+  "focus": "짧은 이야기: 문제를 고쳐 나가기 (sour, sugar)",
+  "summary_ko": "미아와 레오가 레모네이드를 만들어 팔아요. 첫 잔은 너무 시었지만, 설탕을 넣자 딱 알맞은 맛이 되어 모두 팔려요.",
+  "pages": [
+   "Mia and Leo make lemonade.",
+   "Mr. Park gets a cup.",
+   "\"It is too sour!\" he says.",
+   "Mia and Leo add sugar.",
+   "Mr. Park gets a new cup.",
+   "\"Yum! It is just right!\"",
+   "Now they can sell it all."
+  ],
+  "vocab": [
+   {
+    "word": "lemonade",
+    "meaning_ko": "레모네이드"
+   },
+   {
+    "word": "cup",
+    "meaning_ko": "컵"
+   },
+   {
+    "word": "sour",
+    "meaning_ko": "신"
+   },
+   {
+    "word": "add",
+    "meaning_ko": "더하다, 넣다"
+   },
+   {
+    "word": "sugar",
+    "meaning_ko": "설탕"
+   },
+   {
+    "word": "new",
+    "meaning_ko": "새로운"
+   },
+   {
+    "word": "right",
+    "meaning_ko": "알맞은"
+   },
+   {
+    "word": "sell",
+    "meaning_ko": "팔다"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'lemonade'의 뜻은?",
+    "options": [
+     "레모네이드",
+     "컵",
+     "신"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'cup'의 뜻은?",
+    "options": [
+     "설탕",
+     "컵",
+     "새로운"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'sour'의 뜻은?",
+    "options": [
+     "팔다",
+     "레모네이드",
+     "신"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'add'의 뜻은?",
+    "options": [
+     "더하다, 넣다",
+     "신",
+     "설탕"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'sugar'의 뜻은?",
+    "options": [
+     "알맞은",
+     "설탕",
+     "팔다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'new'의 뜻은?",
+    "options": [
+     "컵",
+     "신",
+     "새로운"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "레모네이드는 처음에 어떤 맛이었나요?",
+   "나라면 무엇을 만들어 팔고 싶나요?"
+  ],
+  "words": 38,
+  "answer": [
+   "Mia, Leo, Mr. Park",
+   "at a lemonade stand",
+   "Their lemonade was too sour.",
+   "They added sugar, and then it was just right.",
+   "Mia and Leo's lemonade",
+   "Mia and Leo make lemonade",
+   "it is too sour",
+   "they add sugar and sell it all",
+   "smart because they fixed the problem"
+  ],
+  "topic": "Everyday Life",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-033",
+  "level": 1,
+  "title": "The Kite in the Tree",
+  "motif": "kite",
+  "genre": "fiction",
+  "focus": "짧은 이야기: 친구와 힘을 합치기 (stuck, pull)",
+  "summary_ko": "오언의 연이 나무에 걸렸어요. 혼자 당겨서는 안 됐지만 친구 지아가 긴 막대를 가져와 연을 꺼내고, 둘은 함께 연을 날려요.",
+  "pages": [
+   "Owen has a red kite.",
+   "The wind takes it up, up, up!",
+   "Oh no! The kite is stuck in a tree.",
+   "Owen pulls and pulls.",
+   "Zia gets a long stick.",
+   "Pop! The kite comes down.",
+   "Owen and Zia fly it together."
+  ],
+  "vocab": [
+   {
+    "word": "kite",
+    "meaning_ko": "연"
+   },
+   {
+    "word": "wind",
+    "meaning_ko": "바람"
+   },
+   {
+    "word": "stuck",
+    "meaning_ko": "걸린, 끼인"
+   },
+   {
+    "word": "tree",
+    "meaning_ko": "나무"
+   },
+   {
+    "word": "pulls",
+    "meaning_ko": "당기다"
+   },
+   {
+    "word": "long",
+    "meaning_ko": "긴"
+   },
+   {
+    "word": "stick",
+    "meaning_ko": "막대기"
+   },
+   {
+    "word": "together",
+    "meaning_ko": "함께"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'kite'의 뜻은?",
+    "options": [
+     "연",
+     "바람",
+     "걸린, 끼인"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'wind'의 뜻은?",
+    "options": [
+     "당기다",
+     "바람",
+     "긴"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'stuck'의 뜻은?",
+    "options": [
+     "함께",
+     "연",
+     "걸린, 끼인"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'tree'의 뜻은?",
+    "options": [
+     "나무",
+     "걸린, 끼인",
+     "당기다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'pulls'의 뜻은?",
+    "options": [
+     "막대기",
+     "당기다",
+     "함께"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'long'의 뜻은?",
+    "options": [
+     "바람",
+     "걸린, 끼인",
+     "긴"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "연이 나무에 걸렸을 때 오언의 기분은 어땠을까요?",
+   "친구와 힘을 합쳐 해낸 일이 있나요?"
+  ],
+  "words": 41,
+  "answer": [
+   "Owen, Zia",
+   "on a windy day by a tree",
+   "Owen's kite got stuck in a tree.",
+   "Zia got a long stick, and the kite came down.",
+   "Owen's kite",
+   "the wind takes Owen's kite up",
+   "the kite is stuck in a tree",
+   "Zia helps and they fly it together",
+   "nice because friends help each other"
+  ],
+  "topic": "Fun Adventures",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-034",
+  "level": 1,
+  "title": "Bolt the Robot",
+  "motif": "robot",
+  "genre": "fiction",
+  "focus": "반복 문장: Bolt helps ___. What a mess!",
+  "summary_ko": "진이 만든 로봇 볼트가 침대 정리, 설거지, 고양이 밥 주기를 도와주지만 그때마다 엉망이 돼요. 마지막에 볼트가 책을 가져오자 진은 그게 최고의 도움이라고 해요.",
+  "pages": [
+   "Jin makes a robot. It is Bolt.",
+   "Bolt helps make the bed. What a mess!",
+   "Bolt helps wash the dishes. What a mess!",
+   "Bolt helps feed the cat. What a mess!",
+   "Then Bolt gets a book.",
+   "Jin reads the book to Bolt.",
+   "That is the best help!"
+  ],
+  "vocab": [
+   {
+    "word": "robot",
+    "meaning_ko": "로봇"
+   },
+   {
+    "word": "helps",
+    "meaning_ko": "돕다"
+   },
+   {
+    "word": "bed",
+    "meaning_ko": "침대"
+   },
+   {
+    "word": "mess",
+    "meaning_ko": "엉망"
+   },
+   {
+    "word": "dishes",
+    "meaning_ko": "접시들, 설거지거리"
+   },
+   {
+    "word": "feed",
+    "meaning_ko": "먹이를 주다"
+   },
+   {
+    "word": "book",
+    "meaning_ko": "책"
+   },
+   {
+    "word": "best",
+    "meaning_ko": "가장 좋은"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'robot'의 뜻은?",
+    "options": [
+     "로봇",
+     "돕다",
+     "침대"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'helps'의 뜻은?",
+    "options": [
+     "접시들, 설거지거리",
+     "돕다",
+     "먹이를 주다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'bed'의 뜻은?",
+    "options": [
+     "가장 좋은",
+     "로봇",
+     "침대"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'mess'의 뜻은?",
+    "options": [
+     "엉망",
+     "침대",
+     "접시들, 설거지거리"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'dishes'의 뜻은?",
+    "options": [
+     "책",
+     "접시들, 설거지거리",
+     "가장 좋은"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'feed'의 뜻은?",
+    "options": [
+     "돕다",
+     "침대",
+     "먹이를 주다"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "볼트가 도와줄 때마다 어떤 일이 생겼나요?",
+   "내가 로봇을 만든다면 무엇을 도와 달라고 하고 싶나요?"
+  ],
+  "words": 47,
+  "answer": [
+   "Jin, Bolt the robot",
+   "at Jin's house",
+   "Bolt wanted to help, but he made a mess every time.",
+   "Bolt brought a book, and Jin read it to him.",
+   "Jin and his robot Bolt",
+   "Jin makes a robot",
+   "Bolt helps but makes a mess",
+   "Jin reads a book to Bolt",
+   "funny because Bolt made a big mess"
+  ],
+  "topic": "Machines & Tools",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-035",
+  "level": 1,
+  "title": "Hop the Class Pet",
+  "motif": "rabbit",
+  "genre": "fiction",
+  "focus": "반복 문장: Is Hop ___? No. (위치 낱말)",
+  "summary_ko": "우리 반 토끼 홉이 우리에서 사라졌어요. 책상 밑, 책 뒤, 미술 상자를 찾아봐도 없었는데, 선생님 도시락 가방에서 당근을 먹고 있었어요.",
+  "pages": [
+   "Our class has a rabbit. His name is Hop.",
+   "Oh no! Hop is not in his cage.",
+   "Is Hop under the desk? No.",
+   "Is Hop behind the books? No.",
+   "Is Hop in the art box? No.",
+   "Ms. Lee opens her lunch bag.",
+   "Here is Hop! He likes her carrots!"
+  ],
+  "vocab": [
+   {
+    "word": "rabbit",
+    "meaning_ko": "토끼"
+   },
+   {
+    "word": "class",
+    "meaning_ko": "반, 학급"
+   },
+   {
+    "word": "cage",
+    "meaning_ko": "우리, 장"
+   },
+   {
+    "word": "under",
+    "meaning_ko": "~ 아래에"
+   },
+   {
+    "word": "desk",
+    "meaning_ko": "책상"
+   },
+   {
+    "word": "behind",
+    "meaning_ko": "~ 뒤에"
+   },
+   {
+    "word": "lunch",
+    "meaning_ko": "점심"
+   },
+   {
+    "word": "carrots",
+    "meaning_ko": "당근들"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'rabbit'의 뜻은?",
+    "options": [
+     "토끼",
+     "반, 학급",
+     "우리, 장"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'class'의 뜻은?",
+    "options": [
+     "책상",
+     "반, 학급",
+     "~ 뒤에"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'cage'의 뜻은?",
+    "options": [
+     "당근들",
+     "토끼",
+     "우리, 장"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'under'의 뜻은?",
+    "options": [
+     "~ 아래에",
+     "우리, 장",
+     "책상"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'desk'의 뜻은?",
+    "options": [
+     "점심",
+     "책상",
+     "당근들"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'behind'의 뜻은?",
+    "options": [
+     "반, 학급",
+     "우리, 장",
+     "~ 뒤에"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "홉은 왜 선생님 가방에 들어갔을까요?",
+   "반에서 동물을 키운다면 무엇을 조심해야 할까요?"
+  ],
+  "words": 49,
+  "answer": [
+   "the class, Hop the rabbit, Ms. Lee",
+   "in a classroom",
+   "Hop the rabbit was not in his cage.",
+   "They found Hop eating carrots in Ms. Lee's lunch bag.",
+   "Hop the class rabbit",
+   "Hop is not in his cage",
+   "they look under the desk and behind the books",
+   "Hop is in Ms. Lee's lunch bag",
+   "funny because Hop ate the carrots"
+  ],
+  "topic": "School & Friends",
+  "band": "DRA 1"
+ },
+ {
+  "id": "L1-036",
+  "level": 1,
+  "title": "Ben's Birthday",
+  "motif": "cake",
+  "genre": "fiction",
+  "focus": "짧은 이야기: 순서대로 일어나는 일 (birthday, cake, wish)",
+  "summary_ko": "오늘은 벤의 여섯 번째 생일이에요. 엄마는 케이크를 만들고 친구들이 와서 노래를 불러요. 벤은 소원을 빌고 촛불을 꺼요.",
+  "pages": [
+   "Today is Ben's birthday.",
+   "Mom makes a big cake.",
+   "Dad gets red balloons.",
+   "Ben's friends come to the party.",
+   "They sing a happy song.",
+   "Ben makes a wish.",
+   "He blows out six candles.",
+   "Everyone claps. Yay!"
+  ],
+  "vocab": [
+   {
+    "word": "birthday",
+    "meaning_ko": "생일"
+   },
+   {
+    "word": "cake",
+    "meaning_ko": "케이크"
+   },
+   {
+    "word": "balloons",
+    "meaning_ko": "풍선들"
+   },
+   {
+    "word": "party",
+    "meaning_ko": "파티"
+   },
+   {
+    "word": "sing",
+    "meaning_ko": "노래하다"
+   },
+   {
+    "word": "wish",
+    "meaning_ko": "소원"
+   },
+   {
+    "word": "candles",
+    "meaning_ko": "초들"
+   },
+   {
+    "word": "claps",
+    "meaning_ko": "손뼉을 치다"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'birthday'의 뜻은?",
+    "options": [
+     "생일",
+     "케이크",
+     "풍선들"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'cake'의 뜻은?",
+    "options": [
+     "노래하다",
+     "케이크",
+     "소원"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'balloons'의 뜻은?",
+    "options": [
+     "손뼉을 치다",
+     "생일",
+     "풍선들"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'party'의 뜻은?",
+    "options": [
+     "파티",
+     "풍선들",
+     "노래하다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'sing'의 뜻은?",
+    "options": [
+     "초들",
+     "노래하다",
+     "손뼉을 치다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'wish'의 뜻은?",
+    "options": [
+     "케이크",
+     "풍선들",
+     "소원"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "벤은 어떤 소원을 빌었을까요?",
+   "내 생일에 하고 싶은 일은 무엇인가요?"
+  ],
+  "words": 36,
+  "answer": [
+   "Ben, Mom, Dad, Ben's friends",
+   "at Ben's house on his birthday",
+   "Ben turned six and wanted a happy party.",
+   "His family and friends had a party and sang for him.",
+   "Ben's birthday party",
+   "Mom makes a big cake",
+   "Ben's friends sing a happy song",
+   "Ben blows out six candles",
+   "happy because everyone had fun"
+  ],
+  "topic": "Family and Me",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-037",
+  "level": 1,
+  "title": "The Lost Puppy",
+  "motif": "dog",
+  "genre": "fiction",
+  "focus": "반복 구조: It looks ___. Is Mom here? (장소 낱말)",
+  "summary_ko": "길을 잃은 강아지가 엄마를 찾아 공원, 연못, 나무 밑을 돌아다녀요. 마침내 엄마 개를 만나 기쁘게 달려가요.",
+  "pages": [
+   "A little puppy is lost.",
+   "It looks in the park.",
+   "Is Mom here? No.",
+   "It looks by the pond.",
+   "Is Mom here? No.",
+   "It looks under a big tree.",
+   "There is Mom!",
+   "The puppy runs to Mom. Woof, woof!"
+  ],
+  "vocab": [
+   {
+    "word": "puppy",
+    "meaning_ko": "강아지"
+   },
+   {
+    "word": "lost",
+    "meaning_ko": "길을 잃은"
+   },
+   {
+    "word": "looks",
+    "meaning_ko": "찾아보다"
+   },
+   {
+    "word": "park",
+    "meaning_ko": "공원"
+   },
+   {
+    "word": "pond",
+    "meaning_ko": "연못"
+   },
+   {
+    "word": "under",
+    "meaning_ko": "~ 아래에"
+   },
+   {
+    "word": "tree",
+    "meaning_ko": "나무"
+   },
+   {
+    "word": "runs",
+    "meaning_ko": "달리다"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'puppy'의 뜻은?",
+    "options": [
+     "강아지",
+     "길을 잃은",
+     "찾아보다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'lost'의 뜻은?",
+    "options": [
+     "연못",
+     "길을 잃은",
+     "~ 아래에"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'looks'의 뜻은?",
+    "options": [
+     "달리다",
+     "강아지",
+     "찾아보다"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'park'의 뜻은?",
+    "options": [
+     "공원",
+     "찾아보다",
+     "연못"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'pond'의 뜻은?",
+    "options": [
+     "나무",
+     "연못",
+     "달리다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'under'의 뜻은?",
+    "options": [
+     "길을 잃은",
+     "찾아보다",
+     "~ 아래에"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "강아지는 엄마를 어디어디에서 찾았나요?",
+   "길을 잃으면 어떻게 해야 할까요?"
+  ],
+  "words": 39,
+  "answer": [
+   "a little puppy, Mom",
+   "in a park",
+   "A little puppy was lost and could not find Mom.",
+   "The puppy looked and looked and found Mom under a tree.",
+   "a lost puppy",
+   "a little puppy is lost",
+   "it looks in the park and by the pond",
+   "it finds Mom under a big tree",
+   "happy because the puppy found Mom"
+  ],
+  "topic": "Animals",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-038",
+  "level": 1,
+  "title": "Kim's Seed",
+  "motif": "flower",
+  "genre": "fiction",
+  "focus": "짧은 이야기: 씨앗이 자라는 순서 (plant, water, grow)",
+  "summary_ko": "킴은 봄에 씨앗을 심고 물을 줘요. 햇볕을 받은 싹이 점점 자라고, 기다리던 어느 날 커다란 해바라기가 피어요.",
+  "pages": [
+   "Kim plants a seed.",
+   "She gives it water.",
+   "The sun is warm.",
+   "A little green plant comes up.",
+   "It gets bigger and bigger.",
+   "Kim waits and waits.",
+   "One day, Kim sees a big yellow flower.",
+   "\"Hello, sunflower!\" says Kim."
+  ],
+  "vocab": [
+   {
+    "word": "plants",
+    "meaning_ko": "심다"
+   },
+   {
+    "word": "seed",
+    "meaning_ko": "씨앗"
+   },
+   {
+    "word": "water",
+    "meaning_ko": "물"
+   },
+   {
+    "word": "warm",
+    "meaning_ko": "따뜻한"
+   },
+   {
+    "word": "plant",
+    "meaning_ko": "식물"
+   },
+   {
+    "word": "bigger",
+    "meaning_ko": "더 큰"
+   },
+   {
+    "word": "waits",
+    "meaning_ko": "기다리다"
+   },
+   {
+    "word": "sunflower",
+    "meaning_ko": "해바라기"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'plants'의 뜻은?",
+    "options": [
+     "심다",
+     "씨앗",
+     "물"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'seed'의 뜻은?",
+    "options": [
+     "식물",
+     "씨앗",
+     "더 큰"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'water'의 뜻은?",
+    "options": [
+     "해바라기",
+     "심다",
+     "물"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'warm'의 뜻은?",
+    "options": [
+     "따뜻한",
+     "물",
+     "식물"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'plant'의 뜻은?",
+    "options": [
+     "기다리다",
+     "식물",
+     "해바라기"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'bigger'의 뜻은?",
+    "options": [
+     "씨앗",
+     "물",
+     "더 큰"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "씨앗이 자라려면 무엇이 필요할까요?",
+   "내가 키워 보고 싶은 식물은 무엇인가요?"
+  ],
+  "words": 39,
+  "answer": [
+   "Kim",
+   "in a garden in spring",
+   "Kim planted a seed and had to wait for it to grow.",
+   "Kim gave it water, and it grew into a big sunflower.",
+   "how Kim's seed grows",
+   "Kim plants a seed and gives it water",
+   "a little green plant gets bigger",
+   "Kim sees a big yellow sunflower",
+   "how a seed grows into a flower"
+  ],
+  "topic": "Seasons & Weather",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-039",
+  "level": 1,
+  "title": "The Fire Truck",
+  "motif": "bus",
+  "genre": "nonfiction",
+  "focus": "정보책: 소방차의 생김새와 하는 일 (ladder, hose, siren)",
+  "summary_ko": "소방차는 크고 빨개요. 긴 사다리와 커다란 호스가 있고, 사이렌이 울리면 차들이 길을 비켜 줘요. 소방관은 소방차를 타고 우리를 지켜요.",
+  "pages": [
+   "This is a fire truck.",
+   "It is big and red.",
+   "It has a long ladder.",
+   "It has a big hose.",
+   "The siren goes wee-oo, wee-oo!",
+   "Cars move out of the way.",
+   "Firefighters ride in the truck.",
+   "They help keep us safe."
+  ],
+  "vocab": [
+   {
+    "word": "fire",
+    "meaning_ko": "불"
+   },
+   {
+    "word": "truck",
+    "meaning_ko": "트럭"
+   },
+   {
+    "word": "ladder",
+    "meaning_ko": "사다리"
+   },
+   {
+    "word": "hose",
+    "meaning_ko": "호스"
+   },
+   {
+    "word": "siren",
+    "meaning_ko": "사이렌"
+   },
+   {
+    "word": "move",
+    "meaning_ko": "움직이다, 비키다"
+   },
+   {
+    "word": "ride",
+    "meaning_ko": "타다"
+   },
+   {
+    "word": "safe",
+    "meaning_ko": "안전한"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'fire'의 뜻은?",
+    "options": [
+     "불",
+     "트럭",
+     "사다리"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'truck'의 뜻은?",
+    "options": [
+     "사이렌",
+     "트럭",
+     "움직이다, 비키다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'ladder'의 뜻은?",
+    "options": [
+     "안전한",
+     "불",
+     "사다리"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'hose'의 뜻은?",
+    "options": [
+     "호스",
+     "사다리",
+     "사이렌"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'siren'의 뜻은?",
+    "options": [
+     "타다",
+     "사이렌",
+     "안전한"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'move'의 뜻은?",
+    "options": [
+     "트럭",
+     "사다리",
+     "움직이다, 비키다"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "소방차 사이렌 소리를 들으면 어떻게 해야 할까요?",
+   "소방관에게 고맙다는 말을 해 보세요."
+  ],
+  "words": 41,
+  "answer": [
+   "the fire truck",
+   "A fire truck is big and red.",
+   "It has a long ladder and a big hose.",
+   "Firefighters ride in it to keep us safe.",
+   "fire trucks",
+   "a fire truck is big and red",
+   "it has a ladder, a hose and a siren",
+   "firefighters keep us safe",
+   "a fire truck helps people"
+  ],
+  "topic": "Machines & Tools",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-040",
+  "level": 1,
+  "title": "Busy Bees",
+  "motif": "flower",
+  "genre": "nonfiction",
+  "focus": "정보책: 꿀벌이 사는 법과 하는 일",
+  "summary_ko": "꿀벌은 벌집에서 살아요. 여왕벌은 알을 낳고, 일벌은 꽃에서 꿀을 가져와 꿀을 만들어요. 꿀벌이 옮기는 꽃가루는 식물이 열매를 맺게 도와요.",
+  "pages": [
+   "Bees live in a hive.",
+   "The queen bee lays eggs.",
+   "Worker bees go to flowers.",
+   "They drink nectar.",
+   "Bees make honey in the hive.",
+   "Bees carry pollen too.",
+   "Pollen helps plants make fruit.",
+   "Bees are small, but they help a lot!"
+  ],
+  "vocab": [
+   {
+    "word": "bees",
+    "meaning_ko": "벌들"
+   },
+   {
+    "word": "hive",
+    "meaning_ko": "벌집"
+   },
+   {
+    "word": "queen",
+    "meaning_ko": "여왕"
+   },
+   {
+    "word": "eggs",
+    "meaning_ko": "알들"
+   },
+   {
+    "word": "flowers",
+    "meaning_ko": "꽃들"
+   },
+   {
+    "word": "honey",
+    "meaning_ko": "꿀"
+   },
+   {
+    "word": "pollen",
+    "meaning_ko": "꽃가루"
+   },
+   {
+    "word": "fruit",
+    "meaning_ko": "열매, 과일"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'bees'의 뜻은?",
+    "options": [
+     "벌들",
+     "벌집",
+     "여왕"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'hive'의 뜻은?",
+    "options": [
+     "꽃들",
+     "벌집",
+     "꿀"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'queen'의 뜻은?",
+    "options": [
+     "열매, 과일",
+     "벌들",
+     "여왕"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'eggs'의 뜻은?",
+    "options": [
+     "알들",
+     "여왕",
+     "꽃들"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'flowers'의 뜻은?",
+    "options": [
+     "꽃가루",
+     "꽃들",
+     "열매, 과일"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'honey'의 뜻은?",
+    "options": [
+     "벌집",
+     "여왕",
+     "꿀"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "꿀벌이 우리에게 주는 도움은 무엇인가요?",
+   "꿀벌에 대해 새로 알게 된 사실을 말해 보세요."
+  ],
+  "words": 41,
+  "answer": [
+   "honeybees",
+   "Bees live in a hive.",
+   "Bees make honey in the hive.",
+   "Pollen helps plants make fruit.",
+   "busy bees",
+   "bees live in a hive with a queen",
+   "worker bees go to flowers and make honey",
+   "pollen helps plants make fruit",
+   "the queen bee lays eggs"
+  ],
+  "topic": "Animals",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-041",
+  "level": 1,
+  "title": "Why Do We Sleep?",
+  "motif": "moon",
+  "genre": "nonfiction",
+  "focus": "반복 문장: Sleep helps ___. (잠이 하는 일)",
+  "summary_ko": "잠은 우리 몸을 쉬게 하고, 자라게 하고, 뇌를 도와요. 잠을 못 자면 피곤해요. 자기 전에 책을 읽고 눈을 감아요.",
+  "pages": [
+   "We sleep at night.",
+   "Sleep helps our body rest.",
+   "Sleep helps us grow.",
+   "Sleep helps our brain.",
+   "If we do not sleep, we feel tired.",
+   "Kids need a lot of sleep.",
+   "Read a book before bed.",
+   "Then close your eyes. Good night!"
+  ],
+  "vocab": [
+   {
+    "word": "sleep",
+    "meaning_ko": "잠; 자다"
+   },
+   {
+    "word": "night",
+    "meaning_ko": "밤"
+   },
+   {
+    "word": "body",
+    "meaning_ko": "몸"
+   },
+   {
+    "word": "rest",
+    "meaning_ko": "쉬다"
+   },
+   {
+    "word": "grow",
+    "meaning_ko": "자라다"
+   },
+   {
+    "word": "brain",
+    "meaning_ko": "뇌"
+   },
+   {
+    "word": "tired",
+    "meaning_ko": "피곤한"
+   },
+   {
+    "word": "bed",
+    "meaning_ko": "침대"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'sleep'의 뜻은?",
+    "options": [
+     "잠; 자다",
+     "밤",
+     "몸"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'night'의 뜻은?",
+    "options": [
+     "자라다",
+     "밤",
+     "뇌"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'body'의 뜻은?",
+    "options": [
+     "침대",
+     "잠; 자다",
+     "몸"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'rest'의 뜻은?",
+    "options": [
+     "쉬다",
+     "몸",
+     "자라다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'grow'의 뜻은?",
+    "options": [
+     "피곤한",
+     "자라다",
+     "침대"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'brain'의 뜻은?",
+    "options": [
+     "밤",
+     "몸",
+     "뇌"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "나는 보통 몇 시에 잠자리에 드나요?",
+   "잠을 잘 자기 위해 할 수 있는 일을 말해 보세요."
+  ],
+  "words": 42,
+  "answer": [
+   "why we need sleep",
+   "Sleep helps our body rest.",
+   "Sleep helps us grow.",
+   "If we do not sleep, we feel tired.",
+   "sleep",
+   "we sleep at night",
+   "sleep helps us rest, grow and think",
+   "read a book before bed",
+   "kids need a lot of sleep"
+  ],
+  "topic": "Health & Body",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-042",
+  "level": 1,
+  "title": "Sports Day",
+  "motif": "ball",
+  "genre": "fiction",
+  "focus": "짧은 이야기: 친구를 돕는 마음 (run, jump, help)",
+  "summary_ko": "학교 운동회 날, 미나는 빨리 달리고 톰은 높이 뛰어요. 큰 달리기 시합에서 미나가 넘어지자 톰이 멈춰서 일으켜 주고 둘은 함께 결승선까지 달려요.",
+  "pages": [
+   "It is sports day at school.",
+   "Mina can run fast.",
+   "Tom can jump high.",
+   "Then it is the big race.",
+   "Mina and Tom run and run.",
+   "Oh no! Mina falls down!",
+   "Tom stops and helps her up.",
+   "They run to the end together."
+  ],
+  "vocab": [
+   {
+    "word": "sports",
+    "meaning_ko": "운동, 스포츠"
+   },
+   {
+    "word": "school",
+    "meaning_ko": "학교"
+   },
+   {
+    "word": "fast",
+    "meaning_ko": "빨리"
+   },
+   {
+    "word": "jump",
+    "meaning_ko": "뛰다"
+   },
+   {
+    "word": "high",
+    "meaning_ko": "높이"
+   },
+   {
+    "word": "race",
+    "meaning_ko": "달리기 시합"
+   },
+   {
+    "word": "falls",
+    "meaning_ko": "넘어지다"
+   },
+   {
+    "word": "together",
+    "meaning_ko": "함께"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'sports'의 뜻은?",
+    "options": [
+     "운동, 스포츠",
+     "학교",
+     "빨리"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'school'의 뜻은?",
+    "options": [
+     "높이",
+     "학교",
+     "달리기 시합"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'fast'의 뜻은?",
+    "options": [
+     "함께",
+     "운동, 스포츠",
+     "빨리"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'jump'의 뜻은?",
+    "options": [
+     "뛰다",
+     "빨리",
+     "높이"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'high'의 뜻은?",
+    "options": [
+     "넘어지다",
+     "높이",
+     "함께"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'race'의 뜻은?",
+    "options": [
+     "학교",
+     "빨리",
+     "달리기 시합"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "톰은 왜 달리기를 멈췄을까요?",
+   "친구를 도와준 적이 있나요?"
+  ],
+  "words": 43,
+  "answer": [
+   "Mina, Tom",
+   "at school on sports day",
+   "Mina fell down in the big race.",
+   "Tom stopped, helped her up and they ran together.",
+   "sports day at school",
+   "Mina runs fast and Tom jumps high",
+   "Mina falls down in the race",
+   "Tom helps her and they run together",
+   "kind because Tom helped his friend"
+  ],
+  "topic": "School & Friends",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-043",
+  "level": 1,
+  "title": "Healthy Me",
+  "motif": "ball",
+  "genre": "nonfiction",
+  "focus": "정보책: 건강을 지키는 습관 (eat, drink, sleep)",
+  "summary_ko": "건강해지려면 좋은 음식을 먹고, 물을 많이 마시고, 밖에서 놀고, 손을 씻고, 이를 닦고, 일찍 자야 해요.",
+  "pages": [
+   "I eat good food every day.",
+   "I drink lots of water.",
+   "I play outside in the sun.",
+   "I wash my hands before I eat.",
+   "I brush my teeth after I eat.",
+   "I go to bed early.",
+   "Now I am healthy, strong and happy!"
+  ],
+  "vocab": [
+   {
+    "word": "healthy",
+    "meaning_ko": "건강한"
+   },
+   {
+    "word": "food",
+    "meaning_ko": "음식"
+   },
+   {
+    "word": "drink",
+    "meaning_ko": "마시다"
+   },
+   {
+    "word": "outside",
+    "meaning_ko": "밖에서"
+   },
+   {
+    "word": "wash",
+    "meaning_ko": "씻다"
+   },
+   {
+    "word": "brush",
+    "meaning_ko": "닦다, 솔질하다"
+   },
+   {
+    "word": "teeth",
+    "meaning_ko": "이, 치아"
+   },
+   {
+    "word": "strong",
+    "meaning_ko": "튼튼한"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'healthy'의 뜻은?",
+    "options": [
+     "건강한",
+     "음식",
+     "마시다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'food'의 뜻은?",
+    "options": [
+     "씻다",
+     "음식",
+     "닦다, 솔질하다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'drink'의 뜻은?",
+    "options": [
+     "튼튼한",
+     "건강한",
+     "마시다"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'outside'의 뜻은?",
+    "options": [
+     "밖에서",
+     "마시다",
+     "씻다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'wash'의 뜻은?",
+    "options": [
+     "이, 치아",
+     "씻다",
+     "튼튼한"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'brush'의 뜻은?",
+    "options": [
+     "음식",
+     "마시다",
+     "닦다, 솔질하다"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "나는 건강을 위해 무엇을 하고 있나요?",
+   "더 건강해지려면 무엇을 바꾸면 좋을까요?"
+  ],
+  "words": 43,
+  "answer": [
+   "ways to stay healthy",
+   "I eat good food and drink lots of water.",
+   "I wash my hands and brush my teeth.",
+   "I play outside and go to bed early.",
+   "staying healthy",
+   "I eat good food and drink water",
+   "I wash my hands and brush my teeth",
+   "I go to bed early",
+   "good habits keep me strong"
+  ],
+  "topic": "Health & Body",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-044",
+  "level": 1,
+  "title": "Ava's Big Kick",
+  "motif": "ball",
+  "genre": "fiction",
+  "focus": "짧은 이야기: 연습으로 이루어 내기 (practice, goal)",
+  "summary_ko": "아바는 축구공을 찼지만 골을 놓쳐 속상해요. 코치님 말대로 매일 연습해서 경기 날 멋진 골을 넣고 친구들이 환호해요.",
+  "pages": [
+   "Ava plays soccer.",
+   "She kicks the ball. Oh no! She misses.",
+   "Ava is sad.",
+   "\"Practice every day,\" says Coach.",
+   "Ava kicks and kicks.",
+   "She gets better and better.",
+   "Then it is game day.",
+   "Ava kicks the ball. Goal!",
+   "Her team cheers for Ava!"
+  ],
+  "vocab": [
+   {
+    "word": "soccer",
+    "meaning_ko": "축구"
+   },
+   {
+    "word": "kicks",
+    "meaning_ko": "차다"
+   },
+   {
+    "word": "misses",
+    "meaning_ko": "놓치다"
+   },
+   {
+    "word": "sad",
+    "meaning_ko": "슬픈"
+   },
+   {
+    "word": "practice",
+    "meaning_ko": "연습하다"
+   },
+   {
+    "word": "better",
+    "meaning_ko": "더 잘하는"
+   },
+   {
+    "word": "goal",
+    "meaning_ko": "골"
+   },
+   {
+    "word": "cheers",
+    "meaning_ko": "환호하다"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'soccer'의 뜻은?",
+    "options": [
+     "축구",
+     "차다",
+     "놓치다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'kicks'의 뜻은?",
+    "options": [
+     "연습하다",
+     "차다",
+     "더 잘하는"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'misses'의 뜻은?",
+    "options": [
+     "환호하다",
+     "축구",
+     "놓치다"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'sad'의 뜻은?",
+    "options": [
+     "슬픈",
+     "놓치다",
+     "연습하다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'practice'의 뜻은?",
+    "options": [
+     "골",
+     "연습하다",
+     "환호하다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'better'의 뜻은?",
+    "options": [
+     "차다",
+     "놓치다",
+     "더 잘하는"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "아바는 골을 넣기 위해 어떤 노력을 했나요?",
+   "연습해서 더 잘하게 된 일이 있나요?"
+  ],
+  "words": 43,
+  "answer": [
+   "Ava, Coach, Ava's team",
+   "on a soccer field",
+   "Ava kicked the ball, but she missed.",
+   "Ava practiced every day and kicked a goal on game day.",
+   "Ava and soccer",
+   "Ava kicks the ball and misses",
+   "she practices every day",
+   "she kicks a goal on game day",
+   "great because practice helped Ava"
+  ],
+  "topic": "School & Friends",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-045",
+  "level": 1,
+  "title": "Shopping at the Market",
+  "motif": "cake",
+  "genre": "fiction",
+  "focus": "반복 문장: They get ___. (장보기 목록)",
+  "summary_ko": "레나와 아빠는 목록을 들고 시장에서 토마토, 빵, 생선을 사요. 집에 와서 보니 달걀을 잊었는데, 이웃 최 아주머니가 달걀을 가져다줘요.",
+  "pages": [
+   "Lena and Dad go to the market.",
+   "Lena has the list.",
+   "They get tomatoes.",
+   "They get bread.",
+   "They get fish.",
+   "At home, Dad looks in the bag.",
+   "\"Oh no! We forgot the eggs!\"",
+   "Mrs. Choi comes to the door.",
+   "She has eggs for them!"
+  ],
+  "vocab": [
+   {
+    "word": "market",
+    "meaning_ko": "시장"
+   },
+   {
+    "word": "list",
+    "meaning_ko": "목록"
+   },
+   {
+    "word": "tomatoes",
+    "meaning_ko": "토마토들"
+   },
+   {
+    "word": "bread",
+    "meaning_ko": "빵"
+   },
+   {
+    "word": "fish",
+    "meaning_ko": "생선"
+   },
+   {
+    "word": "bag",
+    "meaning_ko": "가방, 봉지"
+   },
+   {
+    "word": "forgot",
+    "meaning_ko": "잊어버렸다"
+   },
+   {
+    "word": "eggs",
+    "meaning_ko": "달걀들"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'market'의 뜻은?",
+    "options": [
+     "시장",
+     "목록",
+     "토마토들"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'list'의 뜻은?",
+    "options": [
+     "생선",
+     "목록",
+     "가방, 봉지"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'tomatoes'의 뜻은?",
+    "options": [
+     "달걀들",
+     "시장",
+     "토마토들"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'bread'의 뜻은?",
+    "options": [
+     "빵",
+     "토마토들",
+     "생선"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'fish'의 뜻은?",
+    "options": [
+     "잊어버렸다",
+     "생선",
+     "달걀들"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'bag'의 뜻은?",
+    "options": [
+     "목록",
+     "토마토들",
+     "가방, 봉지"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "레나와 아빠는 시장에서 무엇을 샀나요?",
+   "장을 볼 때 목록이 있으면 무엇이 좋을까요?"
+  ],
+  "words": 44,
+  "answer": [
+   "Lena, Dad, Mrs. Choi",
+   "at the market and at home",
+   "Lena and Dad forgot the eggs.",
+   "Mrs. Choi came to the door with eggs.",
+   "a trip to the market",
+   "Lena and Dad go to the market with a list",
+   "they forget the eggs",
+   "Mrs. Choi brings eggs",
+   "nice because the neighbor helped"
+  ],
+  "topic": "Everyday Life",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-046",
+  "level": 1,
+  "title": "Pancakes for Dad",
+  "motif": "cake",
+  "genre": "fiction",
+  "focus": "짧은 이야기: 요리 순서 (mix, cook, wake up)",
+  "summary_ko": "일요일 아침, 아빠가 자는 동안 에바와 엄마는 달걀, 우유, 밀가루를 섞어 팬케이크를 만들어요. 베리를 올려 아빠를 깨우자 아빠가 아주 기뻐해요.",
+  "pages": [
+   "It is Sunday. Dad is sleeping.",
+   "Eva and Mom make pancakes.",
+   "They mix eggs, milk and flour.",
+   "Mom cooks the pancakes in a pan.",
+   "Eva puts berries on top.",
+   "They take the pancakes to Dad.",
+   "\"Wake up, Dad!\" says Eva.",
+   "\"Yum! Thank you!\" says Dad."
+  ],
+  "vocab": [
+   {
+    "word": "pancakes",
+    "meaning_ko": "팬케이크"
+   },
+   {
+    "word": "sleeping",
+    "meaning_ko": "자고 있는"
+   },
+   {
+    "word": "mix",
+    "meaning_ko": "섞다"
+   },
+   {
+    "word": "flour",
+    "meaning_ko": "밀가루"
+   },
+   {
+    "word": "cooks",
+    "meaning_ko": "요리하다"
+   },
+   {
+    "word": "pan",
+    "meaning_ko": "프라이팬"
+   },
+   {
+    "word": "berries",
+    "meaning_ko": "베리, 산딸기류"
+   },
+   {
+    "word": "wake",
+    "meaning_ko": "깨다"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'pancakes'의 뜻은?",
+    "options": [
+     "팬케이크",
+     "자고 있는",
+     "섞다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'sleeping'의 뜻은?",
+    "options": [
+     "요리하다",
+     "자고 있는",
+     "프라이팬"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'mix'의 뜻은?",
+    "options": [
+     "깨다",
+     "팬케이크",
+     "섞다"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'flour'의 뜻은?",
+    "options": [
+     "밀가루",
+     "섞다",
+     "요리하다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'cooks'의 뜻은?",
+    "options": [
+     "베리, 산딸기류",
+     "요리하다",
+     "깨다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'pan'의 뜻은?",
+    "options": [
+     "자고 있는",
+     "섞다",
+     "프라이팬"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "팬케이크는 무엇으로 만드나요?",
+   "가족을 위해 해 주고 싶은 일은 무엇인가요?"
+  ],
+  "words": 45,
+  "answer": [
+   "Eva, Mom, Dad",
+   "in the kitchen on Sunday morning",
+   "Eva and Mom wanted to surprise Dad.",
+   "They made pancakes with berries and took them to Dad.",
+   "pancakes for Dad",
+   "Eva and Mom mix eggs, milk and flour",
+   "Mom cooks the pancakes and Eva adds berries",
+   "Dad wakes up and says thank you",
+   "sweet because Eva made a gift for Dad"
+  ],
+  "topic": "Cooking & Food",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-047",
+  "level": 1,
+  "title": "Sam's Little Boat",
+  "motif": "boat",
+  "genre": "fiction",
+  "focus": "반복 구조: It goes past a ___. (지나가는 곳)",
+  "summary_ko": "샘이 작은 배를 만들어 냇물에 띄워요. 배는 오리와 개구리를 지나 둥둥 떠내려가다가 큰 바위에 쿵 부딪혀 멈춰요.",
+  "pages": [
+   "Sam makes a little boat.",
+   "He puts it in the river.",
+   "The boat goes down the river.",
+   "It goes past a duck.",
+   "It goes past a frog.",
+   "Oh no! It goes to a big rock!",
+   "Bump! The boat stops.",
+   "Sam gets his boat. \"Good boat!\""
+  ],
+  "vocab": [
+   {
+    "word": "boat",
+    "meaning_ko": "배"
+   },
+   {
+    "word": "little",
+    "meaning_ko": "작은"
+   },
+   {
+    "word": "river",
+    "meaning_ko": "강, 냇물"
+   },
+   {
+    "word": "past",
+    "meaning_ko": "~을 지나서"
+   },
+   {
+    "word": "duck",
+    "meaning_ko": "오리"
+   },
+   {
+    "word": "frog",
+    "meaning_ko": "개구리"
+   },
+   {
+    "word": "rock",
+    "meaning_ko": "바위"
+   },
+   {
+    "word": "stops",
+    "meaning_ko": "멈추다"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'boat'의 뜻은?",
+    "options": [
+     "배",
+     "작은",
+     "강, 냇물"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'little'의 뜻은?",
+    "options": [
+     "오리",
+     "작은",
+     "개구리"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'river'의 뜻은?",
+    "options": [
+     "멈추다",
+     "배",
+     "강, 냇물"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'past'의 뜻은?",
+    "options": [
+     "~을 지나서",
+     "강, 냇물",
+     "오리"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'duck'의 뜻은?",
+    "options": [
+     "바위",
+     "오리",
+     "멈추다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'frog'의 뜻은?",
+    "options": [
+     "작은",
+     "강, 냇물",
+     "개구리"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "배는 무엇 무엇을 지나갔나요?",
+   "내가 배를 만든다면 무엇으로 만들고 싶나요?"
+  ],
+  "words": 45,
+  "answer": [
+   "Sam",
+   "by a river",
+   "Sam's little boat went down the river to a big rock.",
+   "The boat stopped at the rock, and Sam got it back.",
+   "Sam's little boat",
+   "Sam puts his boat in the river",
+   "the boat goes past a duck and a frog",
+   "the boat stops at a big rock",
+   "exciting because the boat went far"
+  ],
+  "topic": "Fun Adventures",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-048",
+  "level": 1,
+  "title": "At Night",
+  "motif": "moon",
+  "genre": "nonfiction",
+  "focus": "정보책: 밤에 볼 수 있는 것 (moon, stars, owls)",
+  "summary_ko": "밤이 되면 하늘이 어두워지고 달과 별이 보여요. 부엉이와 박쥐는 밤에 깨어나 움직이지만 우리는 잠을 자요.",
+  "pages": [
+   "At night, the sky is dark.",
+   "We can see the moon.",
+   "Some nights, the moon is round.",
+   "Some nights, it looks like a banana.",
+   "We can see stars too.",
+   "Owls wake up at night.",
+   "Bats fly at night.",
+   "But I go to sleep. Good night!"
+  ],
+  "vocab": [
+   {
+    "word": "night",
+    "meaning_ko": "밤"
+   },
+   {
+    "word": "sky",
+    "meaning_ko": "하늘"
+   },
+   {
+    "word": "dark",
+    "meaning_ko": "어두운"
+   },
+   {
+    "word": "moon",
+    "meaning_ko": "달"
+   },
+   {
+    "word": "round",
+    "meaning_ko": "둥근"
+   },
+   {
+    "word": "stars",
+    "meaning_ko": "별들"
+   },
+   {
+    "word": "owls",
+    "meaning_ko": "부엉이들"
+   },
+   {
+    "word": "bats",
+    "meaning_ko": "박쥐들"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'night'의 뜻은?",
+    "options": [
+     "밤",
+     "하늘",
+     "어두운"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'sky'의 뜻은?",
+    "options": [
+     "둥근",
+     "하늘",
+     "별들"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'dark'의 뜻은?",
+    "options": [
+     "박쥐들",
+     "밤",
+     "어두운"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'moon'의 뜻은?",
+    "options": [
+     "달",
+     "어두운",
+     "둥근"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'round'의 뜻은?",
+    "options": [
+     "부엉이들",
+     "둥근",
+     "박쥐들"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'stars'의 뜻은?",
+    "options": [
+     "하늘",
+     "어두운",
+     "별들"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "밤하늘에서 무엇을 본 적이 있나요?",
+   "밤에 깨어 있는 동물을 더 알고 있나요?"
+  ],
+  "words": 45,
+  "answer": [
+   "things we see at night",
+   "The sky is dark at night.",
+   "We can see the moon and the stars.",
+   "Owls and bats wake up at night.",
+   "the night",
+   "at night the sky is dark",
+   "we can see the moon and stars",
+   "owls and bats wake up but I sleep",
+   "the moon can look round or thin"
+  ],
+  "topic": "Everyday Life",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-049",
+  "level": 1,
+  "title": "Lily's New Shoes",
+  "motif": "house",
+  "genre": "fiction",
+  "focus": "짧은 이야기: 문제와 해결 (new, mud, jump over)",
+  "summary_ko": "릴리는 반짝이는 분홍 새 신발을 신고 공원에 가요. 진흙과 물웅덩이를 폴짝 뛰어넘어 신발은 깨끗하지만, 같이 간 강아지는 진흙투성이가 돼요.",
+  "pages": [
+   "Lily has new shoes.",
+   "They are pink and shiny.",
+   "She walks to the park with her dog.",
+   "Oh no! There is mud!",
+   "Lily jumps over the mud.",
+   "She jumps over a puddle too.",
+   "Her new shoes are still clean.",
+   "But her dog is very muddy!"
+  ],
+  "vocab": [
+   {
+    "word": "new",
+    "meaning_ko": "새로운"
+   },
+   {
+    "word": "shoes",
+    "meaning_ko": "신발"
+   },
+   {
+    "word": "pink",
+    "meaning_ko": "분홍색의"
+   },
+   {
+    "word": "shiny",
+    "meaning_ko": "반짝이는"
+   },
+   {
+    "word": "mud",
+    "meaning_ko": "진흙"
+   },
+   {
+    "word": "over",
+    "meaning_ko": "~ 위로 넘어"
+   },
+   {
+    "word": "clean",
+    "meaning_ko": "깨끗한"
+   },
+   {
+    "word": "muddy",
+    "meaning_ko": "진흙투성이의"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'new'의 뜻은?",
+    "options": [
+     "새로운",
+     "신발",
+     "분홍색의"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'shoes'의 뜻은?",
+    "options": [
+     "진흙",
+     "신발",
+     "~ 위로 넘어"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'pink'의 뜻은?",
+    "options": [
+     "진흙투성이의",
+     "새로운",
+     "분홍색의"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'shiny'의 뜻은?",
+    "options": [
+     "반짝이는",
+     "분홍색의",
+     "진흙"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'mud'의 뜻은?",
+    "options": [
+     "깨끗한",
+     "진흙",
+     "진흙투성이의"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'over'의 뜻은?",
+    "options": [
+     "신발",
+     "분홍색의",
+     "~ 위로 넘어"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "새 물건이 생기면 어떻게 아끼나요?",
+   "강아지가 진흙투성이가 된 것을 보고 릴리는 어떤 표정을 지었을까요?"
+  ],
+  "words": 45,
+  "answer": [
+   "Lily, her dog",
+   "on the way to the park",
+   "Lily did not want to get her new shoes dirty.",
+   "Lily jumped over the mud and the puddle.",
+   "Lily and her new shoes",
+   "Lily walks to the park in new shoes",
+   "she jumps over the mud and a puddle",
+   "her shoes are clean but her dog is muddy",
+   "funny because the dog got muddy"
+  ],
+  "topic": "Everyday Life",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-050",
+  "level": 1,
+  "title": "Our Class Garden",
+  "motif": "flower",
+  "genre": "fiction",
+  "focus": "짧은 이야기: 함께 키우고 나누기 (plant, fence, share)",
+  "summary_ko": "우리 반은 텃밭에 당근과 상추를 심어요. 토끼가 잎을 먹자 울타리를 만들어 지키고, 다 자란 채소로 수프를 만들고 토끼에게도 당근 하나를 줘요.",
+  "pages": [
+   "Our class plants a garden.",
+   "We plant carrots and lettuce.",
+   "We give them water.",
+   "Oh no! A rabbit eats the leaves!",
+   "We make a fence.",
+   "Now the plants can grow.",
+   "We pick the carrots.",
+   "We make soup for the class.",
+   "We give the rabbit one carrot!"
+  ],
+  "vocab": [
+   {
+    "word": "garden",
+    "meaning_ko": "정원, 텃밭"
+   },
+   {
+    "word": "carrots",
+    "meaning_ko": "당근들"
+   },
+   {
+    "word": "lettuce",
+    "meaning_ko": "상추"
+   },
+   {
+    "word": "water",
+    "meaning_ko": "물"
+   },
+   {
+    "word": "rabbit",
+    "meaning_ko": "토끼"
+   },
+   {
+    "word": "fence",
+    "meaning_ko": "울타리"
+   },
+   {
+    "word": "pick",
+    "meaning_ko": "따다, 캐다"
+   },
+   {
+    "word": "soup",
+    "meaning_ko": "수프"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'garden'의 뜻은?",
+    "options": [
+     "정원, 텃밭",
+     "당근들",
+     "상추"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'carrots'의 뜻은?",
+    "options": [
+     "토끼",
+     "당근들",
+     "울타리"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'lettuce'의 뜻은?",
+    "options": [
+     "수프",
+     "정원, 텃밭",
+     "상추"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'water'의 뜻은?",
+    "options": [
+     "물",
+     "상추",
+     "토끼"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'rabbit'의 뜻은?",
+    "options": [
+     "따다, 캐다",
+     "토끼",
+     "수프"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'fence'의 뜻은?",
+    "options": [
+     "당근들",
+     "상추",
+     "울타리"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "토끼가 잎을 먹었을 때 반 친구들은 어떻게 했나요?",
+   "왜 마지막에 토끼에게 당근을 주었을까요?"
+  ],
+  "words": 46,
+  "answer": [
+   "our class, a rabbit",
+   "in a garden at school",
+   "A rabbit was eating the leaves in the class garden.",
+   "The class made a fence, and the plants could grow.",
+   "our class garden",
+   "the class plants carrots and lettuce",
+   "a rabbit eats the leaves and they make a fence",
+   "they make soup and give the rabbit a carrot",
+   "kind because they shared with the rabbit"
+  ],
+  "topic": "School & Friends",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-051",
+  "level": 1,
+  "title": "Happy New Year!",
+  "motif": "map",
+  "genre": "nonfiction",
+  "focus": "정보책: 나라마다 다른 새해 풍습 (In ___, people ___.)",
+  "summary_ko": "한국에서는 할머니, 할아버지께 세배를 하고, 스페인에서는 포도 열두 알을 먹어요. 나라마다 새해를 맞는 방법이 달라요.",
+  "pages": [
+   "People all over the world say hello to the new year.",
+   "In Korea, kids bow to Grandma and Grandpa.",
+   "In China, people eat dumplings.",
+   "In the USA, people count down. 3, 2, 1!",
+   "In Spain, people eat twelve grapes.",
+   "In Brazil, people go to the beach.",
+   "Happy New Year to everyone!"
+  ],
+  "vocab": [
+   {
+    "word": "world",
+    "meaning_ko": "세계"
+   },
+   {
+    "word": "year",
+    "meaning_ko": "해, 년"
+   },
+   {
+    "word": "bow",
+    "meaning_ko": "절하다"
+   },
+   {
+    "word": "dumplings",
+    "meaning_ko": "만두"
+   },
+   {
+    "word": "count",
+    "meaning_ko": "세다"
+   },
+   {
+    "word": "grapes",
+    "meaning_ko": "포도"
+   },
+   {
+    "word": "beach",
+    "meaning_ko": "해변"
+   },
+   {
+    "word": "everyone",
+    "meaning_ko": "모든 사람"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'world'의 뜻은?",
+    "options": [
+     "세계",
+     "해, 년",
+     "절하다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'year'의 뜻은?",
+    "options": [
+     "세다",
+     "해, 년",
+     "포도"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'bow'의 뜻은?",
+    "options": [
+     "모든 사람",
+     "세계",
+     "절하다"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'dumplings'의 뜻은?",
+    "options": [
+     "만두",
+     "절하다",
+     "세다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'count'의 뜻은?",
+    "options": [
+     "해변",
+     "세다",
+     "모든 사람"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'grapes'의 뜻은?",
+    "options": [
+     "해, 년",
+     "절하다",
+     "포도"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "우리 가족은 새해에 무엇을 하나요?",
+   "책에 나온 풍습 중 해 보고 싶은 것은 무엇인가요?"
+  ],
+  "words": 48,
+  "answer": [
+   "New Year around the world",
+   "In Korea, kids bow to Grandma and Grandpa.",
+   "In China, people eat dumplings.",
+   "In Spain, people eat twelve grapes.",
+   "New Year in many countries",
+   "kids in Korea bow",
+   "people in Spain eat twelve grapes",
+   "people in Brazil go to the beach",
+   "people say hello to the new year in many ways"
+  ],
+  "topic": "World & Culture",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-052",
+  "level": 1,
+  "title": "What Does Wind Do?",
+  "motif": "kite",
+  "genre": "nonfiction",
+  "focus": "반복 문장: The wind can ___. (바람이 하는 일)",
+  "summary_ko": "바람은 눈에 보이지 않지만 연을 띄우고, 나뭇잎을 날리고, 배를 밀고, 씨앗을 옮기고, 빨래를 말리고, 풍차를 돌려요.",
+  "pages": [
+   "We cannot see the wind.",
+   "But the wind can lift a kite.",
+   "The wind can blow the leaves.",
+   "The wind can push a boat.",
+   "The wind can carry seeds.",
+   "The wind can dry the clothes.",
+   "The wind can turn a windmill.",
+   "What can the wind do for you?"
+  ],
+  "vocab": [
+   {
+    "word": "wind",
+    "meaning_ko": "바람"
+   },
+   {
+    "word": "lift",
+    "meaning_ko": "들어 올리다"
+   },
+   {
+    "word": "kite",
+    "meaning_ko": "연"
+   },
+   {
+    "word": "leaves",
+    "meaning_ko": "나뭇잎들"
+   },
+   {
+    "word": "push",
+    "meaning_ko": "밀다"
+   },
+   {
+    "word": "carry",
+    "meaning_ko": "옮기다"
+   },
+   {
+    "word": "seeds",
+    "meaning_ko": "씨앗들"
+   },
+   {
+    "word": "windmill",
+    "meaning_ko": "풍차"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'wind'의 뜻은?",
+    "options": [
+     "바람",
+     "들어 올리다",
+     "연"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'lift'의 뜻은?",
+    "options": [
+     "밀다",
+     "들어 올리다",
+     "옮기다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'kite'의 뜻은?",
+    "options": [
+     "풍차",
+     "바람",
+     "연"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'leaves'의 뜻은?",
+    "options": [
+     "나뭇잎들",
+     "연",
+     "밀다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'push'의 뜻은?",
+    "options": [
+     "씨앗들",
+     "밀다",
+     "풍차"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'carry'의 뜻은?",
+    "options": [
+     "들어 올리다",
+     "연",
+     "옮기다"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "오늘 바람이 무엇을 움직이는 것을 보았나요?",
+   "바람이 우리에게 도움이 되는 일을 말해 보세요."
+  ],
+  "words": 48,
+  "answer": [
+   "what wind does",
+   "The wind can lift a kite.",
+   "The wind can carry seeds.",
+   "The wind can turn a windmill.",
+   "the wind",
+   "we cannot see the wind",
+   "the wind can lift a kite and push a boat",
+   "the wind can turn a windmill",
+   "the wind can dry the clothes"
+  ],
+  "topic": "Seasons & Weather",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-053",
+  "level": 1,
+  "title": "Kai Goes to the Moon",
+  "motif": "star",
+  "genre": "fiction",
+  "focus": "짧은 이야기: 상상 속 우주여행 (rocket, moon, home)",
+  "summary_ko": "카이는 상자로 로켓을 만들어 상상 속 달나라로 떠나요. 별을 보고 달에서 높이 뛰고 파란 지구를 본 뒤, 저녁을 먹으러 집으로 돌아와요.",
+  "pages": [
+   "Kai makes a rocket from a box.",
+   "Three, two, one, blast off!",
+   "Kai goes up into space.",
+   "He sees the stars.",
+   "The rocket lands on the moon.",
+   "Kai jumps high on the moon.",
+   "He sees the Earth. It is blue.",
+   "Kai flies back home.",
+   "\"Dinner is ready!\" says Mom."
+  ],
+  "vocab": [
+   {
+    "word": "rocket",
+    "meaning_ko": "로켓"
+   },
+   {
+    "word": "box",
+    "meaning_ko": "상자"
+   },
+   {
+    "word": "space",
+    "meaning_ko": "우주"
+   },
+   {
+    "word": "stars",
+    "meaning_ko": "별들"
+   },
+   {
+    "word": "moon",
+    "meaning_ko": "달"
+   },
+   {
+    "word": "jumps",
+    "meaning_ko": "뛰다"
+   },
+   {
+    "word": "Earth",
+    "meaning_ko": "지구"
+   },
+   {
+    "word": "home",
+    "meaning_ko": "집"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'rocket'의 뜻은?",
+    "options": [
+     "로켓",
+     "상자",
+     "우주"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'box'의 뜻은?",
+    "options": [
+     "달",
+     "상자",
+     "뛰다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'space'의 뜻은?",
+    "options": [
+     "집",
+     "로켓",
+     "우주"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'stars'의 뜻은?",
+    "options": [
+     "별들",
+     "우주",
+     "달"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'moon'의 뜻은?",
+    "options": [
+     "지구",
+     "달",
+     "집"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'jumps'의 뜻은?",
+    "options": [
+     "상자",
+     "우주",
+     "뛰다"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "카이는 달에서 무엇을 했나요?",
+   "상상 여행을 떠난다면 어디에 가고 싶나요?"
+  ],
+  "words": 49,
+  "answer": [
+   "Kai, Mom",
+   "in Kai's room and on the moon",
+   "Kai went to the moon in his rocket, far from home.",
+   "Kai flew back home in time for dinner.",
+   "Kai's trip to the moon",
+   "Kai makes a rocket from a box",
+   "he jumps on the moon and sees the Earth",
+   "he flies home for dinner",
+   "exciting because Kai went to space"
+  ],
+  "topic": "Fun Adventures",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-054",
+  "level": 1,
+  "title": "The Hungry Bear",
+  "motif": "bear",
+  "genre": "fiction",
+  "focus": "반복 구조: No ___. He looks for ___. (찾는 순서)",
+  "summary_ko": "봄에 깨어난 곰은 배가 몹시 고파요. 물고기도 산딸기도 없어서 꿀을 찾았는데, 화가 난 벌들이 쫓아와 곰은 집으로 달아나요.",
+  "pages": [
+   "Bear wakes up in spring.",
+   "He is very hungry.",
+   "He looks for fish in the river. No fish.",
+   "He looks for berries on a bush. No berries.",
+   "He looks for honey in a tree.",
+   "There is honey! Yum!",
+   "Buzz, buzz! The bees are mad!",
+   "Bear runs back home. Ha, ha!"
+  ],
+  "vocab": [
+   {
+    "word": "bear",
+    "meaning_ko": "곰"
+   },
+   {
+    "word": "spring",
+    "meaning_ko": "봄"
+   },
+   {
+    "word": "hungry",
+    "meaning_ko": "배고픈"
+   },
+   {
+    "word": "fish",
+    "meaning_ko": "물고기"
+   },
+   {
+    "word": "berries",
+    "meaning_ko": "베리, 산딸기류"
+   },
+   {
+    "word": "honey",
+    "meaning_ko": "꿀"
+   },
+   {
+    "word": "bees",
+    "meaning_ko": "벌들"
+   },
+   {
+    "word": "mad",
+    "meaning_ko": "화난"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'bear'의 뜻은?",
+    "options": [
+     "곰",
+     "봄",
+     "배고픈"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'spring'의 뜻은?",
+    "options": [
+     "베리, 산딸기류",
+     "봄",
+     "꿀"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'hungry'의 뜻은?",
+    "options": [
+     "화난",
+     "곰",
+     "배고픈"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'fish'의 뜻은?",
+    "options": [
+     "물고기",
+     "배고픈",
+     "베리, 산딸기류"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'berries'의 뜻은?",
+    "options": [
+     "벌들",
+     "베리, 산딸기류",
+     "화난"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'honey'의 뜻은?",
+    "options": [
+     "봄",
+     "배고픈",
+     "꿀"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "곰은 무엇 무엇을 찾았나요?",
+   "벌들은 왜 화가 났을까요?"
+  ],
+  "words": 50,
+  "answer": [
+   "Bear, the bees",
+   "in the woods in spring",
+   "Bear woke up very hungry and looked for food.",
+   "He found honey, but the bees chased him home.",
+   "a hungry bear",
+   "Bear wakes up hungry in spring",
+   "he looks for fish and berries",
+   "the bees chase Bear home",
+   "funny because the bees were mad"
+  ],
+  "topic": "Animals",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-055",
+  "level": 1,
+  "title": "Owls at Night",
+  "motif": "bird",
+  "genre": "nonfiction",
+  "focus": "정보책: 밤에 깨어 있는 부엉이",
+  "summary_ko": "부엉이는 낮에 자고 밤에 깨어나요. 큰 눈으로 어둠 속에서도 잘 보고, 귀가 밝고, 소리 없이 날아서 날카로운 발톱으로 쥐를 잡아요.",
+  "pages": [
+   "Owls are birds.",
+   "Owls sleep in the day.",
+   "Owls wake up at night.",
+   "Owls have big eyes. They can see in the dark.",
+   "Owls can hear well.",
+   "Owls can turn their heads.",
+   "Owls fly with no sound.",
+   "Owls catch mice with sharp claws.",
+   "Hoo, hoo! Is an owl near you?"
+  ],
+  "vocab": [
+   {
+    "word": "owls",
+    "meaning_ko": "부엉이들"
+   },
+   {
+    "word": "night",
+    "meaning_ko": "밤"
+   },
+   {
+    "word": "eyes",
+    "meaning_ko": "눈"
+   },
+   {
+    "word": "dark",
+    "meaning_ko": "어둠"
+   },
+   {
+    "word": "hear",
+    "meaning_ko": "듣다"
+   },
+   {
+    "word": "turn",
+    "meaning_ko": "돌리다"
+   },
+   {
+    "word": "sharp",
+    "meaning_ko": "날카로운"
+   },
+   {
+    "word": "claws",
+    "meaning_ko": "발톱들"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'owls'의 뜻은?",
+    "options": [
+     "부엉이들",
+     "밤",
+     "눈"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'night'의 뜻은?",
+    "options": [
+     "듣다",
+     "밤",
+     "돌리다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'eyes'의 뜻은?",
+    "options": [
+     "발톱들",
+     "부엉이들",
+     "눈"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'dark'의 뜻은?",
+    "options": [
+     "어둠",
+     "눈",
+     "듣다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'hear'의 뜻은?",
+    "options": [
+     "날카로운",
+     "듣다",
+     "발톱들"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'turn'의 뜻은?",
+    "options": [
+     "밤",
+     "눈",
+     "돌리다"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "부엉이가 밤에 사냥을 잘하는 까닭은 무엇인가요?",
+   "부엉이에 대해 더 알고 싶은 것은 무엇인가요?"
+  ],
+  "words": 50,
+  "answer": [
+   "owls",
+   "Owls wake up at night.",
+   "Owls have big eyes and can see in the dark.",
+   "Owls catch mice with sharp claws.",
+   "owls at night",
+   "owls sleep in the day and wake up at night",
+   "owls see, hear and fly with no sound",
+   "owls catch mice with sharp claws",
+   "owls can turn their heads"
+  ],
+  "topic": "Animals",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-056",
+  "level": 1,
+  "title": "The Ant and the Grasshopper",
+  "motif": "bug",
+  "genre": "fiction",
+  "focus": "옛이야기(이솝 우화): 미리 준비하기 (summer, winter, ready)",
+  "summary_ko": "여름에 개미는 겨울에 먹을 음식을 모으고 베짱이는 노래하며 놀아요. 겨울이 되자 베짱이는 먹을 것이 없고, 개미가 음식을 나눠 줘요.",
+  "pages": [
+   "It is summer.",
+   "Ant works and works. She gets food.",
+   "Grasshopper sings and plays.",
+   "\"Come and play!\" he says.",
+   "\"I am getting ready for winter,\" says Ant.",
+   "Then winter comes. It is cold.",
+   "Grasshopper has no food.",
+   "Ant gives him some food.",
+   "\"Next time, I will get ready,\" he says."
+  ],
+  "vocab": [
+   {
+    "word": "summer",
+    "meaning_ko": "여름"
+   },
+   {
+    "word": "works",
+    "meaning_ko": "일하다"
+   },
+   {
+    "word": "food",
+    "meaning_ko": "음식"
+   },
+   {
+    "word": "sings",
+    "meaning_ko": "노래하다"
+   },
+   {
+    "word": "play",
+    "meaning_ko": "놀다"
+   },
+   {
+    "word": "winter",
+    "meaning_ko": "겨울"
+   },
+   {
+    "word": "cold",
+    "meaning_ko": "추운"
+   },
+   {
+    "word": "ready",
+    "meaning_ko": "준비된"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'summer'의 뜻은?",
+    "options": [
+     "여름",
+     "일하다",
+     "음식"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'works'의 뜻은?",
+    "options": [
+     "놀다",
+     "일하다",
+     "겨울"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'food'의 뜻은?",
+    "options": [
+     "준비된",
+     "여름",
+     "음식"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'sings'의 뜻은?",
+    "options": [
+     "노래하다",
+     "음식",
+     "놀다"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'play'의 뜻은?",
+    "options": [
+     "추운",
+     "놀다",
+     "준비된"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'winter'의 뜻은?",
+    "options": [
+     "일하다",
+     "음식",
+     "겨울"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "개미와 베짱이 중 누구처럼 지내고 싶나요? 왜 그런가요?",
+   "미리 준비해서 도움이 된 일이 있나요?"
+  ],
+  "words": 50,
+  "answer": [
+   "Ant, Grasshopper",
+   "in a field in summer and winter",
+   "Grasshopper had no food in winter.",
+   "Ant gave him some food, and he will get ready next time.",
+   "an ant and a grasshopper",
+   "Ant works and Grasshopper plays",
+   "winter comes and Grasshopper has no food",
+   "Ant gives him some food",
+   "it is good to get ready early"
+  ],
+  "topic": "Classic Tales",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-057",
+  "level": 1,
+  "title": "Theo's Train Ride",
+  "motif": "bus",
+  "genre": "fiction",
+  "focus": "짧은 이야기: 기차 여행에서 본 것 (window, tunnel)",
+  "summary_ko": "테오는 엄마와 기차를 타고 이모를 만나러 가요. 창밖으로 소와 강을 보고 어두운 터널을 지나다 잠이 들고, 도착하자 이모가 꼭 안아 줘요.",
+  "pages": [
+   "Theo and Mom get on a train.",
+   "Theo sits by the window.",
+   "Chug, chug! The train goes fast.",
+   "Theo sees cows on a farm.",
+   "He sees a long river.",
+   "The train goes in a dark tunnel.",
+   "Theo falls asleep.",
+   "\"We are here!\" says Mom.",
+   "Aunt Joy gives Theo a big hug."
+  ],
+  "vocab": [
+   {
+    "word": "train",
+    "meaning_ko": "기차"
+   },
+   {
+    "word": "window",
+    "meaning_ko": "창문"
+   },
+   {
+    "word": "fast",
+    "meaning_ko": "빨리"
+   },
+   {
+    "word": "cows",
+    "meaning_ko": "소들"
+   },
+   {
+    "word": "river",
+    "meaning_ko": "강"
+   },
+   {
+    "word": "tunnel",
+    "meaning_ko": "터널"
+   },
+   {
+    "word": "asleep",
+    "meaning_ko": "잠이 든"
+   },
+   {
+    "word": "hug",
+    "meaning_ko": "포옹"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'train'의 뜻은?",
+    "options": [
+     "기차",
+     "창문",
+     "빨리"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'window'의 뜻은?",
+    "options": [
+     "강",
+     "창문",
+     "터널"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'fast'의 뜻은?",
+    "options": [
+     "포옹",
+     "기차",
+     "빨리"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'cows'의 뜻은?",
+    "options": [
+     "소들",
+     "빨리",
+     "강"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'river'의 뜻은?",
+    "options": [
+     "잠이 든",
+     "강",
+     "포옹"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'tunnel'의 뜻은?",
+    "options": [
+     "창문",
+     "빨리",
+     "터널"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "테오는 기차 창밖으로 무엇을 보았나요?",
+   "기차를 타고 가 보고 싶은 곳은 어디인가요?"
+  ],
+  "words": 51,
+  "answer": [
+   "Theo, Mom, Aunt Joy",
+   "on a train",
+   "Theo and Mom took a long train ride to see Aunt Joy.",
+   "They got there, and Aunt Joy gave Theo a big hug.",
+   "Theo's train ride",
+   "Theo sits by the window on the train",
+   "he sees cows, a river and a tunnel",
+   "Aunt Joy gives Theo a big hug",
+   "fun because Theo saw many things"
+  ],
+  "topic": "Machines & Tools",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-058",
+  "level": 1,
+  "title": "Moving Day",
+  "motif": "house",
+  "genre": "fiction",
+  "focus": "짧은 이야기: 새로운 곳에 적응하기 (move, new friend)",
+  "summary_ko": "소라네 가족이 새 집으로 이사해요. 텅 빈 방에서 슬펐던 소라는 옆집 아이 맥스와 강아지를 만나 함께 놀고 새 집이 좋아져요.",
+  "pages": [
+   "Sora's family moves to a new house.",
+   "Sora is sad.",
+   "Her new room is empty.",
+   "Then she hears a dog.",
+   "A boy and a dog are in the yard.",
+   "\"Hi! I am Max,\" says the boy.",
+   "The dog licks Sora's hand.",
+   "Sora and Max play ball.",
+   "Now Sora likes her new house!"
+  ],
+  "vocab": [
+   {
+    "word": "family",
+    "meaning_ko": "가족"
+   },
+   {
+    "word": "moves",
+    "meaning_ko": "이사하다"
+   },
+   {
+    "word": "house",
+    "meaning_ko": "집"
+   },
+   {
+    "word": "sad",
+    "meaning_ko": "슬픈"
+   },
+   {
+    "word": "empty",
+    "meaning_ko": "텅 빈"
+   },
+   {
+    "word": "hears",
+    "meaning_ko": "듣다"
+   },
+   {
+    "word": "yard",
+    "meaning_ko": "마당"
+   },
+   {
+    "word": "ball",
+    "meaning_ko": "공"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'family'의 뜻은?",
+    "options": [
+     "가족",
+     "이사하다",
+     "집"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'moves'의 뜻은?",
+    "options": [
+     "텅 빈",
+     "이사하다",
+     "듣다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'house'의 뜻은?",
+    "options": [
+     "공",
+     "가족",
+     "집"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'sad'의 뜻은?",
+    "options": [
+     "슬픈",
+     "집",
+     "텅 빈"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'empty'의 뜻은?",
+    "options": [
+     "마당",
+     "텅 빈",
+     "공"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'hears'의 뜻은?",
+    "options": [
+     "이사하다",
+     "집",
+     "듣다"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "소라는 왜 처음에 슬펐나요?",
+   "새로운 곳에서 친구를 사귀려면 어떻게 하면 좋을까요?"
+  ],
+  "words": 52,
+  "answer": [
+   "Sora, Max, a dog",
+   "at Sora's new house",
+   "Sora moved to a new house and felt sad.",
+   "She met Max and his dog and played ball.",
+   "Sora's moving day",
+   "Sora's family moves to a new house",
+   "Sora is sad in her empty room",
+   "she meets Max and plays ball",
+   "happy because Sora made a friend"
+  ],
+  "topic": "Family and Me",
+  "band": "DRA 2"
+ },
+ {
+  "id": "L1-059",
+  "level": 1,
+  "title": "Who Took the Cookies?",
+  "motif": "dog",
+  "genre": "fiction",
+  "focus": "짧은 이야기: 단서를 따라가기 (crumbs, follow)",
+  "summary_ko": "엄마가 구운 쿠키가 접시에서 사라졌어요. 대니가 바닥의 부스러기를 따라가 보니, 소파 밑에서 강아지 버디가 쿠키를 먹고 있었어요.",
+  "pages": [
+   "Mom makes cookies.",
+   "She puts them on a plate.",
+   "Later, the plate is empty!",
+   "Who took the cookies?",
+   "Danny sees crumbs on the floor.",
+   "He follows the crumbs.",
+   "The crumbs go to the sofa.",
+   "Danny looks under the sofa.",
+   "It is Buddy the dog! He has a cookie.",
+   "Mom laughs. \"Bad dog, Buddy!\""
+  ],
+  "vocab": [
+   {
+    "word": "cookies",
+    "meaning_ko": "쿠키들"
+   },
+   {
+    "word": "plate",
+    "meaning_ko": "접시"
+   },
+   {
+    "word": "empty",
+    "meaning_ko": "텅 빈"
+   },
+   {
+    "word": "crumbs",
+    "meaning_ko": "부스러기"
+   },
+   {
+    "word": "floor",
+    "meaning_ko": "바닥"
+   },
+   {
+    "word": "follows",
+    "meaning_ko": "따라가다"
+   },
+   {
+    "word": "sofa",
+    "meaning_ko": "소파"
+   },
+   {
+    "word": "under",
+    "meaning_ko": "~ 아래에"
+   }
+  ],
+  "quiz": [
+   {
+    "type": "vocabulary",
+    "question": "'cookies'의 뜻은?",
+    "options": [
+     "쿠키들",
+     "접시",
+     "텅 빈"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'plate'의 뜻은?",
+    "options": [
+     "바닥",
+     "접시",
+     "따라가다"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'empty'의 뜻은?",
+    "options": [
+     "~ 아래에",
+     "쿠키들",
+     "텅 빈"
+    ],
+    "answer": 2
+   },
+   {
+    "type": "vocabulary",
+    "question": "'crumbs'의 뜻은?",
+    "options": [
+     "부스러기",
+     "텅 빈",
+     "바닥"
+    ],
+    "answer": 0
+   },
+   {
+    "type": "vocabulary",
+    "question": "'floor'의 뜻은?",
+    "options": [
+     "소파",
+     "바닥",
+     "~ 아래에"
+    ],
+    "answer": 1
+   },
+   {
+    "type": "vocabulary",
+    "question": "'follows'의 뜻은?",
+    "options": [
+     "접시",
+     "텅 빈",
+     "따라가다"
+    ],
+    "answer": 2
+   }
+  ],
+  "think_ko": [
+   "대니는 어떤 단서로 쿠키를 먹은 범인을 찾았나요?",
+   "버디를 본 엄마는 왜 웃었을까요?"
+  ],
+  "words": 53,
+  "answer": [
+   "Danny, Mom, Buddy the dog",
+   "at home",
+   "The cookies were gone from the plate.",
+   "Danny followed the crumbs and found Buddy under the sofa.",
+   "the missing cookies",
+   "Mom makes cookies and the plate is empty",
+   "Danny follows the crumbs",
+   "Buddy the dog has a cookie",
+   "fun like a mystery story"
+  ],
+  "topic": "Family and Me",
+  "band": "DRA 2"
+ }
+]

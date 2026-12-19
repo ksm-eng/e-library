@@ -1,0 +1,104 @@
+=== The Clown Car | bus | fiction
+S: 서커스 광대들이 작은 자동차에서 끝없이 나오는 공연을 준비해요. 고장 난 차를 고치며 팀워크의 중요성을 배워요.
+F: ow/ou/ar : clown, car, crowd, out, how, around
+P: At the circus, there is a famous act. A tiny red car drives into the ring. The doors open. And out come the clowns! One, two, five, ten, fifteen clowns climb out of the little car. The crowd always roars with laughter.
+P: The clowns are named Howie, Marge, Bart, Flora and many more. They practice every day. Each one has a special spot in the car. They must squeeze in just right, or the doors will not close.
+P: One day, before the big show, the car breaks down. The engine will not start. It just coughs and sputters. "Oh no!" says Howie. "How will we do our act without the car?"
+P: Marge looks under the hood. "I used to fix cars before I was a clown," she says. "I think it is the battery." Bart runs to get tools. Flora holds the flashlight. Everyone helps, even the circus dog.
+P: They work for an hour. Marge replaces the battery. She tightens some bolts. She wipes her greasy hands on her polka-dot pants. "Try it now," she says. Howie turns the key. Vroom! The engine starts! The clowns cheer.
+P: But there is no time to practice. The show is starting! The clowns rush to squeeze into the car. They are in such a hurry that they get mixed up. Bart sits where Flora should be. Howie's big shoes are stuck in the window.
+P: The car drives into the ring. The doors open. But the clowns are all tangled up! Arms and legs stick out everywhere. They tumble out in a big pile. Howie's shoe flies into the crowd. The audience laughs harder than ever before!
+P: After the show, the ringmaster comes to see them. "That was your funniest act ever!" she says. "Do it that way every night!" The clowns look at each other and laugh. Sometimes the best moments are the ones you do not plan.
+V: circus=서커스; famous=유명한; act=공연; ring=원형 무대; laughter=웃음; squeeze=비집고 들어가다; cough=콜록거리다; sputter=털털거리다; replace=교체하다; greasy=기름 묻은; tangled=엉킨; audience=관객
+Q: c | What color is the clown car? | blue | *red | yellow
+Q: c | Who fixed the car? | Howie | *Marge | the ringmaster
+Q: c | What was wrong with the car? | a flat tire | *the battery | no gas
+Q: c | What did the ringmaster say? | Fix the car. | *That was your funniest act ever! | You are fired.
+Q: v | 'audience'의 뜻은? | *관객 | 광대 | 무대
+Q: v | 'replace'의 뜻은? | 고장 내다 | *교체하다 | 숨기다
+Q: v | 'tangled'의 뜻은? | 정돈된 | *엉킨 | 깨끗한
+T: 실수가 어떻게 최고의 공연이 되었나요? || 계획대로 되지 않았지만 즐거웠던 일이 있나요?
+
+=== Owen's Rainbow Garden | flower | fiction
+S: 오웬은 무지개 색깔대로 꽃을 심어 할머니께 선물하려고 해요. 계절이 지나며 무지개 정원이 완성돼요.
+F: 복습 (ow, ai, ar, ur) : rainbow, garden, purple, order, flower, color
+P: Owen's grandma has been sick in bed all winter. She cannot go outside. She looks out her window every day at the gray, empty yard. "I miss the colors of spring," she says with a sigh.
+P: Owen has an idea. "I will plant a rainbow for Grandma," he says. He gets a book about flowers from the library. He makes a list of flowers for every color of the rainbow. Red, orange, yellow, green, blue and purple.
+P: In early spring, Owen and his dad dig a long, curved bed right under Grandma's window. They shape it like an arch, just like a rainbow. Owen plants the seeds in the right order. Red tulips go on the outside. Purple pansies go on the inside.
+P: Every day after school, Owen waters the garden. He pulls out the weeds. He tells Grandma, "Just wait. Something is coming." Grandma smiles. "I can hardly wait," she says. But she does not know what Owen is planning.
+P: A few weeks go by. Little green shoots come up in a curved line. Then the first flowers open. The red tulips bloom first. Then the orange marigolds. Then the yellow daffodils. Each week, a new color appears.
+P: Owen has a problem with green. "There are no green flowers," he says. Dad thinks. "What about plants with bright green leaves? Like ferns." Owen plants a row of ferns. Then blue forget-me-nots come up. And last, the purple pansies.
+P: One sunny morning, Owen opens Grandma's curtains wide. "Look, Grandma!" he says. Grandma sits up. She looks out the window. There, in the yard, is a rainbow made of flowers. Red, orange, yellow, green, blue and purple, all in a perfect arch.
+P: Grandma puts her hand over her heart. Her eyes fill with tears. "Owen, it is the most beautiful thing I have ever seen," she says. Every day after that, Grandma looks at her rainbow garden. And every day, she feels a little stronger.
+V: sick=아픈; empty=텅 빈; sigh=한숨; list=목록; curved=굽은; arch=아치; order=순서; tulip=튤립; shoot=새싹; bloom=꽃이 피다; appear=나타나다; curtain=커튼
+Q: c | Why couldn't Grandma go outside? | It was raining. | *She was sick in bed. | She was too busy.
+Q: c | What shape was the garden bed? | a circle | *an arch like a rainbow | a square
+Q: c | What did Owen plant for green? | green roses | *ferns | grass
+Q: c | Which flowers bloomed first? | purple pansies | *red tulips | yellow daffodils
+Q: v | 'bloom'의 뜻은? | 시들다 | *꽃이 피다 | 자라다
+Q: v | 'order'의 뜻은? | *순서 | 색깔 | 크기
+Q: v | 'appear'의 뜻은? | 사라지다 | *나타나다 | 숨다
+T: 오웬의 정원은 할머니에게 어떤 도움이 되었나요? || 아픈 사람을 위해 무엇을 해 줄 수 있을까요?
+
+=== The Boy Who Could Not Sit Still | robot | fiction
+S: 가만히 있지 못하는 소년 로이는 교실에서 자주 혼나요. 선생님이 로이에게 맞는 공부 방법을 찾아 주며 로이가 빛나요.
+F: 복습 (oy, ir, ar, ee) : Roy, still, energy, learn, chair, teacher
+P: Roy cannot sit still. In class, his legs bounce. His fingers tap. He spins his pencil and wiggles in his chair. He wants to get up and move all the time. His teacher, Mrs. Fern, has to say, "Roy, sit down!" ten times a day.
+P: Roy does not mean to be bad. His body just has so much energy. When he tries to sit still, he cannot think about anything else. He cannot listen to the lesson. He just thinks, "Sit still, sit still, sit still."
+P: One day, Mrs. Fern asks Roy to stay after class. Roy thinks he is in trouble. But Mrs. Fern is not angry. "Roy," she says, "I have noticed that you learn best when you move. Let's try something new."
+P: The next day, there is a big bouncy ball at Roy's desk instead of a chair. "You can sit on this," says Mrs. Fern. "You can bounce a little while you work." Roy sits on the ball. He bounces gently. He can listen to the lesson!
+P: Mrs. Fern also gives Roy special jobs. He passes out the papers. He takes notes to the office. He waters the plants. Every time he moves, it helps his body feel calm. Then he can sit and focus.
+P: In math, Mrs. Fern lets Roy count by jumping. "Jump five times, then three more times. How many jumps?" Roy jumps and counts. "Eight!" he says. He gets every answer right. Math has never been this fun.
+P: Soon, other kids want to try. Mrs. Fern gets more bouncy balls. She starts a "Brain Break" every hour. The whole class stands up and stretches, jumps or dances for two minutes. Then everyone sits back down, ready to learn.
+P: At the end of the year, Roy has the best grades he has ever had. He gives Mrs. Fern a card. It says, "Thank you for letting me be me." Mrs. Fern keeps the card on her desk. "Everyone learns in a different way," she says. "Roy taught me that."
+V: still=가만히; bounce=튀다, 통통 튀기다; wiggle=꼼지락거리다; energy=에너지; lesson=수업; trouble=곤란; notice=알아차리다; gently=살살; calm=차분한; focus=집중하다; stretch=스트레칭하다; grade=성적
+Q: c | What problem does Roy have in class? | He talks too much. | *He cannot sit still. | He is always late.
+Q: c | What did Mrs. Fern give Roy instead of a chair? | a pillow | *a big bouncy ball | a standing desk
+Q: c | How did Roy count in math? | with blocks | *by jumping | with his fingers
+Q: c | What is a "Brain Break"? | a test | *two minutes of moving every hour | lunch time
+Q: v | 'focus'의 뜻은? | *집중하다 | 잠자다 | 뛰다
+Q: v | 'lesson'의 뜻은? | 시험 | *수업 | 쉬는 시간
+Q: v | 'trouble'의 뜻은? | 기쁨 | *곤란 | 칭찬
+T: 펀 선생님은 로이를 어떻게 도왔나요? || 나는 어떤 방법으로 공부할 때 가장 잘 되나요?
+
+=== Sea Turtles Need Dark Beaches | fish | nonfiction
+S: 바다거북 새끼들이 밤에 바다를 찾아가는 방법과, 해변의 불빛이 왜 거북이에게 위험한지 알려 주는 글이에요.
+F: 복습 (ur, ea, ar, ow) : turtle, beach, dark, hatchling, toward, shore
+P: Every summer, mother sea turtles crawl up onto sandy beaches at night. Each mother digs a hole and lays about one hundred eggs. Then she covers them with sand and goes back to the ocean. She never sees her babies.
+P: About two months later, the eggs hatch. The baby turtles are called hatchlings. They are tiny, about the size of a cookie. They dig their way up through the sand. Then they must find the ocean all by themselves.
+P: How do the hatchlings know which way to go? They follow the light. On a natural beach at night, the brightest place is over the ocean. The moon and stars shine on the water. The hatchlings crawl toward that light and into the sea.
+P: But today, many beaches have houses, hotels and street lights nearby. These lights are brighter than the moon on the water. The hatchlings get confused. They crawl toward the lights instead of the ocean!
+P: When hatchlings go the wrong way, they face many dangers. They can get lost. They can dry out in the sun the next day. They can be caught by birds, crabs or dogs. They can even crawl onto busy roads.
+P: Many beach towns are trying to help. They have "Lights Out" rules during turtle season. People who live by the beach turn off outdoor lights or cover their windows at night. Some towns use special red lights that do not confuse the turtles.
+P: Volunteers also help. They mark where the nests are. They put small fences around them to keep people from stepping on the eggs. When the hatchlings come out, the volunteers make sure they reach the water safely.
+P: You can help too! If you visit a beach in summer, never use a flashlight on the beach at night. Fill in any holes you dig in the sand. And take your trash with you. With a little help, more baby turtles can make it to the sea.
+V: crawl=기어가다; lay=(알을) 낳다; hatch=부화하다; hatchling=갓 부화한 새끼; natural=자연 그대로의; brightest=가장 밝은; toward=~쪽으로; confused=혼란스러운; danger=위험; season=철, 시기; volunteer=자원봉사자; nest=둥지
+Q: c | How many eggs does a mother sea turtle lay? | ten | *about one hundred | one thousand
+Q: c | How do hatchlings find the ocean? | They smell it. | *They follow the light over the water. | Their mother leads them.
+Q: c | Why do street lights cause problems? | They are too hot. | *Hatchlings crawl toward them instead of the ocean. | They wake up the mothers.
+Q: c | What kind of light do some towns use? | blue lights | *special red lights | flashing lights
+Q: v | 'confused'의 뜻은? | *혼란스러운 | 행복한 | 배고픈
+Q: v | 'hatch'의 뜻은? | 숨다 | *부화하다 | 헤엄치다
+Q: v | 'toward'의 뜻은? | ~에서 멀리 | *~쪽으로 | ~ 아래로
+T: 해변의 불빛이 거북이에게 왜 위험한가요? || 바다거북을 위해 우리가 해변에서 지켜야 할 것은 무엇인가요?
+
+=== The Lighthouse Keeper's Cat | lighthouse | fiction
+S: 등대지기 할머니의 고양이 펄은 등대 꼭대기에서 바다를 지켜봐요. 안개 낀 밤, 펄의 울음소리 덕분에 작은 배가 구조돼요.
+F: 복습 (igh, ear, ou, or) : lighthouse, Pearl, foggy, shore, sound, keeper
+P: On a rocky island, there is a tall lighthouse. An old woman named Nora is the keeper. She lives there with her cat, Pearl. Pearl is gray and fluffy, with bright green eyes. She loves to sit at the very top of the lighthouse and watch the sea.
+P: Every night, Nora climbs the stairs to turn on the big light. Pearl follows her. The light spins around and around. It shines far out over the dark water. It warns boats to stay away from the sharp rocks near the shore.
+P: One night, a thick fog rolls in. It is so thick that Nora cannot see the water. Even the big light cannot shine through it. "This is the worst kind of night," says Nora. "Boats cannot see the light in this fog."
+P: Nora turns on the foghorn. It makes a deep, loud sound. Booooom! The sound travels through the fog. It tells boats, "Danger! Rocks here!" Nora and Pearl listen carefully in the dark.
+P: Suddenly, Pearl's ears perk up. She runs to the window. She starts to meow very loudly. Her tail is puffed up. "What is it, Pearl?" asks Nora. She cannot see or hear anything. But Pearl keeps meowing and pawing at the glass.
+P: Nora trusts her cat. She grabs her lantern and goes down to the shore. She walks along the rocks, calling out. "Hello? Is anyone there?" At first, there is only silence. Then she hears a faint voice. "Help! Our boat hit a rock!"
+P: In the fog, Nora finds a small rowboat stuck on the rocks. Inside are two young fishermen. They are cold and wet and scared. Nora helps them climb out onto the shore. She leads them up to the lighthouse.
+P: Inside, Nora wraps them in warm blankets and gives them hot cocoa. "How did you find us?" asks one fisherman. Nora points to Pearl, who is curled up by the fire. "She heard you first," says Nora. "She has the best ears on the island." The fishermen thank Pearl with a bit of fish from their bag.
+V: rocky=바위가 많은; keeper=지키는 사람; fluffy=털이 복슬복슬한; warn=경고하다; fog=안개; foghorn=무적(안개 경적); travel=퍼져 나가다; perk up=쫑긋 세우다; trust=믿다; lantern=손전등, 등불; faint=희미한; rowboat=노 젓는 배
+Q: c | What color is Pearl? | white | *gray | black
+Q: c | Why couldn't boats see the light? | It was broken. | *There was a thick fog. | It was daytime.
+Q: c | What did Pearl do when she heard something? | She hid. | *She meowed loudly and pawed at the glass. | She ran outside.
+Q: c | How did the fishermen thank Pearl? | with milk | *with a bit of fish | with a toy
+Q: v | 'fog'의 뜻은? | 비 | *안개 | 바람
+Q: v | 'faint'의 뜻은? | 큰 | *희미한 | 무서운
+Q: v | 'trust'의 뜻은? | 의심하다 | *믿다 | 무시하다
+T: 노라는 왜 고양이를 믿고 해안으로 갔을까요? || 동물이 사람을 도운 이야기를 알고 있나요?

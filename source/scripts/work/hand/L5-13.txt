@@ -1,0 +1,87 @@
+=== The Mystery of the Midnight Music | house | fiction
+S: 이사 온 오래된 집에서 매일 밤 피아노 소리가 들려요. 남매는 유령이라고 생각하지만, 알고 보니 이웃의 비밀이 숨어 있었어요.
+F: 미스터리 : 오해와 진실
+P: The Morris family moved into an old stone house at the end of Willow Lane. It had creaky floors, tall windows and a big attic full of dusty boxes. On the first night, twins Henry and Hattie were lying in bed when they heard something. Somewhere, very faintly, someone was playing the piano.
+P: The music was slow and beautiful and a little sad. It started at exactly midnight and stopped at exactly one o'clock. "We don't have a piano," whispered Hattie. Henry pulled the blanket up to his nose. "Maybe it's a ghost," he said. Neither of them slept very well that night.
+P: The next night, the same thing happened. And the next. Their parents didn't believe them. "Old houses make strange noises," said Dad. "It's probably the pipes." But pipes didn't play music. The twins decided to investigate. They got a flashlight, a notebook and a pair of walkie-talkies.
+P: The first night, they searched the attic. They found old clothes, a broken rocking horse and boxes of letters, but no piano. The music seemed to come from the walls. The second night, they searched the basement. It was cold and damp. The music was quieter down there. "It's coming from somewhere higher," said Henry.
+P: On the third night, Hattie pressed her ear against the wall of their bedroom. "It's coming from next door," she said. The house next door was very close, and it shared a wall with theirs. An old man named Mr. Whitfield lived there. The twins had seen him only once. He never came outside.
+P: The next afternoon, the twins knocked on Mr. Whitfield's door. It took a long time for him to answer. He was very thin, with white hair and kind, sad eyes. "Yes?" he said. Hattie took a deep breath. "Excuse me, sir," she said. "Do you play the piano at midnight?"
+P: Mr. Whitfield looked surprised. Then he looked embarrassed. "I'm terribly sorry," he said. "I didn't know anyone could hear me. Please come in." In his living room was a grand piano. On top of it was a photograph of a smiling woman. "That was my wife, Rose," he said. "She passed away last year."
+P: Mr. Whitfield explained that Rose had been a pianist. She used to play every night before bed. Since she died, he couldn't sleep. So every night at midnight, he played her favorite songs. "It makes me feel like she is still here," he said quietly. The twins didn't know what to say.
+P: That evening, the twins told their parents everything. The next day, the whole family invited Mr. Whitfield over for dinner. After that, he came every Sunday. He taught the twins to play the piano, and he played Rose's songs for everyone. He still played at midnight sometimes. But now, when the twins heard the music, they weren't scared. They fell asleep to it, smiling.
+V: attic=다락방; creaky=삐걱거리는; faintly=희미하게; ghost=유령; pipe=배관; investigate=조사하다; walkie-talkie=무전기; rocking horse=흔들 목마; damp=축축한; grand piano=그랜드 피아노; pianist=피아니스트; invite=초대하다
+Q: c | When did the music play every night? | at nine o'clock | *from midnight to one o'clock | at sunrise
+Q: c | What did Dad think the noise was? | a ghost | *the pipes | the radio
+Q: c | Where was the music really coming from? | the attic | the basement | *Mr. Whitfield's house next door
+Q: c | Why did Mr. Whitfield play at midnight? | He was practicing for a concert. | *It made him feel like his wife was still there. | He liked to scare people.
+Q: v | 'investigate'의 뜻은? | 숨다 | *조사하다 | 잠자다
+Q: v | 'attic'의 뜻은? | 지하실 | *다락방 | 부엌
+Q: v | 'damp'의 뜻은? | 건조한 | *축축한 | 따뜻한
+T: 쌍둥이는 처음에 왜 무서워했고, 나중에는 왜 무섭지 않았나요? || 외로운 이웃을 위해 무엇을 할 수 있을까요?
+
+=== How Airplanes Fly | rocket | nonfiction
+S: 무거운 비행기가 어떻게 하늘에 뜰 수 있는지, 양력, 추력, 항력, 중력 네 가지 힘으로 설명하는 글이에요.
+F: 설명문(과학) : 비행의 원리
+P: A big passenger airplane can weigh more than 400,000 kilograms. That's as heavy as about 70 elephants! So how can something so heavy fly through the air? The answer is that four forces work on an airplane while it flies. They are called lift, weight, thrust and drag.
+P: Weight is the force of gravity pulling the airplane down toward the Earth. Everything has weight, including the plane, the fuel, the passengers and their bags. To fly, an airplane must have a force that pushes it up, and that force must be stronger than its weight.
+P: That upward force is called lift. Lift comes from the wings. If you look at an airplane wing from the side, you will see that it is curved on top and flatter on the bottom. The wing is also tilted up slightly at the front. As the plane moves forward, the wing pushes air down. When the wing pushes air down, the air pushes the wing up.
+P: You can feel this yourself. When you are riding in a car, carefully hold your hand out the window, flat like a wing. Tilt the front of your hand up a little. You will feel the air push your hand upward. That's lift! The faster the car goes, the stronger the push.
+P: But wings only make lift when air is moving over them quickly. That's why a plane needs thrust. Thrust is the force that pushes the plane forward. It comes from the engines. Jet engines suck in air, mix it with fuel and burn it. The hot gas shoots out the back of the engine very fast, pushing the plane forward.
+P: The fourth force is drag. Drag is the force of the air pushing against the plane as it moves. It slows the plane down. Engineers design airplanes with smooth, pointed shapes to reduce drag. That's why airplanes look long and sleek, a little like a fish or a bird.
+P: When a plane takes off, the engines make lots of thrust. The plane speeds down the runway, faster and faster. When it's going fast enough, the wings make more lift than the plane's weight, and the plane rises into the sky. A big jet needs to go about 280 kilometers per hour to take off.
+P: Pilots can control the plane using moving parts on the wings and tail. These parts change the way air flows around the plane. They help the plane turn left or right, climb up or go down. To land, the pilot slows the plane down. With less speed, there is less lift, and the plane gently comes back down to the ground.
+P: The first airplane flight was made by Orville and Wilbur Wright in 1903. It lasted only 12 seconds. Today, more than 100,000 flights take off every day around the world. Every one of them uses the same four forces that helped the Wright brothers fly for the very first time.
+V: passenger=승객; force=힘; lift=양력; weight=무게; thrust=추력; drag=항력; gravity=중력; curved=굽은; tilt=기울이다; engine=엔진; runway=활주로; pilot=조종사
+Q: c | What are the four forces on an airplane? | speed, height, wind and fuel | *lift, weight, thrust and drag | push, pull, up and down
+Q: c | Where does lift come from? | the engines | *the wings | the tail
+Q: c | What does thrust do? | It pulls the plane down. | *It pushes the plane forward. | It slows the plane down.
+Q: c | How long was the first airplane flight? | 12 minutes | *12 seconds | 12 hours
+Q: v | 'gravity'의 뜻은? | 바람 | *중력 | 속도
+Q: v | 'passenger'의 뜻은? | 조종사 | *승객 | 정비사
+Q: v | 'runway'의 뜻은? | *활주로 | 공항 | 하늘
+T: 손을 창밖으로 내밀어 양력을 느껴 본 적이 있나요? || 비행기가 뜨기 위해 꼭 필요한 조건은 무엇인가요?
+
+=== The Selfish Giant's Garden | flower | fiction
+S: 이기적인 거인이 아이들이 놀던 정원에 담을 쌓자 그곳에만 봄이 오지 않아요. 거인은 작은 아이 덕분에 나누는 기쁨을 깨달아요.
+F: 옛이야기 : 나누는 기쁨
+P: Once there was a giant who owned the most beautiful garden in the land. It had soft green grass, peach trees with pink blossoms and flowers like stars. Every afternoon, after school, the children came to play there. Birds sang in the trees. The children were very happy there.
+P: One day, the giant came home from a long trip. He had been visiting his friend for seven years. When he saw the children in his garden, he was furious. "What are you doing here?" he roared. "This is my garden! Get out!" The children ran away, terrified.
+P: The giant built a high stone wall all around his garden. On the gate, he put a sign: "Keep Out." The children had nowhere to play. They tried playing in the road, but it was dusty and full of sharp stones. They walked around the wall after school and talked about the beautiful garden inside.
+P: Then spring came to the whole land. Flowers bloomed, and birds sang everywhere. But in the giant's garden, it was still winter. The birds didn't want to sing there because there were no children. The trees forgot to bloom. Snow covered the grass, and frost painted the trees silver. The North Wind came to stay.
+P: The giant sat at his window and looked at his cold, white garden. "I don't understand why spring is so late," he said. But spring never came to his garden. Summer didn't come either. Autumn gave golden fruit to every garden except his. It was always winter there.
+P: One morning, the giant heard beautiful music. A little bird was singing outside his window. He looked out and saw a wonderful sight. The children had crept in through a small hole in the wall. They were sitting in the branches of the trees. And every tree that had a child in it was covered in blossoms.
+P: In one corner, it was still winter. A very small boy was standing there. He was too little to climb the tree, and he was crying. The giant's heart melted. "How selfish I have been!" he said. "Now I know why spring would not come here." He went outside quietly and gently lifted the little boy into the tree.
+P: At once, the tree burst into blossom. The little boy threw his arms around the giant's neck and kissed him. The other children saw that the giant was not wicked anymore, and they came running back. The giant took a big hammer and knocked down the wall. "It is your garden now, little children," he said.
+P: From then on, the children played in the giant's garden every day, and the giant played with them. Spring, summer and autumn came every year. The giant grew old, but he was never lonely again. He often said, "I have many beautiful flowers, but the children are the most beautiful flowers of all."
+V: giant=거인; blossom=꽃; furious=몹시 화난; roar=고함치다; terrified=겁에 질린; gate=문; bloom=꽃이 피다; frost=서리; sight=광경; selfish=이기적인; melt=녹다; wicked=못된
+Q: c | Why did the giant build a wall? | to keep animals out | *to keep the children out of his garden | to protect his flowers from wind
+Q: c | What happened to the giant's garden in spring? | It was full of flowers. | *It was still winter. | It was flooded.
+Q: c | What did the giant see the children doing? | breaking his windows | *sitting in the trees, which were covered in blossoms | stealing his fruit
+Q: c | What did the giant do with the wall? | He made it higher. | *He knocked it down. | He painted it.
+Q: v | 'selfish'의 뜻은? | 너그러운 | *이기적인 | 용감한
+Q: v | 'furious'의 뜻은? | 기쁜 | *몹시 화난 | 슬픈
+Q: v | 'bloom'의 뜻은? | 시들다 | *꽃이 피다 | 얼다
+T: 왜 거인의 정원에는 봄이 오지 않았을까요? || 나누면 더 행복해진 경험이 있나요?
+
+=== The Lost Puppy | dog | fiction
+S: 공원에서 길 잃은 강아지를 발견한 쌍둥이는 강아지를 키우고 싶지만, 주인을 찾아 주기로 해요. 전단지를 만들어 주인을 찾아 주고 뜻밖의 선물을 받아요.
+F: 동물, 책임감 : 옳은 일 하기
+P: On a rainy Saturday, twins Jake and Julia were walking home from the park. As they passed a big bush, they heard a tiny whine. Julia knelt down and pushed the leaves aside. Underneath, there was a small brown puppy with floppy ears. It was wet and shaking.
+P: "Oh, poor thing!" said Julia. She picked up the puppy and wrapped it in her jacket. It licked her chin. It had a blue collar, but there was no tag. Jake looked around. There was nobody else in the park. "We can't leave it here," he said. "Let's take it home."
+P: At home, they gave the puppy a warm bath and dried it with a fluffy towel. Mom gave it some chicken and rice. The puppy ate every bite and then fell asleep on Julia's lap. "Can we keep him?" Jake asked. "Please? We'll take care of him. We'll walk him every day!"
+P: Mom smiled, but she shook her head. "He has a collar," she said. "That means he belongs to someone. Somewhere, a family is very worried about him. Think about how you would feel if you lost your pet." Jake and Julia looked at each other. They knew Mom was right, but it was hard.
+P: The twins decided to find the puppy's family. They took a photo of him and made posters on the computer. At the top, in big letters, they wrote: "FOUND: Brown Puppy with Blue Collar." They put their phone number at the bottom. Then they hung the posters all around the neighborhood.
+P: They put posters on telephone poles, at the grocery store and at the library. They asked the vet if anyone had reported a lost puppy. They even posted the photo online. Two days went by. Nobody called. The twins secretly started to hope that nobody would. They had already named the puppy Mocha.
+P: On the third day, the phone rang. A woman's voice said, "I think you found my puppy!" She came over that afternoon with her little boy, Leo. When Leo saw the puppy, he shouted, "Biscuit!" The puppy jumped out of Julia's arms and ran to him, wagging his tail so hard his whole body wiggled.
+P: Leo hugged Biscuit and cried. His mom explained that Biscuit had slipped out of the yard during the storm. They had been searching everywhere. "Thank you so much," she said to the twins. "You were so responsible." Jake and Julia smiled, even though their hearts felt heavy.
+P: A month later, there was a knock at the door. It was Leo and his mom. Leo was holding a basket. Inside were two tiny puppies. "Biscuit's mom had puppies," Leo's mom said. "We wanted to give one to the kind kids who brought Biscuit home." Mom laughed and nodded. The twins named their new puppy Mocha, of course.
+V: whine=낑낑대는 소리; bush=덤불; floppy=축 늘어진; collar=목걸이; tag=이름표; lap=무릎; belong to=~의 것이다; poster=포스터; vet=수의사; report=신고하다; wiggle=꿈틀거리다; responsible=책임감 있는
+Q: c | Where did the twins find the puppy? | in their yard | *under a big bush on the way home from the park | at the store
+Q: c | Why did Mom say they could not keep the puppy? | He was too big. | *He had a collar, so he belonged to someone. | They had too many pets.
+Q: c | What was the puppy's real name? | Mocha | *Biscuit | Leo
+Q: c | What did Leo bring a month later? | a thank-you card | *a basket with puppies | money
+Q: v | 'responsible'의 뜻은? | *책임감 있는 | 게으른 | 이기적인
+Q: v | 'vet'의 뜻은? | 선생님 | *수의사 | 경찰
+Q: v | 'collar'의 뜻은? | 꼬리 | *목걸이 | 신발
+T: 쌍둥이가 강아지를 돌려준 것은 왜 옳은 일일까요? || 키우고 싶은 동물이 있다면 어떤 책임이 필요할까요?

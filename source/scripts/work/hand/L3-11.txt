@@ -1,0 +1,119 @@
+=== The Coat for the Goat | farm | fiction
+S: 농장의 늙은 염소가 겨울에 추워해요. 농장 아이가 낡은 외투로 염소 옷을 만들어 줘요.
+F: oa/ow : coat, goat, cold, snow, own, show
+P: On Mr. Lowe's farm, there is an old goat named Toby. Toby is gray and slow. He likes to munch oats.
+P: This winter, it is very cold. Snow falls every day. Toby shivers in his pen. His fur is thin.
+P: Mr. Lowe's daughter, Joan, sees Toby shiver. "Toby needs a coat," she says.
+P: Joan finds her own old coat. It is red and too small for her now. She gets scissors and a needle.
+P: Joan cuts the coat. She sews the sides. She makes holes for Toby's legs. It takes all day.
+P: Joan puts the coat on Toby. It fits! Toby stops shivering. He kicks up his heels in the snow.
+P: The other animals look at Toby. The hens cluck. The cows moo. Toby shows off his red coat.
+P: "You look like a king, Toby," says Joan. Toby bleats. He likes his coat, and he likes Joan most of all.
+V: munch=우적우적 먹다; oats=귀리; shiver=떨다; pen=우리; fur=털; daughter=딸; scissors=가위; sew=바느질하다; fit=꼭 맞다; bleat=매애 울다
+Q: c | What is the goat's name? | Joan | *Toby | Lowe
+Q: c | What color is the coat? | blue | *red | gray
+Q: c | Whose coat did Joan use? | her dad's | *her own old coat | her mom's
+Q: v | 'shiver'의 뜻은? | *떨다 | 웃다 | 자다
+Q: v | 'fit'의 뜻은? | 찢어지다 | *꼭 맞다 | 크다
+Q: v | 'daughter'의 뜻은? | 아들 | *딸 | 엄마
+T: 조안은 어떻게 염소를 도왔나요? || 오래된 물건을 새롭게 쓴 적이 있나요?
+
+=== The Owl Who Was Not Wise | bird | fiction
+S: 젊은 부엉이는 모두가 자신을 똑똑하다고 생각해 부담을 느껴요. 모르는 것을 모른다고 말하는 용기를 배워요.
+F: igh/y : night, right, high, why, try, sky
+P: Hy is a young owl. He lives high in an oak tree. At night, the animals come to him with questions.
+P: "Owls are wise," they say. "Hy, you know everything." But Hy does not know everything.
+P: Rabbit asks, "Why is the sky blue?" Hy does not know. But he says, "Because blue is pretty." Rabbit nods.
+P: Mouse asks, "How far is the moon?" Hy does not know. He says, "About ten hops." Mouse nods.
+P: That night, Mouse tries to hop to the moon. He hops ten hops. He is not at the moon. He is lost!
+P: Hy flies over the field all night. At last, he finds Mouse in the tall grass. He brings him home.
+P: "I am sorry," says Hy. "I did not know the right answer. I was scared to say so."
+P: From then on, when Hy does not know, he says, "I do not know. Let's find out together." And that is very wise.
+V: owl=부엉이; young=어린; oak=참나무; question=질문; wise=지혜로운; pretty=예쁜; hop=깡충 뛰기; field=들판; answer=대답, 정답; find out=알아내다
+Q: c | What did Hy say about the moon? | It is far away. | *It is about ten hops. | He did not know.
+Q: c | What happened to Mouse? | He got to the moon. | *He got lost. | He fell asleep.
+Q: c | What does Hy say now when he does not know? | Go away. | *Let's find out together. | Ask Rabbit.
+Q: v | 'wise'의 뜻은? | *지혜로운 | 어리석은 | 빠른
+Q: v | 'question'의 뜻은? | 대답 | *질문 | 노래
+Q: v | 'young'의 뜻은? | 늙은 | *어린 | 큰
+T: '모른다'고 말하는 것이 왜 지혜로운 걸까요? || 모르는 것을 솔직하게 물어본 적이 있나요?
+
+=== The Crew in the Blue Canoe | boat | fiction
+S: 친구 셋이 파란 카누를 타고 강을 내려가요. 서로 노 젓는 박자가 맞지 않다가 노래로 박자를 맞춰요.
+F: ue/ew/oo : crew, blue, canoe, few, too, soon
+P: Drew, Sue and Lou are a crew. They have a blue canoe. Today, they will paddle down the river.
+P: They push off from the shore. Drew paddles fast. Sue paddles slow. Lou paddles in the wrong direction.
+P: The canoe spins in a circle. Round and round they go! "We are going nowhere," says Sue.
+P: They try again. But Drew is too fast. The canoe tips to the left. Splash! Water gets in.
+P: "We need to paddle at the same time," says Lou. "But how?" asks Drew.
+P: Sue has an idea. "Let's sing a song. We can paddle on each beat." She sings, "Row, row, row..."
+P: They all paddle to the beat. Dip, pull. Dip, pull. Soon the canoe glides straight down the river.
+P: A few ducks swim next to them. "We are a true crew now," says Drew. They sing all the way home.
+V: crew=팀, 승무원; canoe=카누; paddle=노를 젓다; shore=강가, 해안; direction=방향; spin=빙빙 돌다; circle=원; tip=기울다; beat=박자; straight=곧게
+Q: c | What color is the canoe? | red | *blue | green
+Q: c | Why did the canoe spin? | The wind blew. | *They paddled in different ways. | A fish hit it.
+Q: c | Whose idea was the song? | Drew's | Lou's | *Sue's
+Q: v | 'direction'의 뜻은? | *방향 | 속도 | 노래
+Q: v | 'straight'의 뜻은? | 빙빙 | *곧게 | 천천히
+Q: v | 'shore'의 뜻은? | *강가 | 다리 | 바위
+T: 친구들은 어떻게 박자를 맞추었나요? || 함께 무언가를 할 때 박자를 맞춰 본 적이 있나요?
+
+=== The Space Mice Find Rice | rocket | fiction
+S: 우주선을 탄 생쥐들이 낯선 행성에 착륙해요. 그곳의 외계인과 쌀밥을 나눠 먹으며 친구가 돼요.
+F: soft c : space, mice, rice, nice, place, ice
+P: Three mice fly a rocket into space. Their names are Pace, Lacey and Cy. They are looking for a new place to live.
+P: They land on a small planet. It is covered with ice. "Brr," says Lacey. "It is not very nice here."
+P: Then they see a strange creature. It is green and round. It has four eyes and a big smile.
+P: The mice are scared. They hide behind the rocket. The creature waves. It holds out a bowl.
+P: Pace peeks into the bowl. It is full of rice! "I think it wants to share," says Pace.
+P: The mice come out. They eat the rice. It is warm and sweet. The creature laughs a bubbly laugh.
+P: The creature shows them a cave. Inside, it is warm. There is a little garden of rice plants.
+P: "This is a nice place after all," says Cy. The mice stay. Now they have a new home and a new friend.
+V: space=우주; land=착륙하다; planet=행성; covered=덮인; strange=이상한; creature=생명체; scared=겁먹은; bowl=그릇; bubbly=보글보글한, 명랑한; garden=정원
+Q: c | What was the planet covered with? | sand | water | *ice
+Q: c | What did the creature give them? | water | *rice | ice
+Q: c | What was inside the cave? | a monster | *a garden of rice plants | gold
+Q: v | 'planet'의 뜻은? | 별 | *행성 | 달
+Q: v | 'creature'의 뜻은? | 로봇 | *생명체 | 식물
+Q: v | 'land'의 뜻은? | *착륙하다 | 날아가다 | 숨다
+T: 생쥐들은 처음에 왜 숨었나요? || 낯선 사람과 친해진 경험이 있나요?
+
+=== The Stage Show | star | fiction
+S: 페이지는 학예회 무대에서 대사를 잊어버려요. 당황하지만 친구의 도움으로 무사히 공연을 마쳐요.
+F: soft g : stage, Paige, page, huge, gentle, change
+P: Paige is in the school play. She will be the queen. She practices her lines every day.
+P: On the day of the show, Paige stands on the stage. A huge crowd is watching. Her mom and dad are there.
+P: The lights are bright. Paige opens her mouth. But nothing comes out. She forgot her lines!
+P: Her face turns red. Her legs shake. The crowd is quiet. Paige wants to run off the stage.
+P: Then her friend Gemma whispers from behind a tree prop. "I am the queen of this land..."
+P: Paige hears it. She takes a breath. "I am the queen of this land!" she says in a loud voice.
+P: Now Paige remembers the rest. She says every line. At the end, the crowd claps and cheers.
+P: After the show, Paige hugs Gemma. "Thank you," she says. "You saved the show." Gemma smiles. "That is what friends do."
+V: play=연극; queen=여왕; practice=연습하다; line=대사; stage=무대; crowd=관중; forgot=잊어버렸다; prop=소품; breath=숨; remember=기억하다
+Q: c | Who did Paige play? | a princess | *the queen | a tree
+Q: c | Where was Gemma hiding? | under the stage | *behind a tree prop | in the crowd
+Q: c | What did the crowd do at the end? | They left. | *They clapped and cheered. | They laughed at Paige.
+Q: v | 'stage'의 뜻은? | *무대 | 의자 | 교실
+Q: v | 'crowd'의 뜻은? | 배우 | *관중 | 선생님
+Q: v | 'remember'의 뜻은? | 잊다 | *기억하다 | 말하다
+T: 젬마는 어떻게 페이지를 도왔나요? || 무대에서 떨렸던 경험이 있나요?
+
+=== How a Seed Grows | flower | nonfiction
+S: 씨앗이 싹을 틔우고 자라 꽃을 피우는 과정을 순서대로 알려 주는 글이에요.
+F: 장모음 복습 : seed, grow, rain, light, need, leaf
+P: A seed is very small. But inside, a whole plant is waiting to grow. It just needs the right things.
+P: First, the seed needs soil. Soil is the dirt that plants grow in. We plant the seed in the soil.
+P: Next, the seed needs water. Rain or a watering can gives it a drink. The water makes the seed swell up.
+P: Then the seed cracks open. A tiny root grows down into the soil. The root drinks water for the plant.
+P: A little green shoot pokes up out of the soil. It grows toward the light. Plants need sunlight to make food.
+P: The shoot grows leaves. The leaves soak up the sunlight. The plant gets taller and taller.
+P: At last, a bud forms. The bud opens into a flower. Bees come to visit the flower.
+P: The flower makes new seeds. When the seeds fall to the ground, they can grow into new plants. And it all starts again!
+V: seed=씨앗; soil=흙; swell=부풀다; crack=갈라지다; root=뿌리; shoot=새싹; toward=~쪽으로; sunlight=햇빛; soak up=흡수하다; bud=꽃봉오리
+Q: c | What grows first when the seed cracks? | a leaf | *a root | a flower
+Q: c | What do plants need to make food? | soil only | *sunlight | bees
+Q: c | What does the flower make at the end? | roots | *new seeds | soil
+Q: v | 'root'의 뜻은? | 잎 | *뿌리 | 꽃
+Q: v | 'soil'의 뜻은? | *흙 | 물 | 돌
+Q: v | 'swell'의 뜻은? | 줄어들다 | *부풀다 | 사라지다
+T: 씨앗이 자라는 데 필요한 것들은 무엇인가요? || 식물을 키운다면 무엇을 키우고 싶나요?

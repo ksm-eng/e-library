@@ -1,0 +1,71 @@
+=== Kim and the Lost Kitten | cat | fiction
+S: 킴은 비 오는 날 길 잃은 새끼 고양이를 발견해요. 집으로 데려와 돌보다 주인을 찾아줘요.
+F: 단모음 i : Kim, kitten, sit, wind, will
+P: Kim sees a wet kitten in a box.
+P: The kitten is thin. Mew, mew!
+P: Kim lifts the kitten in a blanket.
+P: Kim gets milk in a dish. The kitten licks and licks.
+P: Kim sets up a sign: Lost kitten! A kid runs up. "It is Tibs!"
+P: The kid hugs Tibs. Kim is glad. "Will you visit Tibs?" "Yes!"
+V: kitten=새끼 고양이; wet=젖은; thin=마른; lift=들어 올리다; blanket=담요; dish=접시; lick=핥다; sign=안내판, 표지
+Q: c | Where was the kitten? | in a tree | *in a box | in a bag
+Q: c | What did Kim give the kitten? | jam | *milk | a hat
+Q: c | How did Kim find the owner? | She called a vet. | *She set up a sign. | She asked Mom.
+Q: v | 'thin'의 뜻은? | *마른 | 뚱뚱한 | 젖은
+Q: v | 'blanket'의 뜻은? | 상자 | *담요 | 접시
+Q: v | 'sign'의 뜻은? | 그림 | 편지 | *안내판
+T: 킴은 고양이를 어떻게 도왔나요? || 길에서 동물을 만나면 어떻게 하면 좋을까요?
+
+=== A Gift for Mom | flower | fiction
+S: 아이들이 엄마 생일 선물을 고민해요. 꽃을 꺾는 대신 화분에 심은 꽃을 선물해요.
+F: 단모음 u, i : pot, plant, gift, dig, bud
+P: It is Mom's big day. Pam and Gus want a gift.
+P: "Pick a bud!" said Gus. "It will wilt," said Pam.
+P: Pam gets a pot.
+P: They dig up a plant with a pink bud.
+P: Pam and Gus hand Mom the pot.
+P: Mom sets the pot in the sun. The bud pops! It is a pink flower.
+V: gift=선물; pick=꺾다; bud=꽃봉오리; wilt=시들다; pot=화분; plant=식물; dig up=캐다; flower=꽃
+Q: c | Whose big day is it? | Dad's | *Mom's | Gran's
+Q: c | Why didn't Pam want to pick a bud? | It is not pink. | *It will wilt. | Mom said no.
+Q: c | What happened to the bud in the sun? | It wilted. | *It opened into a flower. | It got lost.
+Q: v | 'wilt'의 뜻은? | *시들다 | 피다 | 자라다
+Q: v | 'gift'의 뜻은? | 화분 | *선물 | 꽃
+Q: v | 'plant'의 뜻은? | 돌 | 흙 | *식물
+T: 팸의 생각은 왜 더 좋은 생각이었을까요? || 오래 간직할 수 있는 선물에는 무엇이 있을까요?
+
+=== Dog on a Log | dog | fiction
+S: 개가 통나무 위에서 균형을 잡고 놀아요. 친구들이 하나씩 올라오다 모두 물에 빠지지만 즐겁게 웃어요.
+F: 단모음 o : dog, log, hop, pond, flop
+P: A dog is on a log. The log is on a pond.
+P: A frog hops on the log.
+P: A fox hops on the log. Bob, bob! The log rocks.
+P: A hog hops on the log. Rock, rock! "Stop!" said the dog.
+P: Flop! The log tips.
+P: Splash! They all swim. It is a lot of fun.
+V: dog=개; log=통나무; pond=연못; hop=뛰어오르다; bob=까딱까딱 흔들리다; rock=흔들리다; hog=돼지; flop=털썩 빠지다
+Q: c | Where is the log? | on a hill | *on a pond | in a den
+Q: c | Who hopped on the log last? | the fox | the frog | *the hog
+Q: c | What happened at the end? | They ran off. | *They fell in and had fun. | The log sank.
+Q: v | 'bob'의 뜻은? | *까딱까딱 흔들리다 | 가라앉다 | 날다
+Q: v | 'hog'의 뜻은? | 개구리 | *돼지 | 여우
+Q: v | 'rock'의 뜻은? | 멈추다 | 쉬다 | *흔들리다
+T: 통나무가 흔들린 이유는 무엇일까요? || 물에 빠져도 즐거웠던 적이 있나요?
+
+=== The Best Nest | bird | fiction
+S: 새가 둥지를 지을 곳을 찾아요. 모자, 컵, 신발을 지나 결국 나뭇가지 위에 가장 좋은 둥지를 지어요.
+F: 단모음 e : nest, best, ten, rest, twigs
+P: Peck is a hen bird. Peck wants a nest.
+P: Peck sits in a hat. "It is not the best nest."
+P: Peck sits in a cup. It is not big.
+P: Peck gets ten twigs. Peck gets bits of moss. Peck sets them on a stem.
+P: Peck sits. It fits!
+P: Peck rests in the nest. Peck sets six eggs in it. Yes!
+V: nest=둥지; best=가장 좋은; hat=모자; cup=컵; twig=잔가지; moss=이끼; fit=꼭 맞다; rest=쉬다
+Q: c | Where did Peck sit first? | in a cup | *in a hat | on a log
+Q: c | What did Peck use to make the nest? | hats and cups | *twigs and moss | socks
+Q: c | How many eggs are in the nest? | ten | *six | two
+Q: v | 'twig'의 뜻은? | *잔가지 | 깃털 | 알
+Q: v | 'moss'의 뜻은? | 흙 | *이끼 | 꽃
+Q: v | 'best'의 뜻은? | 작은 | 나쁜 | *가장 좋은
+T: 펙이 직접 만든 둥지가 가장 좋았던 이유는 무엇일까요? || 내가 가장 편하게 쉬는 곳은 어디인가요?

@@ -1,0 +1,94 @@
+=== The Fresh Bread Shop | cake | fiction
+S: 빵집 주인 프레드는 매일 새벽에 빵을 구워요. 어느 날 늦잠을 자자 마을 아이들이 도와 빵을 함께 만들어요.
+F: fr, br, sh : fresh, bread, Fred, shop, crust
+P: Fred has a bread shop. Each day at dawn, he bakes fresh bread. The smell drifts down the street. Mmm!
+P: One day, Fred's clock does not ring.
+P: The kids on the street sniff. They run to the shop and tap on the glass.
+P: Fred jumps up. "I am late! I can not bake all the bread by myself!"
+P: "We can help!" say the kids. He gets them aprons. They mix flour and water. They press and stretch the dough.
+P: Fred sets the loaves in the hot oven. Soon the crusts get brown and crisp.
+P: The shop opens. A long line of moms and dads waits. Fred hands each kid a fresh loaf. "Thank you, my best bakers!"
+V: bread=빵; dawn=새벽; bake=굽다; fresh=갓 구운; smell=냄새; late=늦은; apron=앞치마; flour=밀가루; loaves=빵 덩어리들 (loaf의 복수); oven=오븐
+Q: c | When does Fred bake bread? | at night | *at dawn | at lunch
+Q: c | Why was the shop shut? | Fred was sick. | *Fred's clock did not ring. | He had no flour.
+Q: c | What did Fred give the kids? | money | *a fresh loaf each | a cake
+Q: v | 'bake'의 뜻은? | *굽다 | 끓이다 | 자르다
+Q: v | 'apron'의 뜻은? | 모자 | *앞치마 | 장갑
+Q: v | 'dawn'의 뜻은? | 밤 | 점심 | *새벽
+T: 아이들은 왜 빵집으로 달려갔을까요? || 우리 동네 가게 중 좋아하는 곳은 어디인가요?
+
+=== Chess, Checkers and Chips | house | fiction
+S: 비 오는 날 집에 갇힌 남매가 심심해해요. 할머니가 체커 게임을 가르쳐 주고, 남매는 감자칩을 걸고 진지하게 게임을 해요.
+F: ch : checkers, chips, chat, chair, check
+P: It rains and rains. Chad and Chelsea are stuck in the house.
+P: Gran gets a box from the shelf. "Do you know checkers?" The kids shake their heads.
+P: Gran sets the board on the table. It has red and black squares. She sets the red and black chips on it.
+P: "Jump the chips to win," says Gran. Chad and Chelsea pull their chairs up.
+P: Chad jumps a black chip. "Ha!" They play and play. They do not hear the rain.
+P: Gran brings a bowl of potato chips. The kids get serious.
+P: Chelsea wins. She grins. Then she hands Chad a big fist of potato chips. "Let's play again!" Gran chuckles. Rain days are not so dull.
+V: rain=비; stuck=갇힌; board=게임판; square=네모 칸; chip=게임 말, 칩; chair=의자; jump=뛰어넘다; bowl=그릇; serious=진지한; chuckle=킬킬 웃다
+Q: c | Why are the kids stuck in the house? | They are sick. | *It rains. | It is night.
+Q: c | What colors are the chips? | red and blue | *red and black | black and white
+Q: c | Who won the game? | Chad | *Chelsea | Gran
+Q: v | 'board'의 뜻은? | *게임판 | 의자 | 그릇
+Q: v | 'serious'의 뜻은? | 졸린 | *진지한 | 슬픈
+Q: v | 'chuckle'의 뜻은? | 울다 | 소리치다 | *킬킬 웃다
+T: 첼시는 이기고 나서 어떻게 행동했나요? || 비 오는 날 집에서 무엇을 하며 노나요?
+
+=== Wish on a Shell | star | fiction
+S: 쉘리는 바닷가에서 소원을 들어준다는 조개를 찾아요. 소원을 빌기 전에 길 잃은 아이를 도와주고, 그것이 가장 좋은 소원이었음을 깨달아요.
+F: sh, wh, sp : wish, shell, which, splash, spot
+P: Shelly's gran tells her a tale. "If you find a shell with a pink stripe, you can make a wish."
+P: Shelly checks the shore all day. Which shell has a pink stripe? She spots white shells and black shells.
+P: Then she hears a sob. A small boy stands by the splashing waves. "I can not find my mom!"
+P: Shelly takes his hand. They walk past the rocks.
+P: Then a lady rushes up. "Sam! Sam!" She hugs the boy.
+P: As Sam waves, he drops a thing in Shelly's hand. "I found it. It is for you."
+P: Shelly holds the shell. She thinks about her wish. Then she grins. "I think my wish came true. Sam is with his mom."
+V: tale=이야기; stripe=줄무늬; wish=소원; shore=해변; sob=흐느낌; wave=파도, 손을 흔들다; lady=여자분; hug=안다; hold=쥐다; true=사실인, 이루어진
+Q: c | What kind of shell grants a wish? | a white shell | *a shell with a pink stripe | a big shell
+Q: c | Why was the boy sobbing? | He was hurt. | *He could not find his mom. | He lost a shell.
+Q: c | What did Shelly think about her wish? | She wished for a pony. | *She felt her wish came true already. | She lost the shell.
+Q: v | 'stripe'의 뜻은? | *줄무늬 | 점 | 구멍
+Q: v | 'shore'의 뜻은? | 산 | 마을 | *해변
+Q: v | 'true'의 뜻은? | 거짓인 | 슬픈 | *이루어진
+T: 셸리가 가장 좋은 소원이라고 생각한 것은 무엇이었나요? || 다른 사람을 도와서 행복했던 적이 있나요?
+
+=== Blast Off, Blake! | rocket | fiction
+S: 블레이크는 상자로 로켓을 만들어 달에 가는 상상을 해요. 상상 속 여행에서 돌아와 저녁 식탁에서 달 이야기를 들려줘요.
+F: bl, st, nch : blast, Blake, launch, stars, crunch
+P: Blake has a big box. He paints it gray. He adds a cone on top and flaps on the sides. It is a rocket!
+P: Blake gets in. He puts on a helmet. "Ten, nine, eight... three, two, one... BLAST OFF!"
+P: In his mind, the rocket blasts up, up, up! It zips past the clouds.
+P: Blake lands on the moon with a soft bump. The moon dust puffs up. He plants a flag.
+P: Blake spots a crater. He spots the earth, small and blue. "It is so still up here," he thinks.
+P: "Blake! Lunch!" Mom calls.
+P: Blake munches his sandwich. Crunch! "Mom, the moon is so still. And the earth is blue and small." Mom smiles. "Tell me more, space kid."
+V: paint=칠하다; cone=원뿔; rocket=로켓; helmet=헬멧; blast off=발사하다; cloud=구름; dust=먼지; flag=깃발; crater=분화구; earth=지구
+Q: c | What did Blake make the rocket from? | wood | *a big box | a can
+Q: c | What did Blake plant on the moon? | a tree | *a flag | a rock
+Q: c | Where was Blake really? | on the moon | *in a box in his yard | in bed
+Q: v | 'crater'의 뜻은? | *분화구 | 별 | 구름
+Q: v | 'earth'의 뜻은? | 달 | *지구 | 태양
+Q: v | 'paint'의 뜻은? | 자르다 | 붙이다 | *칠하다
+T: 블레이크의 상상 여행에서 가장 재미있는 장면은 무엇이었나요? || 우주에 간다면 무엇을 보고 싶나요?
+
+=== The Last Plum | tree | fiction
+S: 자두나무에 마지막 자두 하나가 남았어요. 다람쥐, 새, 아이가 서로 가지려다 결국 셋이 나눠 먹어요.
+F: st, pl, sk : last, plum, branch, split, squirrel
+P: It is the end of summer. The plum tree has just one plum left. It is the last plum. It is big and plump and purple.
+P: A squirrel spots it. She scrambles up the trunk.
+P: A blackbird spots it. He flaps to the branch.
+P: A girl named Stella spots it. She drags a stool to the tree.
+P: The squirrel, the blackbird and Stella all grab the plum at once. Tug! Then, SNAP! The stem breaks.
+P: The three of them stare at the plum. "Let's split it." She gets a knife and cuts it in three.
+P: The squirrel munches. The blackbird pecks. Stella sips the sweet juice. "The last plum is the best plum when we share," says Stella.
+V: summer=여름; left=남은; plump=통통한; purple=보라색의; squirrel=다람쥐; scramble=기어오르다; blackbird=검은새; stool=등받이 없는 의자; split=나누다; juice=즙
+Q: c | What color was the last plum? | red | green | *purple
+Q: c | What happened when they all tugged? | The plum split. | *The stem broke and the plum dropped. | Stella fell.
+Q: c | How did they share the plum? | They took turns. | *Stella cut it in three. | The bird ate it all.
+Q: v | 'squirrel'의 뜻은? | *다람쥐 | 토끼 | 쥐
+Q: v | 'split'의 뜻은? | 버리다 | *나누다 | 숨기다
+Q: v | 'purple'의 뜻은? | 노란색의 | 초록색의 | *보라색의
+T: 스텔라는 어떻게 다툼을 해결했나요? || 하나밖에 없는 것을 나눠 본 적이 있나요?

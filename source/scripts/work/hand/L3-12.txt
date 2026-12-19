@@ -1,0 +1,119 @@
+=== The Brave Little Flame | star | fiction
+S: 작은 촛불 불꽃은 정전된 밤에 가족을 밝혀 주며 자신도 쓸모 있다는 것을 알게 돼요.
+F: 매직 e (a_e) : flame, brave, came, shade, same, gave
+P: In a drawer, there is a little candle. It has never been lit. "Nobody needs me," it thinks. "The lamps are so bright."
+P: One night, a big storm came. The wind howled. Then all the lamps went out. The house was dark.
+P: "I cannot see!" said Kate. "Where is the flashlight?" asked Dad. But the flashlight had no power.
+P: Mom opened the drawer. She found the little candle. She lit it with a match. A small flame came to life.
+P: The flame was tiny, but it was brave. It stood up tall. It gave off a warm, gold light.
+P: The family sat around the candle. They told stories. They played shadow games on the wall. Kate made a duck shape. Dad made a snake.
+P: "This is more fun than the lamps," said Kate. The flame danced and glowed.
+P: When the lights came back on, Mom blew the candle out. But she kept it close. "For the next storm," she said. The little candle felt proud.
+V: drawer=서랍; candle=양초; lit=불이 붙은; howl=울부짖다; flashlight=손전등; power=전기, 힘; match=성냥; flame=불꽃; shadow=그림자; proud=자랑스러운
+Q: c | Why did the lamps go out? | Mom turned them off. | *A big storm came. | They broke.
+Q: c | What shape did Kate make on the wall? | a snake | *a duck | a dog
+Q: c | Where did Mom keep the candle at the end? | in the trash | *close by, for the next storm | in the yard
+Q: v | 'flame'의 뜻은? | 연기 | *불꽃 | 재
+Q: v | 'shadow'의 뜻은? | *그림자 | 빛 | 거울
+Q: v | 'howl'의 뜻은? | 속삭이다 | *울부짖다 | 노래하다
+T: 작은 촛불은 왜 자랑스러웠을까요? || 정전이 되면 무엇을 하고 싶나요?
+
+=== Mice on Ice | snow | fiction
+S: 생쥐들이 얼어붙은 연못에서 스케이트를 타요. 얼음이 깨지려 하자 서로 손을 잡고 무사히 빠져나와요.
+F: 매직 e (i_e) / soft c : ice, mice, slide, nice, glide, side
+P: It is winter. The pond is frozen. "Let's slide on the ice!" say the mice. They put on tiny skates.
+P: The mice glide across the ice. They spin and twirl. They slide on their bellies. Whee!
+P: Little Bryce goes to the far side of the pond. "The ice is nice and smooth here!" he calls.
+P: Then there is a sound. Crack! A line runs across the ice under Bryce. The ice is thin there!
+P: "Do not move!" says Bryce's big sister, Iris. "Lie down flat. We will get you."
+P: The mice make a chain. They lie on the ice and hold tails. Iris is at the front. She reaches out to Bryce.
+P: Bryce grabs her paw. The mice pull and pull. They slide Bryce off the thin ice to the safe side.
+P: "That was close," says Bryce. "From now on, we stay where the ice is thick." All the mice agree.
+V: frozen=얼어붙은; pond=연못; glide=미끄러지다; twirl=빙그르르 돌다; smooth=매끄러운; crack=쩍 갈라지는 소리; thin=얇은; flat=납작하게; chain=사슬; agree=동의하다
+Q: c | Who went to the far side of the pond? | Iris | *Bryce | all the mice
+Q: c | How did the mice save Bryce? | They threw a rope. | *They made a chain and pulled. | They called for help.
+Q: c | What will the mice do from now on? | stay home | *stay where the ice is thick | skate at night
+Q: v | 'thin'의 뜻은? | 두꺼운 | *얇은 | 넓은
+Q: v | 'agree'의 뜻은? | *동의하다 | 싸우다 | 웃다
+Q: v | 'twirl'의 뜻은? | 넘어지다 | *빙그르르 돌다 | 멈추다
+T: 언 연못에서 노는 것은 왜 위험할까요? || 친구를 위험에서 구한 이야기를 알고 있나요?
+
+=== Dad's Old Phone | robot | fiction
+S: 아빠의 오래된 휴대폰으로 남매가 동네 소리 녹음을 해요. 모은 소리로 재미있는 소리 퀴즈를 만들어요.
+F: 매직 e (o_e) : phone, home, those, note, close, tone
+P: Dad has an old phone. It cannot make calls now. But it can still record sounds. "You can use it," Dad says to Cole and Zoe.
+P: Cole and Zoe go around their home. They record the dog barking. They record the kettle whistling.
+P: They go outside. They record the wind in the trees. They record a bird with a sweet, high tone.
+P: They go close to the road. They record a truck going by. Beep, beep! They record a bike bell. Ring, ring!
+P: Zoe makes notes in a notebook. "Sound one is the dog. Sound two is the kettle..."
+P: That night, they play a game with Mom and Dad. "What is this sound?" asks Cole. He plays a sound.
+P: "Is it a cat?" Mom asks. "No, it is the kettle!" says Zoe. Everyone laughs.
+P: Dad gets the most right. "I know all the sounds of home," he says. "Now, let's record a new one. Everybody laugh!"
+V: phone=전화기; record=녹음하다; sound=소리; kettle=주전자; whistle=휘파람 소리를 내다; tone=음색, 소리; truck=트럭; notebook=공책; right=맞는; laugh=웃다
+Q: c | What can Dad's old phone still do? | make calls | *record sounds | take pictures
+Q: c | Who wrote notes in a notebook? | Cole | *Zoe | Dad
+Q: c | Who got the most sounds right? | Mom | Zoe | *Dad
+Q: v | 'record'의 뜻은? | *녹음하다 | 지우다 | 듣다
+Q: v | 'kettle'의 뜻은? | 냄비 | *주전자 | 컵
+Q: v | 'tone'의 뜻은? | 색깔 | *음색, 소리 | 모양
+T: 남매는 어떤 소리들을 모았나요? || 우리 집에서 들리는 소리 세 가지를 말해 보세요.
+
+=== A Mule Named Prune | farm | fiction
+S: 고집 센 노새 프룬은 움직이지 않으려 해요. 소년은 노새가 무서워하는 것을 알아내고 함께 다리를 건너요.
+F: 매직 e (u_e) : mule, Prune, June, use, refuse, huge
+P: Luke has a mule named Prune. She carries apples from the farm to the market every June.
+P: But today, Prune stops at the bridge. She will not move. She plants her feet and refuses to go.
+P: Luke pulls the rope. "Come on, Prune!" Prune does not move. He pushes her. It is no use.
+P: Luke sits down and thinks. "Why won't you go, Prune?" He looks at the bridge. It is old. The boards make a huge creak.
+P: The river below is loud and fast. "Are you scared?" asks Luke. Prune's ears go flat.
+P: Luke gets off the cart. He walks to the front. He stands next to Prune's head. He pats her nose.
+P: "I will walk with you," he says softly. "One step at a time." Luke takes a step. Prune takes a step.
+P: Step by step, they cross the bridge. On the other side, Luke gives Prune an apple. "You were brave," he says.
+V: mule=노새; carry=나르다; market=시장; bridge=다리; refuse=거절하다; board=널빤지; creak=삐걱거리는 소리; below=아래에; cart=수레; cross=건너다
+Q: c | What does Prune carry to the market? | corn | *apples | milk
+Q: c | Why did Prune stop? | She was tired. | *She was scared of the bridge. | She was hungry.
+Q: c | What did Luke give Prune at the end? | a carrot | *an apple | hay
+Q: v | 'refuse'의 뜻은? | *거절하다 | 허락하다 | 서두르다
+Q: v | 'bridge'의 뜻은? | 강 | *다리 | 길
+Q: v | 'cross'의 뜻은? | 돌아가다 | *건너다 | 멈추다
+T: 루크는 어떻게 프룬의 두려움을 알아챘나요? || 무서워하는 친구를 어떻게 도울 수 있을까요?
+
+=== The Gray Day Play | rain | fiction
+S: 비 오는 날 집에 갇힌 남매가 이불과 의자로 성을 만들어 연극을 해요. 지루한 날이 최고의 날이 돼요.
+F: ai/ay : gray, day, play, rain, stay, paint
+P: It is a gray day. Rain taps on the window. "We have to stay in," says Mom. "It is too wet to play outside."
+P: Jay and May are bored. They have read all their books. They have played all their games.
+P: Then May has an idea. "Let's put on a play!" she says. "We can make a castle."
+P: They drag chairs into the living room. They hang a big blanket over them. Now they have a castle!
+P: Jay paints a sign. "The Rainy Day Play." May makes paper crowns. She paints them yellow.
+P: Jay is a king who lost his crown. May is a brave knight who finds it in a dragon's cave.
+P: Mom and Dad sit on the couch. They clap and cheer. The dog is the dragon. He wags his tail and barks.
+P: The rain stops, but Jay and May do not want to go out. "Can we do the play again?" they ask. Mom laughs. "Every gray day!"
+V: gray=회색의; bored=지루한; castle=성; drag=끌다; blanket=담요; sign=표지판; crown=왕관; knight=기사; dragon=용; couch=소파
+Q: c | What did they use to make the castle? | boxes | *chairs and a blanket | pillows
+Q: c | Who played the dragon? | Dad | *the dog | Jay
+Q: c | What did May make? | a sword | *paper crowns | a sign
+Q: v | 'bored'의 뜻은? | 신난 | *지루한 | 졸린
+Q: v | 'castle'의 뜻은? | *성 | 집 | 동굴
+Q: v | 'knight'의 뜻은? | 왕 | *기사 | 용
+T: 남매는 지루한 날을 어떻게 즐거운 날로 바꾸었나요? || 비 오는 날 집에서 할 수 있는 재미있는 놀이는?
+
+=== The Sea Turtle's Trip | fish | nonfiction
+S: 바다거북이 모래사장에서 태어나 바다로 가는 긴 여행과 어른이 되어 다시 돌아오는 이야기예요.
+F: ee/ea : sea, beach, each, eat, deep, leave
+P: Sea turtles live in the sea. But they are born on the beach. Here is the story of their trip.
+P: Each summer, a mother sea turtle crawls up onto the beach at night. She digs a deep hole in the sand.
+P: She lays about one hundred eggs in the hole. She covers them with sand. Then she goes back to the sea.
+P: The eggs stay warm in the sand for about two months. Then the baby turtles hatch. They dig their way up.
+P: The babies come out at night. They see the moon shining on the sea. They follow the light to the water.
+P: It is a dangerous trip. Birds and crabs try to eat them. The babies must be quick.
+P: In the sea, the turtles swim far away. They eat jellyfish and sea grass. They grow big. Some live for more than fifty years.
+P: When a female turtle is grown, she swims back to the same beach where she was born. And she lays her own eggs. The trip begins again!
+V: turtle=거북; born=태어난; crawl=기어가다; dig=파다; hatch=부화하다; follow=따라가다; dangerous=위험한; jellyfish=해파리; female=암컷의; grown=다 자란
+Q: c | Where are sea turtles born? | in the sea | *on the beach | in a river
+Q: c | What light do the babies follow? | the sun | *the moon on the sea | a lamp
+Q: c | Where does a grown female turtle lay eggs? | on any beach | *on the same beach where she was born | in the sea
+Q: v | 'hatch'의 뜻은? | *부화하다 | 헤엄치다 | 숨다
+Q: v | 'crawl'의 뜻은? | 날다 | *기어가다 | 뛰다
+Q: v | 'female'의 뜻은? | 수컷의 | *암컷의 | 어린
+T: 아기 거북이의 여행이 위험한 이유는 무엇인가요? || 바다거북을 지키기 위해 우리가 할 수 있는 일은?

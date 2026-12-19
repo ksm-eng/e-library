@@ -1,0 +1,119 @@
+=== Gabe and the Whale | fish | fiction
+S: 게이브는 아빠와 배를 타고 고래를 보러 가요. 오래 기다린 끝에 거대한 고래가 꼬리를 흔들며 나타나요.
+F: 매직 e (a_e) : Gabe, whale, wave, tale, same, gave
+P: Gabe and Dad take a boat out on the sea. They want to see a whale. Gabe has a camera.
+P: The boat rocks on the waves. Gabe looks and looks. He sees seabirds. He sees a seal. But no whale.
+P: An hour goes by. Gabe feels sad. "Maybe the whales are not here today," he says.
+P: "Be patient," says the captain. "Whales come up when they want to. We wait for them."
+P: Then Gabe sees a spray of water. Whoosh! It shoots up from the sea like a fountain.
+P: A huge gray back comes up out of the water. It is a whale! It is longer than the boat!
+P: The whale dives down. Its giant tail rises up. It waves in the air, then slips into the sea.
+P: Gabe forgot to take a picture. But he does not mind. "I will tell this tale forever," he says.
+V: whale=고래; camera=카메라; rock=흔들리다; seabird=바닷새; patient=참을성 있는; captain=선장; spray=물보라; fountain=분수; dive=잠수하다; tale=이야기
+Q: c | What did Gabe see first that told him a whale was close? | a tail | *a spray of water | a fin
+Q: c | Who told Gabe to be patient? | Dad | *the captain | Mom
+Q: c | Did Gabe take a picture? | Yes, many. | *No, he forgot. | Yes, one.
+Q: v | 'patient'의 뜻은? | *참을성 있는 | 성급한 | 슬픈
+Q: v | 'tale'의 뜻은? | 꼬리 | *이야기 | 그림
+Q: v | 'dive'의 뜻은? | 뛰어오르다 | *잠수하다 | 헤엄치다
+T: 게이브는 왜 사진을 못 찍었는데도 괜찮았을까요? || 오래 기다려서 본 멋진 장면이 있나요?
+
+=== The Hive by the Pine | bug | nonfiction
+S: 꿀벌이 벌집에서 어떻게 살고 일하는지 알려 주는 글이에요. 여왕벌, 일벌, 꿀 만들기를 소개해요.
+F: 매직 e (i_e) : hive, inside, five, wide, time, size
+P: Look at the pine tree. Do you see the hive? It is a home for bees. Thousands of bees live inside.
+P: Each hive has one queen bee. She is the biggest bee. Her job is to lay eggs. She can lay a thousand eggs in one day!
+P: Most bees in the hive are worker bees. They are small, but they work all the time.
+P: Some worker bees fly out to find flowers. They can fly five miles from the hive. They drink nectar from the flowers.
+P: Back at the hive, the bees turn the nectar into honey. They keep the honey in little six-sided rooms made of wax.
+P: Some worker bees clean the hive. Some feed the baby bees. Some guard the door to keep out danger.
+P: When a bee finds good flowers, it does a dance. The dance tells the other bees which way to fly.
+P: Bees help flowers grow fruit and seeds. So the next time you see a bee, say thank you. Just do not get too close!
+V: hive=벌집; queen=여왕; lay=(알을) 낳다; worker=일꾼; mile=마일(거리 단위); nectar=꿀물, 꽃꿀; wax=밀랍; guard=지키다; danger=위험; dance=춤
+Q: c | What is the queen bee's job? | to make honey | *to lay eggs | to guard the door
+Q: c | What shape are the little rooms in the hive? | round | four-sided | *six-sided
+Q: c | Why do bees dance? | to have fun | *to tell other bees where to fly | to scare birds
+Q: v | 'guard'의 뜻은? | *지키다 | 청소하다 | 먹이다
+Q: v | 'nectar'의 뜻은? | 꽃잎 | *꽃꿀 | 씨앗
+Q: v | 'danger'의 뜻은? | 친구 | *위험 | 음식
+T: 벌이 없으면 어떤 일이 생길까요? || 벌에 대해 새로 알게 된 사실은 무엇인가요?
+
+=== Rose's Robe | house | fiction
+S: 로즈는 할머니가 떠 준 가운이 촌스럽다고 생각해요. 할머니가 아프다는 소식에 가운의 소중함을 깨달아요.
+F: 매직 e (o_e) : Rose, robe, home, those, hope, close
+P: Grandma made Rose a robe. It is pink with green spots. Rose thinks it looks silly. She puts it in a drawer.
+P: "Why don't you wear the robe?" asks Mom. "Those spots look like a frog," says Rose. "I will not wear it."
+P: One day, Mom gets a call. Grandma is sick. She is in the hospital. Rose feels a pang in her chest.
+P: That night, Rose cannot sleep. She feels cold and alone. She opens the drawer and takes out the robe.
+P: She puts it on. It is so soft and warm. It smells like Grandma's home, like cookies and roses.
+P: Rose holds the robe close. She thinks of Grandma making it, stitch by stitch. "I hope you get well," she whispers.
+P: A week later, Grandma comes home. Rose runs to her in the pink robe with green spots.
+P: Grandma laughs. "You are wearing it!" "It is my favorite thing," says Rose. And she means it.
+V: robe=가운; spot=점, 무늬; silly=우스꽝스러운; drawer=서랍; hospital=병원; pang=(마음의) 아픔; chest=가슴; alone=혼자인; stitch=한 땀; favorite=가장 좋아하는
+Q: c | What color is the robe? | *pink with green spots | green with pink spots | blue
+Q: c | Why was Grandma in the hospital? | She was visiting. | *She was sick. | She was working.
+Q: c | What did the robe smell like? | soap | *cookies and roses | rain
+Q: v | 'drawer'의 뜻은? | 침대 | *서랍 | 창문
+Q: v | 'favorite'의 뜻은? | *가장 좋아하는 | 가장 싫은 | 새로운
+Q: v | 'alone'의 뜻은? | 함께인 | *혼자인 | 행복한
+T: 로즈의 마음은 왜 바뀌었나요? || 누군가 정성껏 만들어 준 것이 있나요?
+
+=== Duke the Huge Dog | dog | fiction
+S: 듀크는 몸집이 아주 큰 개라 이웃들이 무서워해요. 하지만 길 잃은 아기 고양이를 따뜻하게 지켜 주며 사랑받게 돼요.
+F: 매직 e (u_e) : Duke, huge, cute, mule, use, rule
+P: Duke is a huge dog. He is as big as a small mule. When he barks, the windows shake.
+P: The neighbors are scared of Duke. They cross the street when they see him. Kids run away.
+P: But Duke is not mean. He loves to nap in the sun. He loves to sniff flowers.
+P: One cold night, a cute little kitten is lost in the street. She is wet and shaking.
+P: Duke sees the kitten. He lies down next to her. He curls his big body around her like a warm blanket.
+P: In the morning, a girl finds them. "My kitten!" she cries. "Duke kept her warm all night!"
+P: The news goes up and down the street. "Duke saved a kitten!" the neighbors say.
+P: Now the kids are not scared. They pet Duke and play ball with him. The kitten visits him every day.
+V: huge=거대한; neighbor=이웃; cross=건너다; mean=심술궂은; nap=낮잠 자다; kitten=새끼 고양이; shake=떨다; curl=몸을 웅크리다; news=소식; pet=쓰다듬다
+Q: c | How big is Duke? | as big as a cat | *as big as a small mule | as big as a house
+Q: c | How did Duke help the kitten? | He took her home. | *He kept her warm. | He barked for help.
+Q: c | Who found Duke and the kitten? | a policeman | *a girl | the neighbors
+Q: v | 'kitten'의 뜻은? | 강아지 | *새끼 고양이 | 새끼 쥐
+Q: v | 'mean'의 뜻은? | *심술궂은 | 친절한 | 귀여운
+Q: v | 'curl'의 뜻은? | 펴다 | 뛰다 | *몸을 웅크리다
+T: 이웃들은 왜 듀크를 무서워했나요? || 겉모습과 속마음이 다른 사람을 만난 적이 있나요?
+
+=== The Day the Snail Was Late | bug | fiction
+S: 달팽이 우체부 레인은 늘 늦게 편지를 배달해요. 하지만 그가 지켜 온 소중한 편지가 친구들을 기쁘게 해요.
+F: ai/ay : snail, mail, late, day, Lane, wait
+P: Lane is a snail. He is the mail carrier in Leaf Town. Every day, he takes the mail from house to house.
+P: But Lane is slow. Very slow. The mail is always late. "Where is my mail?" the bugs say.
+P: One day, Beetle is waiting by her gate. "I have been waiting all day!" she says.
+P: Lane hands her the letter. It is from her sister far away. Beetle reads it. She smiles.
+P: "My sister says she is coming to visit. She will be here today!" says Beetle.
+P: Then Beetle sees the letter is very old. It got wet in the rain, but Lane kept it safe on his shell.
+P: "You kept my letter dry the whole way," says Beetle. "Thank you, Lane." Lane blushes.
+P: From that day, the bugs do not complain. "Lane is late," they say, "but our mail is always safe."
+V: snail=달팽이; mail carrier=우체부; slow=느린; late=늦은; letter=편지; visit=방문하다; shell=껍데기; whole=전체의; blush=얼굴을 붉히다; complain=불평하다
+Q: c | What is Lane's job? | baker | *mail carrier | farmer
+Q: c | Who sent Beetle the letter? | her mom | *her sister | Lane
+Q: c | How did Lane keep the letter dry? | in a bag | *on his shell | under a leaf
+Q: v | 'complain'의 뜻은? | 칭찬하다 | *불평하다 | 기다리다
+Q: v | 'blush'의 뜻은? | *얼굴을 붉히다 | 웃다 | 울다
+Q: v | 'letter'의 뜻은? | 상자 | *편지 | 선물
+T: 벌레들은 왜 더 이상 불평하지 않게 되었나요? || 느리지만 꼼꼼한 것도 장점이 될 수 있을까요?
+
+=== Steve's Dream Team | ball | fiction
+S: 스티브는 축구팀에 잘하는 친구만 뽑고 싶어해요. 하지만 서툰 친구들과 함께 팀워크로 경기에서 이겨요.
+F: ee/ea : Steve, team, dream, need, seat, beat
+P: Steve is the captain of the soccer team. "I want a dream team," he says. "I need the best players."
+P: Steve picks Dean, who kicks the hardest. He picks Lena, who runs the fastest.
+P: There are two kids left. Neal is small. Bea wears thick glasses. "I do not need them," Steve thinks.
+P: But the coach says, "Everyone plays on a team." So Neal and Bea join Steve's team.
+P: The big game begins. The other team is strong. Steve tries to do it all. He kicks and kicks. He misses.
+P: At half time, Neal says, "I see a gap on the left." Bea says, "Their goalie is weak on the right."
+P: Steve listens. He passes the ball to Neal. Neal passes to Bea. Bea kicks it to the right. Goal!
+P: Steve's team beats the other team. "You were right," Steve says to Neal and Bea. "You are my dream team."
+V: captain=주장; dream=꿈의; player=선수; pick=고르다; thick=두꺼운; coach=코치; miss=놓치다; gap=빈틈; goalie=골키퍼; beat=이기다
+Q: c | Who kicks the hardest? | Lena | *Dean | Neal
+Q: c | Who told Steve about the goalie? | Neal | *Bea | the coach
+Q: c | Who kicked the winning goal? | Steve | Neal | *Bea
+Q: v | 'beat'의 뜻은? | 지다 | *이기다 | 놓치다
+Q: v | 'gap'의 뜻은? | *빈틈 | 공 | 선
+Q: v | 'pick'의 뜻은? | 버리다 | *고르다 | 던지다
+T: 스티브의 팀이 이긴 이유는 무엇인가요? || 팀으로 함께 해서 잘 된 경험이 있나요?

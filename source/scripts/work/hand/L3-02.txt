@@ -1,0 +1,119 @@
+=== Mike's Bike Ride | bus | fiction
+S: 마이크는 새 자전거로 처음 언덕을 내려가요. 무서웠지만 아빠의 응원으로 해내요.
+F: 매직 e (i_e) : Mike, bike, ride, hide, slide, smile
+P: Mike has a new bike. It is white with a red stripe. He wants to ride it to the park.
+P: Dad rides next to him. They ride past the shops and the big pine tree.
+P: Then they come to a hill. It is a big, wide hill. Mike stops. "I am scared," he says.
+P: "Hold the brakes," says Dad. "Go slow. I will ride right behind you."
+P: Mike takes a deep breath. He pushes off. The bike rolls down the hill. He squeezes the brakes.
+P: The wind is in his face. He feels like he can fly. He does not want to hide now!
+P: At the bottom, Mike stops. He has a big smile. "Can we do it one more time?"
+P: Dad laughs. "You can ride that hill five times if you like!" And Mike rides it five times.
+V: stripe=줄무늬; ride=타다; pine=소나무; wide=넓은; scared=무서워하는; brake=브레이크; breath=숨; squeeze=꽉 쥐다; bottom=맨 아래; smile=미소, 웃다
+Q: c | What color is Mike's bike? | *white with a red stripe | red with a white stripe | blue
+Q: c | Why did Mike stop at the hill? | He was tired. | *He was scared. | His bike broke.
+Q: c | How many times did Mike ride the hill at the end? | one | three | *five
+Q: v | 'wide'의 뜻은? | 좁은 | *넓은 | 높은
+Q: v | 'bottom'의 뜻은? | 꼭대기 | 옆 | *맨 아래
+Q: v | 'squeeze'의 뜻은? | *꽉 쥐다 | 놓다 | 밀다
+T: 마이크는 어떻게 두려움을 이겨냈나요? || 처음에는 무서웠지만 해낸 일이 있나요?
+
+=== The Kite Fight | kite | fiction
+S: 쌍둥이는 연 하나를 두고 다투다 연이 나무에 걸려요. 힘을 합쳐 연을 구하고 함께 날려요.
+F: 매직 e (i_e) : kite, fight, white, line, mine, time
+P: Ivy and Miles are twins. They have one kite. It is white with a smiling face.
+P: "It is mine!" says Ivy. "No, it is mine!" says Miles. They pull and pull on the kite line.
+P: The wind blows hard. The kite slips out of their hands. It flies up, up, up!
+P: The kite gets stuck in a tall pine tree. "Oh no!" they cry. Their fight is over in a second.
+P: "I can climb, but I cannot reach it," says Miles. "I can reach, but I cannot climb," says Ivy.
+P: So Miles climbs up, and Ivy hands him a long stick. Miles taps the kite. It drops into Ivy's arms.
+P: "We did it together," says Ivy. "Let's share it. You fly it first this time."
+P: Miles flies the kite. Then Ivy flies it. The kite smiles at them from the sky.
+V: twins=쌍둥이; kite=연; mine=내 것; pull=당기다; line=줄; slip=미끄러지다; stuck=걸린, 꼼짝 못하는; climb=오르다; reach=손이 닿다; share=나누다, 함께 쓰다
+Q: c | Where did the kite get stuck? | on a roof | *in a pine tree | on a pole
+Q: c | What did Ivy hand Miles? | a rope | *a long stick | a ladder
+Q: c | Who flew the kite first at the end? | Ivy | *Miles | Mom
+Q: v | 'share'의 뜻은? | 빼앗다 | *나누다 | 버리다
+Q: v | 'climb'의 뜻은? | *오르다 | 내려가다 | 달리다
+Q: v | 'stuck'의 뜻은? | 자유로운 | 날아간 | *걸린, 꼼짝 못하는
+T: 쌍둥이는 어떻게 다툼을 멈추었나요? || 친구와 물건을 나눠 쓴 적이 있나요?
+
+=== Five Little Mice | cat | fiction
+S: 생쥐 다섯 마리가 고양이 몰래 치즈를 가져오려고 해요. 꾀를 내어 무사히 집으로 돌아와요.
+F: 매직 e (i_e) : five, mice, nice, slice, hide, time
+P: Five little mice live in a hole in the wall. They are hungry. They want a slice of cheese.
+P: The cheese is on the kitchen table. But a big cat sits by the table. Its eyes are wide open.
+P: "We need a plan," says the oldest mouse. "One of us must make the cat look the other way."
+P: The smallest mouse is brave. She runs to the window and rings a tiny bell. Ding, ding!
+P: The cat turns its head. It runs to the window. "Now!" say the mice.
+P: Four mice climb up the table leg. They grab the slice of cheese and slide down.
+P: The smallest mouse runs back to the hole. The cat did not see a thing.
+P: The five mice share the cheese. "That was a nice plan," they say. "And a nice slice, too!"
+V: mice=생쥐들; hole=구멍; hungry=배고픈; slice=한 조각; kitchen=부엌; plan=계획; brave=용감한; tiny=아주 작은; grab=움켜잡다; nice=멋진, 좋은
+Q: c | What did the mice want? | bread | *a slice of cheese | milk
+Q: c | What did the smallest mouse ring? | *a tiny bell | a phone | a doorbell
+Q: c | How many mice climbed the table? | five | *four | two
+Q: v | 'hungry'의 뜻은? | 졸린 | *배고픈 | 슬픈
+Q: v | 'tiny'의 뜻은? | *아주 작은 | 아주 큰 | 시끄러운
+Q: v | 'grab'의 뜻은? | 던지다 | *움켜잡다 | 숨기다
+T: 생쥐들의 계획은 왜 성공했을까요? || 친구들과 힘을 합쳐 문제를 해결한 적이 있나요?
+
+=== The Dime in the Vine | tree | fiction
+S: 아이크는 포도 덩굴 사이에서 빛나는 동전을 발견해요. 동전 주인을 찾아 주고 더 큰 선물을 받아요.
+F: 매직 e (i_e) : dime, vine, shine, find, mine, fine
+P: Ike likes to help Mrs. Pine in her garden. She has grape vines on her fence.
+P: One day, Ike sees something shine in the vines. He reaches in. It is a dime!
+P: "Finders keepers," Ike thinks. "This dime is mine." He puts it in his pocket.
+P: But then he thinks again. "This is Mrs. Pine's garden. Maybe it is her dime."
+P: Ike knocks on her door. "I found a dime in your vines," he says. He holds it out.
+P: Mrs. Pine smiles. "That dime is very old. My dad gave it to me when I was five. I lost it a long time ago!"
+P: "Thank you for being honest, Ike," she says. She gives him a big basket of ripe grapes.
+P: Ike shares the grapes with his family. "This is much better than a dime," he says.
+V: vine=덩굴; fence=울타리; shine=빛나다; dime=10센트 동전; reach=손을 뻗다; pocket=주머니; knock=두드리다; lost=잃어버렸다; honest=정직한; ripe=잘 익은
+Q: c | Where did Ike find the dime? | in the grass | *in the grape vines | in his pocket
+Q: c | Who gave the dime to Mrs. Pine long ago? | her mom | *her dad | her friend
+Q: c | What did Mrs. Pine give Ike? | a dime | a bike | *a basket of grapes
+Q: v | 'honest'의 뜻은? | *정직한 | 부자인 | 재미있는
+Q: v | 'ripe'의 뜻은? | 썩은 | *잘 익은 | 덜 익은
+Q: v | 'shine'의 뜻은? | 숨다 | 떨어지다 | *빛나다
+T: 아이크는 왜 마음을 바꿨을까요? || 주운 물건을 주인에게 돌려준 적이 있나요?
+
+=== Hide and Seek at Night | moon | fiction
+S: 캠핑장에서 밤에 숨바꼭질을 해요. 아이들은 반딧불이 덕분에 숨어 있던 친구를 찾아요.
+F: 매직 e (i_e) : hide, time, line, bite, white, side
+P: It is night at the campsite. The moon is white and bright. "Let's play hide and seek!" says Rita.
+P: Kyle is "it." He shuts his eyes and counts to fifty. The kids run to hide.
+P: Rita hides behind a pine tree. Simon hides inside a tent. Jade hides by the side of the lake.
+P: "Ready or not, here I come!" Kyle calls. He finds Simon in the tent. He finds Rita by the pine.
+P: But where is Jade? It is very dark by the lake. Kyle cannot see a thing.
+P: Then little lights blink in the grass. They are fireflies! They fly in a line to the lake.
+P: The fireflies light up a white shoe. "I see you, Jade!" says Kyle. Jade giggles.
+P: "The fireflies helped you," Jade says. "Next time, I will hide far from the fireflies!"
+V: campsite=캠핑장; bright=밝은; seek=찾다; shut=감다, 닫다; count=세다; tent=텐트; side=옆; blink=깜박이다; firefly=반딧불이; giggle=킥킥 웃다
+Q: c | Where did Rita hide? | in a tent | *behind a pine tree | by the lake
+Q: c | What helped Kyle find Jade? | a flashlight | the moon | *fireflies
+Q: c | What did Kyle see on Jade? | a hat | *a white shoe | a red coat
+Q: v | 'blink'의 뜻은? | *깜박이다 | 사라지다 | 소리치다
+Q: v | 'count'의 뜻은? | 노래하다 | *세다 | 뛰다
+Q: v | 'giggle'의 뜻은? | 울다 | *킥킥 웃다 | 소리치다
+T: 반딧불이는 어떻게 카일을 도왔나요? || 밤에 밖에서 놀아 본 적이 있나요?
+
+=== A Prize for Spike | dog | fiction
+S: 장난꾸러기 개 스파이크가 개 쇼에 나가요. 실수투성이지만 가장 웃긴 개 상을 받아요.
+F: 매직 e (i_e) : Spike, prize, nine, smile, line, fine
+P: Spike is a big, fluffy dog. He likes to dig and to roll in mud. Lily loves him very much.
+P: There is a dog show in the park. The prize is a gold ribbon. "Spike can win!" says Lily.
+P: Lily gives Spike a bath. She brushes his fur until it is fine and white.
+P: Nine dogs stand in a line. The judges look at them. The dogs sit very still.
+P: Then Spike sees a squirrel. He runs after it! He jumps in a puddle. Splash!
+P: Spike comes back. He is all muddy. He shakes, and mud flies on the judges! Lily wants to hide.
+P: But the judges laugh and laugh. "This dog makes us smile," they say.
+P: Spike does not win the gold ribbon. He wins a prize for "Funniest Dog." Lily hugs her muddy dog.
+V: fluffy=털이 복슬복슬한; roll=구르다; prize=상; ribbon=리본; fur=털; judge=심사위원; squirrel=다람쥐; puddle=웅덩이; muddy=진흙투성이의; funniest=가장 웃긴
+Q: c | What did Spike run after? | a cat | *a squirrel | a ball
+Q: c | How many dogs stood in a line? | five | *nine | ten
+Q: c | What prize did Spike win? | gold ribbon | Best Dog | *Funniest Dog
+Q: v | 'puddle'의 뜻은? | *웅덩이 | 언덕 | 나무
+Q: v | 'judge'의 뜻은? | 주인 | *심사위원 | 선수
+Q: v | 'prize'의 뜻은? | 벌 | *상 | 목걸이
+T: 심사위원들은 왜 웃었을까요? || 완벽하지 않아도 사랑받는 것이 있나요?

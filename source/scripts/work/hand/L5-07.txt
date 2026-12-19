@@ -1,0 +1,87 @@
+=== The Science Fair Disaster | rocket | fiction
+S: 과학 대회를 위해 만든 물로켓이 대회 날 엉뚱하게 날아가 버려요. 하지만 실패의 원인을 솔직하게 분석한 발표가 심사위원을 감동시켜요.
+F: 학교, 성장 : 실패에서 배우기
+P: Ethan had been working on his science fair project for six weeks. It was a water rocket made from two plastic bottles, cardboard fins and a cork. When he pumped air into it, the pressure built up until the rocket shot into the sky. In his backyard, it flew higher than the roof every single time.
+P: "This is going to win first prize," Ethan told his best friend, Priya. Priya's project was about which kind of soil grew the best beans. "Beans are boring," Ethan said. "Rockets are exciting." Priya rolled her eyes. "We'll see," she said.
+P: On the day of the fair, the gym was full of tables, posters and parents. The judges walked from project to project with clipboards. When they reached Ethan's table, he took them outside to the field. A crowd followed. Ethan set up the rocket and started pumping. "Stand back, everyone!" he said proudly.
+P: Whoosh! The rocket shot up. But it did not go straight. It wobbled, flipped sideways and zoomed right toward the school. It flew through an open window of the gym and landed with a splash in the big punch bowl on the snack table. Red punch sprayed everywhere, all over the principal's white shirt.
+P: There was a terrible silence. Then a few kids started laughing. Ethan's face turned as red as the punch. He wanted to run home and hide under his bed. The judges wrote something on their clipboards and walked away. Ethan was sure he had lost.
+P: Back at his table, Ethan stared at the wet rocket. Priya came over. "What happened?" she asked. "It always flew straight at home." Ethan picked up the rocket. He looked at it carefully. One of the cardboard fins was bent. "The fin must have gotten bent in the car," he said slowly.
+P: Then Ethan had an idea. He grabbed a marker and a big piece of paper. At the top, he wrote: "What Went Wrong and Why." He drew a picture of the bent fin. He explained how fins keep a rocket stable, and how one bent fin could push it off course. He drew arrows to show the rocket's crazy path.
+P: When the judges came back for the interviews, Ethan was ready. He did not make excuses. He explained exactly what had gone wrong and what he would do differently. "Real scientists make mistakes all the time," he said. "The important thing is figuring out why." The judges looked at each other and nodded.
+P: At the end of the day, the prizes were announced. Priya won first place for her bean project. Ethan cheered for her. Then the head judge said, "We have a special award this year, for the Best Scientific Thinking. It goes to Ethan Cole." Ethan could not believe it. Even the principal, still wearing his pink-stained shirt, clapped for him.
+V: fin=날개, 지느러미; cork=코르크 마개; pressure=압력; clipboard=클립보드; wobble=흔들리다; sideways=옆으로; principal=교장 선생님; stable=안정된; course=진로; excuse=변명; announce=발표하다; award=상
+Q: c | What was Ethan's project? | a bean garden | *a water rocket | a volcano model
+Q: c | Where did the rocket land? | on the roof | *in the punch bowl | in a tree
+Q: c | Why did the rocket fly the wrong way? | It had too much water. | *One fin was bent. | The wind was too strong.
+Q: c | What award did Ethan win? | first place | *Best Scientific Thinking | Most Exciting Project
+Q: v | 'excuse'의 뜻은? | 칭찬 | *변명 | 질문
+Q: v | 'announce'의 뜻은? | 숨기다 | *발표하다 | 잊다
+Q: v | 'stable'의 뜻은? | *안정된 | 흔들리는 | 빠른
+T: 에단은 실패를 어떻게 기회로 바꾸었나요? || 실수했을 때 변명하는 것과 원인을 찾는 것은 어떻게 다를까요?
+
+=== The Fox and the Crow's Cheese | fox | fiction
+S: 우화 '여우와 까마귀'의 뒷이야기예요. 치즈를 빼앗긴 까마귀가 지혜를 써서 여우에게 교훈을 주고 치즈를 되찾아요.
+F: 우화 : 아첨에 속지 않기
+P: Everyone knows the old story. A crow found a piece of cheese and sat in a tree to eat it. A sly fox came by and said, "What a beautiful bird! I bet you have a beautiful voice too. Please sing for me!" The proud crow opened her beak to sing, and the cheese fell right into the fox's mouth.
+P: But that is not the end of the story. The crow, whose name was Corra, sat in the tree feeling very foolish. She had lost her cheese, and she had lost it because she was vain. "Never again," she said to herself. "And I am going to teach that fox a lesson."
+P: Corra watched the fox for many days. She learned his habits. Every afternoon, he took a nap under the big oak tree. Every evening, he went to the farmer's yard to look for chickens. And every time he found food, he bragged about it to the other animals. The fox was clever, but he was also very proud.
+P: One day, Corra found something interesting at the edge of the farm. It was an old, rusty cage trap. The farmer had set it out years ago to catch foxes, but it had been forgotten. The door was propped open. Corra flew home with a plan.
+P: The next afternoon, Corra flew to the oak tree where the fox was resting. "Oh, Fox," she said sweetly, "everyone says you are the cleverest animal in the forest. But I don't believe it." The fox opened one eye. "What? Of course I am the cleverest!" he snapped.
+P: "Then prove it," said Corra. "There is a big wheel of cheese hidden at the edge of the farm. It is in a strange metal box. The wolf tried to get it and failed. The bear tried and failed. Surely, someone as clever as you could get it out." The fox jumped to his feet. "Show me," he said.
+P: Corra led him to the rusty trap. Inside, she had placed a piece of cheese she had found. The fox sniffed the air. He thought about how all the animals would talk about him. He did not stop to think about the trap. He marched right in. Clang! The rusty door slammed shut behind him.
+P: "Let me out!" cried the fox. Corra landed on top of the cage. "Now you know how it feels," she said, "to be fooled by sweet words." The fox hung his head. "You're right," he said quietly. "I'm sorry I tricked you." Corra looked at him for a long time. Then she pulled the pin, and the door swung open.
+P: The fox walked out slowly. He did not run off. He nudged the cheese toward Corra. "This is yours," he said. Corra took it and flew back to her tree. From that day on, whenever anyone praised the fox for being clever, he remembered the crow. And whenever anyone flattered Corra, she just smiled and kept her beak closed.
+V: sly=교활한; beak=부리; foolish=어리석은; vain=허영심 많은; habit=습관; brag=자랑하다; trap=덫; prop=받쳐 두다; prove=증명하다; sniff=킁킁 냄새 맡다; nudge=살짝 밀다; flatter=아첨하다
+Q: c | How did the crow lose her cheese the first time? | The fox stole it from her nest. | *She opened her beak to sing. | She dropped it while flying.
+Q: c | What did Corra learn by watching the fox? | where he lived | *his habits and that he was very proud | how fast he could run
+Q: c | How did Corra get the fox to go into the trap? | She chased him. | *She told him only the cleverest animal could get the cheese. | She asked the farmer to help.
+Q: c | What did Corra do after the fox said sorry? | She left him in the trap. | *She opened the door and let him out. | She called the farmer.
+Q: v | 'flatter'의 뜻은? | 꾸짖다 | *아첨하다 | 무시하다
+Q: v | 'brag'의 뜻은? | *자랑하다 | 사과하다 | 속삭이다
+Q: v | 'foolish'의 뜻은? | 영리한 | *어리석은 | 용감한
+T: 이 이야기의 교훈은 무엇인가요? || 칭찬과 아첨은 어떻게 다를까요?
+
+=== Snow Day Rescue | snow | fiction
+S: 폭설로 학교가 쉬는 날, 남매는 이웃 할머니 집에 불이 꺼져 있는 것을 보고 걱정이 돼요. 눈을 헤치고 찾아가 할머니를 돕고, 동네 사람들이 함께 힘을 모아요.
+F: 이웃, 배려 : 주변 사람 살피기
+P: Overnight, two feet of snow fell on the town of Pine Ridge. In the morning, the radio announced that all the schools were closed. Nina and her little brother, Sam, cheered and jumped on their beds. "Snow day! Snow day!" They put on their boots, coats, hats and mittens as fast as they could.
+P: Outside, everything was white and quiet. The cars were buried. The trees were bent low under the heavy snow. Nina and Sam built a giant snowman and had a snowball fight. Then they lay down and made snow angels. Their cheeks were bright red from the cold.
+P: As they were walking back home, Nina noticed something. Across the street was Mrs. Patel's house. Mrs. Patel was eighty-seven years old and lived alone. Every morning, she opened her curtains and waved at the kids on their way to school. But today, her curtains were closed. No smoke came from her chimney. Her front path was buried in snow.
+P: "Something's not right," Nina said. She ran inside and told her dad. Dad looked out the window and frowned. "The power went out on that side of the street last night," he said. "She might not have any heat." He grabbed his coat and a shovel. "Come on, you two. Let's go check on her."
+P: The snow was so deep that it came up to Sam's waist. Dad shoveled a path, and the kids followed behind. They knocked on Mrs. Patel's door. For a long time, there was no answer. Then they heard a weak voice. "Who's there?" Dad called, "It's your neighbors! Are you all right?"
+P: Mrs. Patel opened the door. She was wrapped in three blankets, and she was shivering. "The heat went off last night," she said. "I couldn't get the fireplace started. And my phone is dead. I didn't know what to do." Nina took her cold hand. It felt like ice.
+P: Dad got a fire going in the fireplace. Nina ran home and came back with a thermos of hot soup. Sam brought his favorite fuzzy blanket. Soon, Mrs. Patel was sitting by the warm fire, sipping soup. Color came back into her cheeks. "You are angels," she said. "Real snow angels."
+P: Then Nina had an idea. "There might be other people who need help too," she said. She and Sam went door to door down the street. They found two more older neighbors without heat. Soon, lots of families came out to help. They shoveled paths, brought firewood and shared food.
+P: That evening, the power came back on. The whole street gathered at Mrs. Patel's house for a big potluck dinner. Everyone brought something to share. Mrs. Patel made spicy tea for everyone. "This was the best snow day ever," Sam said, with his mouth full of cookies. Nina agreed. It was not the snowman or the snowball fight that made it special. It was the people.
+V: overnight=밤사이에; mittens=벙어리장갑; buried=파묻힌; chimney=굴뚝; power=전기; shovel=삽, 삽질하다; waist=허리; neighbor=이웃; shiver=떨다; fireplace=벽난로; thermos=보온병; potluck=각자 음식을 가져오는 식사
+Q: c | Why was there no school? | It was a holiday. | *Two feet of snow fell overnight. | The teachers were sick.
+Q: c | What made Nina think something was wrong? | She heard a scream. | *Mrs. Patel's curtains were closed and there was no smoke from her chimney. | The mail was not picked up.
+Q: c | Why was Mrs. Patel cold? | Her window was broken. | *The heat went off and she could not start the fireplace. | She was outside too long.
+Q: c | What did the neighbors have that evening? | a snowball fight | *a potluck dinner | a movie night
+Q: v | 'shiver'의 뜻은? | 웃다 | *떨다 | 달리다
+Q: v | 'neighbor'의 뜻은? | 선생님 | *이웃 | 친척
+Q: v | 'chimney'의 뜻은? | 창문 | *굴뚝 | 지붕
+T: 니나는 무엇을 보고 할머니가 위험하다는 것을 알았나요? || 우리 동네 이웃을 위해 할 수 있는 일은 무엇일까요?
+
+=== The Amazing Octopus | fish | nonfiction
+S: 문어는 세 개의 심장, 파란 피, 색깔 바꾸기, 뛰어난 지능을 가진 놀라운 바다 동물이에요. 문어의 특징을 알아보는 글이에요.
+F: 설명문 : 문어의 몸과 지능
+P: Deep in the ocean lives an animal that seems like it came from another planet. It has eight arms, three hearts and blue blood. It can change color in less than a second. It can squeeze through a hole the size of a coin. It is the octopus, one of the most amazing creatures on Earth.
+P: An octopus has a soft body with no bones at all. The only hard part of its body is its beak, which looks like a parrot's beak. Because it has no bones, an octopus can squeeze into tiny cracks and spaces. If its beak can fit through a hole, the rest of its body can too.
+P: Each of the octopus's eight arms is covered in suckers. A large octopus can have more than 2,000 suckers! The suckers can grab and hold things very tightly. But they can do something even more surprising. They can taste and smell. An octopus can taste its food just by touching it.
+P: Octopuses have three hearts. Two hearts pump blood to the gills, which help the octopus breathe underwater. The third heart pumps blood to the rest of the body. Their blood is blue, not red. That is because it uses copper, instead of iron, to carry oxygen.
+P: One of the octopus's best tricks is camouflage. Its skin has special cells that can change color and pattern very quickly. An octopus can turn red, brown, white or spotted to match the rocks and sand around it. Some can even change the texture of their skin to look bumpy like coral.
+P: If a predator, like a shark or an eel, finds an octopus anyway, the octopus has another trick. It shoots out a cloud of dark ink. The ink confuses the predator and hides the octopus. Then the octopus shoots water out of its body like a jet and zooms away.
+P: Scientists say octopuses are very intelligent. In aquariums, they have learned to open jars to get food inside. Some have escaped from their tanks at night, crawled to another tank to eat the fish, and then crawled back! Others have learned to recognize the faces of the people who take care of them.
+P: Octopuses also use tools. One kind, called the veined octopus, collects coconut shells from the ocean floor. It carries them around and uses them as a portable shelter. When danger comes, it climbs inside and closes the shells around itself like a box.
+P: Even though they are so smart, most octopuses live only one or two years. Scientists are still learning about these mysterious animals. Each new discovery shows us how much we still don't know about the life hidden deep in our oceans.
+V: creature=생물; bone=뼈; sucker=빨판; gill=아가미; copper=구리; oxygen=산소; camouflage=위장; texture=질감; predator=포식자; confuse=혼란스럽게 하다; intelligent=똑똑한; portable=가지고 다닐 수 있는
+Q: c | How many hearts does an octopus have? | one | two | *three
+Q: c | Why is an octopus's blood blue? | It lives in cold water. | *It uses copper to carry oxygen. | It eats blue fish.
+Q: c | What can an octopus's suckers do? | only grab things | *grab, taste and smell | make ink
+Q: c | What does the veined octopus use as a shelter? | a rock | *coconut shells | an old bottle
+Q: v | 'predator'의 뜻은? | 먹이 | *포식자 | 친구
+Q: v | 'intelligent'의 뜻은? | *똑똑한 | 게으른 | 무서운
+Q: v | 'camouflage'의 뜻은? | 공격 | *위장 | 도망
+T: 문어의 능력 중 가장 놀라운 것은 무엇인가요? || 문어가 똑똑하다는 증거에는 어떤 것들이 있나요?

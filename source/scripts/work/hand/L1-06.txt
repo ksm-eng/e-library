@@ -1,0 +1,125 @@
+=== The Bat and the Bud | moon | fiction
+S: 박쥐는 밤에 날아다니며 친구를 찾아요. 꽃봉오리 위에서 잠든 벌레를 만나 아침까지 함께 있어요.
+F: 단모음 a, u : bat, bud, dusk, flap, hug
+P: It is dusk. A bat flaps up and up.
+P: The bat flaps past a hut. The bat flaps past a pond.
+P: The bat sees a bud. A bug is on the bud.
+P: "Can I sit?" The bat sits on the bud. The bud tips!
+P: The bat hangs on a twig.
+P: The sun is up. The bat and Bud nap. Hush!
+V: bat=박쥐; dusk=해질녘; flap=날개를 퍼덕이다; hut=오두막; past=~을 지나; bud=꽃봉오리; tip=기울다; twig=잔가지
+Q: c | When does the bat fly? | at noon | *at dusk | in the sun
+Q: c | What happened when the bat sat on the bud? | It got big. | *It tipped. | It hid.
+Q: c | What do they do when the sun is up? | play | *nap | run
+Q: v | 'twig'의 뜻은? | *잔가지 | 꽃 | 오두막
+Q: v | 'flap'의 뜻은? | 헤엄치다 | *날개를 퍼덕이다 | 뛰다
+Q: v | 'dusk'의 뜻은? | 아침 | 정오 | *해질녘
+T: 박쥐와 버드는 왜 아침에 낮잠을 잘까요? || 밤에 깨어 있는 동물을 알고 있나요?
+
+=== Ken Can Help | house | fiction
+S: 켄은 엄마를 돕고 싶어요. 침대를 정리하고 펜을 정돈하고 닭에게 먹이를 줘요.
+F: 단모음 e : Ken, help, bed, pen, hen
+P: Mom is in a rush. Ken can help!
+P: Ken sets his bed. Ken sets the pens on the desk.
+P: Ken gets the eggs. Ken fed the hens.
+P: Ken gets a net and nets six bugs in the pen.
+P: Mom is glad. "Ken, you are the best!"
+P: Ken and Mom sit. Ken gets a big hug and a hot muffin.
+V: rush=서두름; help=돕다; bed=침대; desk=책상; egg=달걀; fed=먹이를 주었다 (feed의 과거); net=잠자리채, 그물로 잡다; muffin=머핀
+Q: c | Why does Ken help? | Mom is sad. | *Mom is in a rush. | Dad asked.
+Q: c | What did Ken do for the hens? | *He fed them. | He sold them. | He hid them.
+Q: c | What did Ken get at the end? | a pen | *a hug and a muffin | a bed
+Q: v | 'rush'의 뜻은? | 쉼 | *서두름 | 낮잠
+Q: v | 'desk'의 뜻은? | *책상 | 침대 | 펜
+Q: v | 'fed'의 뜻은? | 잡았다 | 씻었다 | *먹이를 주었다
+T: 켄이 도와줘서 엄마는 어떤 기분이었을까요? || 내가 집에서 할 수 있는 일은 무엇인가요?
+
+=== Wind and the Kids | kite | fiction
+S: 바람이 세게 불어 아이들의 물건을 날려요. 아이들은 바람을 잡으려고 달리다 바람으로 연을 날려요.
+F: 단모음 i : wind, kids, lift, hit, spin
+P: The wind is big. The wind can lift a lid.
+P: The wind can lift a hat.
+P: The wind can spin a top.
+P: Jim and Liz run. "Stop, wind! Stop!"
+P: The wind did not stop. Jim gets his kit. Jim and Liz fix a flag on a stick.
+P: The wind lifts the flag. Up it is! "The wind is a pal!"
+V: wind=바람; lift=들어 올리다; lid=뚜껑; spin=돌리다; top=팽이; kit=만들기 세트; stick=막대기; pal=친구
+Q: c | What did the wind lift? | Jim's bag | *Jim's hat | Liz's cat
+Q: c | What did Jim and Liz make? | a hat | *a flag on a stick | a top
+Q: c | What do the kids think of the wind at the end? | It is bad. | *It is a pal. | It is cold.
+Q: v | 'wind'의 뜻은? | 비 | *바람 | 눈
+Q: v | 'stick'의 뜻은? | *막대기 | 모자 | 뚜껑
+Q: v | 'lift'의 뜻은? | 내려놓다 | 멈추다 | *들어 올리다
+T: 아이들의 생각은 어떻게 바뀌었나요? || 바람이 많이 부는 날 하고 싶은 놀이는 무엇인가요?
+
+=== The Hot Pot Shop | cake | fiction
+S: 돈은 수프 가게를 열어요. 손님들이 몰려와 수프를 다 먹고 가게가 크게 성공해요.
+F: 단모음 o : Don, hot, pot, shop, lot
+P: Don has a shop. It is the Hot Pot Shop.
+P: Don has a big pot. It has a lot of soup.
+P: A fox stops at the shop.
+P: A dog stops. A hog stops.
+P: The pot is not hot. The pot has not a drop!
+P: Don flips the sign. "Shut!" Don sits and sips his last cup of soup.
+V: shop=가게; pot=냄비; hot=뜨거운; soup=수프; hog=돼지; drop=방울; sign=간판; sip=홀짝이다
+Q: c | What does Don sell? | buns | *soup | hats
+Q: c | Who was the first to stop at the shop? | a dog | *a fox | a frog
+Q: c | Why did Don shut the shop? | He was sick. | *The pot was empty. | It was hot.
+Q: v | 'sip'의 뜻은? | *홀짝이다 | 끓이다 | 팔다
+Q: v | 'hog'의 뜻은? | 개구리 | *돼지 | 여우
+Q: v | 'drop'의 뜻은? | 그릇 | 가게 | *방울
+T: 돈의 가게에 손님이 많이 온 이유는 무엇일까요? || 내가 가게를 연다면 무엇을 팔고 싶나요?
+
+=== Cub in the Sun | bear | fiction
+S: 아기 곰은 햇볕에서 놀다 벌집을 발견해요. 벌들에게 쫓기다 엄마에게 달려가 안겨요.
+F: 단모음 u : cub, sun, hum, buzz, run
+P: A cub is in the sun. The cub has fun.
+P: The cub can see a hut on a stump. Hum, hum! Buzz, buzz!
+P: The cub taps the hut. Bugs!
+P: Run, cub, run!
+P: The cub runs to Mom. The cub jumps in the pond. Plunk!
+P: The bugs did not get the cub. The cub hugs Mom. No hut! No buzz!
+V: cub=새끼 곰; sun=해, 햇볕; hut=오두막, 집; stump=그루터기; hum=웅웅거리다; buzz=윙윙; run=달리다; pond=연못
+Q: c | Where is the hut? | on a rock | *on a stump | in the pond
+Q: c | What came out of the hut? | a cat | *bugs | a frog
+Q: c | Where did the cub jump? | in the mud | *in the pond | on Mom
+Q: v | 'buzz'의 뜻은? | *윙윙 | 쾅 | 첨벙
+Q: v | 'stump'의 뜻은? | 연못 | *그루터기 | 오두막
+Q: v | 'cub'의 뜻은? | 벌 | 엄마 | *새끼 곰
+T: 아기 곰은 무엇을 잘못했나요? || 위험한 것을 건드리지 말아야 하는 까닭은 무엇일까요?
+
+=== Max Can Pack | bus | fiction
+S: 맥스는 여행 가방을 싸요. 이것저것 다 넣다가 가방이 터지자 꼭 필요한 것만 챙겨요.
+F: 단모음 a : Max, pack, bag, cap, map
+P: Max can pack a bag. It is a trip!
+P: Max packs a cap. Max packs a map. Max packs a pan.
+P: Max packs a cat?
+P: Max packs a bat and a mat and a lamp.
+P: Snap! It is a mess.
+P: Max gets a cap, a map and a snack. The bag shuts. Max is on the bus!
+V: pack=싸다, 챙기다; trip=여행; cap=모자; pan=프라이팬; lamp=전등; snap=툭 (끊어지는 소리); shut=닫히다; mess=엉망
+Q: c | Where is Max going? | to bed | *on a trip | to the shop
+Q: c | Why can't the bag shut? | It is wet. | *Max packed too much. | The cat is in it.
+Q: c | What did Max take at the end? | a pan and a lamp | a bat and a mat | *a cap, a map and a snack
+Q: v | 'pack'의 뜻은? | *싸다, 챙기다 | 버리다 | 열다
+Q: v | 'mess'의 뜻은? | 여행 | *엉망 | 간식
+Q: v | 'shut'의 뜻은? | 열다 | 찢다 | *닫히다
+T: 맥스가 처음에 넣은 물건 중 필요 없는 것은 무엇이었나요? || 여행 갈 때 내 가방에는 무엇을 넣을까요?
+
+=== Pen Pals | book | fiction
+S: 젠은 멀리 사는 친구에게 편지를 써요. 친구의 답장에는 사진과 작은 선물이 들어 있어요.
+F: 단모음 e : Jen, pen, sent, red, yes
+P: Jen has a pen pal. Her pen pal is Bess.
+P: Jen sits at the desk. Jen sends Bess a letter.
+P: Jen sets the letter in a red box. It is sent!
+P: Jen checks the box. Not yet.
+P: Ten days. A letter from Bess! It has a snap of a pet hen.
+P: Bess sent a red pen! Jen grins.
+V: pen pal=펜팔 (편지 친구); desk=책상; send=보내다; letter=편지; sent=보냈다 (send의 과거); check=확인하다; snap=사진; grin=활짝 웃다
+Q: c | Who is Jen's pen pal? | Meg | *Bess | Ken
+Q: c | What pet does Bess have? | a cat | *a hen | a dog
+Q: c | What gift did Bess send? | a hat | a box | *a red pen
+Q: v | 'letter'의 뜻은? | *편지 | 펜 | 상자
+Q: v | 'send'의 뜻은? | 받다 | *보내다 | 쓰다
+Q: v | 'check'의 뜻은? | 닫다 | 버리다 | *확인하다
+T: 젠은 편지를 기다리며 어떤 마음이었을까요? || 나는 누구에게 편지를 쓰고 싶나요?

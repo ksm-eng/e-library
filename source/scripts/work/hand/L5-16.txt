@@ -1,0 +1,87 @@
+=== The Spelling Bee | book | fiction
+S: 철자 대회 결승에 오른 아미라는 라이벌 조시와 마지막 대결을 해요. 조시가 긴장해서 실수하자 아미라는 승리보다 더 중요한 것을 선택해요.
+F: 학교, 스포츠맨십 : 이기는 것과 공정함
+P: Amira loved words. She loved how they looked and how they sounded. Her favorite thing to do was to read the dictionary. Her brothers thought that was strange, but Amira didn't care. This year, she had a goal. She wanted to win the school spelling bee.
+P: For two months, Amira studied every night. Her dad quizzed her at dinner. "Spell 'necessary,'" he said. "N-E-C-E-S-S-A-R-Y," said Amira. "Spell 'rhythm.'" "R-H-Y-T-H-M." She wrote hard words on cards and taped them to her bedroom wall. She even dreamed about spelling.
+P: On the day of the spelling bee, twenty students sat on the stage. One by one, they spelled words. When someone made a mistake, a bell rang, and they had to sit down. Soon there were only five left. Then three. Then two: Amira and a boy named Josh.
+P: Josh was the best speller in the fifth grade. He had won the spelling bee last year. Amira and Josh went back and forth, round after round. "Mischievous." "Silhouette." "Camouflage." Neither of them missed a single word. The audience held its breath.
+P: Then the judge gave Josh the word "embarrass." Josh's face went pale. He was very nervous. "E-M-B-A-R-A-S-S," he said quickly. The bell rang. Josh had missed one R. He sat down, looking like he might cry. Now, if Amira could spell her next word correctly, she would win.
+P: But then Amira noticed something. While Josh had been spelling, a loud fire truck had gone by outside, with its siren blaring. It was so loud that half the audience had turned to look out the window. Amira was sure that Josh hadn't heard the judge say the word clearly. He had looked confused even before he started.
+P: Amira had a choice. She could just spell her word and win the trophy she had worked so hard for. Nobody would ever know. Or she could say something. Her heart was beating fast. She thought about the cards on her wall and all her hard work. Then she raised her hand.
+P: "Excuse me," she said to the judge. "I don't think Josh heard his word. The fire truck was really loud." The judges talked quietly together. Then the head judge nodded. "You're right," she said. "Josh, we'll give you a new word." Josh looked at Amira in surprise. She gave him a small smile.
+P: Josh spelled his new word correctly. The competition went on for six more rounds. In the end, Josh won when Amira missed the word "bourgeois." She was disappointed, but she shook Josh's hand. Afterward, the principal gave Amira a special certificate for fairness. And the next year, Amira and Josh studied for the spelling bee together.
+V: goal=목표; spell=철자를 말하다; dictionary=사전; stage=무대; mischievous=장난꾸러기의; silhouette=실루엣; nervous=긴장한; blare=요란하게 울리다; confused=혼란스러운; disappointed=실망한; certificate=증명서, 상장; fairness=공정함
+Q: c | How did Amira study for the spelling bee? | She played games. | *Her dad quizzed her and she taped word cards to her wall. | She took a class.
+Q: c | Why did Josh miss the word "embarrass"? | He did not know it. | *A loud fire truck went by and he did not hear it clearly. | He was sick.
+Q: c | What did Amira do? | She spelled her word and won. | *She told the judge that Josh did not hear his word. | She left the stage.
+Q: c | What special award did Amira get? | first place | *a certificate for fairness | a new dictionary
+Q: v | 'fairness'의 뜻은? | 속도 | *공정함 | 행운
+Q: v | 'disappointed'의 뜻은? | 신난 | *실망한 | 놀란
+Q: v | 'goal'의 뜻은? | *목표 | 실수 | 상
+T: 아미라는 왜 손을 들었을까요? || 이기는 것보다 더 중요한 것은 무엇일까요?
+
+=== The Mountain Rescue Dogs | mountain | nonfiction
+S: 눈사태나 조난 사고 때 사람을 찾는 산악 구조견의 훈련 과정과 놀라운 능력을 소개하는 글이에요.
+F: 설명문 : 구조견의 능력과 훈련
+P: High in the snowy mountains, an avalanche suddenly roars down a slope. Tons of snow bury a skier. Rescuers rush to the scene, but the snow covers a huge area. Where should they dig? Then a dog jumps out of a helicopter. Within minutes, it starts digging and barking at one spot. Under the snow, the skier is found alive.
+P: Mountain rescue dogs are some of the most amazing working animals in the world. They help find people who are lost, hurt or buried in the mountains. A trained rescue dog can search an area in thirty minutes that would take twenty people four hours to search.
+P: The secret is a dog's nose. A dog has about 300 million smell receptors in its nose. A human has only about 6 million. That means a dog's sense of smell is about 10,000 times stronger than ours. Dogs can smell a person through more than two meters of snow.
+P: Every person gives off a special smell. We constantly shed tiny bits of skin, and these carry our scent. The scent floats through the air and even rises up through snow. A rescue dog follows this scent like a path. When the scent gets stronger, the dog knows it is getting closer.
+P: Not every dog can be a rescue dog. Breeds like German shepherds, golden retrievers and border collies are often chosen. They must be smart, healthy and have lots of energy. Most importantly, they must love to play. Training begins when the dogs are puppies.
+P: Training a rescue dog is like playing a game of hide-and-seek. At first, the dog's handler hides behind a tree while the dog watches. When the dog finds the handler, it gets its favorite toy as a reward. Slowly, the game gets harder. Handlers hide in snow caves, far away, where the dog can't see them.
+P: Rescue dogs also learn to ride in helicopters and on ski lifts. They learn to walk on ice and climb rocky slopes. They learn to stay calm in loud places. Training takes about two to three years. At the end, the dogs must pass a difficult test before they can work on real rescues.
+P: Rescue dogs and their handlers are a team. They live together and train together every day. The handler learns to read the dog's body language. A change in the way the dog's tail moves or the way it sniffs can tell the handler that it has found a scent.
+P: One of the most famous rescue dogs was a Saint Bernard named Barry. About 200 years ago, he lived at a monastery in the Swiss Alps. He saved more than 40 people who were lost in the snow. Today, rescue dogs around the world continue Barry's work, saving lives with their powerful noses and brave hearts.
+V: avalanche=눈사태; slope=비탈; rescuer=구조대원; scene=현장; receptor=수용체; constantly=끊임없이; shed=떨어뜨리다; scent=냄새; breed=품종; handler=조련사; reward=보상; monastery=수도원
+Q: c | Why are dogs good at finding people? | They can see in the dark. | *Their sense of smell is about 10,000 times stronger than ours. | They can hear very well.
+Q: c | What is training like at first? | running races | *a game of hide-and-seek | swimming lessons
+Q: c | How long does training usually take? | two weeks | *about two to three years | ten years
+Q: c | Who was Barry? | a famous handler | *a Saint Bernard who saved more than 40 people | a skier
+Q: v | 'avalanche'의 뜻은? | 지진 | *눈사태 | 홍수
+Q: v | 'reward'의 뜻은? | 벌 | *보상 | 장난감
+Q: v | 'scent'의 뜻은? | *냄새 | 소리 | 색깔
+T: 구조견이 되려면 어떤 능력과 성격이 필요할까요? || 동물이 사람을 돕는 다른 예를 알고 있나요?
+
+=== The Boat Made of Junk | boat | fiction
+S: 마을 보트 경주에 나가고 싶지만 돈이 없는 친구들이 쓰레기로 배를 만들어요. 모두가 비웃었지만 그 배가 경주의 주인공이 돼요.
+F: 창의성, 우정 : 재활용과 아이디어의 힘
+P: Every summer, the town of Riverbend held the Great Boat Race. Teams built their own boats and raced them down the river. The winning team got a shiny gold cup and their picture in the newspaper. This year, Kenji, Ruby and Theo wanted to enter. There was just one problem. They had no money.
+P: The other teams had fancy materials. The Miller twins had a real wooden canoe that their dad had helped them paint. A group of older kids had bought brand-new kayak paddles and a fiberglass hull. Kenji, Ruby and Theo looked at their empty pockets. "How can we build a boat with nothing?" Theo asked.
+P: Ruby looked around Kenji's garage. It was full of junk. There were old plastic bottles, a broken kiddie pool, some bike tires, a pile of wooden pallets and a lot of duct tape. Ruby's eyes lit up. "We don't have nothing," she said. "We have all this!"
+P: For three weeks, the friends worked every day. They collected hundreds of empty plastic bottles from neighbors and the recycling center. They taped the bottles together in big bundles. Bottles full of air float very well. They tied the bundles under two wooden pallets to make a raft. They used the kiddie pool as a seat.
+P: Theo made paddles from old hockey sticks and the lids of plastic buckets. Kenji built a sail from an old shower curtain with pink flamingos on it. Ruby painted a name on the side: "The Treasure from Trash." It was the strangest boat anyone had ever seen.
+P: On race day, people pointed and laughed when they saw it. "Is that a boat or a garbage pile?" someone shouted. The Miller twins snickered. Kenji's face got hot. "Maybe this was a bad idea," he said quietly. Ruby put her hand on his shoulder. "Let's just have fun," she said.
+P: The race began. The fancy boats shot ahead. But halfway down the river, there was a section with lots of rocks and rapids. The Millers' canoe tipped over. The fiberglass boat hit a rock and got a crack in it. Water poured in. But The Treasure from Trash just bounced off the rocks. Its plastic bottles squished and bounced back.
+P: Then the wind picked up. Kenji raised the flamingo sail. It filled with air, and the raft zoomed forward. They passed one boat, then another. The crowd on the riverbank started cheering. "Go, Trash Boat! Go, Trash Boat!" Ruby, Kenji and Theo paddled with all their might.
+P: They crossed the finish line in second place, just behind a team of grown-ups. But the judges gave them a special prize for the Most Creative Boat. Their picture was in the newspaper after all, with the three of them grinning under the pink flamingo sail. The headline said: "Kids Turn Trash into Treasure."
+V: canoe=카누; kayak=카약; paddle=노; hull=선체; junk=고물, 잡동사니; pallet=나무 받침대; duct tape=강력 테이프; bundle=묶음; raft=뗏목; sail=돛; rapids=급류; headline=헤드라인
+Q: c | Why didn't the friends buy materials? | They were lazy. | *They had no money. | The store was closed.
+Q: c | What made the raft float? | wooden boards | *bundles of plastic bottles full of air | a rubber tire
+Q: c | What happened to the fancy boats at the rapids? | They went faster. | *One tipped over and one cracked. | They won.
+Q: c | What prize did the friends win? | the gold cup | *the Most Creative Boat prize | nothing
+Q: v | 'raft'의 뜻은? | 잠수함 | *뗏목 | 다리
+Q: v | 'junk'의 뜻은? | 보물 | *고물, 잡동사니 | 음식
+Q: v | 'sail'의 뜻은? | *돛 | 노 | 닻
+T: 쓰레기 배가 급류에서 강했던 이유는 무엇인가요? || 버려진 물건으로 만들어 보고 싶은 것이 있나요?
+
+=== The Rabbit's Lost Carrot | rabbit | fiction
+S: 아끼던 당근이 사라지자 토끼 루비는 친구들을 의심해요. 하지만 진실을 알고 난 뒤 섣부른 의심을 사과하고 우정을 지켜요.
+F: 우정 : 섣불리 판단하지 않기
+P: Ruby Rabbit grew the biggest carrot in Meadow Valley. She had planted the seed in spring and watered it every single day. She pulled the weeds around it. She talked to it and sang to it. By autumn, its green top was as tall as Ruby herself. She was going to pull it up for the Harvest Festival.
+P: On the morning of the festival, Ruby skipped out to her garden. But when she got there, she stopped. There was only a big hole in the ground. The carrot was gone! Ruby's ears drooped. "Who would steal my carrot?" she cried.
+P: Ruby looked for clues. Near the hole, she found some brown fur. "Squirrel has brown fur," she thought. "He's always collecting food for winter." She also found some small footprints. "Mouse has small feet," she thought. "And she loves vegetables." Ruby marched off to find them.
+P: First, she found Squirrel in his tree. "Did you take my carrot?" she demanded. Squirrel looked shocked. "No! I only eat nuts and seeds," he said. "I've been gathering acorns all morning." Ruby didn't believe him. "I found brown fur by the hole," she said. Squirrel's tail twitched angrily. "Lots of animals have brown fur!"
+P: Then Ruby found Mouse. "Did you steal my carrot?" she asked. Mouse's whiskers trembled. "Of course not! I would never steal from a friend. And besides, look at me. How could I carry a carrot as big as you?" Ruby hadn't thought about that. But she was still upset. She stomped home without saying sorry.
+P: On the way home, Ruby saw something strange. A long trail of carrot crumbs led toward the village square. She followed it. In the middle of the square, all the animals of Meadow Valley were gathered. In the center was a giant table. And on the table was her carrot!
+P: It was carved into a beautiful sculpture of a rabbit. Old Badger stepped forward. He had brown fur and small feet. "Surprise, Ruby!" he said. "Everyone has been talking about your amazing carrot. So we decided to make it the centerpiece of the festival, to honor you as the best gardener in the valley."
+P: Ruby's cheeks burned. Squirrel and Mouse were standing in the crowd. They had helped carve the sculpture! They had been keeping it a secret. Ruby walked over to them slowly. "I'm so sorry," she said. "I accused you without knowing the truth. That was unfair. Can you forgive me?"
+P: Squirrel and Mouse looked at each other. Then they smiled. "We forgive you," said Mouse. "But next time, ask before you blame." That evening, everyone in Meadow Valley shared carrot soup made from the leftover pieces. Ruby sat between Squirrel and Mouse. And she promised herself that she would never jump to conclusions again.
+V: harvest=수확; festival=축제; droop=축 처지다; footprint=발자국; demand=따지다; twitch=씰룩거리다; whisker=수염; stomp=쿵쿵 걷다; carve=조각하다; sculpture=조각품; accuse=비난하다, 혐의를 씌우다; conclusion=결론
+Q: c | Why did Ruby suspect Squirrel? | He was near her garden. | *She found brown fur by the hole. | He told her he liked carrots.
+Q: c | Why couldn't Mouse have taken the carrot? | She was asleep. | *She was too small to carry a carrot that big. | She does not like carrots.
+Q: c | What had happened to the carrot? | A fox ate it. | *It was carved into a sculpture for the festival. | It was sold at the market.
+Q: c | What lesson did Ruby learn? | Hide your vegetables. | *Do not jump to conclusions; ask before you blame. | Grow smaller carrots.
+Q: v | 'accuse'의 뜻은? | 칭찬하다 | *비난하다, 혐의를 씌우다 | 돕다
+Q: v | 'carve'의 뜻은? | 굽다 | *조각하다 | 심다
+Q: v | 'harvest'의 뜻은? | *수확 | 씨앗 | 겨울
+T: 루비가 친구들을 의심한 것은 왜 잘못이었나요? || 오해했다가 사과한 경험이 있나요?

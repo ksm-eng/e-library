@@ -1,0 +1,75 @@
+=== The Thrifty Shop | house | fiction
+S: 남매는 중고 가게에서 낡은 의자를 사 와요. 함께 고치고 칠해서 할머니 생신 선물로 드려요.
+F: thr, sh, nd : thrift, shop, sand, brush, find
+P: Thad and Trish go to the thrift shop with Dad. It has old lamps, old books and old chairs.
+P: Trish spots a small wooden chair. It is scratched. One leg wobbles. "Gran's chair broke last week. Let's fix this one for her!"
+P: The chair costs just two dollars. They bring it home.
+P: Dad shows them how to fix the leg with glue and a clamp.
+P: Then they sand it. The scratches rub off. The wood is smooth.
+P: Trish gets a brush and a can of blue paint. Thad paints stars on the back. Swish, swish!
+P: On Gran's big day, they hand her the chair. Gran sits in it. She rocks a bit. "This is the best chair in the land!"
+V: thrift shop=중고 가게; wooden=나무로 된; scratched=긁힌; wobble=흔들거리다; cost=값이 ~이다; glue=풀; clamp=죔쇠, 꽉 고정하다; sand=사포질하다; smooth=매끄러운; paint=페인트, 칠하다
+Q: c | What did they buy at the thrift shop? | a lamp | *a small wooden chair | a book
+Q: c | What did they use to fix the leg? | nails | *glue and a clamp | tape
+Q: c | What did Thad paint on the back? | fish | *stars | flowers
+Q: v | 'smooth'의 뜻은? | *매끄러운 | 거친 | 젖은
+Q: v | 'glue'의 뜻은? | 못 | *풀 | 끈
+Q: v | 'cost'의 뜻은? | 팔다 | 고치다 | *값이 ~이다
+T: 오래된 의자는 어떻게 멋진 선물이 되었나요? || 오래된 물건을 고쳐서 다시 쓴 적이 있나요?
+
+=== Skip the Skating Skunk | snow | fiction
+S: 스컹크 스킵은 얼음 위에서 스케이트를 타고 싶어요. 계속 넘어지지만 꼬리로 균형 잡는 법을 찾아 멋지게 타요.
+F: sk, sl, sp : skate, skunk, slip, spin, slide
+P: Skip is a skunk. It is winter. The pond is frozen. The other animals skate on the ice. Swish! Spin!
+P: Skip steps on the ice. Slip! Plop! He is on his back. "Ouch!"
+P: He gets up. He is on his nose. The rabbits giggle.
+P: Skip sits on the bank. He is glum. Then a gust of wind lifts his big fluffy tail. It sticks out like a flag.
+P: Skip thinks. He steps on the ice. He holds his tail up high and still. It helps him stand straight!
+P: Skip slides. He spins. "Look at Skip!" the rabbits yell.
+P: Skip skates and skates. His tail swishes left and right. That night, the animals call him the Skating Skunk.
+V: winter=겨울; frozen=얼어붙은; ice=얼음; skate=스케이트 타다; slip=미끄러지다; giggle=킥킥 웃다; glum=시무룩한; gust=돌풍; tail=꼬리; straight=똑바로
+Q: c | What happened when Skip first stepped on the ice? | He skated. | *He slipped and fell. | He swam.
+Q: c | What helped Skip stand up straight? | skates | *his tail | a stick
+Q: c | What did the animals call him? | Slippy Skip | *the Skating Skunk | Tail Boy
+Q: v | 'frozen'의 뜻은? | *얼어붙은 | 따뜻한 | 깊은
+Q: v | 'straight'의 뜻은? | 비뚤게 | *똑바로 | 천천히
+Q: v | 'gust'의 뜻은? | 눈 | 비 | *돌풍
+T: 스킵은 넘어진 뒤 어떻게 방법을 찾았나요? || 계속 실패하다가 나만의 방법을 찾은 적이 있나요?
+
+=== Frank and the Fresh Start | book | fiction
+S: 프랭크는 새 학교에 전학 와서 긴장해요. 점심시간에 혼자 앉아 있던 아이에게 먼저 말을 걸어 첫 친구를 사귀어요.
+F: fr, st, nd : Frank, fresh, start, friend, stand
+P: It is Frank's first day at a new school. His stomach flips. He has no friends here.
+P: In class, Frank stands at the front. The kids stare. Frank's cheeks get pink.
+P: At lunch, Frank sits by himself. He munches his sandwich. Then he spots a boy at the end of the next bench.
+P: The boy has a book about sharks. Frank takes a big breath.
+P: "Hi. Is that a shark book? I love sharks." He grins. "Me too! I am Brent."
+P: Frank and Brent chat about sharks and whales and squid till the bell rings. Brrring!
+P: On the bus home, Frank thinks. "It was a fresh start. And I have a friend." His stomach does not flip at all.
+V: first=첫; stomach=배; friend=친구; stare=빤히 보다; cheek=볼; bench=긴 의자; shark=상어; breath=숨; squid=오징어; fresh start=새로운 시작
+Q: c | Why was Frank's stomach flipping? | He was hungry. | *It was his first day at a new school. | He was sick.
+Q: c | What was Brent's book about? | whales | *sharks | trucks
+Q: c | How did Frank make a friend? | The teacher helped. | *He went over and spoke first. | Brent came to him.
+Q: v | 'stomach'의 뜻은? | *배 | 머리 | 손
+Q: v | 'cheek'의 뜻은? | 턱 | *볼 | 코
+Q: v | 'friend'의 뜻은? | 선생님 | 형 | *친구
+T: 프랭크는 친구를 사귀기 위해 어떤 용기를 냈나요? || 새로운 친구에게 먼저 말을 걸어 본 적이 있나요?
+
+=== Who Is at the Door? | dog | fiction
+S: 문에서 쿵쿵 소리가 나서 가족이 누군지 궁금해해요. 문을 열어 보니 비에 젖은 이웃집 개가 집을 찾아온 것이었어요.
+F: th, wh, sh : thump, who, there, shake, wet
+P: It is a stormy night. The family sits by the fire. Then, THUMP, THUMP!
+P: "Who is there?" Dad calls. No one answers.
+P: Beth thinks it is a bear. Thad thinks it is a ghost. Mom thinks it is the wind.
+P: Dad steps to the door. He opens it a crack. Something wet and black sticks its nose in!
+P: It is Chester, the dog from next door! He is soaking wet. His tail thumps on the door.
+P: "Chester! You are lost in the storm!" Beth grabs a towel. She rubs him dry. Chester shakes.
+P: Mom calls Chester's family. They are so glad. "Chester can stay till the storm stops." Chester naps by the fire, snug and dry.
+V: stormy=폭풍우 치는; fire=불, 난로; door=문; answer=대답하다; bear=곰; ghost=유령; crack=틈; soaking wet=흠뻑 젖은; towel=수건; shake=몸을 털다
+Q: c | What did Thad think was at the door? | a bear | *a ghost | the wind
+Q: c | Who was at the door? | a bear | *Chester the dog | a man
+Q: c | What made the thumps? | the wind | *Chester's tail | a branch
+Q: v | 'ghost'의 뜻은? | *유령 | 곰 | 바람
+Q: v | 'towel'의 뜻은? | 담요 | *수건 | 우산
+Q: v | 'answer'의 뜻은? | 묻다 | 자다 | *대답하다
+T: 가족들은 각자 무엇이라고 상상했나요? || 비 오는 날 길 잃은 동물을 보면 어떻게 할까요?

@@ -1,0 +1,119 @@
+=== Frog's Long Leap | frog | fiction
+S: 개구리 리는 연못 건너편까지 뛰고 싶어요. 매일 조금씩 연습해 마침내 가장 멀리 뛰는 개구리가 돼요.
+F: ee/ea : leap, Lee, need, each, reach, feet
+P: Lee is a frog. He lives in a green pond. On the other side of the pond, there is a big, sweet patch of reeds.
+P: "I want to leap to those reeds," says Lee. But the pond is wide. The other frogs laugh. "No frog can leap that far!"
+P: Lee tries. He bends his legs. He jumps. Plop! He lands in the water, not even halfway.
+P: Lee does not quit. Each day, he leaps from lily pad to lily pad. He makes his legs strong.
+P: Each week, he leaps a bit farther. One pad. Two pads. Three pads. His feet get stronger and stronger.
+P: The summer goes by. Then, one day, Lee stands at the edge of the pond. All the frogs watch.
+P: Lee bends low. He pushes with his strong feet. He flies over the pond! He reaches the reeds and lands with a soft thump.
+P: The frogs cheer. "How did you do it?" they ask. "A little leap each day," says Lee. "That is all you need."
+V: leap=도약, 뛰다; patch=작은 땅, 무리; reeds=갈대; halfway=중간까지; quit=그만두다; lily pad=수련 잎; farther=더 멀리; edge=가장자리; push=밀다; thump=쿵 소리
+Q: c | What is on the other side of the pond? | a log | *a patch of reeds | a frog king
+Q: c | How did Lee practice? | He ran. | *He leaped from lily pad to lily pad. | He swam.
+Q: c | What is Lee's secret? | big feet | *a little leap each day | magic
+Q: v | 'quit'의 뜻은? | *그만두다 | 시작하다 | 뛰다
+Q: v | 'farther'의 뜻은? | 더 가까이 | *더 멀리 | 더 높이
+Q: v | 'leap'의 뜻은? | 헤엄치다 | *뛰다 | 걷다
+T: 리는 어떻게 목표를 이뤘나요? || 매일 조금씩 연습해서 이룬 것이 있나요?
+
+=== Snail Mail Race | bug | fiction
+S: 소녀가 친구에게 편지를 보내며 이메일과 우편 중 무엇이 빠른지 내기를 해요. 느린 편지가 더 특별하다는 걸 알게 돼요.
+F: ai/ay : mail, snail, wait, day, paint, Kay
+P: Kay and her friend Maya live in different towns. They want to send each other a note. "I will send an email," says Maya.
+P: "I will send snail mail," says Kay. "Snail mail is a letter in the mailbox. It is slow, like a snail!"
+P: Maya's email comes in one second. Ding! It says, "Hi Kay! I miss you!" That is all.
+P: Kay takes her time. She writes a long letter. She paints a picture of the two of them. She adds a pressed flower and a sticker.
+P: She puts the letter in the mailbox. Now she has to wait. One day goes by. Two days. Three days.
+P: On the fifth day, Maya gets a fat envelope. She opens it. Out falls the painting, the flower and the sticker!
+P: Maya reads the long letter. She smiles and smiles. She puts the painting on her wall.
+P: Then Maya calls Kay. "Your snail mail was slow," she says, "but it was the best mail I ever got. I will send you one too!"
+V: email=이메일; snail mail=우편(손편지); mailbox=우편함; miss=그리워하다; take=(시간을) 들이다; pressed flower=눌러 말린 꽃; sticker=스티커; envelope=봉투; fat=두툼한; painting=그림
+Q: c | How long did the email take? | one day | *one second | one hour
+Q: c | On what day did Kay's letter come? | the third | *the fifth | the tenth
+Q: c | Where did Maya put the painting? | in a box | *on her wall | in the trash
+Q: v | 'envelope'의 뜻은? | *봉투 | 상자 | 우표
+Q: v | 'miss'의 뜻은? | 잊다 | *그리워하다 | 미워하다
+Q: v | 'fat'의 뜻은? | 얇은 | *두툼한 | 작은
+T: 마야는 왜 느린 편지가 더 좋았을까요? || 손편지를 받아 본 적이 있나요?
+
+=== Lion Gets a Haircut | cat | fiction
+S: 사자 레오는 갈기가 너무 길어 앞이 안 보여요. 미용사 원숭이에게 머리를 자르고 친구들이 몰라볼 정도로 변해요.
+F: 장모음 복습 : mane, eyes, trim, see, cute, nice
+P: Leo the lion has a huge mane. It is long and wild. It hangs over his eyes. He cannot see!
+P: Leo walks into a tree. Bonk! He trips on a rock. Flop! "I need a haircut," he says.
+P: Leo goes to Mike's Hair Place. Mike is a monkey with a pair of scissors. "Sit down," says Mike. "I will give you a nice trim."
+P: Snip, snip. Snip, snip. Hair falls on the floor. Mike works and works. The pile of hair grows huge.
+P: "Done!" says Mike. He holds up a mirror. Leo looks. His mane is short and neat. He can see his eyes!
+P: Leo walks home. The zebra does not know him. The elephant does not know him. "Who is that cute cat?" they ask.
+P: "It is me, Leo!" he roars. The animals jump. "Leo! You look so different!" They all laugh.
+P: Leo likes his new look. He can see the sky and the trees and his friends' faces. "I will get a trim every month," he says.
+V: lion=사자; mane=갈기; wild=제멋대로인; haircut=머리 자르기; scissors=가위; trim=다듬기; pile=더미; mirror=거울; neat=단정한; different=다른
+Q: c | Why did Leo need a haircut? | He was hot. | *He could not see. | He had a party.
+Q: c | Who cut Leo's hair? | a zebra | *a monkey | an elephant
+Q: c | What did the animals call Leo? | a big dog | *a cute cat | a scary lion
+Q: v | 'mirror'의 뜻은? | *거울 | 가위 | 빗
+Q: v | 'neat'의 뜻은? | 지저분한 | *단정한 | 긴
+Q: v | 'mane'의 뜻은? | 꼬리 | *갈기 | 발톱
+T: 친구들은 왜 레오를 알아보지 못했나요? || 머리를 자르고 기분이 달라진 적이 있나요?
+
+=== The Pine Cone Owl | tree | fiction
+S: 소년은 숲에서 주운 솔방울로 부엉이를 만들어요. 학교 미술 전시회에 내고 자연으로 만든 작품의 멋을 알게 돼요.
+F: 매직 e (i_e, o_e) : pine, cone, fine, glue, white, stone
+P: Ty goes on a walk in the woods with his dad. The ground is covered with pine cones.
+P: "What can I make with these?" Ty asks. He picks up a big brown pine cone. It looks a little like a bird.
+P: At home, Ty gets glue, felt and two buttons. He glues the buttons on the cone for eyes. They are big and round.
+P: He cuts a small triangle of orange felt for the beak. He cuts two wings from brown felt. He glues them on the sides.
+P: Ty finds a smooth white stone. He glues the owl on top so it can stand.
+P: "It is an owl!" says Dad. "It looks fine. It looks wise." Ty names it Hoot.
+P: Ty takes Hoot to the school art show. The other kids made art with paint and paper. Ty's owl is the only one from the woods.
+P: Kids crowd around Hoot. "Can you show us how to make one?" they ask. Next week, the whole class goes on a pine cone walk.
+V: woods=숲; covered=덮인; pine cone=솔방울; felt=펠트 천; button=단추; triangle=삼각형; beak=부리; wing=날개; smooth=매끄러운; crowd=모여들다
+Q: c | What did Ty use for the owl's eyes? | stones | *buttons | beads
+Q: c | What color felt was the beak? | brown | *orange | white
+Q: c | What did the class do next week? | paint | *go on a pine cone walk | make kites
+Q: v | 'triangle'의 뜻은? | 원 | 사각형 | *삼각형
+Q: v | 'woods'의 뜻은? | *숲 | 강 | 공원
+Q: v | 'beak'의 뜻은? | 날개 | *부리 | 눈
+T: 타이의 작품이 특별했던 이유는 무엇인가요? || 자연에서 주운 것으로 무엇을 만들 수 있을까요?
+
+=== The Duck Who Wanted to Be Blue | duck | fiction
+S: 갈색 오리 루는 파란 새처럼 되고 싶어 블루베리 즙을 묻혀요. 결국 있는 그대로의 자신이 좋다는 걸 깨달아요.
+F: ue/ew/oo : blue, Lou, new, true, too, few
+P: Lou is a little brown duck. One day, she sees a bluebird. Its feathers are bright blue. "I want to be blue too," says Lou.
+P: Lou finds a bush full of blueberries. She squashes a few and rubs the juice on her feathers. Now she is blue!
+P: Lou swims to the pond. "Look at my new color!" she says. But the other ducks do not know her. "Who are you?" they ask.
+P: Lou feels strange. Her mom swims past and does not stop. Her friends swim away to play.
+P: Then it rains. The rain washes the blue juice off Lou's feathers. Drip, drip. She is brown again.
+P: Her mom sees her. "Lou! There you are! I was looking for you." Her friends swim back. "Lou, come and play!"
+P: Lou looks at her brown feathers in the water. They are warm and soft. They look like the mud and the reeds of her home.
+P: "Blue is nice for a bluebird," Lou says. "But brown is true for me." She swims off with her friends.
+V: feather=깃털; bluebird=파랑새; bush=덤불; blueberry=블루베리; squash=으깨다; rub=문지르다; juice=즙; strange=이상한; wash off=씻겨 나가다; true=진짜의
+Q: c | What did Lou rub on her feathers? | paint | *blueberry juice | mud
+Q: c | What washed the blue off? | a bath | *the rain | the pond
+Q: c | What color is Lou at the end? | blue | *brown | white
+Q: v | 'feather'의 뜻은? | 날개 | *깃털 | 부리
+Q: v | 'squash'의 뜻은? | *으깨다 | 따다 | 심다
+Q: v | 'rub'의 뜻은? | 씻다 | *문지르다 | 던지다
+T: 루는 왜 다시 갈색이 좋아졌나요? || 나의 어떤 모습이 좋은가요?
+
+=== A Note in the Boat | boat | fiction
+S: 남매는 강가의 작은 배에서 쪽지가 든 병을 발견해요. 쪽지를 쓴 소녀에게 답장을 보내 펜팔 친구가 돼요.
+F: oa/o_e : boat, note, float, coast, hope, wrote
+P: Rhona and her brother Joel walk along the coast. They find an old wooden boat on the sand.
+P: In the boat, there is a glass bottle. Inside the bottle, there is a rolled-up note. "A message in a bottle!" says Joel.
+P: They open the bottle. The note says, "Hi! My name is Zoe. I live on an island. I hope someone finds this. Please write back!"
+P: There is an address at the bottom. "The island is far away," says Rhona. "This bottle must have floated for a long time."
+P: Rhona and Joel write a letter. They tell Zoe about their town, their dog and the coast. They put in a photo.
+P: They mail the letter. Then they wait. One month goes by. Then two. "Maybe she moved," says Joel.
+P: Then a letter comes. It is from Zoe! "I cannot believe it!" she wrote. "My bottle floated so far! Let's be pen pals!"
+P: Now Rhona, Joel and Zoe write every month. Someday, they hope to sail a boat to the island and meet.
+V: coast=해안; wooden=나무로 된; bottle=병; rolled-up=돌돌 말린; message=메시지; island=섬; address=주소; photo=사진; believe=믿다; sail=항해하다
+Q: c | Where was the bottle? | in the sea | *in an old boat | on a rock
+Q: c | Where does Zoe live? | in a big city | *on an island | on a farm
+Q: c | What do they hope to do someday? | buy a bottle | *sail to the island and meet | move away
+Q: v | 'island'의 뜻은? | 해안 | *섬 | 산
+Q: v | 'believe'의 뜻은? | 의심하다 | *믿다 | 잊다
+Q: v | 'address'의 뜻은? | *주소 | 이름 | 편지
+T: 병 속 쪽지는 어떻게 새로운 우정을 만들었나요? || 병 속에 쪽지를 넣는다면 뭐라고 쓰고 싶나요?

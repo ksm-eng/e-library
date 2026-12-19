@@ -1,0 +1,119 @@
+=== The Snowflake Race | snow | nonfiction
+S: 눈송이가 어떻게 만들어지는지, 왜 모양이 모두 다른지 알려 주는 글이에요.
+F: 장모음 복습 : snowflake, shape, same, ice, cold, freeze
+P: Look at a snowflake. It is tiny and white. It has six sides. But how is a snowflake made?
+P: It starts high up in a cold cloud. A tiny bit of dust floats in the cloud. Water in the air sticks to it.
+P: The water freezes into ice. Now it is a tiny ice crystal. It has six sides, like a hexagon.
+P: The crystal falls through the cloud. More water freezes on it. It grows arms on each side.
+P: The air is not the same all the way down. Some parts are colder. Some parts are wetter. Each change makes the arms grow in a new way.
+P: No two snowflakes fall the same way. So no two snowflakes look the same! Each one has its own shape.
+P: Some snowflakes look like stars. Some look like plates. Some look like needles. Some look like lace.
+P: Next time it snows, catch a snowflake on a dark mitten. Look at it fast before it melts. You will see a little piece of art!
+V: snowflake=눈송이; cloud=구름; dust=먼지; freeze=얼다; crystal=결정; hexagon=육각형; colder=더 추운; plate=판, 접시; needle=바늘; mitten=벙어리장갑
+Q: c | How many sides does a snowflake have? | four | five | *six
+Q: c | What starts a snowflake in the cloud? | rain | *a tiny bit of dust | the sun
+Q: c | Why do no two snowflakes look the same? | They are made by people. | *Each one falls a different way. | They melt.
+Q: v | 'freeze'의 뜻은? | 녹다 | *얼다 | 끓다
+Q: v | 'dust'의 뜻은? | *먼지 | 얼음 | 구름
+Q: v | 'crystal'의 뜻은? | 물방울 | *결정 | 돌
+T: 눈송이의 모양은 왜 서로 다를까요? || 눈송이를 관찰해 본 적이 있나요?
+
+=== Clive the Kind Knight | star | fiction
+S: 기사 클라이브는 용과 싸우는 대신 용이 왜 슬픈지 물어봐요. 용의 고민을 해결해 주고 마을에 평화가 와요.
+F: 매직 e (i_e) / igh : Clive, knight, fight, ride, wise, smile
+P: Clive is a young knight. The king calls him. "A dragon is in the hills. It roars all night. Go and fight it!"
+P: Clive rides his horse up the hills. He has a sword and a shield. But he does not want to fight.
+P: He finds the dragon in a cave. It is huge. It roars, and the ground shakes. But Clive sees a tear in its eye.
+P: "Why are you sad?" asks Clive. The dragon stops. No one has ever asked it that.
+P: "I have a thorn in my foot," says the dragon. "It hurts so much. That is why I roar all night."
+P: Clive puts down his sword. He kneels by the dragon's foot. He pulls out the thorn with care.
+P: The dragon sighs. "Thank you," it says. It gives Clive a wide smile. Then it falls asleep.
+P: Clive rides home. "Did you fight the dragon?" asks the king. "No," says Clive. "I helped it. Now it is quiet." The king says, "That was wise."
+V: knight=기사; dragon=용; roar=으르렁거리다; sword=칼; shield=방패; tear=눈물; thorn=가시; hurt=아프다; kneel=무릎을 꿇다; wise=현명한
+Q: c | Why did the dragon roar all night? | It was hungry. | *It had a thorn in its foot. | It was angry at the king.
+Q: c | What did Clive see in the dragon's eye? | fire | *a tear | anger
+Q: c | What did the king say at the end? | You are weak. | *That was wise. | Go back and fight.
+Q: v | 'thorn'의 뜻은? | *가시 | 꼬리 | 발톱
+Q: v | 'kneel'의 뜻은? | 서다 | *무릎을 꿇다 | 뛰다
+Q: v | 'shield'의 뜻은? | 칼 | *방패 | 투구
+T: 클라이브는 왜 싸우지 않았을까요? || 화난 사람에게 '왜' 그런지 물어본 적이 있나요?
+
+=== The Road Trip Goat | bus | fiction
+S: 가족이 캠핑카로 여행하는데 염소 한 마리가 몰래 올라타요. 염소의 주인을 찾아 돌려주며 즐거운 여행이 돼요.
+F: oa/ow : road, goat, coast, slow, show, toast
+P: The Lowe family is on a road trip. They drive a big van to the coast. They will camp by the sea.
+P: They stop at a farm to buy eggs. Then they keep going. But they hear a sound. "Maa!"
+P: Dad stops the van. They look in the back. There is a goat! It is eating their toast!
+P: "How did a goat get in here?" asks Mom. The goat looks up. It has crumbs on its beard.
+P: The goat has a name tag. It says, "Rosie. Green Hill Farm." "That is the farm we just left!" says Joel.
+P: The family turns the van around. They drive slow on the bumpy road. Rosie looks out the window. She likes the ride!
+P: The farmer is so glad. "Rosie always runs away," she says. "Thank you for bringing her home." She gives them a big jar of goat milk.
+P: The Lowes drive to the coast at last. That night, they eat toast and drink goat milk by the fire. "Best road trip ever," says Joel.
+V: road trip=자동차 여행; van=승합차; coast=해안; camp=캠핑하다; crumb=부스러기; beard=수염; tag=표, 꼬리표; bumpy=울퉁불퉁한; farmer=농부; jar=병
+Q: c | What was the goat eating? | eggs | *toast | grass
+Q: c | What is the goat's name? | Joel | *Rosie | Lowe
+Q: c | What did the farmer give them? | eggs | *goat milk | cheese
+Q: v | 'coast'의 뜻은? | 산 | *해안 | 농장
+Q: v | 'bumpy'의 뜻은? | 매끄러운 | *울퉁불퉁한 | 넓은
+Q: v | 'crumb'의 뜻은? | *부스러기 | 빵 | 털
+T: 가족은 왜 차를 돌렸나요? || 여행 중 예상치 못한 일이 생긴 적이 있나요?
+
+=== The Bright Night Market | moon | fiction
+S: 아이는 가족과 함께 야시장에 가요. 다양한 음식과 불빛을 구경하며 할머니께 드릴 선물을 골라요.
+F: igh/y : night, bright, light, high, buy, try
+P: Tonight, Kai and his family go to the night market. The streets are full of bright lights and people.
+P: Lanterns hang high above. They are red and gold. They glow like little moons.
+P: The market smells so good. There are noodles, dumplings and sweet buns. "Can I try one?" Kai asks. Dad buys him a hot bun.
+P: Kai sees a man making candy. He pulls and twists the sugar into the shape of a dragon! It shines in the light.
+P: There is a stand with kites, fans and toys. Kai wants a toy. But he remembers. "I want to buy something for Grandma."
+P: Kai looks and looks. He sees a small fan. It has a picture of a crane flying in the sky. Grandma loves cranes.
+P: Kai uses his own money to buy the fan. He holds it tight so it will not get lost in the crowd.
+P: When they get home, Kai gives Grandma the fan. "It is so beautiful," she says. "You are my bright light, Kai."
+V: market=시장; lantern=등불, 초롱; glow=빛나다; noodle=국수; dumpling=만두; bun=찐빵, 둥근 빵; twist=비틀다; stand=가판대; crane=학, 두루미; crowd=사람들, 군중
+Q: c | What color were the lanterns? | blue and white | *red and gold | green
+Q: c | What shape did the man make with candy? | a bird | *a dragon | a star
+Q: c | What did Kai buy for Grandma? | a kite | *a fan | candy
+Q: v | 'lantern'의 뜻은? | *등불 | 부채 | 사탕
+Q: v | 'crowd'의 뜻은? | 혼자 | *군중 | 가게
+Q: v | 'twist'의 뜻은? | 펴다 | *비틀다 | 자르다
+T: 카이는 왜 장난감 대신 부채를 샀나요? || 가족에게 선물을 골라 본 적이 있나요?
+
+=== Lucy and the Lost Tooth Clue | house | fiction
+S: 동생의 빠진 이가 사라져요. 루시는 단서를 따라가다 강아지가 이를 가지고 놀고 있는 것을 찾아내요.
+F: oo/ue/ew : tooth, clue, Lucy, new, room, soon
+P: Little Ben lost a tooth at lunch. He put it in a small blue box. "The Tooth Fairy will come soon!" he said.
+P: But at bedtime, the box was empty! Ben began to cry. "Where is my tooth?"
+P: His big sister Lucy put on her detective hat. "Do not worry. I will look for clues," she said.
+P: Clue one: The lid of the box had little bite marks on it. "Something chewed this," said Lucy.
+P: Clue two: There was a trail of fur in the hall. It was brown and white. It went to the laundry room.
+P: Lucy tiptoed into the laundry room. There was Scoot, the puppy. He was on a pile of socks. He was chewing something.
+P: "Drop it, Scoot!" said Lucy. Scoot dropped it. It was Ben's tooth! It was wet, but it was fine.
+P: Lucy washed the tooth and gave it back to Ben. "You are the best detective," said Ben. That night, the Tooth Fairy came, and she left a new coin.
+V: lost=빠졌다, 잃었다; empty=텅 빈; detective=탐정; clue=단서; lid=뚜껑; bite mark=이빨 자국; chew=씹다; trail=자국; laundry=세탁; pile=더미
+Q: c | What color was the box? | red | *blue | white
+Q: c | Where was the puppy? | in the kitchen | *in the laundry room | under the bed
+Q: c | What color was the fur? | black | *brown and white | gray
+Q: v | 'empty'의 뜻은? | *텅 빈 | 가득 찬 | 무거운
+Q: v | 'lid'의 뜻은? | 바닥 | *뚜껑 | 상자
+Q: v | 'laundry'의 뜻은? | 부엌 | *세탁 | 목욕
+T: 루시는 어떤 단서로 범인을 알아냈나요? || 집에서 물건이 사라졌을 때 어떻게 찾나요?
+
+=== The Giant Cage | bird | fiction
+S: 동물원의 큰 새장 속 앵무새 지지는 바깥 세상이 궁금해요. 사육사와 함께 새로운 큰 정원 새장으로 이사해요.
+F: soft g : cage, giant, Gigi, huge, page, edge
+P: Gigi is a parrot at the zoo. She is green and red. She lives in a cage. It is not giant. It is small.
+P: Gigi looks out at the sky. She sees wild birds fly over the trees. "I want to fly far like them," she says.
+P: Gigi sits on the edge of her perch. She flaps her wings, but she can only fly from one side to the other.
+P: The zookeeper, Gene, sees that Gigi is sad. He looks at a page in his notebook. He has a plan.
+P: Gene and the zoo crew work for a month. They build something huge behind the bird house.
+P: One morning, Gene opens Gigi's cage. He carries her outside. "Look, Gigi," he says.
+P: It is a giant new cage! It has trees, a pond and a waterfall. It is as big as a garden.
+P: Gigi flaps her wings. She flies up, up, up, to the top of a tree. She sings and sings. Gene smiles. "Welcome home, Gigi."
+V: parrot=앵무새; cage=새장; giant=거대한; wild=야생의; edge=가장자리; perch=횃대; zookeeper=사육사; plan=계획; waterfall=폭포; welcome=환영하다
+Q: c | What colors is Gigi? | blue and yellow | *green and red | white
+Q: c | Who made the new cage? | Gigi | *Gene and the zoo crew | the wild birds
+Q: c | What is in the new cage? | toys and a bell | *trees, a pond and a waterfall | sand and rocks
+Q: v | 'wild'의 뜻은? | *야생의 | 길들여진 | 작은
+Q: v | 'perch'의 뜻은? | 둥지 | *횃대 | 날개
+Q: v | 'waterfall'의 뜻은? | 연못 | 강 | *폭포
+T: 진은 왜 새로운 새장을 만들었나요? || 동물원 동물들이 행복하려면 무엇이 필요할까요?

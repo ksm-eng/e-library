@@ -1,0 +1,95 @@
+=== Your Hardworking Heart | sun | nonfiction
+S: 하루에 10만 번 넘게 뛰는 심장이 어떻게 피를 온몸으로 보내는지, 심장을 건강하게 지키려면 어떻게 해야 하는지 알려 주는 글이에요.
+F: 설명문(건강) : 심장과 혈액 순환
+G: Health & Body
+P: Put your hand on the left side of your chest. Can you feel a steady thump, thump, thump? That is your heart. It is a muscle about the size of your fist. It has been beating since before you were born, and it will keep beating every second of your life. It never takes a vacation.
+P: Your heart is a pump. Its job is to push blood through your whole body. Blood carries oxygen from your lungs and nutrients from your food to every cell. It also carries away waste, like carbon dioxide. Without a steady supply of blood, your cells could not survive for more than a few minutes.
+P: The heart has four rooms, called chambers. The two top chambers are the atria. They receive blood coming into the heart. The two bottom chambers are the ventricles. They squeeze hard to push blood out. Between the chambers are valves. Valves work like one-way doors, so blood can only flow in the right direction.
+P: Blood travels in a big loop. First, the right side of the heart sends blood to the lungs. There, the blood drops off carbon dioxide and picks up fresh oxygen. Then the blood returns to the left side of the heart. The left side pumps it out to the rest of the body. Finally, the blood comes back to the right side, and the trip starts again.
+P: Blood travels through tubes called blood vessels. Arteries carry blood away from the heart. Veins carry blood back to the heart. The tiniest vessels are capillaries. They are thinner than a hair. If you laid all your blood vessels end to end, they would wrap around the Earth more than twice!
+P: The thump you hear is the sound of valves closing. Doctors listen to it with a tool called a stethoscope. You can also feel your heartbeat in other places, like your wrist or neck. This is called your pulse. Count how many beats you feel in one minute. A child's heart usually beats about 70 to 110 times a minute.
+P: Your heart rate changes with what you do. When you run or jump, your muscles need more oxygen, so your heart beats faster. When you sleep, it slows down. Strong feelings can change it, too. When you are scared or excited, your heart races. When you relax, it calms down.
+P: Like any muscle, your heart gets stronger with exercise. Activities that make you breathe hard, like swimming, biking or playing tag, are great for your heart. A strong heart can pump more blood with each beat, so it does not need to work as hard. Try to be active for at least an hour every day.
+P: You can also protect your heart by eating fruits, vegetables and whole grains, and by not eating too much salt or sugar. Getting enough sleep helps, too. Your heart will beat about three billion times in your lifetime. Taking care of it now is one of the best gifts you can give your future self.
+V: steady=꾸준한; muscle=근육; fist=주먹; oxygen=산소; nutrient=영양소; chamber=방, 심방·심실; valve=판막; direction=방향; vessel=관, 혈관; artery=동맥; vein=정맥; pulse=맥박
+Q: c | About how big is your heart? | as big as your head | *about the size of your fist | as small as a marble
+Q: c | What do valves do? | They make blood red. | *They let blood flow in only one direction. | They clean the blood.
+Q: c | Where does the right side of the heart send blood? | to the brain | *to the lungs | to the stomach
+Q: c | Why does your heart beat faster when you run? | Your heart gets bigger. | *Your muscles need more oxygen. | Your blood gets colder.
+Q: v | 'muscle'의 뜻은? | 뼈 | *근육 | 피부
+Q: v | 'pulse'의 뜻은? | *맥박 | 숨 | 체온
+Q: v | 'direction'의 뜻은? | 속도 | 크기 | *방향
+T: 피가 온몸을 도는 순서를 그림이나 글로 정리해 보세요. || 내 심장을 튼튼하게 하려고 할 수 있는 운동은 무엇인가요?
+A: the human heart || The heart has four chambers and valves. || Blood carries oxygen and nutrients through blood vessels. || Exercise makes the heart stronger. || how the heart works || the heart pumps blood all over the body || blood goes to the lungs to get oxygen || blood vessels could wrap around the Earth twice || what happens when the heart gets sick
+
+=== Stone Soup in Our Town | house | fiction
+S: 옛이야기 '돌멩이 수프'를 오늘날 아파트 동네로 옮겨 온 이야기예요. 이웃끼리 인사도 하지 않던 아파트에서 한 소녀가 돌멩이 수프 파티를 열어 이웃을 하나로 모아요.
+F: 옛이야기 다시 쓰기 : 나눔과 공동체
+G: Classic Tales
+P: Lila lived on the fifth floor of a tall apartment building called Maple Towers. Over a hundred people lived there, but nobody knew each other. In the elevator, neighbors stared at their phones. In the hallway, they hurried past without saying hello. Lila thought it was the loneliest building in the whole city.
+P: One day, Lila's teacher read the class an old folk tale called Stone Soup. In the story, a hungry traveler comes to a village where nobody will share food. He puts a stone in a pot of water and says he is making delicious stone soup. One by one, curious villagers add a carrot, an onion and some meat. Soon, the whole village is eating soup together.
+P: That night, Lila had an idea. She asked her dad for the biggest pot in the kitchen. She washed a smooth gray stone from the park until it was spotless. On Saturday morning, she set up a table in the lobby of Maple Towers. She put a camping stove on it, filled the pot with water and dropped in the stone.
+P: Mrs. Park from the third floor stopped on her way to the mailboxes. "What are you making?" she asked. "Stone soup," Lila said. "It's very good. But it would be even better with a few potatoes." Mrs. Park laughed. "I have some potatoes upstairs," she said. Ten minutes later, she came back with a whole bag.
+P: Next came Mr. Okafor from the eighth floor. He sniffed the pot. "Stone soup needs onions," he said seriously. He brought three onions and a cutting board. Then the Garcia twins came downstairs with carrots. An old man named Mr. Levi, whom nobody had ever spoken to, brought a bunch of fresh herbs from his window garden.
+P: Soon the lobby was full of people. Someone brought beans. Someone else brought corn, a loaf of bread and a jar of spicy pepper sauce. People who had lived next door to each other for years introduced themselves for the first time. Mr. Okafor and Mrs. Park discovered they both loved gardening and growing hot peppers.
+P: The building manager was worried at first. "You can't cook in the lobby!" he said. But then Mrs. Park handed him a bowl of soup. He took a sip, then another. "Well," he said, "maybe just this once." By noon, the pot was bubbling with a thick, colorful soup. It smelled amazing.
+P: Everyone ate together, sitting on the lobby floor and on the stairs. Children ran around playing tag. Mr. Levi told funny stories about the building fifty years ago. When the soup was gone, Lila fished the gray stone out of the empty pot. "The magic stone," she said with a grin. Everyone cheered.
+P: From then on, Maple Towers had a Stone Soup Day on the first Saturday of every month. People said hello in the elevator. They watered each other's plants when someone went on vacation. Lila kept the stone on her windowsill. It was just an ordinary stone. But it had turned a building full of strangers into a neighborhood.
+V: stare=빤히 보다; folk tale=옛이야기; traveler=나그네; curious=호기심 많은; spotless=티끌 하나 없는; lobby=로비; sniff=킁킁 냄새 맡다; herb=허브; introduce=소개하다; sip=한 모금; bubble=보글보글 끓다; ordinary=평범한
+Q: c | What was the problem at Maple Towers? | The elevator was broken. | *Neighbors did not know or talk to each other. | There was no food.
+Q: c | Where did Lila get the idea for her party? | from her dad | *from a folk tale her teacher read | from a cooking show
+Q: c | Why did the manager change his mind? | Lila paid him. | *He tasted the soup and liked it. | Mrs. Park was his mother.
+Q: c | What changed after the party? | Lila moved away. | *Neighbors became friendly and had Stone Soup Day every month. | The building got a new name.
+Q: v | 'ordinary'의 뜻은? | *평범한 | 마법의 | 무거운
+Q: v | 'curious'의 뜻은? | 화난 | *호기심 많은 | 배고픈
+Q: v | 'introduce'의 뜻은? | 숨기다 | 나누다 | *소개하다
+T: 정말로 '마법'을 부린 것은 돌멩이였을까요? 내 생각을 써 보세요. || 우리 동네나 학교에서 사람들을 하나로 모을 수 있는 아이디어를 써 보세요.
+A: Lila, her neighbors || in an apartment building called Maple Towers || Nobody in the building knew or talked to each other. || Lila made stone soup and every neighbor shared food, so they became friends. || stone soup in an apartment building || Lila put a stone in a pot in the lobby || neighbors added food one by one || the building became a friendly neighborhood || heartwarming because sharing brought people together
+
+=== Jane Goodall and the Chimpanzees | tree | nonfiction
+S: 어릴 때부터 동물을 사랑한 제인 구달이 아프리카 곰베 숲에서 침팬지를 연구하며 놀라운 사실을 발견하고, 자연을 지키는 운동가가 되기까지의 전기문이에요.
+F: 전기문 : 꿈을 이룬 과학자, 관찰의 힘
+G: Biography
+P: When Jane Goodall was a baby in London, her father gave her a toy chimpanzee named Jubilee. Some adults thought the furry toy would give her nightmares. Instead, Jane loved it. She took it everywhere. Jane still has Jubilee today. It was the start of a lifelong love for animals.
+P: As a child, Jane was always watching animals. Once, when she was four, she hid in a henhouse for five hours to see how a hen laid an egg. Her family had no idea where she was and called the police! When she finally came out, she was bursting with excitement. Her mother did not scold her. She listened to Jane's story.
+P: Jane loved books about Africa, like Tarzan and Doctor Dolittle. She dreamed of living with wild animals there. But her family did not have much money, and in those days, few women became scientists. People told her to choose a more realistic dream. Her mother told her something different. "If you really want something, work hard and never give up."
+P: After high school, Jane worked as a secretary and a waitress to save money. In 1957, when she was twenty-three, a friend invited her to Kenya. There, she met a famous scientist named Louis Leakey. He was looking for someone patient to study chimpanzees in the wild. He chose Jane, even though she had no university degree.
+P: In 1960, Jane arrived at Gombe Stream in Tanzania. At first, the chimpanzees ran away whenever they saw her. Day after day, Jane sat quietly in the forest with her binoculars. She wore the same clothes every day so they would get used to her. After months of patience, the chimpanzees began to accept her.
+P: Jane gave the chimpanzees names instead of numbers, like David Greybeard and Flo. One day, she watched David Greybeard strip the leaves off a twig. Then he poked it into a termite mound and pulled out termites to eat. He was making and using a tool! Back then, scientists believed only humans made tools. Jane's discovery changed science.
+P: Jane learned many more things. Chimpanzees hug, kiss and hold hands. They have families and best friends. Mothers care for their babies for years. But chimpanzees can also be violent and fight wars with other groups. Jane showed that each chimpanzee has its own personality, just like people.
+P: Over time, Jane saw that chimpanzees were in danger. Forests were being cut down, and some chimpanzees were hunted or sold. Jane decided she had to do more than study them. She left the forest to travel the world and speak up for animals. In 1991, she started Roots and Shoots, a program for young people who want to help their communities and nature.
+P: Today, Jane Goodall is one of the most famous scientists in the world. Even in her nineties, she kept traveling to share her message of hope. She often says that every single person makes a difference every day. The little girl who hid in a henhouse grew up to change the way we see animals and ourselves.
+V: nightmare=악몽; lifelong=평생의; scold=꾸짖다; realistic=현실적인; secretary=비서; patient=참을성 있는; binoculars=쌍안경; accept=받아들이다; termite=흰개미; discovery=발견; violent=폭력적인; personality=성격
+Q: c | Why did Jane hide in a henhouse? | She was playing hide-and-seek. | *She wanted to see how a hen laid an egg. | She was scared of the police.
+Q: c | How did Jane get the chimpanzees to accept her? | She gave them bananas. | *She sat quietly every day and wore the same clothes. | She built a house in a tree.
+Q: c | Why was David Greybeard's twig so important? | It was very long. | *It showed that animals other than humans make tools. | It was a gift for Jane.
+Q: c | Why did Jane start Roots and Shoots? | to sell books | *to help young people protect their communities and nature | to train chimpanzees
+Q: v | 'scold'의 뜻은? | 칭찬하다 | *꾸짖다 | 안아 주다
+Q: v | 'patient'의 뜻은? | *참을성 있는 | 급한 | 똑똑한
+Q: v | 'discovery'의 뜻은? | 실수 | 여행 | *발견
+T: 제인 구달의 어머니가 한 말은 제인에게 어떤 힘이 되었을까요? || 내가 오랫동안 관찰해 보고 싶은 동물이나 자연은 무엇인가요?
+A: Jane Goodall, a scientist || Jane studied wild chimpanzees at Gombe in Tanzania. || She discovered that chimpanzees make and use tools. || She started Roots and Shoots to protect nature. || the life of Jane Goodall || Jane loved animals from a young age || she patiently watched chimpanzees in the forest || a chimpanzee used a twig as a tool || how chimpanzees live in families
+
+=== Lunchtime Around the World | cake | nonfiction
+S: 한국, 일본, 프랑스, 인도, 브라질, 핀란드 등 여러 나라 학교의 점심시간과 급식을 비교하며 음식 문화의 차이를 알려 주는 글이에요.
+F: 설명문(문화) : 여러 나라 비교하기
+G: World & Culture
+P: The bell rings, and your stomach growls. It's lunchtime! Children all over the world eat lunch at school. But what they eat, and how they eat it, can be very different. Let's peek into school cafeterias around the globe and see what's on the menu.
+P: In South Korea, most schools serve a hot lunch every day. Students carry metal trays with small sections. A typical lunch has rice, soup, kimchi and two or three side dishes, like seasoned vegetables or grilled fish. Many schools post the monthly menu so families can see it. Nutritionists plan the meals to be healthy and balanced.
+P: In Japan, students often eat lunch in their classrooms instead of a cafeteria. Students take turns serving the food. They wear white coats and caps, and they scoop rice, soup and fish into bowls for their classmates. After lunch, everyone helps clean up. Lunch is seen as a time to learn about food, health and responsibility.
+P: In France, lunch is a serious meal. It can last an hour or more. Students sit at tables and eat several courses. They might start with a salad, then have meat or fish with vegetables, then a piece of cheese and finally fruit or a small dessert. Students drink water, not soda. French schools want children to learn to enjoy food slowly.
+P: In India, millions of children eat a free school lunch called the midday meal. It often includes rice or flatbread with dal, a thick soup made from lentils, and cooked vegetables. For many families, this meal is very important. It helps children stay healthy and gives them a good reason to come to school every day.
+P: In Brazil, school lunches often include rice and black beans, which are eaten almost every day. There may also be meat, salad and fresh tropical fruit like mango or papaya. By law, a large part of the food must come from local family farms. This helps farmers and gives students fresh, healthy food.
+P: In Finland, every student gets a free hot lunch, and it has been that way since 1948. Students serve themselves from a buffet. A colorful poster shows how a healthy plate should look. Half of it should be vegetables, one quarter should be potatoes, rice or pasta, and one quarter should be meat, fish or beans.
+P: In the United States, lunches vary a lot from school to school. Students might eat pizza, chicken, tacos or sandwiches, often with milk and fruit. Many students also bring lunch from home in a lunch box. In recent years, many schools have added salad bars and more whole grains.
+P: These lunches look very different, but they share the same goal. Schools everywhere want children to have the energy to learn and play. Which country's lunch would you like to try? Maybe one day you can visit and taste it yourself!
+V: growl=꼬르륵거리다; cafeteria=구내식당; globe=지구, 세계; tray=식판; section=칸; nutritionist=영양사; balanced=균형 잡힌; course=(식사의) 코스; lentil=렌틸콩; tropical=열대의; local=지역의; vary=다양하다
+Q: c | Where do many Japanese students eat lunch? | in a big cafeteria | *in their classrooms | at home
+Q: c | What is special about lunch in France? | It is very short. | *It lasts a long time and has several courses. | Students drink soda.
+Q: c | Why is the midday meal important in India? | It is very expensive. | *It helps children stay healthy and come to school. | It is eaten only on holidays.
+Q: c | Where must much of the food in Brazil's school lunches come from? | other countries | *local family farms | big supermarkets
+Q: v | 'tropical'의 뜻은? | *열대의 | 차가운 | 오래된
+Q: v | 'local'의 뜻은? | 먼 | *지역의 | 비싼
+Q: v | 'balanced'의 뜻은? | 단 | 매운 | *균형 잡힌
+T: 소개된 나라 중 가장 먹어 보고 싶은 점심은 어느 나라 것인가요? 그 이유는요? || 우리 학교 급식을 외국 친구에게 소개하는 글을 써 보세요.
+A: school lunches around the world || Japanese students serve lunch to their classmates. || French lunches have several courses and last a long time. || Finland has given free hot lunches since 1948. || school lunches in different countries || every country has its own school lunch || schools want children to have energy to learn || Japanese students wear white coats to serve food || what students eat in other countries

@@ -1,0 +1,75 @@
+=== The King's Ring | star | fiction
+S: 왕이 반지를 잃어버려요. 노래하는 새가 반짝이는 반지를 둥지에서 찾아 왕에게 돌려줘요.
+F: ck, ng : king, ring, sing, sack, rock
+P: King Hank has a ring. It is a big gold ring. The king is fond of it.
+P: The king naps on a long bench. Clink! The ring is not on his hand!
+P: The king checks his sack. He checks his sock. He checks on the rock. No ring!
+P: The king is sad. He sits and sings a long, sad song.
+P: A bird lands on his neck. "Peck, peck!" It has a ring in its nest! 
+P: The bird drops the ring in the king's hand. Ding! It is the king's ring!
+P: The king sings a long, glad song. The bird sings with him. Sing, king, sing!
+V: king=왕; ring=반지; long=긴; bench=긴 의자; check=살펴보다; sack=자루; sock=양말; sing=노래하다; song=노래; neck=목
+Q: c | What did the king lose? | his hat | *his ring | his sack
+Q: c | Where was the ring? | in his sock | *in a bird's nest | on the rock
+Q: c | What kind of song did the king sing at the end? | a sad song | *a glad song | no song
+Q: v | 'ring'의 뜻은? | *반지 | 종 | 왕관
+Q: v | 'sack'의 뜻은? | 양말 | *자루 | 의자
+Q: v | 'neck'의 뜻은? | 손 | 머리 | *목
+T: 새는 왜 반지를 돌려주었을까요? || 잃어버린 물건을 누군가 찾아 준 적이 있나요?
+
+=== Flip the Flat Fish | fish | fiction
+S: 납작한 물고기 플립은 다른 물고기처럼 빨리 헤엄치지 못해요. 모래에 숨는 재주로 친구를 상어에게서 구해요.
+F: l-blends : flip, flat, glad, black, slip
+P: Flip is a fish. Flip is flat. Flip is as flat as a plank.
+P: The fish in the class swim fast. Flip can not swim fast. Flip flops on the sand.
+P: "Flip is slow!" Glen the fish yells. Flip is not glad.
+P: Then a big black shark slips up. The fish flap and flee!
+P: Glen is stuck in a clump of kelp. "Help!" 
+P: Flip slips into the sand. Flip is flat. Flip is as black as the sand. The shark can not spot him. Flip tugs Glen into the sand, too.
+P: The shark swims off. Glen hugs Flip. "Flat is the best!" Flip is glad.
+V: flat=납작한; plank=널빤지; class=반, 무리; flop=털썩 엎드리다; black=검은; slip=미끄러지듯 움직이다; flee=달아나다; clump=덩어리; kelp=다시마; glad=기쁜
+Q: c | Why can't Flip swim fast? | He is sick. | *He is flat. | He is small.
+Q: c | Where was Glen stuck? | in a net | *in a clump of kelp | in a ship
+Q: c | How did Flip hide from the shark? | He swam fast. | *He slipped into the sand. | He went up.
+Q: v | 'flee'의 뜻은? | *달아나다 | 싸우다 | 잠자다
+Q: v | 'kelp'의 뜻은? | 모래 | *다시마 | 상어
+Q: v | 'clump'의 뜻은? | 바위 | 물고기 | *덩어리
+T: 플립의 약점이 어떻게 강점이 되었나요? || 나만이 잘할 수 있는 것은 무엇인가요?
+
+=== Fred Grabs a Snack | frog | fiction
+S: 개구리 프레드는 배가 고파요. 파리를 잡으려고 애쓰다가 친구와 크래커를 나눠 먹어요.
+F: r-blends : Fred, frog, grab, crunch, trip
+P: Fred is a frog. Fred is a green frog. Fred has a big grin.
+P: Fred wants a snack. Fred spots a bug on a branch. Fred grabs at it. Miss!
+P: Fred spots a bug on a brick. Fred grabs at it. Miss! Fred trips in the grass.
+P: Fred is cross. "I can not grab a snack!" 
+P: Brad the frog hops up. Brad has a crate of crackers. 
+P: "I can not grab bugs, but I can grab crackers!" Brad grins. Brad drops a cracker for Fred.
+P: Crunch, crunch! Fred and Brad munch crackers on a log. Fred is not cross. Fred has a big grin.
+V: green=초록색의; grin=활짝 웃음; branch=나뭇가지; grab=잡다; brick=벽돌; trip=걸려 넘어지다; grass=풀밭; cross=짜증 난; crate=상자; crunch=와삭와삭
+Q: c | What did Fred try to catch? | fish | *bugs | crackers
+Q: c | Why was Fred cross? | Brad was mean. | *He could not grab a snack. | He was wet.
+Q: c | What did Brad share? | bugs | *crackers | grass
+Q: v | 'branch'의 뜻은? | *나뭇가지 | 벽돌 | 풀
+Q: v | 'cross'의 뜻은? | 기쁜 | *짜증 난 | 배고픈
+Q: v | 'crunch'의 뜻은? | 첨벙 | 쿵 | *와삭와삭
+T: 브래드는 프레드에게 어떤 친구였나요? || 친구와 간식을 나눠 먹은 적이 있나요?
+
+=== Stan Spots a Star | star | fiction
+S: 스탠은 밤하늘에서 별을 찾고 싶어요. 구름이 걷히자 별똥별을 보고 소원을 빌어요.
+F: s-blends : Stan, spot, star, still, sky
+P: Stan is on the steps. It is dusk. Stan wants to spot a star.
+P: Stan stands still. Stan can not spot a star. The sky is full of clouds.
+P: "Stop, clouds! Stop!" Stan stomps. The clouds do not stop.
+P: Stan sits. Stan sips a hot drink. Then a gust of wind swept the clouds off.
+P: Stan spots a star. Stan spots six stars. The sky is speckled with stars!
+P: Swish! A star zips past! It is a shooting star! 
+P: Stan shuts his eyes. Stan makes a wish. Stan will not tell. It is a secret wish.
+V: step=계단; spot=발견하다; star=별; still=가만히; stomp=발을 구르다; gust=돌풍; swept=쓸어 갔다 (sweep의 과거); speckled=점점이 박힌; shooting star=별똥별; wish=소원
+Q: c | Why couldn't Stan see stars at first? | It was day. | *There were clouds. | He was inside.
+Q: c | What swept the clouds off? | rain | *a gust of wind | Stan
+Q: c | What did Stan do when he saw the shooting star? | yelled | *made a wish | ran inside
+Q: v | 'still'의 뜻은? | *가만히 | 빨리 | 크게
+Q: v | 'gust'의 뜻은? | 비 | *돌풍 | 별
+Q: v | 'stomp'의 뜻은? | 노래하다 | 앉다 | *발을 구르다
+T: 스탠은 어떤 소원을 빌었을까요? || 별똥별을 본다면 나는 어떤 소원을 빌고 싶나요?

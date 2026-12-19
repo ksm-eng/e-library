@@ -1,0 +1,87 @@
+=== The Farmer's Clever Daughter | farm | fiction
+S: 욕심 많은 왕이 가난한 농부에게 불가능한 수수께끼를 내요. 농부의 영리한 딸이 지혜로 수수께끼를 풀어 아버지를 구해요.
+F: 옛이야기 : 지혜가 힘을 이겨요
+P: Long ago, in a small kingdom, there lived a poor farmer and his daughter, Mira. They had a tiny farm with one cow, three chickens and a field of turnips. They worked hard from sunrise to sunset. Mira was not strong or rich, but she was the cleverest girl in the land.
+P: The king of that land was greedy. He wanted the farmer's field because it was next to his royal garden. One day, he rode up to the farm on his white horse. "Farmer," he said, "I will give you three riddles. If you answer them all, you may keep your farm. If you fail, your field belongs to me."
+P: The farmer trembled. He was not good at riddles. "Here is the first," said the king. "What is the fastest thing in the world? Here is the second: What is the richest thing in the world? And here is the third: What is the dearest thing in the world? Come to my castle in three days with your answers."
+P: The farmer went home with his head hanging low. "I will lose our farm," he told Mira. Mira listened to the riddles. She thought about them while she milked the cow. She thought about them while she fed the chickens. She thought about them while she pulled turnips. By the third day, she had the answers.
+P: The farmer went to the castle. The king sat on his golden throne. "Well?" he said. "What is the fastest thing in the world?" The farmer said, "Thought is the fastest. In one moment, a thought can travel to the stars and back." The king's eyebrows went up. "Correct," he said slowly.
+P: "What is the richest thing in the world?" asked the king. "The earth is the richest," said the farmer. "Every grain of wheat, every apple and every piece of gold comes from it." The king frowned. "Correct again," he said. "And the third? What is the dearest thing?"
+P: "Sleep is the dearest," said the farmer. "Even a king would give all his gold for a good night's sleep when he is tired." The king stood up. "Those are not your answers," he said. "Who told you?" The farmer did not want to lie. "My daughter, Mira," he said.
+P: The king was curious. He sent for Mira. When she arrived, he asked her many hard questions. She answered every one. Then she said, "Your Majesty, a wise king does not need to take a poor man's field. A wise king makes his people's fields grow." The king was quiet for a long time.
+P: Finally, the king laughed. "You are right," he said. "I have been foolish and greedy." He let the farmer keep his field. Then he asked Mira to become his royal advisor. From then on, the king listened to her wise advice, and the kingdom grew richer and happier than ever before.
+V: kingdom=왕국; turnip=순무; greedy=욕심 많은; royal=왕실의; riddle=수수께끼; belong=~의 것이다; tremble=떨다; dearest=가장 소중한; throne=왕좌; grain=낟알; curious=궁금한; advisor=조언자
+Q: c | Why did the king want the farmer's field? | It had gold in it. | *It was next to his royal garden. | He wanted turnips.
+Q: c | What did Mira say was the fastest thing? | a horse | *thought | the wind
+Q: c | What did Mira say was the dearest thing? | gold | *sleep | the earth
+Q: c | What did the king ask Mira to become? | a queen | *his royal advisor | a farmer
+Q: v | 'greedy'의 뜻은? | 친절한 | *욕심 많은 | 가난한
+Q: v | 'riddle'의 뜻은? | *수수께끼 | 노래 | 편지
+Q: v | 'curious'의 뜻은? | 화난 | *궁금한 | 졸린
+T: 왕은 왜 마음을 바꾸었을까요? || 세 수수께끼에 대한 나만의 답을 생각해 볼까요?
+
+=== My Brother the Robot Expert | robot | fiction
+S: 자폐가 있는 형 오웬은 말수가 적지만 로봇에 대해서는 모르는 게 없어요. 동생 테오는 로봇 대회에서 형의 진짜 능력을 친구들에게 보여 줘요.
+F: 가족, 다양성 : 서로 다름을 이해하기
+P: My big brother, Owen, is different from other kids. He has autism. That means his brain works in a different way. Loud noises bother him a lot. He doesn't like to look people in the eye. He doesn't always understand jokes. And he can talk about robots for hours and hours.
+P: Some kids at school think Owen is weird. When he flaps his hands when he is excited, they stare. When he wears his big headphones in the lunchroom to block out noise, they whisper. I used to feel embarrassed. I'm sorry to say that I sometimes pretended I didn't know him.
+P: But at home, Owen is the best brother. He builds amazing things in our garage. He made a robot that can water our plants. He made a robot dog that wags its tail when you pet it. He taught me how to use a screwdriver and how to solder wires. When he explains things, he never gets impatient.
+P: This year, our school had a robot competition. Teams of two had to build a robot that could pick up blocks and stack them. I really wanted to enter. But I didn't know how to build a robot by myself. Everyone else already had a partner. I sat on the steps after school, feeling sad.
+P: Owen sat down next to me. He didn't look at me, but he said, "You could be on my team." I hesitated. I thought about the kids who stared at him. Then I thought about the robot dog and the plant robot. "Okay," I said. "Let's do it."
+P: We worked on our robot every day for a month. Owen designed the arm and wrote the program. I built the base and the wheels. We named the robot Stacker. Owen explained every part to me, and I asked a million questions. It was the most fun I'd ever had with him.
+P: On the day of the competition, the gym was very loud. Owen put on his headphones. Some kids pointed and laughed. A boy named Derek said, "Look, it's the weird kid. His robot is probably weird too." I felt my face get hot. But this time, I didn't pretend I didn't know him. "That's my brother," I said. "And he's a genius."
+P: When it was our turn, Stacker rolled forward. Its arm picked up the first block, then the second, then the third. It stacked ten blocks in a perfect tower in less than a minute. That was the fastest time of the day! The crowd went wild. Owen flapped his hands, and this time I flapped mine too.
+P: We won first place. Afterward, Derek came over. "How did you program the arm?" he asked. Owen started explaining. He talked for twenty minutes without stopping. Derek actually listened. Now Derek comes to our garage every Saturday. Owen is still different. But I've learned that different doesn't mean less. Sometimes, it means amazing.
+V: autism=자폐; bother=신경 쓰이게 하다; flap=퍼덕거리다; weird=이상한; embarrassed=창피한; pretend=~인 척하다; screwdriver=드라이버; solder=납땜하다; impatient=참을성 없는; competition=대회; hesitate=망설이다; genius=천재
+Q: c | What does Owen do when loud noises bother him? | He leaves school. | *He wears big headphones. | He shouts.
+Q: c | What did Owen build at home? | a race car | *a plant-watering robot and a robot dog | a rocket
+Q: c | What did the robot have to do in the competition? | race | *pick up blocks and stack them | dance
+Q: c | What happened with Derek at the end? | He moved away. | *He listened to Owen and now visits every Saturday. | He laughed at Owen again.
+Q: v | 'embarrassed'의 뜻은? | 자랑스러운 | *창피한 | 졸린
+Q: v | 'hesitate'의 뜻은? | 서두르다 | *망설이다 | 거절하다
+Q: v | 'pretend'의 뜻은? | *~인 척하다 | 기억하다 | 약속하다
+T: 테오의 형에 대한 마음은 어떻게 변했나요? || '다르다는 것은 부족한 것이 아니다'라는 말을 어떻게 생각하나요?
+
+=== The Night the Stars Went Out | star | fiction
+S: 정전으로 도시의 모든 불이 꺼진 밤, 남매는 처음으로 은하수를 봐요. 빛 공해가 별을 가린다는 것을 알게 된 아이들은 변화를 위해 행동해요.
+F: 자연, 환경 : 빛 공해 생각하기
+P: Ava and her little brother, Kai, lived in a big city. From their apartment window, they could see thousands of lights. There were lights from buildings, streetlights, cars and giant glowing signs. The city was never dark. Ava had never seen more than five or six stars in the sky.
+P: One summer night, there was a huge thunderstorm. Lightning struck a power station, and suddenly every light in the city went out. The apartment went black. The streets went black. The whole city went black. Kai grabbed Ava's arm. "I'm scared," he whispered.
+P: Their mom lit some candles. "It's just a blackout," she said. "The power will come back soon." The storm passed, but the power did not come back. It was hot inside, so the family climbed up to the roof of their building to get some fresh air. And that is when they looked up.
+P: Ava gasped. The sky was full of stars. Not five or six, but thousands and thousands of them. Some were bright, and some were faint. Some were blue, and some were orange. Across the middle of the sky stretched a long, cloudy band of light. "What is that?" asked Kai.
+P: "That's the Milky Way," said their dad. "It's our galaxy. It's made of billions of stars, so many that they look like a cloud." Ava couldn't believe it. "Has it always been there?" she asked. Dad nodded. "Always. We just can't see it because of the city lights."
+P: All over the city, people came out onto their roofs and into the streets. They stood still and looked up. Neighbors who had never talked before pointed out shooting stars to each other. Someone started playing a guitar. It was the quietest, most beautiful night Ava could remember.
+P: The power came back on after three hours. All at once, the lights flashed on again, and the stars disappeared. Everyone groaned. Ava felt like something precious had been taken away. "Why do we need so many lights?" she asked. "Some of them aren't even being used."
+P: The next week, Ava did some research for a school project. She learned that too much artificial light at night is called light pollution. It hides the stars. It also confuses birds that fly at night and baby sea turtles that need the moonlight to find the ocean. It wastes energy, too.
+P: Ava presented her project at school and then at a city meeting. She asked the city to turn off the giant signs after midnight and use streetlights that point down instead of up. Many people agreed. It took two years, but the city changed. Now, on clear nights, Ava and Kai can see a few hundred stars from their roof. It isn't the Milky Way, but it's a start.
+V: glow=빛나다; streetlight=가로등; lightning=번개; power station=발전소; blackout=정전; faint=희미한; stretch=뻗어 있다; galaxy=은하; precious=소중한; artificial=인공의; pollution=오염; present=발표하다
+Q: c | Why did the lights go out? | The city turned them off. | *Lightning struck a power station. | There was an earthquake.
+Q: c | What was the long, cloudy band of light? | a cloud | *the Milky Way | smoke
+Q: c | Which is NOT a problem caused by light pollution? | It hides the stars. | It confuses birds and baby sea turtles. | *It causes thunderstorms.
+Q: c | What did Ava ask the city to do? | turn off all the lights forever | *turn off signs after midnight and use streetlights that point down | build a planetarium
+Q: v | 'blackout'의 뜻은? | 폭풍 | *정전 | 불꽃놀이
+Q: v | 'artificial'의 뜻은? | 자연의 | *인공의 | 오래된
+Q: v | 'precious'의 뜻은? | *소중한 | 시끄러운 | 흔한
+T: 에이바는 정전의 밤에 무엇을 깨달았나요? || 빛 공해를 줄이기 위해 우리 집에서 할 수 있는 일은?
+
+=== The Duck Who Couldn't Swim | duck | fiction
+S: 물을 무서워해 수영을 못하는 오리 도티는 형제들에게 놀림을 받아요. 친구 거북이의 도움으로 조금씩 연습해 두려움을 이겨내요.
+F: 동물, 용기 : 두려움에 조금씩 맞서기
+P: On the edge of a quiet pond, a mother duck sat on six eggs. One by one, they hatched. Five fluffy yellow ducklings came out and ran straight to the water. They splashed and paddled and dove. The sixth duckling, named Dottie, came out last. She looked at the water and backed away.
+P: "Come on, Dottie!" called her mother. "Ducks love the water!" But Dottie did not love the water. It was cold and deep and dark. She could not see the bottom. What if something was down there? What if she sank? She sat on the bank and watched her brothers and sisters swim.
+P: Days went by. Dottie's brothers and sisters became strong swimmers. They raced each other across the pond and dove for snails. Dottie stayed on the shore. "A duck who can't swim?" laughed her brother Dash. "That's the silliest thing I've ever heard!" Dottie's eyes filled with tears. She waddled away to hide in the tall grass.
+P: In the grass, she bumped into an old turtle named Mr. Shell. "Why so sad, little one?" he asked. Dottie told him everything. Mr. Shell nodded slowly. "When I was young, I was afraid of the water too," he said. "Would you like me to show you a secret?"
+P: Mr. Shell led Dottie to a tiny, shallow corner of the pond. The water there was only as deep as her feet. It was warm from the sun, and she could see the pebbles on the bottom. "Just stand here today," he said. "That's all." Dottie stepped in. The water tickled her toes. It was not so bad.
+P: The next day, Mr. Shell asked her to walk a little deeper, until the water touched her belly. The day after that, she let the water lift her up, just for a second, while she stayed close to the shore. Each day, she went a little farther. Each day, she was a little less afraid.
+P: One morning, Dottie paddled out until she could not touch the bottom. Her heart beat fast. But she kicked her feet, and she floated! She was swimming! "Mr. Shell, look!" she quacked. The old turtle smiled. "I knew you could do it," he said. "Brave doesn't mean not being scared. It means going a little farther every day."
+P: That afternoon, there was a big commotion. Dash had gotten his foot tangled in some fishing line in the middle of the pond. He was struggling and couldn't get free. The other ducklings were too scared to go near. Without thinking, Dottie paddled straight out to him.
+P: She pulled at the fishing line with her beak until Dash's foot came loose. Then she helped him swim back to shore. Dash was quiet for a long moment. "Thank you, Dottie," he said. "I'm sorry I laughed at you." From then on, Dottie swam with her brothers and sisters every day. And she visited Mr. Shell every evening to tell him about her adventures.
+V: pond=연못; duckling=새끼 오리; paddle=물장구치다; dove=잠수했다; bank=물가; snail=달팽이; waddle=뒤뚱거리며 걷다; shallow=얕은; pebble=조약돌; tickle=간지럽히다; commotion=소동; tangled=엉킨
+Q: c | Why didn't Dottie want to swim? | She was too small. | *She was afraid of the cold, deep, dark water. | She had a hurt foot.
+Q: c | Where did Mr. Shell take Dottie first? | to the middle of the pond | *to a tiny, shallow corner | to a river
+Q: c | What does "brave" mean, according to Mr. Shell? | never being scared | *going a little farther every day | being the strongest
+Q: c | How did Dottie help Dash? | She called her mother. | *She pulled the fishing line off his foot. | She threw him a stick.
+Q: v | 'shallow'의 뜻은? | 깊은 | *얕은 | 넓은
+Q: v | 'tangled'의 뜻은? | 깨끗한 | *엉킨 | 부러진
+Q: v | 'pebble'의 뜻은? | *조약돌 | 나뭇잎 | 물고기
+T: 거북이 아저씨는 도티에게 어떻게 수영을 가르쳤나요? || 조금씩 연습해서 무서운 것을 이겨낸 경험이 있나요?

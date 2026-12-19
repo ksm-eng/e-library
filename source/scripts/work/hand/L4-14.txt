@@ -1,0 +1,104 @@
+=== Corduroy Cow Goes to Town | farm | fiction
+S: 시골 소 코라는 도시 구경을 하고 싶어 몰래 트럭에 올라타요. 도시에서 신기한 것들을 보고 다시 농장으로 돌아와요.
+F: or/ow/ou : Cora, cow, town, corner, crowd, store
+P: Cora is a brown cow who lives on a quiet farm. Every day, she eats grass and watches the trucks drive by on the road. The trucks are going to town. "I wonder what town is like," Cora says.
+P: One morning, Farmer Norton parks his truck by the barn. The back is open. Cora looks around. No one is watching. She climbs up the ramp into the back of the truck and hides behind some hay bales.
+P: The truck drives for a long time. When it stops, Cora peeks out. She is in town! There are tall buildings, loud cars and crowds of people. There are bright signs everywhere. Cora's eyes are huge.
+P: Cora jumps out of the truck. She walks down the sidewalk. People stop and stare. A boy drops his ice cream. A dog barks and runs away. "Is that a cow?" someone shouts.
+P: Cora turns the corner. She sees a store with a big window. Inside, there are shoes, hats and coats. She sees her face in the glass. She has never seen herself so clearly before. "Moo," she says to her reflection.
+P: Then Cora smells something wonderful. It is a flower shop! There are roses, tulips and daisies in buckets on the sidewalk. Cora is hungry. She takes a big bite of daisies. Crunch! The flower lady screams.
+P: A police officer comes running. "Ma'am, is this your cow?" he asks. Just then, Farmer Norton comes out of the hardware store. He sees Cora with a mouthful of daisies. "Cora! What are you doing here?" He pays for the flowers and says sorry many times.
+P: Farmer Norton leads Cora back to the truck. On the drive home, Cora looks out at the town getting smaller and smaller. Back on the farm, she lies down in the soft, quiet grass. Town was exciting. But home is where she belongs.
+V: quiet=조용한; wonder=궁금해하다; ramp=경사로; bale=(건초) 더미; peek=살짝 보다; crowd=사람들, 군중; sidewalk=인도; stare=빤히 보다; reflection=비친 모습; bite=한 입; hardware store=철물점; belong=있어야 할 곳에 있다
+Q: c | How did Cora get to town? | She walked. | *She hid in the back of Farmer Norton's truck. | She took a bus.
+Q: c | What did the boy drop when he saw Cora? | his bag | *his ice cream | his phone
+Q: c | What did Cora eat at the flower shop? | roses | *daisies | tulips
+Q: c | Where was Farmer Norton? | at the bank | *at the hardware store | at the flower shop
+Q: v | 'stare'의 뜻은? | 눈을 감다 | *빤히 보다 | 소리치다
+Q: v | 'reflection'의 뜻은? | 그림자 | *비친 모습 | 사진
+Q: v | 'belong'의 뜻은? | *있어야 할 곳에 있다 | 떠나다 | 숨다
+T: 코라는 도시에서 어떤 것들을 경험했나요? || 시골과 도시 중 어디가 더 좋나요? 왜 그런가요?
+
+=== The Moon Boots | moon | fiction
+S: 루나는 아빠가 사 준 우주비행사 장화를 신고 달에 가는 상상 놀이를 해요. 놀이 속에서 달에 대해 많은 것을 배워요.
+F: oo/oo : moon, boots, room, zoom, look, footprint
+P: Luna gets a new pair of boots. They are silver and puffy, like real astronaut boots. "Moon boots!" she says. She puts them on and stomps around her room. "I am going to the moon!"
+P: Luna makes a rocket out of a big cardboard box. She draws buttons and a window. She puts on her bike helmet. "Five, four, three, two, one... blast off!" She makes a loud zoom sound and pretends to fly.
+P: Dad knocks on the door. "Where are you going?" he asks. "To the moon!" says Luna. Dad smiles. "Did you know the moon has no air? You will need a space suit." Luna puts on her winter coat and gloves. "Ready!"
+P: Luna lands on the moon, which is really the backyard. "The moon is very gray and dusty," says Dad. "It is covered in rocks and big holes called craters." Luna jumps over a pile of leaves. "I found a crater!"
+P: Luna takes big, slow steps. "Why are you walking so funny?" asks Dad. "Because there is less gravity on the moon," says Luna. "You learned that from your book!" says Dad. On the moon, you can jump six times higher than on Earth.
+P: Luna looks down at the mud. Her moon boots make a deep footprint. "Will my footprint stay on the moon forever?" she asks. "Yes!" says Dad. "There is no wind or rain on the moon. The footprints the astronauts made long ago are still there."
+P: Luna looks up at the real moon in the sky. It is pale and round. "Someday I will go there for real," she says. "I will put my footprint next to theirs." Dad puts his hand on her shoulder. "I believe you will."
+P: That night, Luna goes to bed with her moon boots on. Mom tries to take them off, but Luna is already fast asleep. She is dreaming of the moon. And in her dream, she is leaving footprints in the soft gray dust.
+V: astronaut=우주비행사; puffy=부풀어 오른; stomp=쿵쿵 걷다; cardboard=판지; pretend=~인 척하다; space suit=우주복; dusty=먼지투성이의; crater=분화구; gravity=중력; footprint=발자국; pale=창백한; forever=영원히
+Q: c | What color are the moon boots? | white | *silver | gold
+Q: c | What did Luna make her rocket from? | a chair | *a cardboard box | blankets
+Q: c | What are the big holes on the moon called? | caves | *craters | lakes
+Q: c | Why do footprints stay on the moon forever? | The moon is cold. | *There is no wind or rain. | Nobody walks there.
+Q: v | 'pretend'의 뜻은? | *~인 척하다 | 믿다 | 잊다
+Q: v | 'gravity'의 뜻은? | 공기 | *중력 | 빛
+Q: v | 'footprint'의 뜻은? | 장화 | *발자국 | 돌
+T: 루나는 상상 놀이를 하면서 달에 대해 무엇을 알게 되었나요? || 우주에 간다면 무엇을 하고 싶나요?
+
+=== The Squirrel Who Saved for Winter | tree | fiction
+S: 부지런한 다람쥐와 놀기만 하는 다람쥐가 겨울을 맞아요. 준비 없이 겨울을 맞은 친구를 도와주며 함께 봄을 기다려요.
+F: 복습 (er, ir, or, ar) : squirrel, winter, store, hard, work, share
+P: In a tall maple tree, there live two squirrels. Fern is a hard worker. All autumn, she gathers nuts and seeds. She stores them in a hole in the tree. Her brother, Burl, likes to play. He chases his tail and swings on the branches.
+P: "Burl, you should store food for winter," says Fern. "Winter is long and cold." Burl laughs. "Winter is far away. Come and play with me!" But Fern keeps working. She carries nut after nut up the tree.
+P: The leaves turn red and fall. The air gets colder. Fern's storage hole is full. Burl has only three acorns. He hides them under a leaf. "That is plenty," he says. He goes back to swinging.
+P: Then winter comes. Snow covers the forest. The wind howls. Burl is hungry. He goes to find his three acorns. But the snow is too deep. He cannot find the leaf. He digs and digs, but his paws get cold and he finds nothing.
+P: Burl is shivering and starving. He climbs up to Fern's hole. He knocks softly. "Fern," he says in a small voice. "I am so hungry. I did not listen to you. I am sorry."
+P: Fern looks at her brother. He is so thin. She thinks about how hard she worked. She thinks about all the times he played while she worked. Part of her wants to say, "I told you so." But she does not.
+P: "Come in," says Fern. "There is enough for both of us." Burl crawls inside. The hole is warm and dry. Fern gives him a big pile of nuts. Burl eats and eats. "Thank you," he says with his mouth full.
+P: All winter, the two squirrels share Fern's food. Burl helps keep the hole clean and tells funny stories. When spring comes, Burl is the first one out gathering seeds. "This year," he says, "I will store food for both of us." Fern smiles.
+V: maple=단풍나무; gather=모으다; store=저장하다; swing=매달려 흔들다; storage=저장; plenty=충분함; howl=울부짖다; deep=깊은; shiver=떨다; starving=굶주린; crawl=기어 들어가다; share=나누다
+Q: c | What did Burl like to do in autumn? | gather nuts | *play and swing | sleep
+Q: c | How many acorns did Burl store? | none | *three | thirty
+Q: c | Why couldn't Burl find his acorns? | A bird ate them. | *The snow was too deep. | Fern took them.
+Q: c | What will Burl do next year? | play all autumn | *store food for both of them | move away
+Q: v | 'store'의 뜻은? | 먹다 | *저장하다 | 버리다
+Q: v | 'starving'의 뜻은? | 배부른 | *굶주린 | 졸린
+Q: v | 'share'의 뜻은? | *나누다 | 숨기다 | 훔치다
+T: 펀은 왜 "내가 말했잖아"라고 말하지 않았을까요? || 준비를 미리 해서 도움이 된 적이 있나요?
+
+=== The Quilt of Memories | house | fiction
+S: 할머니는 가족의 옷 조각으로 퀼트를 만들어요. 조각마다 담긴 추억 이야기를 들으며 손녀는 가족의 역사를 알게 돼요.
+F: 복습 (ear, ar, ir, oo) : quilt, remember, year, shirt, wool, apart
+P: Grandma Pearl is making a quilt. She sits by the window with a big basket of fabric. There are squares of every color. Some are soft wool. Some are cotton. Some are shiny silk. Her granddaughter, Marley, sits next to her.
+P: "Where did all these pieces come from?" asks Marley. Grandma smiles. "Each one is from a piece of clothing that someone in our family wore. Each square is a memory." She holds up a blue square with white stars.
+P: "This was from your dad's pajamas when he was little," says Grandma. "He wore them every night for a whole year. He said the stars kept the bad dreams away." Marley laughs. She cannot imagine her tall dad in star pajamas.
+P: Grandma holds up a red square. "This was from my wedding dress. No, not the white one. I wore a red dress at my party after the wedding. Your grandpa said I looked like a rose." Her eyes get a little wet.
+P: Next, she picks up a green plaid square. "This is from Grandpa's work shirt. He wore it on the farm every day. It still smells a little like hay." Marley smells it. It does smell like hay. She closes her eyes and remembers Grandpa's big laugh.
+P: There is a yellow square from Aunt Carla's first soccer uniform. There is a pink square from Marley's own baby blanket. There is a brown square from Great-Grandma's coat. Grandma tells a story for each one.
+P: Grandma and Marley sew the squares together. It takes many weeks. Marley learns how to thread a needle. She learns how to make tiny, straight stitches. Her fingers get sore, but she does not want to stop.
+P: When the quilt is done, it covers the whole bed. Marley lies under it. "It feels like the whole family is hugging me," she says. Grandma tucks the quilt around her. "That is exactly what a memory quilt is for," she says. "Now you can keep our stories forever."
+V: quilt=퀼트 이불; fabric=천; wool=양털, 모직; cotton=면; memory=추억; pajamas=잠옷; imagine=상상하다; wedding=결혼식; plaid=체크무늬; uniform=유니폼; thread=실을 꿰다; stitch=바늘땀
+Q: c | Where did the quilt pieces come from? | a store | *clothes that family members wore | a farm
+Q: c | Whose pajamas had stars on them? | Grandpa's | *Marley's dad's | Aunt Carla's
+Q: c | What did Grandpa's shirt smell like? | flowers | *hay | soap
+Q: c | How did Marley say the quilt felt? | too hot | *like the whole family hugging her | heavy
+Q: v | 'fabric'의 뜻은? | 바늘 | *천 | 실
+Q: v | 'imagine'의 뜻은? | *상상하다 | 기억하다 | 잊다
+Q: v | 'stitch'의 뜻은? | 단추 | *바늘땀 | 주머니
+T: 퀼트의 조각들은 왜 특별한가요? || 우리 가족의 추억이 담긴 물건은 무엇인가요?
+
+=== Under the Ocean Floor | fish | nonfiction
+S: 깊은 바다 밑바닥은 어떤 곳인지, 어둠 속에서 사는 신기한 생물들에 대해 알려 주는 글이에요.
+F: 복습 (ar, or, ee, ow) : ocean, deep, dark, floor, glow, explore
+P: The ocean covers most of our planet. But most of it has never been explored by people. The deepest parts of the ocean are dark, cold and very far down. Let's take a trip to the ocean floor!
+P: Near the top of the ocean, the water is warm and bright. Sunlight shines through it. This is where most fish, dolphins and sea turtles live. Plants and seaweed grow here because they need sunlight.
+P: As you go deeper, the water gets darker and colder. After about one thousand meters, there is no sunlight at all. It is completely dark, like the darkest night. The water is almost freezing.
+P: The water is also very heavy down here. All the water above presses down hard. This is called pressure. The pressure at the bottom of the ocean is so strong that it would crush a person or a car.
+P: But even here, there is life! Some deep-sea animals make their own light. This is called bioluminescence. The anglerfish has a glowing light on its head, like a fishing rod. Small fish swim toward the light, and the anglerfish snaps them up.
+P: Other deep-sea animals look very strange. There are giant squids with eyes as big as dinner plates. There are see-through jellyfish and fish with huge teeth. Some creatures have no eyes at all because there is nothing to see.
+P: Scientists explore the deep ocean in special submarines. These subs are very strong so the pressure cannot crush them. They have bright lights and cameras. Some are robots that go down without any people inside.
+P: Every time scientists explore the deep ocean, they find new animals that no one has ever seen. There is still so much to discover down there. Maybe one day, you will be the one to find a new creature on the ocean floor!
+V: planet=행성; explore=탐험하다; floor=바닥; completely=완전히; freezing=꽁꽁 얼 정도로 추운; pressure=압력; crush=으스러뜨리다; bioluminescence=생물 발광; anglerfish=아귀; squid=오징어; submarine=잠수함; discover=발견하다
+Q: c | Where do plants and seaweed grow in the ocean? | at the bottom | *near the top where there is sunlight | in caves
+Q: c | What is the water like at the bottom? | warm and bright | *dark, cold and heavy | shallow
+Q: c | How does the anglerfish catch food? | It runs fast. | *It uses a glowing light on its head. | It hides in sand.
+Q: c | What do scientists use to explore the deep ocean? | boats | *special submarines | airplanes
+Q: v | 'explore'의 뜻은? | *탐험하다 | 숨다 | 수영하다
+Q: v | 'pressure'의 뜻은? | 빛 | *압력 | 온도
+Q: v | 'discover'의 뜻은? | 잃어버리다 | *발견하다 | 숨기다
+T: 깊은 바다는 왜 탐험하기 어려울까요? || 깊은 바다에서 새로운 생물을 발견한다면 어떤 모습일 것 같나요?

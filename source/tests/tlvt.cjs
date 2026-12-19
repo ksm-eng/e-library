@@ -1,0 +1,12 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const pg=await b.newPage({viewport:{width:1280,height:800}});pg.setDefaultTimeout(5000);
+await pg.goto(process.argv[2]);await pg.waitForTimeout(1500);
+await pg.click('#tgo'); await pg.fill('#tp', '123456'); await pg.click('#tf button[type=submit]'); await pg.waitForTimeout(500);
+await pg.fill('#sn', '테스트'); await pg.fill('#sp', '1234'); await pg.selectOption('#sl', '1'); await pg.click('#sf button[type=submit]'); await pg.waitForTimeout(400);
+if (await pg.$eval('body', b=>b.classList.contains('barshut'))) await pg.click('#barbtn');
+await pg.click('#logout'); await pg.waitForTimeout(400);
+await pg.click('[data-pick]'); await pg.fill('#pin', '1234'); await pg.click('#pf button[type=submit]'); await pg.waitForTimeout(800);
+if (await pg.$eval('body', b=>b.classList.contains('barshut'))) await pg.click('#barbtn');
+await pg.click('#nav [data-v="lib"]'); await pg.waitForTimeout(800);
+console.log((await pg.innerText('.lvstrip').catch(()=>'no strip')));
+await pg.click('#lvtab');await pg.waitForTimeout(500);console.log(await pg.innerText('.lvtab'));console.log(await pg.innerText('.infobox .note'));await pg.click('.infox',{timeout:3000});await pg.waitForTimeout(300);await pg.click('[data-info="L1-020"]').catch(async()=>{await pg.click('[data-flv="1"]');await pg.waitForTimeout(300);await pg.click('[data-info="L1-020"]')});await pg.waitForTimeout(400);console.log('circle',await pg.innerText('.circles'));await pg.screenshot({path:'lvt.png'});
+await b.close();})();

@@ -1,0 +1,119 @@
+=== The Goat in the Boat | boat | fiction
+S: 염소 조는 배를 타고 강을 건너고 싶어 해요. 친구들의 도움으로 배를 띄우지만 비에 젖어 웃음이 터져요.
+F: oa/ow : goat, boat, float, coat, row, slow
+P: Joan is a goat. She lives by a river. She wants to see the other side. "I need a boat," she says.
+P: Toad helps her find an old boat. It has a hole in it. "This boat will not float," says Toad.
+P: Joan fills the hole with soap and mud. Toad finds two oars. "Now you can row," he says.
+P: Joan puts on her yellow coat. She gets into the boat. She rows slow and steady.
+P: The boat floats! Joan rows to the middle of the river. Fish swim below her.
+P: Then the sky turns dark. Rain comes down hard. Joan's boat fills with water. Soon she is soaked.
+P: But she keeps rowing. At last, she gets to the other side. She hops out onto the soft grass.
+P: Joan shakes off the water. "I did it!" she shouts. Toad waves from far away. Joan laughs. She is a wet, happy goat.
+V: goat=염소; river=강; float=물에 뜨다; soap=비누; oar=노; row=노를 젓다; coat=외투; steady=꾸준한; soaked=흠뻑 젖은; shake off=털어 내다
+Q: c | What did Joan fill the hole with? | sand | *soap and mud | leaves
+Q: c | What color was Joan's coat? | red | *yellow | green
+Q: c | What happened in the middle of the river? | She fell in. | *It rained hard. | She saw a bear.
+Q: v | 'float'의 뜻은? | 가라앉다 | *물에 뜨다 | 날다
+Q: v | 'soaked'의 뜻은? | *흠뻑 젖은 | 바싹 마른 | 추운
+Q: v | 'row'의 뜻은? | 헤엄치다 | *노를 젓다 | 뛰다
+T: 조안은 어떻게 강을 건널 수 있었나요? || 끝까지 포기하지 않고 해낸 일이 있나요?
+
+=== The Snow Show | snow | fiction
+S: 눈 오는 날 남매는 눈사람 쇼를 열어요. 바람에 눈사람이 무너지지만 다시 함께 만들어요.
+F: oa/ow : snow, show, blow, grow, own, low
+P: Snow falls all night. In the morning, the yard is white. "Let's put on a snow show!" says Owen.
+P: Owen and his sister Rhona roll big balls of snow. The balls grow bigger and bigger.
+P: They stack the balls. They make a snowman with a hat and a coat. They give him a carrot nose.
+P: Then they make a snow dog, a snow cat and a snow bird. Each one has its own name.
+P: They make signs. "Snow Show Today!" Kids from the street come to look. They clap and cheer.
+P: Then the wind starts to blow. Whoosh! The snow bird falls. The snowman's head rolls off!
+P: The kids gasp. Rhona just laughs. "The show must go on!" She grabs the head and puts it back.
+P: All the kids help to fix the snow animals. Now the snow show is bigger than ever.
+V: snow=눈; roll=굴리다; grow=커지다; stack=쌓다; carrot=당근; own=자신의; sign=안내판; blow=불다; gasp=헉하고 놀라다; fix=고치다
+Q: c | What was the snowman's nose? | a stick | *a carrot | a stone
+Q: c | What made the snow bird fall? | a dog | *the wind | a ball
+Q: c | Who helped fix the snow animals? | Mom | *all the kids | nobody
+Q: v | 'stack'의 뜻은? | *쌓다 | 녹이다 | 던지다
+Q: v | 'gasp'의 뜻은? | 웃다 | *헉하고 놀라다 | 노래하다
+Q: v | 'blow'의 뜻은? | 내리다 | 녹다 | *불다
+T: 눈사람이 무너졌을 때 로나는 어떻게 했나요? || 눈 오는 날 해 보고 싶은 것은 무엇인가요?
+
+=== Toast for the Crow | bird | fiction
+S: 까마귀가 매일 아침 창가에 와요. 소녀가 토스트를 나눠 주자 까마귀는 반짝이는 선물을 가져와요.
+F: oa/ow : toast, crow, throw, show, road, own
+P: Every morning, a black crow sits on the fence by Joan's window. It looks at her with bright eyes.
+P: Joan eats toast for breakfast. One day, she throws a bit of toast to the crow. The crow eats it fast.
+P: The next day, the crow comes back. Joan gives it more toast. "Good morning, Mr. Crow," she says.
+P: This goes on for weeks. The crow waits for Joan each day. It even caws hello.
+P: One morning, the crow drops something on the fence. It is a shiny blue button!
+P: The next day, it drops a bottle cap. Then a small key. "The crow is giving me gifts," Joan says.
+P: Joan shows her mom. "Crows are very smart," says Mom. "They know who is kind to them."
+P: Joan keeps the gifts in a box. She calls it her crow treasure box. She has her own crow friend now.
+V: crow=까마귀; fence=울타리; breakfast=아침 식사; throw=던지다; caw=까악 울다; shiny=반짝이는; button=단추; bottle cap=병뚜껑; smart=똑똑한; gift=선물
+Q: c | What did Joan give the crow? | seeds | *toast | worms
+Q: c | What was the first gift from the crow? | a key | *a blue button | a bottle cap
+Q: c | What does Mom say about crows? | They are mean. | *They are very smart. | They are lazy.
+Q: v | 'gift'의 뜻은? | *선물 | 먹이 | 상자
+Q: v | 'smart'의 뜻은? | 게으른 | *똑똑한 | 무서운
+Q: v | 'throw'의 뜻은? | 잡다 | 먹다 | *던지다
+T: 까마귀는 왜 선물을 가져왔을까요? || 동물과 친해진 경험이 있나요?
+
+=== The Slow Old Road | bus | fiction
+S: 길이 막혀 버스가 느리게 가요. 처음엔 지루해하던 아이가 창밖을 보며 새로운 것들을 발견해요.
+F: oa/ow : road, slow, show, window, coat, low
+P: Noah is on the bus to the zoo. But the road is full of cars. The bus goes slow, slow, slow.
+P: "This is so boring," says Noah. He sinks low in his seat. He pulls his coat over his head.
+P: His mom taps him. "Look out the window," she says. "What can you see?"
+P: Noah peeks out. He sees a man with a goat on a rope. The goat is eating his hat!
+P: Then he sees a yellow house with a rainbow on the door. He sees a boy flying a kite.
+P: He sees a big crow on a lamp post. It has a whole loaf of bread in its beak!
+P: Noah laughs. "This road is like a show," he says. He sits up tall and looks and looks.
+P: When they get to the zoo, Noah says, "Can we take the slow road home too?"
+V: road=길; slow=느린; boring=지루한; sink=가라앉다, 푹 앉다; seat=좌석; peek=살짝 보다; rope=밧줄; lamp post=가로등 기둥; loaf=(빵) 한 덩이; beak=부리
+Q: c | Where is Noah going? | to school | *to the zoo | to the beach
+Q: c | What was the goat eating? | grass | *the man's hat | bread
+Q: c | What did the crow have? | a key | *a loaf of bread | a kite
+Q: v | 'boring'의 뜻은? | 재미있는 | *지루한 | 무서운
+Q: v | 'beak'의 뜻은? | *부리 | 날개 | 꼬리
+Q: v | 'seat'의 뜻은? | 창문 | *좌석 | 문
+T: 노아는 왜 느린 길이 좋아졌나요? || 지루할 때 재미를 찾는 방법이 있나요?
+
+=== Joe Grows a Rose | flower | fiction
+S: 조는 할머니에게 드릴 장미를 키워요. 진딧물 때문에 걱정하지만 무당벌레의 도움으로 꽃을 피워요.
+F: oa/ow : grow, rose, Joe, show, hoe, soak
+P: Joe wants to grow a rose for his grandma. She loves red roses most of all.
+P: Joe digs with a hoe. He plants a little rose bush in the yard. He soaks the dirt with water.
+P: The bush grows green leaves. Then little buds show up. "Soon it will bloom," says Joe.
+P: But one day, Joe sees tiny green bugs on the buds. They are eating the rose! "Oh no!" says Joe.
+P: Dad looks. "Those are aphids," he says. "We need some help. Let's get ladybugs."
+P: They let a box of ladybugs go on the bush. The ladybugs crawl over the leaves. They eat the aphids, one by one.
+P: In a week, the bugs are gone. A big red rose opens up. It smells so sweet.
+P: Joe cuts the rose and takes it to Grandma. "You grew this for me?" she asks. She holds it close and smiles.
+V: hoe=괭이; bush=덤불, 관목; soak=흠뻑 적시다; bud=꽃봉오리; bloom=꽃이 피다; aphid=진딧물; ladybug=무당벌레; crawl=기어가다; gone=사라진; smell=냄새가 나다
+Q: c | What color rose does Grandma love? | pink | *red | white
+Q: c | What were eating the rose? | ants | *aphids | bees
+Q: c | What helped Joe save the rose? | spray | *ladybugs | birds
+Q: v | 'bloom'의 뜻은? | 시들다 | *꽃이 피다 | 자르다
+Q: v | 'crawl'의 뜻은? | *기어가다 | 날다 | 뛰다
+Q: v | 'bud'의 뜻은? | 뿌리 | 가시 | *꽃봉오리
+T: 무당벌레는 어떻게 장미를 도왔나요? || 누군가를 위해 무언가를 키워 본 적이 있나요?
+
+=== The Bowl of Oats | bear | fiction
+S: 아기 곰 모는 귀리죽이 너무 뜨거워 산책을 나가요. 돌아오니 배고픈 다람쥐가 있어 함께 나눠 먹어요.
+F: oa/ow : oats, bowl, Mo, cold, toast, know
+P: Mo is a little bear. For breakfast, Mama Bear makes him a bowl of hot oats with honey.
+P: "It is too hot to eat," says Mo. "Let's go for a walk while it gets cold," says Mama.
+P: Mo and Mama walk down the road. They see the river flow. They see the oak trees.
+P: When they get home, the door is open. Mo runs to the table. Someone is eating his oats!
+P: It is a thin little squirrel. It has oats on its nose. It looks up with big, scared eyes.
+P: "I am sorry," says the squirrel. "I was so hungry. There are no nuts this year."
+P: Mo looks at Mama. Mama nods. "You can stay and eat," says Mo. "I know how it feels to be hungry."
+P: Mama makes more oats and toast. Mo and the squirrel eat together. Now they are best friends.
+V: oats=귀리; breakfast=아침 식사; walk=산책; flow=흐르다; oak=참나무; thin=마른, 얇은; scared=겁먹은; hungry=배고픈; nod=고개를 끄덕이다; know=알다
+Q: c | Why did Mo and Mama go for a walk? | to find nuts | *to let the oats cool | to see a friend
+Q: c | Who was eating Mo's oats? | a bird | *a squirrel | a fox
+Q: c | Why was the squirrel eating the oats? | It was bad. | *It was very hungry. | It was lost.
+Q: v | 'thin'의 뜻은? | 뚱뚱한 | *마른 | 큰
+Q: v | 'nod'의 뜻은? | *고개를 끄덕이다 | 고개를 젓다 | 손을 흔들다
+Q: v | 'flow'의 뜻은? | 얼다 | *흐르다 | 마르다
+T: 모는 왜 다람쥐를 혼내지 않았을까요? || 배고픈 사람을 도와준 적이 있나요?

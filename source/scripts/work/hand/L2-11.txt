@@ -1,0 +1,94 @@
+=== The Chalk Path | map | fiction
+S: 아이들이 분필로 길에 미로를 그려요. 동생이 길을 잃자 화살표를 그려서 찾아오게 해요.
+F: ch, th, pl : chalk, path, plan, think, check
+P: Beth has a box of chalk. "Let's make a path!" she tells her pals.
+P: Chad draws a long path on the sidewalk. Beth draws a twist. Josh draws a bend and a dot.
+P: The path twists and bends. It is a maze! "Can you get to the end?"
+P: Little Theo steps on the path. He hops. He skips. Then he stops. "Which way? I am lost!"
+P: Beth thinks. She grabs the pink chalk. She draws an arrow. Then an arrow. Then an arrow!
+P: Theo checks the arrows. Hop, hop, skip! He gets to the end. "I did it!"
+P: The kids clap. Then it rains. Drip, drip! The chalk path melts. "Let's make a new path next time!"
+V: chalk=분필; path=길; sidewalk=보도; twist=꼬부랑길; bend=굽은 곳; maze=미로; lost=길을 잃은; arrow=화살표; check=살펴보다; melt=녹다, 지워지다
+Q: c | What did the kids draw on? | paper | *the sidewalk | a wall
+Q: c | Who got lost on the path? | Beth | *Theo | Chad
+Q: c | How did Beth help? | She carried him. | *She drew arrows. | She yelled.
+Q: v | 'maze'의 뜻은? | *미로 | 그림 | 공원
+Q: v | 'arrow'의 뜻은? | 별 | *화살표 | 점
+Q: v | 'sidewalk'의 뜻은? | 지붕 | 강 | *보도
+T: 베스는 테오를 어떻게 도왔나요? || 분필로 그림을 그린다면 무엇을 그리고 싶나요?
+
+=== Snug as a Bug | bug | fiction
+S: 작은 벌레가 추운 밤을 보낼 곳을 찾아요. 벙어리장갑 속에서 다른 벌레들과 함께 따뜻하게 지내요.
+F: sn, st, gl : snug, snow, glove, stuck, still
+P: Snip is a small bug. It is a cold night. Snow drifts on the grass.
+P: Snip is cold. He hunts for a snug spot. A stump? Too wet. A stick? Too thin.
+P: Then Snip spots a red glove on the step. It is a glove a kid dropped.
+P: Snip slips in the glove. It is soft. It is snug! But then... a tap! A slug slides in.
+P: Then a fluffy moth flaps in. Then an ant. Then a black beetle! The glove is packed.
+P: "Can we all fit?" asks the slug. "If we stay still!" says Snip. They squish up close.
+P: The snow falls. The wind blows. But in the red glove, the bugs are snug as can be.
+V: snow=눈; cold=추운; snug=아늑한; stump=그루터기; glove=장갑; step=계단; slug=민달팽이; beetle=딱정벌레; packed=꽉 찬; squish=꽉 끼다
+Q: c | Why didn't Snip stay in the stump? | It was too thin. | *It was too wet. | It was too big.
+Q: c | Where did Snip hide from the cold? | in a sock | *in a red glove | in a box
+Q: c | Who came into the glove last? | an ant | the slug | *a black beetle
+Q: v | 'glove'의 뜻은? | *장갑 | 양말 | 모자
+Q: v | 'beetle'의 뜻은? | 개미 | *딱정벌레 | 나방
+Q: v | 'packed'의 뜻은? | 텅 빈 | 젖은 | *꽉 찬
+T: 벌레들은 왜 함께 있어서 더 따뜻했을까요? || 추운 날 나를 따뜻하게 해 주는 것은 무엇인가요?
+
+=== Crunch the Dragon | rocket | fiction
+S: 아기 용 크런치는 불을 뿜지 못해요. 대신 찬 바람을 불어서 더운 마을을 시원하게 해 줘요.
+F: cr, dr, bl : Crunch, dragon, blast, crisp, drip
+P: Crunch is a dragon. He is green, with big black wings. His dad can blast flames. His mom can blast flames.
+P: Crunch huffs and puffs. No flames. Just a frosty blast of cold wind! 
+P: "Am I a bad dragon?" Crunch is glum. He flaps off to the top of a hill.
+P: Below, the town is hot. So hot! The plants droop. The kids drip with sweat. The dogs pant.
+P: Crunch thinks. He flaps down to the town. He huffs. WHOOSH! A cold, crisp wind blasts the town.
+P: The plants lift up. The kids cheer. The dogs wag. "More, Crunch, more!"
+P: Crunch blasts frosty wind all day. That night, the town has a big feast for him. "Crunch is the best dragon!"
+V: dragon=용; wing=날개; blast=내뿜다, 내뿜는 바람; flame=불꽃; frosty=서리 같은, 차가운; glum=시무룩한; droop=시들다; sweat=땀; pant=헐떡이다; feast=잔치
+Q: c | What can Crunch blast? | flames | *cold wind | water
+Q: c | What was wrong with the town? | It was cold. | *It was too hot. | It was dark.
+Q: c | What did the town do for Crunch? | sent him off | *had a feast | gave him a hat
+Q: v | 'flame'의 뜻은? | *불꽃 | 바람 | 날개
+Q: v | 'sweat'의 뜻은? | 눈물 | *땀 | 비
+Q: v | 'feast'의 뜻은? | 시험 | 경주 | *잔치
+T: 크런치는 어떻게 자신의 다른 점을 장점으로 바꿨나요? || 남들과 다른 나의 모습이 도움이 된 적이 있나요?
+
+=== The Mud Truck | farm | fiction
+S: 농장 트럭이 진흙에 빠져요. 동물들이 힘을 합쳐 밀어도 안 되자, 나뭇가지를 바퀴 밑에 깔아 빠져나와요.
+F: tr, st, ck : truck, stuck, stick, track, trust
+P: Farmer Trish has a big blue truck. One wet day, the truck gets stuck in the mud!
+P: Vroom! The wheels spin. Mud flicks up. But the truck is still stuck.
+P: The pig pushes. The sheep push. The duck pushes. Grunt! Baa! Quack! The truck does not budge.
+P: Then the hen clucks. "Sticks! Put sticks in the mud!" 
+P: The animals rush off. They bring back sticks and twigs and branches. They stack them in front of the wheels.
+P: Vroom! The wheels grip the sticks. Crunch, crunch! The truck rolls up and out of the mud!
+P: Farmer Trish cheers. "Trust a hen to think of it!" The hen gets the front seat in the truck.
+V: truck=트럭; stuck=빠진, 꼼짝 못하는; mud=진흙; wheel=바퀴; spin=헛돌다; push=밀다; budge=꿈쩍하다; branch=나뭇가지; grip=꽉 잡다; trust=믿다
+Q: c | What color is the truck? | red | *blue | black
+Q: c | Whose idea was it to use sticks? | the pig's | *the hen's | the duck's
+Q: c | What did the hen get at the end? | a snack | *the front seat | a new nest
+Q: v | 'grip'의 뜻은? | *꽉 잡다 | 미끄러지다 | 부러지다
+Q: v | 'wheel'의 뜻은? | 문 | *바퀴 | 창문
+Q: v | 'budge'의 뜻은? | 날다 | 깨지다 | *꿈쩍하다
+T: 힘만으로 안 될 때 어떤 방법이 효과가 있었나요? || 생각을 바꿔서 문제를 해결한 경험이 있나요?
+
+=== Twins in a Twist | ball | fiction
+S: 쌍둥이 트위그와 트윌라는 같은 옷을 입고 같은 것을 좋아해요. 그런데 축구 경기에서 서로 다른 팀이 되어 우정을 지켜요.
+F: tw, sw, sk : twins, twist, swap, skip, sweat
+P: Twig and Twila are twins. They have the same grin and the same twist in their hair. 
+P: They swim, they skip, they swing. They do it all as a pair.
+P: Then there is a big soccer match. Miss Swan splits the class. Twig is on the red team. Twila is on the blue team!
+P: The twins frown. "We can not be on two teams!" But the match starts. Tweet!
+P: Twig kicks. Twila blocks. Twila kicks. Twig blocks. They sweat and puff. 
+P: The match ends. It is a tie! Twig and Twila flop on the grass.
+P: Twig grins. "You are good at blocking." Twila grins back. "You are good at kicking!" They swap shirts and skip home, side by side.
+V: twins=쌍둥이; same=같은; twist=꼬임; pair=짝, 한 쌍; match=경기; split=나누다; team=팀; frown=얼굴을 찡그리다; tie=무승부; swap=바꾸다
+Q: c | What happened at the soccer match? | The twins were on the same team. | *The twins were on different teams. | The twins did not play.
+Q: c | Who won the match? | the red team | the blue team | *It was a tie.
+Q: c | What did the twins do at the end? | cried | *swapped shirts | had a fight
+Q: v | 'twins'의 뜻은? | *쌍둥이 | 친구 | 자매
+Q: v | 'tie'의 뜻은? | 승리 | *무승부 | 패배
+Q: v | 'frown'의 뜻은? | 웃다 | 뛰다 | *얼굴을 찡그리다
+T: 쌍둥이는 경기 후에 어떻게 서로를 칭찬했나요? || 친한 친구와 경쟁해야 할 때 어떻게 하면 좋을까요?

@@ -1,0 +1,104 @@
+=== The Bicycle Riddle | bus | fiction
+S: 자전거 대회 날 아침, 미셸의 자전거에 수수께끼 쪽지가 붙어 있어요. 쪽지를 풀며 친구가 준비한 깜짝 선물을 찾아요.
+F: -le : bicycle, riddle, puzzle, middle, little, handle
+P: Today is the town bicycle race. Michelle has been practicing all summer. In the morning, she goes to the garage to get her bike. On the handle, there is a little note. It is folded into a tiny square.
+P: Michelle opens the note. It says, "Before you race, solve my riddle. Go to the place where water falls, but it is not rain." Michelle thinks. Water that falls but is not rain? "The fountain in the park!" she says.
+P: Michelle rides to the park. In the middle of the fountain, there is a plastic bag with another note. It says, "Great job! Next, go to the place with many stories but no rooms." Michelle scratches her head. Then she smiles. "The library!"
+P: At the library, the librarian hands her an envelope. "Someone left this for you," she says with a wink. Inside, the note says, "You are close! Go to the place where you pedal in circles but never go anywhere." Michelle giggles. "The exercise bike at the gym!"
+P: At the gym, there is a note on the seat of the exercise bike. It says, "Last riddle. Go to the place where the race begins." Michelle looks at her watch. The race starts in ten minutes! She pedals as fast as she can.
+P: At the starting line, her best friend Noelle is waiting. She is holding something behind her back. "Surprise!" she says. She holds out a shiny new bicycle bell and a helmet with stars painted on it.
+P: "You made the riddles?" asks Michelle. Noelle nods. "I wanted to help you warm up before the race. And you needed a new helmet. Your old one was cracked." Michelle hugs her friend.
+P: Michelle puts on the new helmet. She clips the bell to her handle. When the race starts, she rides faster than ever. She does not come in first, but she comes in second. And every time she rings her new bell, she thinks of Noelle.
+V: bicycle=자전거; race=경주; practice=연습하다; handle=손잡이; fold=접다; riddle=수수께끼; fountain=분수; librarian=사서; envelope=봉투; pedal=페달을 밟다; exercise=운동; cracked=금이 간
+Q: c | Where was the first note? | on the seat | *on the handle | in her helmet
+Q: c | What is "the place with many stories but no rooms"? | a hotel | *the library | a school
+Q: c | Who made the riddles? | Michelle's mom | *Noelle | the librarian
+Q: c | What place did Michelle get in the race? | first | *second | third
+Q: v | 'riddle'의 뜻은? | 자전거 | *수수께끼 | 쪽지
+Q: v | 'cracked'의 뜻은? | 새로운 | *금이 간 | 반짝이는
+Q: v | 'envelope'의 뜻은? | *봉투 | 상자 | 종이
+T: 노엘은 왜 수수께끼를 만들었을까요? || 친구에게 깜짝 선물을 준비한다면 어떻게 하고 싶나요?
+
+=== The Turnip That Grew Too Big | farm | fiction
+S: 농부가 심은 순무가 너무 크게 자라 뽑을 수 없어요. 가족과 동물들이 차례로 힘을 합쳐 마침내 순무를 뽑아요.
+F: 복습 (ur, er, ar, or) : turnip, farmer, garden, pull, harder, more
+P: In the spring, Farmer Burt plants a turnip seed in his garden. He waters it every day. "Grow, little turnip, grow," he says. The turnip grows and grows. By summer, it is enormous! It is bigger than a pumpkin.
+P: "It is time to pull up my turnip," says Farmer Burt. He grabs the green leaves and pulls. He pulls and pulls. But the turnip does not come up. It is stuck in the ground. "I need help!" he says.
+P: Farmer Burt calls his wife, Gert. She holds on to his waist. Together, they pull and pull. They pull harder and harder. But the turnip does not come up.
+P: Gert calls their grandson, Arthur. Arthur holds on to Gert. Farmer Burt pulls the turnip, Gert pulls Farmer Burt, and Arthur pulls Gert. They pull and pull. But the turnip does not come up.
+P: Arthur calls the dog, Murphy. Murphy grabs Arthur's shirt with his teeth. They all pull and pull. They grunt and groan. But the turnip still does not come up.
+P: Murphy barks for the cat, Purdy. Purdy holds Murphy's tail. They pull and pull. The turnip wiggles a tiny bit, but it does not come up. Everyone is tired and sweaty. "We need one more," says Farmer Burt.
+P: Purdy meows for the little mouse who lives in the barn. The mouse runs out and grabs Purdy's tail. "I am so small," she squeaks. "Can I really help?" "Every bit helps," says Farmer Burt.
+P: They all pull together one more time. Farmer Burt, Gert, Arthur, Murphy, Purdy and the little mouse. And... POP! The giant turnip comes out of the ground! They all fall over in a heap. Everyone laughs. That night, they all share a big pot of turnip soup. And the little mouse gets the first bowl.
+V: turnip=순무; seed=씨앗; enormous=거대한; pumpkin=호박; stuck=박힌; waist=허리; grandson=손자; grunt=끙 소리를 내다; groan=신음하다; wiggle=흔들리다; sweaty=땀에 젖은; heap=더미
+Q: c | How big was the turnip? | as big as an apple | *bigger than a pumpkin | as big as a house
+Q: c | Who did Gert call to help? | Murphy | *Arthur | the mouse
+Q: c | Who was the last one to help? | the cat | the dog | *the little mouse
+Q: c | Who got the first bowl of soup? | Farmer Burt | Arthur | *the little mouse
+Q: v | 'enormous'의 뜻은? | 작은 | *거대한 | 둥근
+Q: v | 'waist'의 뜻은? | 어깨 | *허리 | 손
+Q: v | 'heap'의 뜻은? | *더미 | 구멍 | 줄
+T: 작은 쥐가 첫 그릇을 받은 이유는 무엇일까요? || 작은 도움이 큰 차이를 만든 경험이 있나요?
+
+=== The Owl and the Pussycat Sail Away | cat | fiction
+S: 부엉이와 고양이가 작은 배를 타고 바다 여행을 떠나요. 폭풍을 만나지만 서로 도우며 아름다운 섬에 도착해요.
+F: 복습 (ow, oa, ar, ea) : owl, boat, sea, star, shore, cloud
+P: An owl and a cat are the best of friends. They live by the sea. Every night, they sit on the shore and look at the stars. "I wonder what is on the other side of the sea," says the cat.
+P: "Let's find out," says the owl. They find a little green boat. They pack some honey, some fish and a guitar. They sail away when the moon is full. The water is calm, and the stars shine above them.
+P: For many days, they sail and sail. The owl plays the guitar. The cat sings songs. They watch dolphins jump and whales spout. They are very happy.
+P: Then, one night, dark clouds roll in. The wind gets loud. The waves get bigger and bigger. Rain pours down. The little boat rocks back and forth. "I am scared!" cries the cat. Cats do not like water at all.
+P: The owl spreads her wings over the cat to keep her dry. "Hold on tight," she says. The cat holds the boat with all her claws. All night long, the storm roars. But the friends stay together.
+P: In the morning, the storm is gone. The sun comes out. The sea is calm again. The friends are wet and tired, but they are safe. Then the owl sees something. "Look!" she says. "Land!"
+P: In front of them is a beautiful island. It has tall palm trees and soft white sand. There are bright flowers and sweet fruit. The friends pull the boat onto the beach. They dance on the sand by the light of the moon.
+P: That night, they sit on the shore of the island. They look at the stars. "The stars look the same from here," says the cat. "Yes," says the owl. "Some things stay the same wherever you go. Like good friends." They stay on the island for a long, happy time.
+V: shore=해안; wonder=궁금해하다; pack=싸다; sail=항해하다; calm=잔잔한; dolphin=돌고래; spout=물을 뿜다; pour=쏟아지다; spread=펼치다; claw=발톱; island=섬; palm tree=야자나무
+Q: c | What did they pack? | bread and milk | *honey, fish and a guitar | toys
+Q: c | What did they see during their trip? | sharks | *dolphins and whales | birds
+Q: c | How did the owl help the cat in the storm? | She steered the boat. | *She spread her wings to keep her dry. | She sang.
+Q: c | What was on the island? | snow and ice | *palm trees, sand, flowers and fruit | a city
+Q: v | 'calm'의 뜻은? | *잔잔한 | 거친 | 어두운
+Q: v | 'island'의 뜻은? | 해안 | *섬 | 배
+Q: v | 'wonder'의 뜻은? | 잊다 | *궁금해하다 | 두려워하다
+T: 폭풍 속에서 두 친구는 어떻게 서로를 도왔나요? || 친구와 함께 여행을 간다면 어디로 가고 싶나요?
+
+=== Earl the Squirrel | tree | fiction
+S: 다람쥐 얼은 겨울을 위해 도토리를 묻지만 어디에 묻었는지 잊어버려요. 봄이 되자 잊어버린 도토리가 참나무로 자라요.
+F: er/ir/ur/ear : Earl, squirrel, early, learn, turn, earth
+P: Earl is a squirrel who lives in a big oak tree. Every autumn, he gathers acorns for the winter. He works from early morning until late at night. He digs little holes in the earth and buries the acorns.
+P: This year, Earl buries one hundred acorns. He buries them under bushes, next to rocks and near the old stone wall. "Now I will have plenty of food for the winter," he says proudly.
+P: Then winter comes. Snow covers the ground. Earl is hungry. He goes to find his acorns. He digs by a rock. Nothing. He digs by a bush. Nothing. "Where did I put them?" he wonders. He has forgotten most of his hiding spots!
+P: Earl only finds forty acorns. He is upset. "I worked so hard," he says. "And I lost more than half of my food!" His friend, a wise old crow, lands on a branch. "Do not worry, Earl," says the crow. "Your lost acorns are not wasted."
+P: "What do you mean?" asks Earl. "Just wait until spring," says the crow with a wink. Earl does not understand. But he eats his forty acorns slowly and makes it through the winter.
+P: In spring, the snow melts. Earl climbs down from his tree. He looks around. All over the forest, tiny green sprouts are poking up from the earth. They are coming up next to rocks, under bushes and by the old stone wall.
+P: "Those are my acorns!" says Earl. "They are growing!" The crow nods. "Every acorn you forgot is turning into a new oak tree," he says. "Squirrels plant most of the oak trees in the forest. You are a forest farmer, Earl!"
+P: Earl learns something new that spring. Forgetting is not always bad. Many years later, the little sprouts are big oak trees. They are full of acorns. Earl's grandchildren live in them. And every autumn, they bury acorns and forget some too.
+V: squirrel=다람쥐; gather=모으다; acorn=도토리; earth=흙, 땅; bury=묻다; plenty=많음, 충분함; forgotten=잊어버린; upset=속상한; wasted=낭비된; sprout=새싹; poke up=솟아오르다; grandchildren=손주들
+Q: c | How many acorns did Earl bury? | forty | sixty | *one hundred
+Q: c | How many acorns did Earl find in winter? | ten | *forty | one hundred
+Q: c | What happened to the lost acorns? | Birds ate them. | *They grew into oak trees. | They rotted.
+Q: c | What did the crow call Earl? | a lazy squirrel | *a forest farmer | a good digger
+Q: v | 'bury'의 뜻은? | 파내다 | *묻다 | 먹다
+Q: v | 'plenty'의 뜻은? | 부족함 | *충분함 | 조금
+Q: v | 'sprout'의 뜻은? | 열매 | *새싹 | 뿌리
+T: 얼이 잊어버린 도토리는 어떤 좋은 일을 했나요? || 실수했는데 뜻밖에 좋은 결과가 나온 적이 있나요?
+
+=== The House on Mouse Mountain | mountain | fiction
+S: 생쥐 가족은 산꼭대기에 집을 짓고 싶어해요. 힘든 등산 끝에 정상에 오르지만 바람이 너무 세서 결국 아늑한 산기슭에 정착해요.
+F: ou/ow : mouse, mountain, house, about, found, down
+P: At the bottom of a tall mountain, there lives a family of mice. Papa Mouse, Mama Mouse and their three little mice live in a small hole under a rock. It is cozy, but it is very crowded.
+P: "We need a bigger house," says Papa Mouse one day. He looks up at the mountain. "I have heard about a beautiful spot at the very top. You can see the whole world from there. Let's build our house on Mouse Mountain!"
+P: So the mouse family packs their things and starts to climb. They climb over rocks and around trees. They cross a cold, rushing stream. The little mice get tired. "Are we there yet?" they ask again and again.
+P: Halfway up, they meet a hawk. It circles over their heads. The mice hide under a bush until it flies away. Then they keep climbing. The air gets colder. The trees get smaller.
+P: At last, they reach the top. The view is amazing! They can see the forest, the river and the town far below. "It is beautiful!" says Mama Mouse. But then a strong wind blows. Whoosh! It almost blows the little mice off the mountain!
+P: The family tries to build a house. But the wind blows their sticks away. It is too cold. There is no food. There are no trees for shelter. That night, they huddle together, shivering. "Maybe this was not a good idea," says Papa Mouse.
+P: The next morning, they climb back down. On the way, they find a sunny meadow, not too high and not too low. There is a big, hollow log full of soft moss. There are berries and seeds all around. A little stream runs nearby.
+P: "This is perfect!" says Mama Mouse. They make their new house in the log. It has plenty of room for everyone. Sometimes, on clear days, they climb up to the top to look at the view. But they always come back down to their cozy log house.
+V: cozy=아늑한; crowded=비좁은; spot=장소; climb=오르다; rushing=세차게 흐르는; halfway=중간쯤; circle=빙빙 돌다; view=경치; shelter=피난처; shiver=떨다; meadow=초원; hollow=속이 빈
+Q: c | Why did the mice want a new house? | Their house was flooded. | *Their house was too crowded. | A cat lived nearby.
+Q: c | What did they meet halfway up? | a bear | *a hawk | a goat
+Q: c | Why couldn't they build a house at the top? | There were too many mice. | *The wind was too strong and there was no food. | It was too hot.
+Q: c | Where did they make their new house? | under a rock | *in a hollow log in a sunny meadow | at the top of the mountain
+Q: v | 'crowded'의 뜻은? | 텅 빈 | *비좁은 | 넓은
+Q: v | 'view'의 뜻은? | *경치 | 바람 | 집
+Q: v | 'meadow'의 뜻은? | 산꼭대기 | *초원 | 동굴
+T: 쥐 가족은 왜 산꼭대기에 살지 않기로 했나요? || 가장 좋은 장소는 어떤 곳이라고 생각하나요?

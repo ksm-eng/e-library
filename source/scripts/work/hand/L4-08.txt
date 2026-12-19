@@ -1,0 +1,104 @@
+=== The Apple Tumble | tree | fiction
+S: 사과 따기 체험에서 남매가 바구니를 엎어 사과가 언덕 아래로 굴러가요. 굴러간 사과를 쫓다 새 친구들을 만나요.
+F: -le : apple, tumble, giggle, little, purple, bottle
+P: Every fall, the Hart family goes apple picking. The orchard is on a hill. There are rows and rows of apple trees. Some apples are red, some are green and some are almost purple.
+P: Bella and her little brother Gabe each get a basket. They pick and pick. Gabe can only reach the low branches. Bella climbs a small ladder to get the big ones at the top.
+P: Soon, their baskets are full. "Let's put them together," says Gabe. He tries to pour his apples into Bella's basket. But it is too heavy. The basket tips over!
+P: The apples tumble out. They roll down the hill. Bump, bump, bump! Bella and Gabe chase after them. They giggle as they run. The apples go faster and faster.
+P: At the bottom of the hill, there is a picnic. A family is sitting on a blanket. The apples roll right into the middle of their picnic! One knocks over a bottle of juice. Another lands in a bowl of salad.
+P: Bella and Gabe run up, out of breath. "We are so sorry!" says Bella. The family looks at the apples. Then the dad starts to laugh. "It is raining apples!" he says. His two kids laugh too.
+P: The kids help Bella and Gabe pick up the apples. Their names are Lily and Sam. They are new in town. "Do you want to share our picnic?" asks Lily. "We have lots of sandwiches."
+P: Bella and Gabe call their parents over. The two families eat together on the hill. They eat sandwiches, salad and lots and lots of apples. "That was the best apple tumble ever," says Gabe. Now they have two new friends.
+V: orchard=과수원; row=줄; reach=닿다; branch=나뭇가지; ladder=사다리; pour=붓다; heavy=무거운; tip over=뒤집히다; tumble=굴러떨어지다; chase=뒤쫓다; giggle=킥킥 웃다; knock over=쓰러뜨리다
+Q: c | Where is the orchard? | by a river | *on a hill | in the city
+Q: c | Why did the basket tip over? | Bella kicked it. | *It was too heavy when Gabe poured his apples. | A dog bumped it.
+Q: c | What did one apple knock over? | a bowl | *a bottle of juice | a plate
+Q: c | Who are Lily and Sam? | Bella's cousins | *new kids in town | apple farmers
+Q: v | 'orchard'의 뜻은? | *과수원 | 들판 | 정원
+Q: v | 'chase'의 뜻은? | 피하다 | *뒤쫓다 | 기다리다
+Q: v | 'tumble'의 뜻은? | 날아가다 | *굴러떨어지다 | 멈추다
+T: 실수가 어떻게 좋은 일이 되었나요? || 과일 따기 체험을 해 본 적이 있나요?
+
+=== Marvin's Garden Party Plan | flower | fiction
+S: 지렁이 마빈과 벌레 친구들이 정원에서 파티를 준비해요. 저마다 잘하는 일로 멋진 파티를 열어요.
+F: 복습 (ar, or, er, ou) : Marvin, garden, party, flower, sort, sound
+P: Under the garden, there lives an earthworm named Marvin. Marvin loves parties. "Let's have a garden party for all the bugs!" he says one morning. "It will be the best party ever."
+P: Marvin asks his friends to help. "What can you do for the party?" he asks. Ant says, "I am strong. I can carry the food." Spider says, "I am good at weaving. I can make decorations."
+P: Firefly says, "I can make light. I will light up the party at night." Cricket says, "I can make music. I will play my song." Bee says, "I make honey. I will bring something sweet."
+P: But Marvin feels sad. "Everyone has a job but me," he says. "I cannot carry, weave, light up or sing. All I do is dig in the dirt." He crawls under a leaf and sighs.
+P: The day of the party comes. Ant carries crumbs and seeds. Spider weaves shiny webs between the flowers. Bee brings honey in tiny cups. Everything looks perfect.
+P: But then, there is a problem. It rained the night before. The ground is wet and muddy. The bugs keep slipping. Puddles are everywhere. "We cannot have a party in a mud pit!" says Ant.
+P: Marvin has an idea. He digs little tunnels under the puddles. The water drains down into the tunnels. Soon, the ground is dry and firm. "Marvin, you saved the party!" the bugs cheer.
+P: That night, the garden party is a huge success. Firefly lights up the sky. Cricket plays his best song. The bugs dance on the dry ground. Marvin dances too. Now he knows that digging in the dirt is a very important job.
+V: earthworm=지렁이; carry=나르다; weave=엮다, 짜다; decoration=장식; firefly=반딧불이; cricket=귀뚜라미; crawl=기어가다; crumb=부스러기; muddy=진흙투성이인; puddle=웅덩이; drain=빠져나가다; firm=단단한
+Q: c | What did Spider do for the party? | carried food | *made decorations | played music
+Q: c | Why did Marvin feel sad? | He was sick. | *He thought he had no job. | It was raining.
+Q: c | What was the problem on the day of the party? | No one came. | *The ground was wet and muddy. | The food was gone.
+Q: c | How did Marvin help? | He brought honey. | *He dug tunnels to drain the water. | He sang a song.
+Q: v | 'weave'의 뜻은? | *엮다 | 파다 | 나르다
+Q: v | 'drain'의 뜻은? | 차오르다 | *빠져나가다 | 얼다
+Q: v | 'firm'의 뜻은? | *단단한 | 질척한 | 미끄러운
+T: 마빈은 자신의 어떤 능력을 발견했나요? || 모두에게는 각자 잘하는 것이 있어요. 나의 장점은?
+
+=== The Lost Puppy at the Market | dog | fiction
+S: 시장에서 강아지를 잃어버린 소년이 가게 주인들의 도움으로 강아지를 찾아요. 각 가게에서 단서를 얻어요.
+F: 복습 (ar, ou, oo, ur) : market, around, found, look, turn, hurry
+P: Every Saturday, Arturo and his dad go to the market. They buy fruit, bread and fresh flowers. Today, they bring Arturo's new puppy, Churro, for the first time.
+P: The market is busy and loud. There are crowds of people everywhere. Churro sniffs everything. He pulls on his leash. Then he sees a cat. Churro pulls so hard that the leash slips out of Arturo's hand!
+P: "Churro, come back!" shouts Arturo. But the puppy is gone. Arturo looks around. He cannot see Churro anywhere. His heart pounds. "Dad! I lost Churro!"
+P: "Do not panic," says Dad. "Let's ask the people at the market. Someone must have seen him." They go to the fruit stand first. "Did you see a little brown puppy?" Arturo asks.
+P: The fruit man nods. "Yes! He ran past here. He was chasing a cat toward the bakery." Arturo and Dad hurry to the bakery. The baker points. "He stole a sausage roll and ran toward the flower shop!"
+P: At the flower shop, the lady laughs. "That puppy knocked over a bucket of roses! Then he turned the corner and went toward the cheese cart." Arturo runs faster. His feet pound on the stones.
+P: At the cheese cart, Arturo hears a happy bark. There is Churro! He is sitting under the cart. A kind old woman is giving him a little piece of cheese. "Is this your puppy?" she asks. "He is very sweet."
+P: Arturo hugs Churro tight. "Thank you for finding him!" he says. On the way home, Arturo holds the leash with both hands. "Next time, I will hold on tighter," he says. Churro licks his face. He had a big adventure at the market too.
+V: market=시장; fresh=신선한; puppy=강아지; crowd=사람들, 군중; sniff=냄새를 맡다; leash=목줄; pound=쿵쿵 뛰다; panic=당황하다; stand=가판대; chase=뒤쫓다; stole=훔쳤다; adventure=모험
+Q: c | Why did Churro run away? | He was scared. | *He was chasing a cat. | He was hungry.
+Q: c | What did Churro steal at the bakery? | a cake | *a sausage roll | bread
+Q: c | What did Churro knock over at the flower shop? | a pot | *a bucket of roses | a sign
+Q: c | Where was Churro found? | at the bakery | *under the cheese cart | at the fruit stand
+Q: v | 'leash'의 뜻은? | 장난감 | *목줄 | 간식
+Q: v | 'stole'의 뜻은? | 샀다 | *훔쳤다 | 나눴다
+Q: v | 'adventure'의 뜻은? | *모험 | 실수 | 휴식
+T: 아르투로는 어떻게 강아지를 찾을 수 있었나요? || 중요한 것을 잃어버렸을 때 어떻게 찾나요?
+
+=== The Scarecrow Who Wanted Friends | farm | fiction
+S: 허수아비 스카치는 새들이 무서워해서 외로워요. 새들과 친구가 되면서도 밭을 지키는 방법을 찾아요.
+F: 복습 (ar, ow, or, er) : scarecrow, farm, crow, corn, never, scare
+P: In the middle of a corn field, there stands a scarecrow named Scotch. He has a straw hat, a red shirt and button eyes. His job is to scare the crows away from the corn.
+P: Scotch does his job well. When the crows see him, they fly away. "Caw! Caw! A man!" they cry. But Scotch is lonely. He stands in the field day and night with no one to talk to.
+P: One evening, a young crow lands on his shoulder. She is too tired to be scared. "Please do not hurt me," she says. "I have been flying all day. I have no home." Scotch smiles his stitched smile. "I will never hurt you."
+P: The crow's name is Corva. She stays on Scotch's shoulder all night. They talk about the stars, the moon and the farm. In the morning, Corva says, "You are not scary at all. You are kind."
+P: "But I have to keep the crows away from the corn," says Scotch. "That is my job. If the crows eat the corn, Farmer Gordon will have nothing to sell." Corva thinks about this.
+P: "What if we make a deal?" says Corva. "The crows will not eat the corn. Instead, we will eat the bugs that hurt the corn. And you will be our friend." Scotch thinks it is a great idea.
+P: Corva tells all the crows about the deal. The crows agree. They eat the beetles, the worms and the grasshoppers that chew the corn. The corn grows taller and greener than ever before.
+P: At harvest time, Farmer Gordon is amazed. "This is the best corn I have ever grown!" he says. He does not know about the deal. But Scotch knows. And now, every night, his shoulders are full of friends.
+V: scarecrow=허수아비; straw=밀짚; scare=겁주다; lonely=외로운; shoulder=어깨; stitched=꿰맨; scary=무서운; deal=약속, 거래; instead=대신에; agree=동의하다; grasshopper=메뚜기; harvest=수확
+Q: c | What is the scarecrow's job? | to water the corn | *to scare the crows away | to sell the corn
+Q: c | Why did Corva land on Scotch? | She was hungry. | *She was too tired and had no home. | She was lost.
+Q: c | What was the deal? | The crows eat half the corn. | *The crows eat the bugs, not the corn. | The crows leave the farm.
+Q: c | What did Farmer Gordon say at harvest? | The corn is gone. | *This is the best corn I have ever grown. | I need a new scarecrow.
+Q: v | 'harvest'의 뜻은? | 심기 | *수확 | 물 주기
+Q: v | 'deal'의 뜻은? | 싸움 | *약속, 거래 | 선물
+Q: v | 'agree'의 뜻은? | *동의하다 | 거절하다 | 도망가다
+T: 스카치와 까마귀들은 어떻게 서로 도왔나요? || 서로 도움이 되는 약속을 해 본 적이 있나요?
+
+=== Storm Clouds Are Coming | rain | nonfiction
+S: 천둥번개를 동반한 폭풍 구름이 어떻게 생기는지, 폭풍이 올 때 어떻게 안전하게 지내는지 알려 주는 글이에요.
+F: 복습 (or, ou, ar, er) : storm, cloud, thunder, dark, power, warm
+P: Have you ever seen the sky turn dark in the middle of the day? Big gray clouds roll in. The wind starts to blow. You hear a rumble far away. A storm is coming!
+P: Storm clouds are called thunderclouds. They start on hot, sticky days. The sun warms the ground. Warm, wet air rises up into the sky, like steam from a hot pot.
+P: As the warm air goes higher, it cools down. The water in the air turns into tiny drops. The drops make a cloud. On stormy days, the warm air keeps rising very fast. The cloud grows taller and taller, like a tower. Some thunderclouds are taller than mountains!
+P: Inside the cloud, it is very windy. The drops of water and bits of ice bump into each other. This bumping makes electricity, a kind of power. When there is too much, it jumps out as lightning!
+P: Lightning is very hot. It heats the air around it so fast that the air explodes. That loud boom is thunder. Because light moves faster than sound, we see lightning before we hear thunder.
+P: You can tell how far away a storm is. When you see a flash, count the seconds until you hear the thunder. Every five seconds means the storm is about one mile away.
+P: Storms can be dangerous. If you hear thunder, go inside a building or a car right away. Stay away from windows, water and tall trees. Do not use anything that plugs into the wall.
+P: After a storm passes, the air often smells fresh and clean. Sometimes, there is a rainbow. Storms can be scary, but they also bring rain that plants and animals need. Now you know the story of the storm!
+V: rumble=우르릉거리는 소리; sticky=끈적끈적한; rise=올라가다; steam=김; tower=탑; electricity=전기; lightning=번개; explode=폭발하다; thunder=천둥; mile=마일; dangerous=위험한; fresh=상쾌한
+Q: c | When do storm clouds start? | on cold days | *on hot, sticky days | at night
+Q: c | What makes electricity inside a cloud? | the sun | *water drops and ice bumping into each other | the wind outside
+Q: c | Why do we see lightning before we hear thunder? | Lightning is bigger. | *Light moves faster than sound. | Thunder is quiet.
+Q: c | If you count ten seconds, how far is the storm? | one mile | *about two miles | ten miles
+Q: v | 'explode'의 뜻은? | *폭발하다 | 사라지다 | 식다
+Q: v | 'dangerous'의 뜻은? | 안전한 | *위험한 | 재미있는
+Q: v | 'electricity'의 뜻은? | 바람 | *전기 | 얼음
+T: 폭풍이 얼마나 멀리 있는지 어떻게 알 수 있나요? || 폭풍이 올 때 지켜야 할 안전 규칙을 정리해 보세요.

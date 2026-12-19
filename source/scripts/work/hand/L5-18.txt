@@ -1,0 +1,95 @@
+=== Marie Curie: The Scientist Who Never Gave Up | star | nonfiction
+S: 가난과 차별 속에서도 공부를 포기하지 않고 노벨상을 두 번이나 받은 과학자 마리 퀴리의 삶을 소개하는 전기문이에요.
+F: 전기문 : 인물의 어린 시절, 어려움, 업적 순서로 읽기
+G: Biography
+P: Marie Curie was born in Warsaw, Poland, in 1867. Her name at birth was Maria Sklodowska. She was the youngest of five children. Her parents were both teachers, and they loved books and learning. Little Maria could read before she was five years old. She had an amazing memory and was always asking questions.
+P: Life was not easy for Maria's family. At that time, Poland was ruled by Russia. Polish children were not allowed to learn their own history in school. Maria's family also had very little money. When Maria was ten, her mother died of a serious illness. Maria was heartbroken, but she kept studying hard.
+P: Maria finished high school at fifteen with the highest grades in her class. She wanted to go to university, but in Poland, women were not allowed to study there. So Maria made a plan with her older sister, Bronya. Maria would work and send money so Bronya could study medicine in Paris. Later, Bronya would help Maria.
+P: For six years, Maria worked as a teacher for rich families. At night, she studied math and science by herself. Finally, in 1891, she moved to Paris and started university. She changed her name to Marie. She was so poor that she sometimes fainted from hunger. But she studied day and night and finished first in her class.
+P: In Paris, Marie met a scientist named Pierre Curie. They both loved science more than anything. They married in 1895 and worked together in a small, cold shed. They studied strange rays that came from certain rocks. Marie gave this energy a name. She called it radioactivity.
+P: After years of hard work, Marie and Pierre discovered two new elements. Marie named one of them polonium, after her home country, Poland. The other was called radium, and it glowed in the dark. In 1903, Marie and Pierre won the Nobel Prize in Physics. Marie was the first woman ever to win a Nobel Prize.
+P: Then, in 1906, something terrible happened. Pierre was hit by a horse-drawn wagon and died. Marie was very sad, but she did not stop her work. She took Pierre's job as a professor. She became the first woman to teach at the University of Paris. In 1911, she won a second Nobel Prize, this time in Chemistry.
+P: During World War I, Marie wanted to help wounded soldiers. She created small X-ray machines that could be driven to the battlefield. Doctors could use them to find bullets and broken bones. Marie even learned to drive so she could take the machines there herself. Her X-ray cars helped over a million soldiers.
+P: Marie Curie died in 1934. Her long work with radium had made her sick, because people did not yet know how dangerous it was. Today, she is remembered as one of the greatest scientists in history. Her story shows that curiosity and hard work can break down walls, even when the world says no.
+V: memory=기억력; serious=심각한; heartbroken=비통한; university=대학교; medicine=의학; faint=기절하다; hunger=배고픔; radioactivity=방사능; element=원소; glow=빛나다; professor=교수; wounded=부상당한
+Q: c | Why couldn't Maria go to university in Poland? | She did not have good grades. | *Women were not allowed to study there. | Her parents did not want her to.
+Q: c | How did Maria and Bronya help each other? | They opened a school together. | *They took turns working to pay for each other's studies. | They both became nurses.
+Q: c | Why did Marie name an element polonium? | It was the name of her teacher. | *To honor her home country, Poland. | It glowed like the moon.
+Q: c | How did Marie help soldiers during World War I? | She cooked food for them. | *She made X-ray machines that could go to the battlefield. | She wrote letters to their families.
+Q: v | 'element'의 뜻은? | 실험 | *원소 | 기계
+Q: v | 'wounded'의 뜻은? | *부상당한 | 용감한 | 배고픈
+Q: v | 'glow'의 뜻은? | 녹다 | 떨어지다 | *빛나다
+T: 마리 퀴리가 포기하지 않을 수 있었던 힘은 무엇이었을까요? || 내가 어려워도 끝까지 해 보고 싶은 일은 무엇인가요?
+A: Marie Curie, a scientist || She was born in Poland and could not go to university there. || She discovered radium and polonium with Pierre. || She won two Nobel Prizes and helped soldiers with X-rays. || the life of Marie Curie || Marie studied hard even when she was poor || she was the first woman to win a Nobel Prize || she won Nobel Prizes in two different sciences || how X-rays work
+
+=== The Wright Brothers Take Flight | kite | nonfiction
+S: 자전거 가게를 운영하던 라이트 형제가 수많은 실패 끝에 1903년 세계 최초로 동력 비행기를 띄우기까지의 이야기를 담은 전기문이에요.
+F: 전기문 : 실패와 도전, 끈기
+G: Biography
+P: When Wilbur and Orville Wright were boys, their father brought home a small toy. It was a little helicopter made of paper, bamboo and a rubber band. When the boys wound the rubber band, the toy flew up to the ceiling. They played with it until it broke. Then they built their own copies. From that day on, the brothers dreamed of flying.
+P: Wilbur was born in 1867, and Orville was born in 1871. They grew up in Dayton, Ohio. Neither brother finished high school, but they were very curious and loved to fix things. They read every book they could find. As young men, they opened a bicycle shop. They repaired bikes, and later they designed and built their own.
+P: At that time, many people were trying to build flying machines. Most of them failed. Some people even died trying. The Wright brothers read about these attempts carefully. They noticed that the biggest problem was control. A flying machine needed a way to turn and balance in the air, just like a bird.
+P: Wilbur watched birds for hours. He noticed that birds twisted the tips of their wings to turn. He had an idea. What if a plane's wings could twist, too? He tested the idea with a large kite. It worked! The brothers called this idea wing warping. It became one of their most important inventions.
+P: Next, the brothers needed a windy place to test their gliders. They chose Kitty Hawk, North Carolina, because it had strong, steady winds and soft sand for landing. From 1900 to 1902, they tested gliders there. Many tests failed. Their gliders crashed, and the numbers in old science books turned out to be wrong.
+P: The brothers did not give up. Back in Dayton, they built a small wind tunnel. It was a long box with a fan at one end. Inside, they tested more than two hundred tiny wings to see which shape worked best. With this new information, they built a much better glider. In 1902, it flew beautifully.
+P: Now they needed an engine. No company could make one light enough, so they built their own with the help of their mechanic, Charlie Taylor. They also carved their own propellers from wood. In late 1903, their airplane was ready. They called it the Flyer.
+P: On December 17, 1903, the wind was cold and strong at Kitty Hawk. Orville lay down on the lower wing. The engine roared. The Flyer rolled along a wooden rail and lifted into the air. It flew for twelve seconds and traveled 37 meters. It was the first powered airplane flight in history! They flew three more times that day. The longest flight lasted 59 seconds.
+P: At first, few people believed the news. But the brothers kept improving their planes, and by 1908, they were flying in front of huge crowds in America and France. Today, millions of people fly every day. It all started with two curious brothers, a paper toy and the courage to keep trying after every crash.
+V: bamboo=대나무; ceiling=천장; repair=고치다; design=설계하다; attempt=시도; control=조종; twist=비틀다; invention=발명; glider=글라이더; steady=꾸준한; propeller=프로펠러; courage=용기
+Q: c | What made the brothers first dream of flying? | a trip on a hot air balloon | *a toy helicopter from their father | a book about birds
+Q: c | What did Wilbur learn from watching birds? | Birds flap faster when it is cold. | *Birds twist their wing tips to turn. | Birds fly only in the morning.
+Q: c | Why did they build a wind tunnel? | to make their shop cooler | *to test which wing shapes worked best | to fly indoors
+Q: c | How long was the very first powered flight? | 59 seconds | three minutes | *12 seconds
+Q: v | 'attempt'의 뜻은? | *시도 | 성공 | 사고
+Q: v | 'repair'의 뜻은? | 팔다 | *고치다 | 타다
+Q: v | 'courage'의 뜻은? | 지식 | 돈 | *용기
+T: 라이트 형제가 실패할 때마다 한 일은 무엇이었나요? || 내가 실패했을 때 다시 도전했던 경험을 써 보세요.
+A: the Wright brothers || They watched birds and invented wing warping. || They tested over two hundred wings in a wind tunnel. || They made the first powered flight in 1903. || how the Wright brothers learned to fly || they studied birds and built gliders || they never gave up after many crashes || their first flight lasted only 12 seconds || how modern airplanes are made
+
+=== The Invisible Invaders | bug | nonfiction
+S: 눈에 보이지 않는 세균과 바이러스가 어떻게 몸에 들어오는지, 우리 몸이 어떻게 싸우는지, 손 씻기가 왜 중요한지 알려 주는 글이에요.
+F: 설명문(건강) : 세균과 면역, 손 씻기
+G: Health & Body
+P: Look at your hands. They look clean, right? But there may be thousands of tiny living things on them right now. They are called germs. Germs are so small that you need a microscope to see them. Most germs are harmless, and some are even helpful. But some germs can make you sick.
+P: There are two main kinds of germs that cause illness. Bacteria are tiny living cells. They can grow almost anywhere, from soil to the inside of your mouth. Viruses are even smaller. A virus cannot live on its own. It needs to get inside the cells of a plant, an animal or a person so it can make copies of itself.
+P: How do germs get into your body? They can float through the air when someone coughs or sneezes. They can sit on doorknobs, desks and phones. When you touch these things and then touch your eyes, nose or mouth, the germs get a free ride inside. Germs can also get in through cuts in your skin.
+P: Luckily, your body has a strong defense system. Your skin works like a wall that keeps most germs out. The sticky mucus in your nose traps germs like flypaper. Tiny hairs in your nose and throat push them away. Even your tears and spit contain chemicals that can destroy some germs.
+P: If germs get past these walls, your immune system goes to work. White blood cells are its soldiers. Some white blood cells swallow germs whole. Others make special proteins called antibodies. Antibodies stick to germs and mark them so other cells can find and destroy them.
+P: Have you ever had a fever? A fever is not a germ. It is one of your body's weapons! When your body heats up, it becomes harder for many germs to grow. Feeling tired is also a signal. It tells you to rest so your body can use its energy to fight.
+P: The amazing thing is that your immune system remembers. After it fights a germ once, it keeps some antibodies ready. If the same germ comes back, your body can fight it much faster. This is how vaccines work. A vaccine teaches your immune system about a germ before you ever get sick.
+P: The easiest way to stop germs is to wash your hands. Use soap and warm water, and scrub for at least twenty seconds. That is about as long as singing "Happy Birthday" twice. Don't forget the backs of your hands, between your fingers and under your nails. Then rinse and dry your hands with a clean towel.
+P: You can also cough or sneeze into your elbow instead of your hands. Eat healthy food, drink water, exercise and get plenty of sleep. All of these things help keep your immune system strong. Germs are tiny invaders, but with a few good habits, you can help your body win the battle.
+V: germ=세균; microscope=현미경; harmless=해가 없는; bacteria=박테리아; virus=바이러스; sneeze=재채기하다; defense=방어; mucus=콧물, 점액; immune system=면역 체계; antibody=항체; fever=열; vaccine=백신
+Q: c | What does a virus need to make copies of itself? | soil and water | *the cells of a living thing | warm air
+Q: c | What do antibodies do? | They make you cough. | *They mark germs so other cells can destroy them. | They carry food to your cells.
+Q: c | Why can a fever help your body? | It makes you hungry. | *Many germs grow more slowly when the body is hot. | It washes germs away.
+Q: c | How long should you scrub your hands? | about five seconds | *at least twenty seconds | about two minutes
+Q: v | 'harmless'의 뜻은? | *해가 없는 | 위험한 | 끈적한
+Q: v | 'sneeze'의 뜻은? | 하품하다 | *재채기하다 | 삼키다
+Q: v | 'defense'의 뜻은? | 공격 | 습관 | *방어
+T: 우리 몸은 세균과 어떻게 싸우나요? 순서대로 정리해 보세요. || 세균을 막기 위해 오늘부터 실천할 습관 한 가지를 정해 보세요.
+A: germs and the immune system || Germs can spread through coughs, sneezes and things we touch. || White blood cells and antibodies fight germs. || Washing hands for twenty seconds stops germs. || germs and how our body fights them || germs are tiny and some make us sick || our immune system remembers germs || a fever is one of the body's weapons || how vaccines are made
+
+=== Festival of Lights Around the World | star | nonfiction
+S: 인도의 디왈리, 유대인의 하누카, 스웨덴의 성 루치아 축일, 중국의 등불 축제, 태국의 로이 끄라통 등 세계의 빛 축제를 소개하는 글이에요.
+F: 설명문(문화) : 여러 나라의 축제 비교하기
+G: World & Culture
+P: In many places, winter nights are long and dark. Maybe that is why people all over the world love festivals of light. Lights make people feel warm, safe and hopeful. They remind us that even after the darkest night, the sun will rise again. Let's take a trip around the world to visit some of these bright celebrations.
+P: Our first stop is India. In October or November, millions of people celebrate Diwali. Families clean their homes and decorate them with small clay lamps called diyas. They draw colorful patterns called rangoli on the floor at the entrance. At night, fireworks fill the sky. Diwali celebrates the victory of light over darkness and good over evil.
+P: Next, we travel to Israel and to Jewish homes around the world. In December, Jewish families celebrate Hanukkah for eight nights. Each night, they light one more candle on a special candle holder called a menorah. Children play a spinning top game called dreidel. Families eat foods fried in oil, like potato pancakes and jelly doughnuts.
+P: In Sweden, December 13th is Saint Lucia Day. It comes during the darkest time of the year. Early in the morning, a girl dressed in a long white gown wears a crown of candles on her head. She leads a line of singers carrying candles. People eat sweet saffron buns shaped like the letter S.
+P: Now let's fly to China. On the fifteenth day of the Lunar New Year, people celebrate the Lantern Festival. Streets glow with thousands of red paper lanterns. Some lanterns have riddles written on them. If you guess the answer, you may win a small prize. Families also eat sweet rice balls called tangyuan, which stand for family togetherness.
+P: In Thailand, people celebrate Loy Krathong in November. They make small boats called krathongs from banana leaves and flowers. Each boat holds a candle and incense. At night, people place the boats on rivers and lakes and make a wish. Thousands of tiny lights float on the water like stars.
+P: In Mexico and other Latin American countries, people celebrate Las Posadas before Christmas. For nine nights, people walk through the streets carrying candles. They sing songs and knock on doors, acting out an old story about looking for a place to stay. At the end, everyone shares food and breaks a piñata.
+P: In Korea, people celebrate Buddha's birthday in spring with a lantern festival. Colorful lotus lanterns hang over temples and streets. In Seoul, there is a huge parade of glowing lanterns shaped like dragons, elephants and flowers. People make their own lanterns and make wishes for peace and good health.
+P: These festivals are different in many ways. They happen in different seasons and have different stories. But they share something special. In each one, people come together with family and friends, share food and light up the dark. Which festival of light would you most like to visit?
+V: festival=축제; celebrate=기념하다; decorate=장식하다; clay=점토; pattern=무늬; victory=승리; candle=초; gown=드레스, 가운; lantern=등불; riddle=수수께끼; incense=향; parade=퍼레이드
+Q: c | What are diyas? | sweet rice balls | *small clay lamps | paper boats
+Q: c | How many nights does Hanukkah last? | three | *eight | nine
+Q: c | What do people put on rivers during Loy Krathong? | red paper lanterns | *small boats made of banana leaves | candles on a crown
+Q: c | What do all these festivals share? | They all happen in December. | *People come together, share food and light up the dark. | They all have fireworks.
+Q: v | 'celebrate'의 뜻은? | *기념하다 | 잊어버리다 | 청소하다
+Q: v | 'lantern'의 뜻은? | 왕관 | *등불 | 팽이
+Q: v | 'victory'의 뜻은? | 어둠 | 축제 | *승리
+T: 소개된 축제 중 가장 가 보고 싶은 축제와 그 이유를 써 보세요. || 우리나라 축제 중 외국 친구에게 소개하고 싶은 것은 무엇인가요?
+A: festivals of light || Diwali in India uses clay lamps and fireworks. || Hanukkah has eight nights of candles. || Loy Krathong has boats with candles on rivers. || festivals of light around the world || people in many countries celebrate with light || each festival has its own story and food || people float tiny lights on rivers in Thailand || the Lantern Festival in China

@@ -1,0 +1,104 @@
+=== Roy's Noisy Toys | robot | fiction
+S: 로이는 시끄러운 장난감으로 가족을 귀찮게 해요. 아기 동생이 잠을 못 자자 조용한 놀이를 만들어 내요.
+F: oi/oy : Roy, toys, noise, noisy, joy, enjoy
+P: Roy loves noisy toys. He has a drum that goes boom. He has a robot that beeps and buzzes. He has a toy truck with a horn that honks. Roy enjoys making noise all day long.
+P: But Roy's family does not enjoy it so much. Mom covers her ears. Dad says, "Roy, please, a little less noise!" Even the dog hides under the bed when Roy plays.
+P: Then something new happens. Roy's baby sister, Joy, comes home from the hospital. She is tiny and pink. She sleeps most of the day.
+P: The first afternoon, Roy plays his drum. Boom, boom! Joy wakes up and cries. Mom rocks her back to sleep. Then Roy turns on his robot. Beep, buzz! Joy cries again.
+P: Mom looks very tired. "Roy," she says softly, "Joy needs her sleep. Can you find a quiet way to play?" Roy frowns. "But all my toys are noisy," he says.
+P: Roy goes to his room. He looks at his toys. Then he has an idea. He takes the batteries out of the robot. He puts a soft sock over the drum. He takes some paper and crayons and makes a sign: "Roy's Quiet Toy Shop."
+P: Roy builds a tower of blocks, very slowly so it does not fall. He makes paper boats. He draws a picture of Joy and puts it next to her bed. He finds that quiet play is fun too!
+P: When Joy wakes up, Roy shows her his drawing. She grabs his finger and coos. Roy smiles. "When you are bigger," he whispers, "I will teach you how to make lots of noise." Mom laughs. "Not too soon, I hope!"
+V: noisy=시끄러운; enjoy=즐기다; honk=빵빵 울리다; cover=가리다; hospital=병원; tiny=아주 작은; rock=흔들어 주다; quiet=조용한; battery=건전지; tower=탑; coo=옹알거리다; whisper=속삭이다
+Q: c | What is Roy's baby sister's name? | Rose | *Joy | Molly
+Q: c | What did Roy put over the drum? | a hat | *a soft sock | a blanket
+Q: c | What was Roy's sign? | Noisy Toy Shop | *Roy's Quiet Toy Shop | Do Not Enter
+Q: c | What did Roy give Joy? | a drum | *a drawing of her | a robot
+Q: v | 'quiet'의 뜻은? | 시끄러운 | *조용한 | 빠른
+Q: v | 'enjoy'의 뜻은? | *즐기다 | 싫어하다 | 고치다
+Q: v | 'whisper'의 뜻은? | 소리치다 | *속삭이다 | 노래하다
+T: 로이는 왜 조용히 노는 방법을 찾았나요? || 가족을 위해 내가 양보한 일이 있나요?
+
+=== The Coin in the Soil | map | fiction
+S: 소년은 텃밭을 파다 오래된 동전을 발견해요. 박물관에 가져가 동전에 담긴 마을의 역사를 알게 돼요.
+F: oi/oy : coin, soil, point, join, boy, voice
+P: Floyd is helping his mom plant tomatoes in the backyard. He digs a deep hole in the soil with his shovel. Clink! His shovel hits something hard.
+P: Floyd reaches into the hole. He pulls out a small, round, dark thing. He rubs off the dirt. It is a coin! But it does not look like any coin he has seen before. It has a ship on one side and a king on the other.
+P: "Mom! Look what I found!" Floyd shouts. Mom looks at the coin. "This looks very old," she says. "We should take it to the town museum. They will know what it is."
+P: The next day, they go to the museum. A woman with glasses looks at the coin. She uses a magnifying glass. Then her voice gets excited. "This coin is over two hundred years old!" she says.
+P: She points to a map on the wall. "Long ago, your backyard was part of a big farm. A ship captain named Captain Boyd lived there. He traveled all over the world. This might be one of his coins!"
+P: Floyd cannot believe it. A real sea captain lived where his house is now! The woman shows him a painting of Captain Boyd. He has a big beard and a blue coat.
+P: "Would you like to give the coin to the museum?" she asks. "Then everyone can see it." Floyd thinks about it. He wants to keep the coin. But he also wants other people to enjoy it.
+P: Floyd decides to give the coin to the museum. They put it in a glass case with a card. The card says, "Found by Floyd, age nine." Floyd feels so proud. Now, he looks at his backyard and wonders what else is hiding in the soil.
+V: backyard=뒷마당; shovel=삽; soil=흙; rub=문지르다; museum=박물관; magnifying glass=돋보기; voice=목소리; excited=신이 난; captain=선장; travel=여행하다; beard=턱수염; case=진열장
+Q: c | What were Floyd and Mom planting? | carrots | *tomatoes | flowers
+Q: c | What pictures were on the coin? | a tree and a bird | *a ship and a king | a star and a moon
+Q: c | How old is the coin? | ten years | fifty years | *over two hundred years
+Q: c | Where is the coin now? | in Floyd's room | *in a glass case at the museum | back in the soil
+Q: v | 'museum'의 뜻은? | 학교 | *박물관 | 시장
+Q: v | 'excited'의 뜻은? | 지루한 | *신이 난 | 슬픈
+Q: v | 'travel'의 뜻은? | *여행하다 | 일하다 | 숨다
+T: 플로이드는 왜 동전을 박물관에 주기로 했나요? || 땅속에서 무언가를 찾는다면 무엇이었으면 좋겠나요?
+
+=== Joyce Makes a Choice | cake | fiction
+S: 조이스는 생일 선물로 받은 돈으로 무엇을 살지 고민해요. 결국 친구를 위해 의미 있는 선택을 해요.
+F: oi/oy : Joyce, choice, coin, point, enjoy, toy
+P: For her birthday, Joyce gets twenty dollars from her uncle. "You can buy anything you want," he says. Joyce is so happy. She has never had this much money before.
+P: Joyce and her mom go to the toy store. There are so many choices! There is a doll with long hair. There is a set of paints. There is a big box of building blocks. Joyce walks up and down the aisles. She cannot decide.
+P: At the back of the store, she sees a soccer ball. It is black and white and shiny. It costs exactly twenty dollars. Joyce thinks about her friend Troy.
+P: Troy loves soccer more than anything. But his old ball is flat and torn. Troy's family does not have much money. He tapes the ball, but it keeps going flat. He still plays every day after school.
+P: Joyce looks at the doll. She looks at the paints. Then she looks at the soccer ball again. "Mom," she says, "can I buy the ball for Troy?" Mom smiles. "It is your choice, Joyce."
+P: Joyce picks up the ball. She pays with her twenty dollars. She asks the clerk to put a big blue bow on it. She cannot wait to see Troy's face.
+P: The next day, Joyce gives Troy the ball. He just stares at it. "For me?" he says. "But it is your birthday." Joyce shrugs. "I wanted to see you enjoy it." Troy's face lights up like the sun.
+P: That afternoon, Troy and Joyce play soccer in the park. Troy teaches her how to kick the ball. Joyce did not buy a toy for herself. But she feels like she got the best present of all.
+V: uncle=삼촌; choice=선택; aisle=통로; decide=결정하다; cost=값이 ~이다; exactly=정확히; flat=바람이 빠진; torn=찢어진; tape=테이프로 붙이다; clerk=점원; bow=리본; shrug=어깨를 으쓱하다
+Q: c | Who gave Joyce twenty dollars? | her mom | *her uncle | her grandma
+Q: c | What was wrong with Troy's old ball? | It was too small. | *It was flat and torn. | It was lost.
+Q: c | What did the clerk put on the ball? | a card | *a big blue bow | a sticker
+Q: c | What did Troy teach Joyce? | how to paint | *how to kick the ball | how to build blocks
+Q: v | 'choice'의 뜻은? | 장난감 | *선택 | 돈
+Q: v | 'decide'의 뜻은? | *결정하다 | 사다 | 잊다
+Q: v | 'torn'의 뜻은? | 새로운 | *찢어진 | 둥근
+T: 조이스는 왜 자기 대신 친구를 위해 선물을 샀나요? || 다른 사람을 위해 선택을 한 경험이 있나요?
+
+=== The Boy Who Cried Oil | fish | fiction
+S: 바닷가 마을 소년 로이스는 바다에 기름이 흐르는 것을 발견해요. 아무도 믿지 않지만 끝까지 알려 바다를 지켜요.
+F: oi/oy : oil, boy, point, spoil, voice, noise
+P: Royce is a boy who lives in a fishing town by the sea. Every morning, he walks along the beach. He watches the boats go out and the gulls dive for fish.
+P: One morning, Royce sees something strange. There is a dark, shiny patch on the water. It is spreading. It smells bad, like a gas station. A gull with dark, sticky feathers is sitting on the sand. It cannot fly.
+P: "That is oil!" Royce says. "Oil is getting into the sea!" He runs to the dock. "There is oil in the water!" he shouts. But the fishermen are busy. "You are just a boy," says one. "It is only seaweed."
+P: Royce does not give up. He runs to the town hall. He uses his loudest voice. "Please, come and see! The oil will spoil the sea!" A woman at the desk sighs. "I am sure it is nothing."
+P: Royce has an idea. He borrows his dad's phone. He takes pictures of the oil, the patch on the water and the sticky gull. Then he goes back to the town hall. He points to the pictures.
+P: This time, the woman looks carefully. Her face turns pale. "You are right," she says. She makes a phone call right away. Soon, boats come with long floating fences to stop the oil from spreading.
+P: Workers find a leak in an old pipe under the water. They fix it. Volunteers clean the oil off the gulls with soap. Royce helps them. He holds the birds while the volunteers wash their feathers.
+P: The mayor gives Royce a medal. "You did not stop until someone listened," she says. "You saved our sea." Royce looks out at the clean blue water. A gull flies over his head. Its feathers are white again.
+V: fishing=낚시의; gull=갈매기; patch=부분, 조각; spread=퍼지다; sticky=끈적끈적한; dock=부두; seaweed=해초; spoil=망치다; borrow=빌리다; leak=새는 곳; volunteer=자원봉사자; mayor=시장
+Q: c | What did Royce see on the water? | a whale | *a dark, shiny patch of oil | a boat
+Q: c | What did the fishermen say it was? | a fish | *seaweed | a shadow
+Q: c | What did Royce take to the town hall? | a gull | *pictures | a bottle of oil
+Q: c | Where was the leak? | in a boat | *in an old pipe under the water | at the gas station
+Q: v | 'spread'의 뜻은? | *퍼지다 | 멈추다 | 사라지다
+Q: v | 'borrow'의 뜻은? | 빌려주다 | *빌리다 | 사다
+Q: v | 'volunteer'의 뜻은? | 어부 | *자원봉사자 | 시장
+T: 로이스는 사람들이 믿지 않을 때 어떻게 했나요? || 중요한 일을 알리기 위해 포기하지 않은 적이 있나요?
+
+=== Moose on the Loose | bear | fiction
+S: 동네에 큰 무스가 나타나 소동이 벌어져요. 아이들은 무스를 겁주지 않고 숲으로 돌려보내는 방법을 찾아요.
+F: oo : moose, loose, school, room, food, soon
+P: One cold morning, a big moose walks into the town of Brookdale. It has long legs and huge antlers. It walks right down Main Street. "There is a moose on the loose!" people shout.
+P: The moose stops in front of the school. Kids press their noses to the windows. "It is so big!" says Lucy. "It is taller than the school bus!"
+P: The moose walks into the school garden. It starts to eat the bushes and the apples on the ground. Mr. Moody, the principal, comes out with a broom. "Shoo! Shoo!" he says. The moose just looks at him and keeps chewing.
+P: A park ranger arrives. Her name is Ruth. "Please stay back," she says. "A moose is a wild animal. If you scare it, it might charge. We must let it leave by itself."
+P: "But how do we get it to leave?" asks Lucy. Ruth explains. "In winter, moose come to towns when they cannot find food in the woods. It is looking for something to eat."
+P: Lucy has an idea. "What if we put food at the edge of the woods? Then it will want to go there." Ruth nods. "That might work." The kids gather apples and carrots from the lunch room.
+P: Ruth puts the food in a line, leading from the school to the woods. Everyone goes inside and waits quietly. The moose sniffs the air. It sees the first apple. It eats it. Then it walks to the next one.
+P: Slowly, slowly, the moose follows the food trail to the woods. At last, it disappears into the trees. Everyone cheers. "That was the coolest day of school ever," says Lucy. Ruth smiles. "Good thinking, kids."
+V: moose=무스(큰 사슴); loose=풀려난; antler=뿔; principal=교장; shoo=쉬이(쫓는 소리); ranger=관리원; wild=야생의; charge=돌진하다; explain=설명하다; edge=가장자리; trail=길, 자취; disappear=사라지다
+Q: c | What was the moose eating in the school garden? | grass | *bushes and apples | flowers
+Q: c | Who is Ruth? | a teacher | *a park ranger | a mom
+Q: c | Why do moose come to towns in winter? | to see people | *They cannot find food in the woods. | They are lost.
+Q: c | How did they get the moose to leave? | They chased it. | *They made a food trail to the woods. | They called a truck.
+Q: v | 'charge'의 뜻은? | 잠자다 | *돌진하다 | 먹다
+Q: v | 'disappear'의 뜻은? | 나타나다 | *사라지다 | 멈추다
+Q: v | 'explain'의 뜻은? | *설명하다 | 질문하다 | 소리치다
+T: 무스를 쫓아내지 않고 기다린 이유는 무엇인가요? || 야생동물을 만나면 어떻게 행동해야 할까요?

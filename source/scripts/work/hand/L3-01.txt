@@ -1,0 +1,119 @@
+=== Jake Makes a Cake | cake | fiction
+S: 제이크는 엄마 생일에 케이크를 만들기로 해요. 실수도 하지만 끝까지 만들어서 엄마를 기쁘게 해요.
+F: 매직 e (a_e) : Jake, make, cake, bake, late, plate
+P: It is Mom's birthday. Jake wants to make a cake for her. He gets a big bowl and a pan.
+P: Jake puts in flour, eggs and milk. He mixes and mixes. The batter is thick and pale.
+P: "I will bake it now," says Jake. He puts the pan in the oven. Dad sets the timer.
+P: Jake waits and waits. He plays a game. Then he smells something. Is the cake burning?
+P: Dad opens the oven. The cake is brown on the top, but it is not burned. "Just in time!" says Dad.
+P: The cake must cool. Jake makes pink icing. He shapes the icing into a big wave on the top.
+P: It is late when Mom comes home. Jake sets the cake on a plate. He lights the candles.
+P: "You made this?" Mom asks. She gives Jake a hug. "This is the best cake I ever ate!"
+V: birthday=생일; bowl=그릇; flour=밀가루; batter=반죽; pale=옅은, 창백한; bake=굽다; oven=오븐; timer=타이머; icing=케이크 위 설탕 장식; plate=접시
+Q: c | Who is the cake for? | Dad | *Mom | Jake's friend
+Q: c | What color is the icing? | *pink | blue | brown
+Q: c | What did Dad do when Jake smelled something? | He ran outside. | *He opened the oven. | He called Mom.
+Q: v | 'bake'의 뜻은? | *굽다 | 자르다 | 씻다
+Q: v | 'plate'의 뜻은? | 컵 | *접시 | 숟가락
+Q: v | 'flour'의 뜻은? | 꽃 | *밀가루 | 설탕
+T: 제이크는 왜 케이크를 직접 만들었을까요? || 가족을 위해 직접 만들어 본 것이 있나요?
+
+=== The Snake at the Lake | fish | fiction
+S: 데이브와 케이트는 호수에서 뱀을 보고 무서워해요. 하지만 뱀도 사람을 무서워한다는 것을 배워요.
+F: 매직 e (a_e) : lake, snake, Kate, Dave, shade, gate
+P: Dave and Kate go to the lake with Grandpa. They take a basket of grapes and a game.
+P: They sit in the shade of a big tree. The lake is calm. Ducks paddle by.
+P: Then Kate sees something in the grass. It is long and green. It is a snake!
+P: "Ahh!" yells Dave. He jumps up and hides behind the gate. Kate stays still.
+P: "Do not be afraid," says Grandpa. "This snake is not dangerous. It is more scared of you than you are of it."
+P: The snake lifts its head. It looks at them. Then it slides into the lake and swims away.
+P: "It was safe all the time," says Kate. Dave comes back from the gate. His face is red.
+P: Grandpa smiles. "Snakes help the lake. They eat bugs and mice." Now Dave and Kate want to learn more about snakes.
+V: lake=호수; basket=바구니; grapes=포도; shade=그늘; calm=잔잔한, 차분한; paddle=물장구치다, 노를 젓다; afraid=무서워하는; dangerous=위험한; slide=미끄러지듯 움직이다; safe=안전한
+Q: c | Where did the snake go? | up a tree | *into the lake | under the basket
+Q: c | Who hid behind the gate? | Kate | Grandpa | *Dave
+Q: c | What do snakes eat, says Grandpa? | grapes | *bugs and mice | ducks
+Q: v | 'shade'의 뜻은? | 햇빛 | *그늘 | 바람
+Q: v | 'dangerous'의 뜻은? | *위험한 | 귀여운 | 느린
+Q: v | 'calm'의 뜻은? | 시끄러운 | *잔잔한 | 깊은
+T: 뱀은 왜 아이들을 보고 도망갔을까요? || 무서웠던 동물에 대해 새로 알게 된 적이 있나요?
+
+=== Grace and the Race | rabbit | fiction
+S: 그레이스는 달리기 시합에서 넘어진 친구를 도와줘요. 이기지는 못했지만 모두에게 박수를 받아요.
+F: 매직 e (a_e) : Grace, race, face, pace, game, same
+P: Today is the big race at school. Grace ties her shoes. She wants to win the race.
+P: All the kids stand on the same line. The teacher waves a flag. Go!
+P: Grace runs at a fast pace. She is in the lead. The wind is on her face.
+P: Then she hears a cry. Her friend Jane trips and falls. Jane's knee is scraped.
+P: Grace stops. Kids run past her. She goes back to Jane. "Are you OK? Take my hand."
+P: Grace helps Jane get up. They walk to the end of the race side by side.
+P: Grace and Jane come in last place. But all the kids and teachers clap and clap.
+P: "You did not win the race," says the teacher. "But you won the game of being a good friend." Grace grins.
+V: race=경주, 달리기 시합; tie=묶다; same=같은; flag=깃발; pace=속도; lead=선두; trip=발이 걸려 넘어지다; scraped=긁힌, 까진; last=마지막의; clap=박수 치다
+Q: c | Why did Grace stop running? | She was tired. | *Jane fell down. | Her shoe was untied.
+Q: c | What place did Grace and Jane come in? | first | second | *last
+Q: c | What did the kids do at the end? | They laughed. | *They clapped. | They went home.
+Q: v | 'race'의 뜻은? | *경주 | 운동화 | 상
+Q: v | 'clap'의 뜻은? | 울다 | *박수 치다 | 뛰다
+Q: v | 'same'의 뜻은? | 다른 | 긴 | *같은
+T: 선생님은 왜 그레이스가 '이겼다'고 말했을까요? || 이기는 것보다 더 중요한 것은 무엇이라고 생각하나요?
+
+=== A Cave by the Waves | boat | fiction
+S: 남매가 바닷가 동굴을 탐험하다가 밀물이 들어오는 것을 알아채고 무사히 빠져나와요.
+F: 매직 e (a_e) : cave, wave, brave, Nate, Gabe, came
+P: Nate and his sister Gabby walk on the beach. They see a dark cave by the waves.
+P: "Let's go in!" says Nate. "Be brave!" Gabby takes a flashlight. They step into the cave.
+P: Drip, drip. Water drips from the rocks. The cave is cold. They see crabs and shells.
+P: Gabby shines the light on the wall. There are shapes on the rocks. They look like fish!
+P: Then Nate feels water on his feet. "The waves are coming in!" The tide is rising.
+P: "We must go now," says Gabby. They hold hands and walk fast to the gate of light.
+P: They get out of the cave. The waves crash at the rocks. The way in is under water now.
+P: "That was close," says Nate. "Next time, we will check the tide first." Gabby nods.
+V: cave=동굴; wave=파도; brave=용감한; flashlight=손전등; drip=똑똑 떨어지다; crab=게; shell=조개껍데기; shape=모양; tide=조수, 밀물과 썰물; crash=부딪치다
+Q: c | What did they see on the cave wall? | birds | *shapes like fish | names
+Q: c | Why did they leave the cave fast? | They were hungry. | *The waves were coming in. | It was too dark.
+Q: c | What will they do next time? | bring food | *check the tide first | stay home
+Q: v | 'brave'의 뜻은? | *용감한 | 겁 많은 | 슬픈
+Q: v | 'tide'의 뜻은? | 바위 | *조수(밀물과 썰물) | 모래
+Q: v | 'cave'의 뜻은? | 섬 | 다리 | *동굴
+T: 남매는 어떻게 위험을 알아챘나요? || 탐험할 때 미리 확인해야 할 것은 무엇일까요?
+
+=== The Lost Skate | snow | fiction
+S: 데일은 스케이트 한 짝을 잃어버려요. 가족과 함께 찾다가 강아지가 숨겨 둔 것을 알게 돼요.
+F: 매직 e (a_e) : skate, Dale, name, came, gave, place
+P: Dale has new skates. They have his name on them. He wants to skate on the frozen pond.
+P: But one skate is missing! Dale looks in his bag. It is not there. He looks under his bed. It is not there.
+P: "Where can it be?" Dale asks. Mom looks in the hall. Dad looks in the car. No skate.
+P: Dale feels sad. "I cannot skate with just one skate." He sits on the step.
+P: Then Dale sees his dog, Maple. Maple is digging in the snow by the gate.
+P: Dale runs over. Under the snow, he sees a red lace. It is his skate! Maple hid it there.
+P: "Maple, you are a bad dog!" Dale says. But he laughs. Maple wags her tail.
+P: Dale takes both skates to the pond. Maple comes too. Dale skates and Maple runs and slides on the ice.
+V: skate=스케이트(를 타다); frozen=얼어붙은; pond=연못; missing=없어진; hall=복도; dig=땅을 파다; lace=끈; hid=숨겼다; wag=흔들다; slide=미끄러지다
+Q: c | Who hid the skate? | Dad | *Maple the dog | Dale's sister
+Q: c | Where was the skate? | in the car | *under the snow by the gate | under the bed
+Q: c | What color was the lace? | *red | white | blue
+Q: v | 'frozen'의 뜻은? | 따뜻한 | *얼어붙은 | 깊은
+Q: v | 'missing'의 뜻은? | *없어진 | 새로운 | 무거운
+Q: v | 'pond'의 뜻은? | *연못 | 산 | 들판
+T: 데일은 왜 화를 내지 않고 웃었을까요? || 물건을 잃어버렸을 때 어떻게 찾나요?
+
+=== Wade Paints a Gate | house | fiction
+S: 웨이드는 할아버지를 도와 낡은 대문을 칠해요. 페인트가 쏟아지는 소동 끝에 멋진 대문이 완성돼요.
+F: 매직 e (a_e) : Wade, gate, paint, brave, same, shade
+P: Grandpa's gate is old. The paint is peeling. "Let's paint it," says Grandpa. Wade is glad to help.
+P: First, they scrape off the old paint. Scrape, scrape! Wade's arms get tired.
+P: Next, Grandpa opens a can of paint. It is a bright shade of blue, like the sky.
+P: Wade dips his brush. He paints slow, long lines. Grandpa paints the top of the gate.
+P: Then a cat jumps on the fence. Wade jumps too, and he kicks the can. Splash! Blue paint spills on the grass.
+P: Wade's face turns pale. "I am so sorry, Grandpa!" Grandpa just laughs. "Now we have a blue lawn!"
+P: They clean up the mess. Then they finish the gate. It shines in the sun.
+P: The cat sits by the gate. Its tail has a blue tip! "Now we all match," says Wade.
+V: peel=벗겨지다; scrape=긁어내다; tired=피곤한; bright=밝은; shade=색조, 그늘; dip=살짝 담그다; brush=붓; spill=쏟아지다; mess=엉망인 상태; match=어울리다, 똑같다
+Q: c | What color is the paint? | red | green | *blue
+Q: c | Why did Wade kick the can? | He was angry. | *A cat jumped and he jumped too. | He wanted to play.
+Q: c | What was on the cat's tail at the end? | mud | *blue paint | a ribbon
+Q: v | 'spill'의 뜻은? | 마시다 | *쏟아지다 | 칠하다
+Q: v | 'scrape'의 뜻은? | *긁어내다 | 붙이다 | 칠하다
+Q: v | 'bright'의 뜻은? | 어두운 | *밝은 | 작은
+T: 할아버지는 실수한 웨이드에게 어떻게 했나요? || 실수했을 때 누군가가 웃어 넘겨 준 적이 있나요?

@@ -1,0 +1,104 @@
+=== The Gardener's Scarecrow | farm | fiction
+S: 정원사 할머니와 손자가 버려진 물건으로 허수아비를 만들어요. 허수아비는 새를 쫓지 못하지만 정원의 마스코트가 돼요.
+F: 복습 (ar, ow, ir, oo) : gardener, scarecrow, shirt, boots, crow, garden
+P: Grandma Marla is a gardener. Her garden is full of corn, beans, squash and sunflowers. But this summer, the crows keep eating her corn. "We need a scarecrow," she tells her grandson, Arlo.
+P: Arlo and Grandma go to the attic to find things to make it. They find an old plaid shirt with a hole in the elbow. They find a pair of muddy boots. They find a straw hat and a pair of jeans with paint on them.
+P: They stuff the shirt and jeans with straw. They tie the ends with string so the straw does not fall out. For the head, they use an old pillowcase stuffed with rags. Arlo draws a face with a marker. He gives it a big, goofy smile.
+P: They put the boots on the bottom and the straw hat on top. Then they tie the scarecrow to a wooden post in the middle of the corn. "Now the crows will be scared," says Arlo. "Let's name him Farmer Fred."
+P: The next morning, Arlo runs out to the garden. There are three crows sitting on Farmer Fred's shoulders! One is pecking at his hat. One is pulling straw out of his shirt. Arlo laughs. "Farmer Fred is too friendly!"
+P: Grandma has an idea. She ties shiny old CDs to strings and hangs them from Farmer Fred's arms. When the wind blows, they spin and flash in the sun. The crows do not like the flashing light. They fly away and do not come back.
+P: Farmer Fred becomes famous in the neighborhood. People stop to take pictures of him. Kids come to say hello. In October, Arlo gives him a pumpkin head. In December, Grandma puts a red scarf around his neck.
+P: The corn grows tall and sweet. At the end of summer, Grandma and Arlo have a big corn roast. They invite the whole neighborhood. Farmer Fred stands in the middle of the party with his goofy smile. "He did a good job after all," says Grandma. "With a little help."
+V: gardener=정원사; squash=호박; attic=다락방; plaid=체크무늬의; elbow=팔꿈치; stuff=채워 넣다; rag=헝겊; goofy=우스꽝스러운; post=기둥; peck=쪼다; flash=번쩍이다; neighborhood=동네
+Q: c | What was eating Grandma's corn? | rabbits | *crows | deer
+Q: c | What did they use for the scarecrow's head? | a pumpkin | *a pillowcase stuffed with rags | a ball
+Q: c | What scared the crows away? | Farmer Fred's face | *shiny CDs that flashed in the sun | a dog
+Q: c | What did Arlo give Farmer Fred in October? | a hat | *a pumpkin head | a scarf
+Q: v | 'attic'의 뜻은? | 지하실 | *다락방 | 창고
+Q: v | 'goofy'의 뜻은? | 무서운 | *우스꽝스러운 | 슬픈
+Q: v | 'flash'의 뜻은? | *번쩍이다 | 사라지다 | 날아가다
+T: 할머니는 문제를 어떻게 해결했나요? || 버려진 물건으로 무엇을 만들 수 있을까요?
+
+=== Lost in the Library | book | fiction
+S: 도서관에서 길을 잃은 소년이 책장 사이를 헤매다 숨겨진 책 동굴을 발견해요. 사서 선생님과 함께 책의 재미에 빠져요.
+F: 복습 (ar, oo, ou, ir) : library, book, around, corner, first, quiet
+P: Marcus does not like books. He thinks they are boring. But today, his class is going to the big city library for the first time. Marcus drags his feet as he walks through the giant doors.
+P: The library is huge. There are rows and rows of shelves that go up to the ceiling. There are stairs, hallways and many rooms. "Stay with the group," says Mr. Turner. But Marcus sees a little door in the corner. He sneaks over to look.
+P: Behind the door, there is a twisting hallway. Marcus walks down it. He turns left, then right, then left again. When he turns around, he cannot see the door anymore. He is lost! The library is very quiet. He cannot hear his class.
+P: Marcus keeps walking. He finds a room he has never seen before. It is round, like a cave. The walls are covered with books from the floor to the ceiling. There are big pillows on the floor and a little lamp. It looks like a cozy hideout.
+P: There is a book lying open on a pillow. It is about a boy who sails a pirate ship. Marcus picks it up. He reads one page. Then another. The boy in the story is brave and funny. Marcus sits down on a pillow. He keeps reading.
+P: Marcus does not notice the time. He is on a pirate ship in a storm. He is fighting a giant squid. He is finding buried treasure. Then a voice says, "That is one of my favorite books too."
+P: Marcus jumps. A librarian is standing at the door. She has gray hair and kind eyes. "Your class is looking for you," she says. "But you found my secret reading room. Not many kids find it." Marcus holds up the book. "Can I take this home?"
+P: The librarian smiles. "Of course. That is what libraries are for." She gives Marcus his very own library card. On the bus ride home, Marcus reads the whole time. Mr. Turner cannot believe it. Marcus does not think books are boring anymore.
+V: boring=지루한; drag=질질 끌다; shelves=책장들; ceiling=천장; hallway=복도; sneak=몰래 가다; twisting=구불구불한; cozy=아늑한; hideout=은신처; pirate=해적; squid=오징어; librarian=사서
+Q: c | What did Marcus think about books at first? | They were fun. | *They were boring. | They were scary.
+Q: c | What was the secret room like? | dark and cold | *round like a cave with books, pillows and a lamp | full of computers
+Q: c | What was the book about? | a dog | *a boy who sails a pirate ship | a library
+Q: c | What did the librarian give Marcus? | a pillow | *his own library card | a map
+Q: v | 'librarian'의 뜻은? | 선생님 | *사서 | 작가
+Q: v | 'cozy'의 뜻은? | 추운 | *아늑한 | 시끄러운
+Q: v | 'sneak'의 뜻은? | *몰래 가다 | 뛰어가다 | 소리치다
+T: 마커스는 왜 책을 좋아하게 되었나요? || 나를 책에 빠지게 만든 책이 있나요?
+
+=== Ollie's Coin Jar | house | fiction
+S: 올리는 새 자전거를 사려고 동전을 모아요. 그런데 이웃집 할머니를 도와야 할 일이 생겨 고민해요.
+F: oi/oy/ar : coin, jar, Ollie, enjoy, choice, start
+P: Ollie wants a new bike. It is red and fast, with silver handles. It costs one hundred dollars. "I will save my money," Ollie says. He finds an old glass jar and puts it on his shelf. He calls it his coin jar.
+P: Every week, Ollie earns money. He feeds the neighbor's cat. He helps Dad wash the car. He finds coins in the couch. He puts every coin and dollar into the jar. Clink, clink! He loves the sound. Little by little, the jar fills up.
+P: After four months, Ollie counts his money. He has ninety-two dollars. Only eight more dollars to go! He is so excited. He can almost feel the wind on his face as he rides the new red bike.
+P: That weekend, Ollie sees his neighbor, Mrs. Joyce. She is sitting on her steps. She looks worried. "What is wrong, Mrs. Joyce?" Ollie asks. "My heater is broken," she says. "It is getting cold, and I cannot pay to fix it until next month."
+P: Ollie goes home. He looks at his coin jar. He thinks about the red bike. He thinks about Mrs. Joyce sitting in her cold house. It is a very hard choice. He does not sleep well that night.
+P: In the morning, Ollie talks to his mom. "If I give my money to Mrs. Joyce, I cannot get the bike," he says. Mom hugs him. "It is your choice, Ollie. Whatever you decide, I will be proud of you."
+P: Ollie carries his coin jar next door. "This is for your heater," he says. Mrs. Joyce's eyes fill with tears. "Ollie, I cannot take your money." "Please," says Ollie. "You can pay me back when you can." She hugs him tight.
+P: A month later, there is a knock at Ollie's door. It is Mrs. Joyce. She gives him an envelope with ninety-two dollars inside. Plus, there is a little note. It says, "Thank you for keeping me warm. Here is a little extra for your bike." Inside, there is a crisp ten-dollar bill. Ollie has enough! The next day, he rides his new red bike down the street, past Mrs. Joyce's house. She waves from her warm window.
+V: cost=값이 ~이다; save=모으다, 저축하다; shelf=선반; earn=벌다; couch=소파; count=세다; worried=걱정스러운; heater=난방기; choice=선택; decide=결정하다; envelope=봉투; crisp=빳빳한
+Q: c | How much does the bike cost? | fifty dollars | *one hundred dollars | two hundred dollars
+Q: c | How much money did Ollie have after four months? | eighty dollars | *ninety-two dollars | one hundred dollars
+Q: c | What was broken at Mrs. Joyce's house? | her car | *her heater | her window
+Q: c | What extra money did Mrs. Joyce give Ollie? | five dollars | *ten dollars | twenty dollars
+Q: v | 'save'의 뜻은? | 쓰다 | *모으다 | 잃다
+Q: v | 'worried'의 뜻은? | 행복한 | *걱정스러운 | 화난
+Q: v | 'choice'의 뜻은? | *선택 | 동전 | 이웃
+T: 올리의 선택은 왜 어려웠나요? || 내가 원하는 것과 남을 돕는 것 중에서 고민한 적이 있나요?
+
+=== The Moose and the Mouse | bear | fiction
+S: 커다란 무스와 작은 생쥐가 친구가 돼요. 서로의 크기가 달라 생기는 문제들을 재미있게 해결해요.
+F: oo/ou : moose, mouse, house, food, room, out
+P: In the forest, there lives a huge moose named Bruce. He has long legs and giant antlers. Near his feet lives a tiny mouse named Lou. One day, Lou is about to be stepped on. "Look out!" she squeaks. Bruce stops just in time.
+P: "I am so sorry," says Bruce. "I did not see you down there." Lou dusts herself off. "That is all right," she says. "Everyone is small from way up there." Bruce laughs. They start to talk. Soon, they are good friends.
+P: But being friends is not easy when one is huge and one is tiny. Bruce invites Lou to his house for dinner. But Lou cannot climb up the big steps. Bruce's food is a pile of branches as tall as a tree. Lou cannot even see the top.
+P: Then Lou invites Bruce to her house. It is a hole under a root. Bruce tries to fit inside. He gets his nose in, but that is all. His antlers knock the roof down. Dirt falls everywhere. "Oops," says Bruce.
+P: "Maybe we cannot be friends," says Lou sadly. "We are just too different." Bruce thinks about it. "No," he says. "We just need to find a place where we both fit."
+P: Bruce looks around. He finds a big, flat rock by the lake. It is the perfect height for Lou to climb and low enough for Bruce to sit next to. "This can be our place," he says. Lou loves it.
+P: Every afternoon, they meet at the rock. Bruce brings branches and leaves. Lou brings seeds and berries. They share their food. Bruce lifts Lou onto his antlers so she can see over the trees. Lou tells Bruce about all the tiny things he cannot see, like ants and flowers.
+P: The other animals think they look silly together. "A moose and a mouse?" they laugh. But Bruce and Lou do not care. "Friends come in all sizes," says Lou from the top of Bruce's antlers. Bruce smiles. "And the best ones make room for each other."
+V: huge=거대한; antler=뿔; tiny=아주 작은; squeak=찍찍거리다; dust off=먼지를 털다; invite=초대하다; pile=더미; root=뿌리; fit=들어가다, 맞다; flat=평평한; height=높이; silly=우스꽝스러운
+Q: c | How did Bruce and Lou meet? | at a party | *Bruce almost stepped on Lou | at the lake
+Q: c | What happened when Bruce visited Lou's house? | He ate her food. | *His antlers knocked the roof down. | He fell asleep.
+Q: c | Where do they meet now? | in Bruce's house | *at a big flat rock by the lake | in Lou's hole
+Q: c | What does Bruce do so Lou can see over the trees? | He jumps. | *He lifts her onto his antlers. | He climbs a tree.
+Q: v | 'invite'의 뜻은? | *초대하다 | 거절하다 | 따라가다
+Q: v | 'height'의 뜻은? | 무게 | *높이 | 색깔
+Q: v | 'fit'의 뜻은? | 넘어지다 | *들어가다, 맞다 | 부수다
+T: 크기가 다른 두 친구는 어떻게 문제를 해결했나요? || 나와 다른 친구와 잘 지내는 방법은 무엇일까요?
+
+=== Why Do Cats Purr? | cat | nonfiction
+S: 고양이가 가르랑거리는 이유와 방법, 그리고 가르랑 소리가 사람에게도 좋은 이유를 알려 주는 글이에요.
+F: 복습 (ur, ar, ou, ee) : purr, sound, heart, throat, feel, hurt
+P: If you have ever held a cat, you might have heard a soft, rumbling sound. Purrrr. That is a purr. It is one of the most famous sounds in the animal world. But why do cats purr? Let's find out.
+P: Cats purr by moving the muscles in their throat. These muscles move very fast, about twenty to thirty times every second. When the cat breathes in and out, the air goes past these moving muscles and makes the purring sound.
+P: Most people think cats purr when they are happy. That is often true! Cats purr when you pet them, when they curl up in a warm spot or when they are about to fall asleep. A happy purr is soft and steady.
+P: But cats also purr at other times. They sometimes purr when they are scared, hurt or sick. A cat at the vet might purr even though it is nervous. Scientists think purring helps cats calm themselves down, like a person humming a song when they are worried.
+P: Mother cats purr to their kittens. Kittens are born blind and deaf. They cannot see or hear their mother. But they can feel her purr! The purring helps them find her so they can drink her milk. Kittens can purr when they are just a few days old.
+P: Some scientists think purring might even help cats heal. The sound waves from a purr may help bones and muscles get stronger. That might be one reason cats are good at getting better after an injury.
+P: Purring may be good for people too. Many people feel calm and relaxed when a cat purrs on their lap. Some studies show that having a cat can lower stress and even help your heart stay healthy.
+P: Do big cats purr? Some do! Cheetahs, bobcats and cougars can purr. But lions and tigers cannot. Instead, they roar. So the next time a cat purrs on your lap, you will know it is doing something very special.
+V: rumble=우르릉거리다; famous=유명한; muscle=근육; throat=목구멍; breathe=숨 쉬다; steady=일정한; vet=수의사; calm=진정시키다; blind=눈이 먼; deaf=귀가 먼; injury=부상; stress=스트레스
+Q: c | How do cats purr? | with their tails | *by moving muscles in their throat | with their noses
+Q: c | Why might a cat purr at the vet? | to say hello | *to calm itself down | because it is hungry
+Q: c | Why do mother cats purr to kittens? | to make them sleep | *so the kittens can feel it and find her | to teach them to purr
+Q: c | Which big cats cannot purr? | cheetahs | bobcats | *lions and tigers
+Q: v | 'throat'의 뜻은? | *목구멍 | 꼬리 | 발
+Q: v | 'injury'의 뜻은? | 기쁨 | *부상 | 잠
+Q: v | 'blind'의 뜻은? | 귀가 먼 | *눈이 먼 | 배고픈
+T: 고양이가 가르랑거리는 이유는 무엇인가요? 여러 가지를 말해 보세요. || 동물이 감정을 표현하는 다른 방법을 알고 있나요?

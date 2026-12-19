@@ -1,0 +1,143 @@
+=== Pig in a Wig | house | fiction
+S: 돼지가 가발을 쓰고 춤을 춰요. 바람에 가발이 날아가자 모두 함께 웃어요.
+F: 단모음 i : pig, wig, big, jig, wind
+P: A pig has a wig. It is a big wig.
+P: The pig can jig in the wig.
+P: Six kids sit and sit. The kids can see the pig.
+P: The wind is big. Swish! The wig is up and off!
+P: The wig is on a kid.
+P: The pig and the kids grin. Jig, kids, jig!
+V: pig=돼지; wig=가발; jig=춤추다; kid=아이; wind=바람; off=벗겨져, 떨어져; grin=활짝 웃다; six=6, 여섯
+Q: c | What does the pig have? | a hat | *a wig | a mitt
+Q: c | What took the wig off? | a kid | *the wind | a dog
+Q: c | Where did the wig land? | on the pig | on a box | *on a kid
+Q: v | 'wig'의 뜻은? | *가발 | 모자 | 돼지
+Q: v | 'grin'의 뜻은? | 울다 | *활짝 웃다 | 화내다
+Q: v | 'kid'의 뜻은? | 돼지 | *아이 | 바람
+T: 가발이 날아갔을 때 돼지는 왜 웃었을까요? || 친구들과 함께 크게 웃었던 일이 있나요?
+
+=== Mom Got a Mop | house | fiction
+S: 아이들이 우유를 쏟아요. 엄마가 대걸레를 가져오고 모두 함께 청소해요.
+F: 단모음 o : mop, Mom, pot, spot, got
+P: Rob and Dot sit. The milk is in a pot.
+P: Bob! The pot is on its top. The milk is on the rug.
+P: It is a big spot. "Oh, no!" said Dot.
+P: Mom got a mop.
+P: Rob got a rag. Rub, rub, rub!
+P: The spot is not on the rug. Mom, Rob and Dot sit. Not a drop!
+V: milk=우유; pot=냄비, 통; rug=깔개; spot=얼룩; mop=대걸레, 닦다; rag=걸레; drop=방울; top=위쪽
+Q: c | Where did the milk go? | in a cup | *on the rug | on Mom
+Q: c | What did Mom get? | a rag | *a mop | a pot
+Q: c | Who helped clean? | only Mom | only Dot | *Mom, Rob and Dot
+Q: v | 'spot'의 뜻은? | *얼룩 | 컵 | 우유
+Q: v | 'mop'의 뜻은? | 냄비 | *대걸레 | 담요
+Q: v | 'drop'의 뜻은? | 바닥 | 수건 | *방울
+T: 실수를 했을 때 가족은 어떻게 했나요? || 집에서 청소를 도와준 적이 있나요?
+
+=== The Sun Is Up | sun | fiction
+S: 해가 뜨자 버드는 밖으로 나가 놀고 싶어요. 친구들과 뛰어다니다 해가 지면 잠자리에 들어요.
+F: 단모음 u : sun, up, run, fun, Bud
+P: The sun is up. Bud is up.
+P: Bud has a hug from Mom. Bud has a bun.
+P: Bud can run. Run, Bud, run! It is fun.
+P: Bud and Gus jump in the mud. Bud and Gus hum.
+P: The sun is red. The sun is not up. It is dusk.
+P: Bud is in bed. Bud is snug. "Hush, Bud," said Mom.
+V: sun=해; bun=빵; run=달리다; jump=뛰다; hum=흥얼거리다; dusk=해질녘; snug=포근한; hush=쉿, 조용히
+Q: c | What did Bud eat? | jam | *a bun | an egg
+Q: c | Where did Bud and Gus jump? | in a tub | *in the mud | on the bed
+Q: c | What time is it at the end? | morning | *dusk | noon
+Q: v | 'bun'의 뜻은? | *빵 | 해 | 진흙
+Q: v | 'hum'의 뜻은? | 뛰다 | *흥얼거리다 | 자다
+Q: v | 'dusk'의 뜻은? | 아침 | 낮 | *해질녘
+T: 버드의 하루는 어떻게 시작해서 어떻게 끝났나요? || 나의 하루 중 가장 좋아하는 시간은 언제인가요?
+
+=== Dad Can Fix It | robot | fiction
+S: 아빠는 무엇이든 고칠 수 있어요. 망가진 로봇 장난감도 고쳐서 아이가 기뻐해요.
+F: 단모음 i : fix, it, bit, kit, Tim
+P: Dad can fix it. Dad can fix a lid. Dad can fix a mitt.
+P: Tim has a tin bot. The bot can not tick.
+P: "Dad, can you fix it?"
+P: Dad gets his kit. Dad can fit a bit in the bot.
+P: Tick, tick, tick! The bot can spin!
+P: Tim is glad. "Dad can fix it! Dad is the best!"
+V: fix=고치다; lid=뚜껑; mitt=야구 장갑; tin=양철; tick=째깍거리다; kit=도구 상자; bit=작은 조각; spin=빙글빙글 돌다
+Q: c | What does Tim have? | a tin cup | *a tin bot | a tin can
+Q: c | What did Dad get? | *his kit | a box | a mitt
+Q: c | What can the bot do at the end? | jump | *tick and spin | run fast
+Q: v | 'fix'의 뜻은? | 망가뜨리다 | *고치다 | 사다
+Q: v | 'spin'의 뜻은? | *빙글빙글 돌다 | 날다 | 자다
+Q: v | 'kit'의 뜻은? | 뚜껑 | *도구 상자 | 장갑
+T: 팀이 슬펐다가 기뻐진 이유는 무엇인가요? || 가족이 내 물건을 고쳐 준 적이 있나요?
+
+=== A Hat for Max | cat | fiction
+S: 맥스는 모자를 잃어버렸어요. 여기저기 찾다가 고양이가 모자 안에서 자고 있는 걸 발견해요.
+F: 단모음 a : hat, Max, cat, bag, mat
+P: Max has a hat. It is a tan hat.
+P: The hat is not on Max. "Is it in the bag?"
+P: It is not in the bag. Is it on the mat?
+P: Max is sad.
+P: Max can see Tab the cat. Tab is in the hat! Tab has a nap.
+P: Max pats Tab. "Nap, Tab. It is a cat hat."
+V: hat=모자; tan=황갈색의; bag=가방; mat=매트; sad=슬픈; cat=고양이; nap=낮잠; pat=쓰다듬다
+Q: c | What color is the hat? | red | *tan | black
+Q: c | Where is the hat? | in the bag | on the mat | *Tab is in it
+Q: c | What does Max do at the end? | takes the hat | *pats Tab | runs away
+Q: v | 'pat'의 뜻은? | 때리다 | *쓰다듬다 | 찾다
+Q: v | 'tan'의 뜻은? | *황갈색의 | 빨간 | 큰
+Q: v | 'nap'의 뜻은? | 모자 | *낮잠 | 가방
+T: 맥스는 왜 모자를 고양이에게 양보했을까요? || 소중한 물건을 다른 사람에게 양보한 적이 있나요?
+
+=== Ten Red Pens | book | fiction
+S: 넬은 빨간 펜 열 자루를 가지고 있어요. 친구들에게 하나씩 나눠 주고 함께 그림을 그려요.
+F: 단모음 e : ten, red, pen, Nell, desk
+P: Nell has ten pens. The pens are red.
+P: Nell sets the pens on the desk.
+P: Ted has no pen. Nell lends Ted a pen.
+P: Meg has no pen. Ben has no pen. Nell lends a pen. Nell lends a pen.
+P: Ten pens. Ten pals! The pals can sketch.
+P: Ted sketches a hen. Meg sketches a nest. Nell sketches ten pals!
+V: ten=10, 열; red=빨간; pen=펜; desk=책상; lend=빌려주다; pal=친구; sketch=그리다; nest=둥지
+Q: c | How many pens does Nell have? | six | *ten | two
+Q: c | What does Nell do with the pens? | *lends them | hides them | sells them
+Q: c | What did Nell sketch? | a hen | a nest | *ten pals
+Q: v | 'lend'의 뜻은? | *빌려주다 | 빌리다 | 잃다
+Q: v | 'desk'의 뜻은? | 침대 | *책상 | 상자
+Q: v | 'sketch'의 뜻은? | 쓰다 | 읽다 | *그리다
+T: 넬이 펜을 나눠 주었을 때 친구들은 어떤 기분이었을까요? || 내 물건을 친구와 나눈 적이 있나요?
+
+=== Hop, Frog, Hop | frog | fiction
+S: 개구리는 연못에서 연못으로 깡충깡충 뛰어요. 마지막에 친구 개구리들을 만나 함께 놀아요.
+F: 단모음 o : hop, frog, pond, log, stop
+P: A frog is on a log. Hop, frog, hop!
+P: The frog hops on a rock. The rock is hot.
+P: The frog hops to a pond. The pond is not hot. Plop!
+P: The frog can not stop.
+P: Ten frogs sit on a log. "Hop on, frog!"
+P: The frog hops on the log. Ten frogs and a frog. A lot of frogs!
+V: frog=개구리; hop=깡충 뛰다; log=통나무; rock=바위; hot=뜨거운; pond=연못; plop=퐁당; stop=멈추다
+Q: c | Why did the frog leave the rock? | It was wet. | *It was hot. | It was big.
+Q: c | Where did the frog go plop? | in a pot | *in the pond | on a log
+Q: c | Who is on the log at the end? | one frog | *a lot of frogs | a dog
+Q: v | 'hop'의 뜻은? | 걷다 | *깡충 뛰다 | 수영하다
+Q: v | 'pond'의 뜻은? | *연못 | 바다 | 바위
+Q: v | 'stop'의 뜻은? | 가다 | 뛰다 | *멈추다
+T: 개구리가 바위에서 연못으로 간 까닭은 무엇인가요? || 더운 날 나는 어디에 가고 싶나요?
+
+=== The Bus Is Fun | bus | fiction
+S: 아이들이 버스를 타고 가요. 버스가 덜컹거려도 모두 신나게 노래를 불러요.
+F: 단모음 u : bus, fun, bump, jump, hum
+P: Gus gets on the bus. Kim gets on the bus.
+P: The bus runs and runs. It is fun!
+P: Bump, bump! The bus hits a bump. Gus and Kim jump up.
+P: "Sit, kids!" said Russ. Russ runs the bus.
+P: The kids sit. The kids hum. Hum, hum, hum.
+P: The bus stops. The kids hug Russ. "The bus is fun!"
+V: bus=버스; fun=재미있는; bump=덜컹하는 턱, 부딪히다; jump=뛰어오르다; sit=앉다; hum=흥얼거리다; stop=멈추다; hug=안아 주다
+Q: c | Who runs the bus? | Gus | *Russ | Kim
+Q: c | What made the kids jump up? | a dog | *a bump | a song
+Q: c | What did the kids do after they sat? | ran | *hummed | had a nap
+Q: v | 'bump'의 뜻은? | 노래 | *덜컹하는 턱 | 버스
+Q: v | 'hum'의 뜻은? | *흥얼거리다 | 소리치다 | 앉다
+Q: v | 'hug'의 뜻은? | 밀다 | 때리다 | *안아 주다
+T: 버스 기사 러스는 왜 아이들에게 앉으라고 했을까요? || 버스를 탈 때 지켜야 할 약속은 무엇일까요?

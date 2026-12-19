@@ -1,0 +1,95 @@
+=== The Cast on My Arm | ball | fiction
+S: 축구 시합 직전 팔이 부러진 다니는 깁스를 하고 6주를 보내야 해요. 처음엔 화가 나고 속상했지만, 뼈가 낫는 과정을 배우고 팀을 다른 방법으로 도우며 성장해요.
+F: 이야기 : 몸의 회복과 마음의 회복
+G: Health & Body
+P: Dani had been waiting all year for the soccer championship. She was the fastest player on the Falcons. But one week before the big game, she climbed the monkey bars at recess, slipped and landed hard on her right arm. She heard a small crack. Then a sharp pain shot up to her shoulder.
+P: At the hospital, a doctor took an X-ray. On the screen, Dani could see the bones in her arm like a ghostly picture. There was a thin dark line across one of them. "That's a fracture," the doctor said. "A broken bone. The good news is that it's a clean break. It will heal well. But you'll need a cast for about six weeks."
+P: "Six weeks?" Dani cried. "The championship is next Saturday!" The doctor shook her head kindly. "No soccer until the bone is strong again," she said. "If you fall on it too soon, it could break worse." Dani picked a purple cast. But on the ride home, she stared out the window and did not say a word.
+P: The first few days were hard. Dani could not write with her right hand, so she had to use her left, and her letters looked like spiders. She could not tie her shoes or cut her food. Taking a shower meant wrapping her cast in a plastic bag. And her arm itched inside the cast, where she could not scratch it.
+P: Dani was angry at everything. She was angry at the monkey bars, at her arm, even at her friends who could still run. When her coach called, she would not come to the phone. "What's the point?" she told her mom. "The team doesn't need a player who can't play." Her mom just hugged her and said, "Give it time."
+P: At her next checkup, Dani asked the doctor how bones heal. The doctor showed her a drawing. "Right after the break, blood forms a clot around it," she explained. "Then your body builds a soft bridge of new tissue called a callus. Over the weeks, the callus turns into hard bone. Your body is working on it right now, even while you sleep."
+P: Dani looked at her cast differently after that. Inside, her body was building a bridge. Maybe she could build something, too. She called her coach. "I can't play," she said, "but can I still help?" The coach was thrilled. "Come to practice," he said. "We need someone who knows the other team's tricks."
+P: On Saturday, Dani sat on the bench in her Falcons jersey. She watched the other team carefully. She noticed that their goalie always dived to the left. At halftime, she told her teammates. In the last minute, her friend Marisol kicked the ball to the right side of the net. Goal! The Falcons won by one point.
+P: Six weeks later, the doctor cut off the purple cast. Dani's arm looked thin and pale, but the X-ray showed the bone was whole again. Her teammates had signed the cast, and Dani kept it on her shelf. Her arm got stronger with exercises. And she learned something she would never forget. Sometimes you help your team the most when you can't play at all.
+V: championship=결승전, 선수권 대회; recess=쉬는 시간; X-ray=엑스레이; ghostly=유령 같은; fracture=골절; heal=낫다; itch=가렵다; scratch=긁다; checkup=검진; clot=덩어리; callus=가골(뼈의 굳은살); thrilled=아주 신이 난
+Q: c | How did Dani break her arm? | playing soccer | *falling from the monkey bars at recess | falling off her bike
+Q: c | Why couldn't Dani play in the championship? | Her team did not choose her. | *The bone needed six weeks to heal, and she could hurt it worse. | She was sick with a fever.
+Q: c | What is a callus? | the cast on her arm | *a soft bridge of new tissue that turns into hard bone | a kind of X-ray
+Q: c | How did Dani help her team win? | She scored a goal. | *She noticed the goalie always dived left and told her team. | She bought new jerseys.
+Q: v | 'heal'의 뜻은? | 부러지다 | *낫다 | 아프다
+Q: v | 'itch'의 뜻은? | *가렵다 | 붓다 | 차갑다
+Q: v | 'thrilled'의 뜻은? | 실망한 | 지친 | *아주 신이 난
+T: 다니의 마음이 바뀌게 된 계기는 무엇이었나요? || 내가 하고 싶은 일을 못 하게 되었을 때 다른 방법으로 도울 수 있었던 경험을 써 보세요.
+A: Dani, her mom, the doctor, the coach, Marisol || at the hospital, at home and at the soccer field || Dani broke her arm one week before the championship and could not play. || She learned how bones heal and helped the team by studying the other team's goalie. || Dani and her broken arm || Dani broke her arm and was angry || the doctor explained how bones heal || Dani helped her team win from the bench || inspiring because Dani found a new way to help
+
+=== Homes Around the World | house | nonfiction
+S: 몽골의 게르, 북극의 이글루, 그리스의 하얀 집, 인도네시아의 수상 가옥, 한국의 한옥 등 기후와 생활에 맞게 지어진 세계 여러 나라의 집을 소개하는 글이에요.
+F: 설명문(문화) : 환경과 집의 관계
+G: World & Culture
+P: Everyone needs a home. A home keeps us safe from rain, wind, heat and cold. But homes around the world look very different. People build homes that fit their weather, the materials around them and the way they live. Let's take a tour of some interesting homes on our planet.
+P: In Mongolia, many herders move from place to place with their sheep, goats and horses. They live in round tents called gers. A ger has a wooden frame covered with thick felt made from sheep's wool. It keeps the family warm in freezing winters. A family can take a ger apart in about an hour, pack it on a camel or truck and set it up again somewhere new.
+P: In the Arctic, some Inuit hunters used to build igloos when they traveled in winter. An igloo is made of blocks of packed snow, stacked in a spiral to make a dome. It seems strange that snow can keep people warm, but snow is full of tiny pockets of air that trap heat. Inside an igloo, it can be much warmer than outside.
+P: On the Greek islands, many houses are painted bright white, with blue doors and windows. The weather there is hot and sunny. White walls reflect the sunlight, which keeps the inside of the houses cool. The houses are made of stone and have thick walls and small windows to keep out the heat.
+P: In parts of Indonesia and Malaysia, some people live in houses built on stilts over the water. The tall poles keep the houses safe from floods and high tides. Families often travel by boat from house to house. Some even have small gardens floating beside their homes. Living over the water also keeps the houses cooler.
+P: In Korea, the traditional home is called a hanok. Hanoks are made of wood, clay, stone and paper. They have a smart heating system called ondol. Heat from a fire in the kitchen flows through tunnels under the floor, warming the stones. People sit and sleep on the warm floor. In summer, a wooden floor called a maru lets cool breezes flow through the house.
+P: In the deserts of Tunisia, some people have lived in underground homes for hundreds of years. They dig a large pit in the ground and carve rooms into the walls around it. Under the ground, the temperature stays mild. These homes stay cool during scorching summer days and warm during chilly desert nights.
+P: In big cities like Hong Kong, land is very expensive and crowded. Many people live in tall apartment buildings that reach up to sixty floors or more. Building up instead of out lets many families live in a small space. Some new buildings even have gardens on their roofs and walls.
+P: Gers, igloos, hanoks and skyscrapers are all very different. But each one shows how clever people are at using what they have to make a comfortable home. What kind of home do you live in? What makes it a good fit for the place where you live?
+V: material=재료; herder=목동; frame=뼈대; felt=펠트; freezing=몹시 추운; spiral=나선형; reflect=반사하다; stilts=기둥; flood=홍수; traditional=전통적인; scorching=타는 듯이 더운; crowded=붐비는
+Q: c | Why do Mongolian herders live in gers? | Gers are very tall. | *Gers are warm and can be moved easily. | Gers float on water.
+Q: c | Why can an igloo keep people warm? | It has a fire inside. | *Snow has tiny pockets of air that trap heat. | It is built underground.
+Q: c | Why are many Greek island houses painted white? | White paint is cheap. | *White walls reflect sunlight and keep houses cool. | It is the color of the flag.
+Q: c | How does ondol work? | Cool air blows under the floor. | *Heat from a kitchen fire flows under the floor and warms the stones. | Paper walls keep heat inside.
+Q: v | 'traditional'의 뜻은? | *전통적인 | 새로운 | 비싼
+Q: v | 'reflect'의 뜻은? | 흡수하다 | *반사하다 | 녹이다
+Q: v | 'crowded'의 뜻은? | 조용한 | 넓은 | *붐비는
+T: 소개된 집들은 각각 어떤 날씨나 환경에 맞게 지어졌나요? 표로 정리해 보세요. || 내가 살고 싶은 집을 상상해서 그리고 설명해 보세요.
+A: homes around the world || Mongolian gers can be moved easily. || Igloos are made of snow that traps heat. || Korean hanoks have ondol floors that keep people warm. || different homes around the world || people build homes that fit their weather || houses on stilts are safe from floods || underground homes in Tunisia stay cool in summer || how people build homes in very cold places
+
+=== King Midas and the Golden Touch | sun | fiction
+S: 그리스 신화 '마이더스의 손'을 다시 쓴 이야기예요. 만지는 것마다 금으로 변하는 능력을 얻은 미다스 왕은 사랑하는 딸까지 금으로 변하자 진짜 소중한 것이 무엇인지 깨달아요.
+F: 신화 다시 쓰기 : 욕심과 진짜 소중한 것
+G: Classic Tales
+P: Long ago in ancient Greece, there lived a king named Midas. He had a beautiful palace, a rose garden and a daughter named Marigold whom he loved very much. But Midas loved one more thing: gold. Every night, he went down to his treasure room to count his gold coins. No matter how much he had, he always wanted more.
+P: One day, Midas's guards found an old satyr asleep in the rose garden. He was a friend of Dionysus, the god of wine and celebrations. Instead of punishing him, Midas gave the old satyr food and a soft bed for ten days. Then he returned him safely to Dionysus. The god was very pleased. "Make a wish," Dionysus said, "and I will grant it."
+P: Midas did not have to think for long. "I wish that everything I touch would turn to gold," he said. Dionysus frowned. "Are you sure?" he asked. "That is a dangerous wish." But Midas was sure. "Very well," said the god. "From tomorrow morning, you will have the golden touch."
+P: The next morning, Midas jumped out of bed. As soon as he touched his blanket, it turned into shining gold. He touched a chair. Gold! He touched the door, the table and the walls. Gold, gold, gold! He ran into the garden and touched the roses. They became stiff, golden flowers with no smell at all. Midas laughed with joy.
+P: By breakfast time, Midas was very hungry. He picked up a piece of bread. The moment it touched his lips, it turned into a hard lump of gold. He tried to drink some water, but it became liquid gold that he could not swallow. He tried a grape, an egg and a slice of cheese. Each one turned to gold in his mouth. Midas began to feel afraid.
+P: Just then, Marigold ran into the room. She was crying. "Father, something terrible has happened to the roses!" she said. "They don't smell sweet anymore!" Without thinking, Midas reached out to comfort her. The moment his hand touched her, Marigold stopped moving. She was a golden statue, with golden tears frozen on her cheeks.
+P: Midas fell to his knees and wept. All the gold in the world did not matter now. He ran to the temple of Dionysus and begged. "Please take this curse away," he cried. "I would give all my gold to hold my daughter again." Dionysus saw that Midas had truly learned his lesson.
+P: "Go to the river Pactolus," the god said. "Wash in its water, and the golden touch will leave you. Then bring back water to sprinkle on everything you have changed." Midas ran to the river and dove in. The sand at the bottom began to sparkle with gold. When he came out, he touched a leaf. It stayed green. Midas cried with relief.
+P: Midas filled a jar with river water and hurried home. He sprinkled it over Marigold. Her cheeks turned pink, and she opened her eyes. He sprinkled it over the roses, and their sweet smell came back. From that day on, Midas cared less for gold and more for the people he loved. And people say the sand of the river Pactolus still sparkles with gold today.
+V: ancient=고대의; treasure=보물; satyr=사티로스(반인반수); punish=벌하다; grant=들어주다; stiff=뻣뻣한; liquid=액체의; swallow=삼키다; comfort=위로하다; statue=조각상; curse=저주; relief=안도
+Q: c | Why did Dionysus give Midas a wish? | Midas paid him with gold. | *Midas was kind to his old satyr friend. | Midas won a contest.
+Q: c | Why did Midas begin to feel afraid at breakfast? | The palace was too bright. | *His food and water turned to gold, so he could not eat or drink. | Marigold was missing.
+Q: c | What happened when Midas touched Marigold? | She laughed. | *She turned into a golden statue. | She became a rose.
+Q: c | How did Midas lose the golden touch? | He gave away his gold. | *He washed in the river Pactolus. | He broke a magic ring.
+Q: v | 'swallow'의 뜻은? | *삼키다 | 씹다 | 뱉다
+Q: v | 'comfort'의 뜻은? | 꾸짖다 | *위로하다 | 무시하다
+Q: v | 'relief'의 뜻은? | 두려움 | 분노 | *안도
+T: 미다스 왕이 깨달은 진짜 소중한 것은 무엇이었나요? || 내가 소원을 하나 빌 수 있다면 무엇을 빌고, 어떤 문제가 생길 수 있을지 생각해 보세요.
+A: King Midas, Marigold, Dionysus || in ancient Greece, in Midas's palace || Midas wished that everything he touched would turn to gold, and even his daughter turned to gold. || He washed in the river Pactolus and changed everything back, learning that love matters more than gold. || King Midas and the golden touch || Midas loved gold and made a wish || his food and his daughter turned to gold || he washed in the river and saved Marigold || meaningful because it shows greed can hurt us
+
+=== Wangari Maathai: The Woman Who Planted Trees | tree | nonfiction
+S: 케냐의 숲이 사라지는 것을 보고 그린벨트 운동을 시작해 5천만 그루가 넘는 나무를 심은 왕가리 마타이의 삶과 노벨 평화상 수상 이야기를 담은 전기문이에요.
+F: 전기문 : 환경 운동, 작은 실천의 힘
+G: Biography
+P: Wangari Maathai was born in 1940 in a small village in Kenya, in East Africa. Her village sat in the green hills near Mount Kenya. Fig trees grew tall, and streams of clear water ran past her home. Her mother told her that the fig tree was a tree of God and should never be cut down. Wangari loved collecting frog eggs in the stream.
+P: In those days, few girls in Kenya went to school. But Wangari's older brother asked their mother why Wangari did not go to school like him. Her mother agreed, and Wangari started school at age eight. She loved learning, especially science. She was such a good student that in 1960, she won a scholarship to study in the United States.
+P: In America, Wangari studied biology. She learned how plants, animals and soil depend on each other. She later earned more degrees in Germany and Kenya. In 1971, she became the first woman in East and Central Africa to earn a doctorate degree. She became a professor at the University of Nairobi.
+P: When Wangari visited her home village, she was shocked. The fig trees were gone. Forests had been cut down to plant crops for selling, like tea and coffee. Without tree roots to hold it, the soil was washing away. The streams were muddy or dried up. Women had to walk far to find firewood and clean water. Children were hungry.
+P: Wangari listened to the village women. They told her they needed firewood, clean water and food. She had a simple idea. "Why not plant trees?" she said. Trees would give firewood and fruit. Their roots would hold the soil and protect the streams. In 1977, she started the Green Belt Movement. Its first step was planting seven trees in a park.
+P: Wangari taught women how to collect seeds and grow seedlings. She paid them a small amount for each tree that survived. Soon, thousands of women were planting trees all over Kenya. They earned money, and their land became healthier. Over the years, the Green Belt Movement planted more than fifty million trees.
+P: Not everyone liked Wangari's work. The government at that time did not like a woman speaking out. When she protested against plans to build a huge tower in a public park in Nairobi, leaders called her a troublemaker. She was arrested several times and even beaten. But she refused to be silent. The tower was never built.
+P: In 2004, Wangari Maathai won the Nobel Peace Prize. She was the first African woman to receive it. The judges said that protecting the environment helps bring peace. When people have enough land, water and food, they are less likely to fight. Wangari celebrated by planting a tree.
+P: Wangari died in 2011, but her trees still grow. She liked to tell a story about a hummingbird. When a forest caught fire, all the big animals ran away. But the tiny hummingbird flew back and forth, carrying drops of water in its beak. "I am doing the best I can," it said. Wangari believed that everyone can be a hummingbird.
+V: stream=개울; scholarship=장학금; biology=생물학; depend on=~에 의지하다; doctorate=박사 학위; crop=농작물; firewood=땔감; seedling=묘목; survive=살아남다; protest=항의하다; arrest=체포하다; environment=환경
+Q: c | Why did Wangari get to start school? | The government made a new law. | *Her older brother asked why she did not go to school. | She moved to America.
+Q: c | What problem did Wangari see in her village? | There were too many fig trees. | *Trees were cut down, so the soil washed away and streams dried up. | The village had no school.
+Q: c | How did the Green Belt Movement help women? | It gave them new houses. | *They were paid to grow trees, and their land became healthier. | It taught them to drive.
+Q: c | What is the lesson of the hummingbird story? | Small birds are the fastest. | *Everyone can do their best to help, even in a small way. | Fires are dangerous.
+Q: v | 'survive'의 뜻은? | *살아남다 | 자라다 | 떨어지다
+Q: v | 'protest'의 뜻은? | 동의하다 | *항의하다 | 축하하다
+Q: v | 'environment'의 뜻은? | 정부 | 마을 | *환경
+T: 왕가리 마타이가 나무 심기로 해결하려고 한 문제는 무엇이었나요? || 벌새처럼 내가 할 수 있는 작은 환경 실천을 써 보세요.
+A: Wangari Maathai, an environmental leader || Wangari saw that cutting down forests hurt the land and the people. || She started the Green Belt Movement, which planted over fifty million trees. || She was the first African woman to win the Nobel Peace Prize. || the life of Wangari Maathai || Wangari loved nature in her village || women planted trees to save the land || she kept speaking out even when she was arrested || how trees protect soil and water

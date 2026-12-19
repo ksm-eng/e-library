@@ -1,0 +1,104 @@
+=== The Mouse in the House | cat | fiction
+S: 집에 생쥐가 들어와 가족이 소동을 벌여요. 생쥐를 잡지 않고 밖으로 내보내는 방법을 함께 찾아요.
+F: ou/ow : mouse, house, out, found, now, around
+P: One night, Mom hears a sound in the kitchen. Scratch, scratch! She turns on the light. A tiny brown mouse runs across the counter and hides behind the toaster. "There is a mouse in the house!" Mom shouts.
+P: The whole family comes running. Dad grabs a broom. Grandma stands on a chair. The cat, Howie, just yawns and goes back to sleep. "Some help you are," says Dad.
+P: Brown wants to keep the mouse as a pet. "He is so cute," Brown says. "Look at his round ears!" But Mom shakes her head. "Mice do not belong in a house. They chew wires and eat our food."
+P: "Then let's get him out without hurting him," says Brown. Dad puts down the broom. "Good idea," he says. "But how?"
+P: Brown thinks. He finds a shoe box and cuts a small door in the side. He puts a piece of cheese inside. He sets the box on the floor near the toaster. Then everyone turns off the lights and waits.
+P: For a long time, nothing happens. Then they hear a tiny sound. Squeak! Brown peeks around the corner. The mouse is in the box, nibbling the cheese! Brown quickly closes the lid.
+P: The family walks outside together. Brown carries the box to the field behind the house. He opens the lid. The mouse looks up at him. Then it runs out into the tall grass.
+P: "Goodbye, little mouse," says Brown. "Find a nice home out here." The next day, Dad fixes the hole under the kitchen door. And Howie the cat sleeps through the whole thing.
+V: scratch=긁는 소리; counter=조리대; toaster=토스터; broom=빗자루; yawn=하품하다; belong=있어야 할 곳에 있다; wire=전선; hurt=다치게 하다; peek=살짝 보다; nibble=조금씩 갉아먹다; lid=뚜껑; field=들판
+Q: c | Where did the mouse hide first? | under the sink | *behind the toaster | in the cat bed
+Q: c | What did Howie the cat do? | He caught the mouse. | *He yawned and went back to sleep. | He ran away.
+Q: c | What did Brown put in the box? | bread | *cheese | an apple
+Q: c | What did Dad fix the next day? | the toaster | *the hole under the kitchen door | the shoe box
+Q: v | 'nibble'의 뜻은? | *조금씩 갉아먹다 | 삼키다 | 던지다
+Q: v | 'hurt'의 뜻은? | 돕다 | *다치게 하다 | 먹이다
+Q: v | 'lid'의 뜻은? | 바닥 | *뚜껑 | 문
+T: 브라운은 왜 생쥐를 다치게 하지 않으려고 했나요? || 집에 동물이 들어온다면 어떻게 하겠어요?
+
+=== The Clown Who Lost His Frown | star | fiction
+S: 광대 하울리는 늘 웃기는 일을 하지만 속으로는 슬퍼요. 마을 아이들이 오히려 광대를 웃게 만들어 줘요.
+F: ou/ow : clown, frown, town, crowd, loud, proud
+P: In a small town, there is a clown named Howly. He has a big red nose, a bright yellow wig and huge shoes. Every Sunday, he does a show in the town square. The crowd laughs and laughs.
+P: Howly juggles balls. He rides a tiny bike. He pulls a long scarf out of his sleeve. The children shout, "More! More!" Howly bows and smiles a big painted smile.
+P: But when the show is over, Howly takes off his makeup. Under the paint, he has a frown. He goes home alone to his little house. No one is waiting for him there.
+P: One day, a girl named Joy sees Howly walking home. He does not look like a clown anymore. He looks sad. "Why is the funny clown so down?" she wonders.
+P: Joy tells her friends. "Howly makes us happy every week," she says. "Let's make him happy for once." Her friends love the idea. They make a plan.
+P: The next Sunday, Howly comes to the square. But this time, the children are waiting for him. They are wearing red noses and big shoes! "Today, we will do the show for you!" says Joy.
+P: The children juggle and drop all the balls. They fall over in their big shoes. One boy tries to ride the tiny bike and falls in a fountain! Howly laughs. He laughs so loud that the whole crowd laughs with him.
+P: After the show, the children give Howly a card. It says, "Thank you for making our town happy. Now you are our friend." Howly's frown turns upside down. It is a real smile now, not a painted one. He is so proud of his town.
+V: clown=광대; wig=가발; square=광장; crowd=군중; juggle=저글링하다; sleeve=소매; bow=절하다; makeup=분장; frown=찡그린 얼굴; alone=혼자; fountain=분수; upside down=거꾸로
+Q: c | Where does Howly do his show? | at a school | *in the town square | at a circus
+Q: c | Who noticed that Howly was sad? | his mom | *a girl named Joy | the mayor
+Q: c | What did the children wear to the show? | hats | *red noses and big shoes | masks
+Q: c | Where did one boy fall? | in the mud | *in a fountain | off the stage
+Q: v | 'frown'의 뜻은? | 미소 | *찡그린 얼굴 | 울음
+Q: v | 'crowd'의 뜻은? | *군중 | 광대 | 공연
+Q: v | 'alone'의 뜻은? | 함께 | *혼자 | 행복하게
+T: 아이들은 광대를 어떻게 위로했나요? || 늘 나를 도와주는 사람에게 해 줄 수 있는 일은?
+
+=== How Owls Hunt at Night | bird | nonfiction
+S: 부엉이가 밤에 사냥할 수 있는 비밀, 큰 눈, 뛰어난 귀, 조용한 날개에 대해 알려 주는 글이에요.
+F: ou/ow : owl, how, sound, around, down, ground
+P: When the sun goes down and most birds go to sleep, the owl wakes up. Owls hunt at night. But how can they find food in the dark? Owls have some amazing tools.
+P: First, owls have huge eyes. Their eyes are so big that they cannot move them around like we can. Instead, an owl turns its whole head. An owl can turn its head almost all the way around!
+P: Big eyes let in a lot of light. Owls can see very well in the dark. They can spot a small mouse on the ground from high up in a tree.
+P: But an owl's best tool is its ears. Owls can hear the tiniest sound. They can hear a mouse moving under the leaves or even under the snow. Some owls have one ear higher than the other. This helps them know exactly where a sound is coming from.
+P: The round, flat face of an owl also helps it hear. The feathers on its face work like a dish. They catch sounds and send them to the owl's ears.
+P: Owls are also very quiet fliers. Their wing feathers have soft, fuzzy edges. When an owl flies, it makes almost no sound at all. The mouse does not hear it coming.
+P: When the owl finds its prey, it swoops down. It grabs the animal with its sharp claws, called talons. Most owls eat mice, insects and small birds. Some big owls can even catch rabbits.
+P: Owls are good for farms and gardens. One owl can eat over a thousand mice in a year! So if you hear a "hoo-hoo" at night, say thank you to the silent hunter in the dark.
+V: hunt=사냥하다; amazing=놀라운; instead=대신에; spot=발견하다; tiniest=가장 작은; exactly=정확히; flat=납작한; dish=접시; flier=나는 동물; fuzzy=보송보송한; prey=먹이, 사냥감; talon=(맹금류의) 발톱
+Q: c | How does an owl look around? | It moves its eyes. | *It turns its whole head. | It flies in circles.
+Q: c | Why do some owls have one ear higher than the other? | to look nice | *to know where a sound comes from | to hear music
+Q: c | Why can owls fly so quietly? | They fly slowly. | *Their feathers have soft, fuzzy edges. | They are small.
+Q: c | How many mice can one owl eat in a year? | ten | a hundred | *over a thousand
+Q: v | 'prey'의 뜻은? | 둥지 | *먹이, 사냥감 | 깃털
+Q: v | 'hunt'의 뜻은? | *사냥하다 | 잠자다 | 노래하다
+Q: v | 'spot'의 뜻은? | 놓치다 | *발견하다 | 숨기다
+T: 부엉이가 밤에 사냥을 잘하는 이유 세 가지는 무엇인가요? || 밤에 활동하는 다른 동물을 알고 있나요?
+
+=== The Cloud Counting Contest | sun | fiction
+S: 마을의 구름 세기 대회에서 아이들은 구름 모양을 찾아요. 한 아이는 구름 대신 친구의 마음을 읽어 우승해요.
+F: ou/ow : cloud, count, out, round, shout, how
+P: Every summer, the town of Brownfield has a cloud counting contest. Kids lie on the grass in the park. They look up at the sky. The kid who finds the most cloud shapes wins a big trophy.
+P: This year, Mia and her friend Owen enter the contest. They lie down on a soft blanket. A judge blows a whistle. "Start counting!" she shouts.
+P: Mia points. "That cloud looks like a cow! And that one looks like a crown!" Owen points too. "I see a flower and a house!" They count out loud. Three, four, five...
+P: But then Mia notices a small boy sitting alone near the fountain. He is not looking at the clouds. He is looking down at the ground. His shoulders are drooping.
+P: Mia stops counting. "Owen, look at that boy," she says. "He looks sad." Owen frowns. "But we will lose the contest if we stop now." Mia thinks for a second. Then she gets up.
+P: Mia walks over to the boy. "Hi, I am Mia. Do you want to count clouds with us?" The boy looks up. "I just moved here," he says quietly. "I do not know anyone." His name is Ty.
+P: Mia brings Ty to the blanket. They all lie down together. Ty points to a cloud. "That one looks like a dog with a big round nose!" They all laugh. Ty is smiling now.
+P: When the contest is over, Mia and Owen did not win. They only found twelve shapes. But the judge comes over. "I saw what you did," she says. "That is worth more than a trophy." She gives Mia a special prize, a little gold star. And Ty has two new friends.
+V: contest=대회; shape=모양; trophy=트로피; enter=참가하다; judge=심사위원; whistle=호루라기; notice=알아차리다; alone=혼자; droop=축 처지다; frown=얼굴을 찌푸리다; moved=이사했다; worth=가치가 있는
+Q: c | What is the prize for the contest? | a medal | *a big trophy | a cake
+Q: c | Why was Ty sad? | He lost his dog. | *He just moved and did not know anyone. | He lost the contest.
+Q: c | What did Ty see in a cloud? | a crown | *a dog with a big round nose | a house
+Q: c | What did the judge give Mia? | the trophy | *a little gold star | a blanket
+Q: v | 'notice'의 뜻은? | *알아차리다 | 무시하다 | 세다
+Q: v | 'contest'의 뜻은? | 수업 | *대회 | 공원
+Q: v | 'worth'의 뜻은? | 쓸모없는 | *가치가 있는 | 무거운
+T: 미아는 왜 대회 도중에 멈췄나요? || 새로 온 친구를 도와준 적이 있나요?
+
+=== The Brown Cow Who Could Not Moo | farm | fiction
+S: 소 바울라는 '음메' 소리를 내지 못해 고민해요. 다른 동물들의 소리를 흉내 내다 결국 자신만의 소리를 찾아요.
+F: ou/ow : cow, brown, how, sound, now, loud
+P: On Mr. Howard's farm, there is a brown cow named Paula. Paula is a happy cow, but she has one problem. She cannot moo! When she opens her mouth, no sound comes out.
+P: The other cows moo loud and proud. "Moooo!" they say every morning. Paula tries and tries, but nothing happens. "How will anyone know I am a cow?" she asks.
+P: Paula goes to the duck. "Can you teach me how to make a sound?" she asks. The duck says, "Quack!" Paula tries. "Quack!" The duck laughs. "You are a cow, not a duck!"
+P: Paula goes to the pig. "Oink!" says the pig. Paula tries. "Oink!" The pig laughs too. "That does not sound right for a cow." Paula feels more lost than ever.
+P: Paula walks to the far side of the field. She sits by the fence and sighs. Suddenly, she hears a cry. "Help! Help!" A small lamb is stuck in the mud by the stream.
+P: Paula wants to call Mr. Howard. She opens her mouth very wide. She takes a deep breath, deep down in her belly. And out comes a giant sound: "MOOOOOOO!"
+P: The sound is so loud that it echoes across the whole farm. Mr. Howard drops his bucket and comes running. He pulls the lamb out of the mud. "Paula, you saved the lamb!" he says.
+P: From then on, Paula can moo. Her moo is the loudest on the farm. "I just needed a good reason," she says. Now, every morning, the farm wakes up to Paula's big brown moo.
+V: problem=문제; moo=음메 울다; proud=당당한; teach=가르치다; sigh=한숨 쉬다; suddenly=갑자기; stuck=빠진, 갇힌; stream=개울; breath=숨; belly=배; echo=울려 퍼지다; reason=이유
+Q: c | What was Paula's problem? | She could not walk. | *She could not moo. | She could not eat.
+Q: c | What sound did Paula try after the duck? | Moo | *Quack | Neigh
+Q: c | Where was the lamb stuck? | in a fence | *in the mud by the stream | in a tree
+Q: c | What did Mr. Howard drop? | his hat | *his bucket | his rope
+Q: v | 'echo'의 뜻은? | *울려 퍼지다 | 조용해지다 | 사라지다
+Q: v | 'reason'의 뜻은? | 소리 | *이유 | 친구
+Q: v | 'suddenly'의 뜻은? | 천천히 | *갑자기 | 조용히
+T: 폴라는 어떻게 '음메' 소리를 낼 수 있게 되었나요? || 꼭 필요할 때 용기가 생긴 적이 있나요?
