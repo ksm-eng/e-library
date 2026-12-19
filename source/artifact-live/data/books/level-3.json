@@ -138,7 +138,93 @@
    "every country has its own hello"
   ],
   "topic": "World & Culture",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "People say ",
+    "post": " in many ways.",
+    "options": [
+     "kiss",
+     "hello"
+    ],
+    "answer": 1,
+    "question": "People say ( ___ ) in many ways."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "In Korea, people say \"annyeong\" and ",
+    "post": ".",
+    "options": [
+     "hello",
+     "bow"
+    ],
+    "answer": 1,
+    "question": "In Korea, people say \"annyeong\" and ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "In Japan, people say \"konnichiwa\" and ",
+    "post": ", too.",
+    "options": [
+     "bow",
+     "hello"
+    ],
+    "answer": 0,
+    "question": "In Japan, people say \"konnichiwa\" and ( ___ ), too."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "In Mexico, people say \"hola\" and may give a ",
+    "post": ".",
+    "options": [
+     "hug",
+     "smile"
+    ],
+    "answer": 0,
+    "question": "In Mexico, people say \"hola\" and may give a ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "In France, ",
+    "post": " say \"bonjour\" and kiss on both cheeks.",
+    "options": [
+     "ways",
+     "friends"
+    ],
+    "answer": 1,
+    "question": "In France, ( ___ ) say \"bonjour\" and kiss on both cheeks."
+   },
+   {
+    "type": "word",
+    "pi": 5,
+    "pre": "In India, people say \"namaste\" with their ",
+    "post": " pressed together.",
+    "options": [
+     "hands",
+     "ways"
+    ],
+    "answer": 0,
+    "question": "In India, people say \"namaste\" with their ( ___ ) pressed together."
+   },
+   {
+    "type": "word",
+    "pi": 6,
+    "pre": "In Kenya, people say \"jambo\" with a big ",
+    "post": ".",
+    "options": [
+     "hello",
+     "smile"
+    ],
+    "answer": 1,
+    "question": "In Kenya, people say \"jambo\" with a big ( ___ )."
+   }
+  ]
  },
  {
   "id": "L3-001",
@@ -280,7 +366,92 @@
    "snow is made of tiny bits of ice"
   ],
   "topic": "Seasons & Weather",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "",
+    "post": " falls from clouds when the air is very cold.",
+    "options": [
+     "Snow",
+     "Ice"
+    ],
+    "answer": 0,
+    "question": "( ___ ) falls from clouds when the air is very cold."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "Tiny drops of water ",
+    "post": " into ice.",
+    "options": [
+     "cold",
+     "freeze"
+    ],
+    "answer": 1,
+    "question": "Tiny drops of water ( ___ ) into ice."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "Most snowflakes have six sides.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Most snowflakes have six sides."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "No three snowflakes look the same!",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "No three snowflakes look the same!"
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "When the sun warms the air, snow melts ",
+    "post": ".",
+    "options": [
+     "on the bed",
+     "in the box",
+     "into water"
+    ],
+    "answer": 2,
+    "question": "When the sun warms the air, snow melts ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "The ",
+    "post": " makes shapes called snowflakes.",
+    "options": [
+     "cold",
+     "ice"
+    ],
+    "answer": 1,
+    "question": "The ( ___ ) makes shapes called snowflakes."
+   },
+   {
+    "type": "word",
+    "pi": 5,
+    "pre": "",
+    "post": " is white because it reflects light.",
+    "options": [
+     "Snow",
+     "Ice"
+    ],
+    "answer": 0,
+    "question": "( ___ ) is white because it reflects light."
+   }
+  ]
  },
  {
   "id": "L3-002",
@@ -421,7 +592,91 @@
    "colorful food keeps us healthy"
   ],
   "topic": "Health & Body",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "",
+    "post": " and vegetables come in many colors.",
+    "options": [
+     "Carrots",
+     "Fruits"
+    ],
+    "answer": 1,
+    "question": "( ___ ) and vegetables come in many colors."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "Eating lots of ",
+    "post": " keeps your body healthy.",
+    "options": [
+     "carrots",
+     "colors"
+    ],
+    "answer": 1,
+    "question": "Eating lots of ( ___ ) keeps your body healthy."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "Red foods, like tomatoes and strawberries, help your heart.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Red foods, like tomatoes and strawberries, help your heart."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "Gray foods, like carrots, help your eyes.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Gray foods, like carrots, help your eyes."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "Yellow foods, like corn and bananas, give you ",
+    "post": ".",
+    "options": [
+     "brain",
+     "energy"
+    ],
+    "answer": 1,
+    "question": "Yellow foods, like corn and bananas, give you ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 5,
+    "pre": "Green foods, like peas and ",
+    "post": ", make you strong.",
+    "options": [
+     "healthy",
+     "spinach"
+    ],
+    "answer": 1,
+    "question": "Green foods, like peas and ( ___ ), make you strong."
+   },
+   {
+    "type": "word",
+    "pi": 6,
+    "pre": "Blue and purple foods, like grapes and plums, help your ",
+    "post": ".",
+    "options": [
+     "brain",
+     "spinach"
+    ],
+    "answer": 0,
+    "question": "Blue and purple foods, like grapes and plums, help your ( ___ )."
+   }
+  ]
  },
  {
   "id": "L3-003",
@@ -564,7 +819,93 @@
    "sweet because Jake made it for Mom"
   ],
   "topic": "Cooking & Food",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "Jake wants to ",
+    "post": " a cake for her.",
+    "options": [
+     "bake",
+     "pan"
+    ],
+    "answer": 0,
+    "question": "Jake wants to ( ___ ) a cake for her."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Dad helps him read the ",
+    "post": ".",
+    "options": [
+     "recipe",
+     "bake"
+    ],
+    "answer": 0,
+    "question": "Dad helps him read the ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 0,
+    "s": "Today is Mom's birthday.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Today is Mom's birthday."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "Jake mixes flour, sugar and eggs in a small bowl.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Jake mixes flour, sugar and eggs in a small bowl."
+   },
+   {
+    "type": "chunk",
+    "pi": 4,
+    "pre": "He pours the batter ",
+    "post": ".",
+    "options": [
+     "in a big bowl",
+     "into a pan",
+     "in the oven"
+    ],
+    "answer": 1,
+    "question": "He pours the batter ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "Dad puts the pan ",
+    "post": ".",
+    "options": [
+     "on the bed",
+     "in the oven",
+     "into a pan"
+    ],
+    "answer": 1,
+    "question": "Dad puts the pan ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 7,
+    "pre": "Jake makes pink ",
+    "post": " and spreads it on top.",
+    "options": [
+     "flour",
+     "frosting"
+    ],
+    "answer": 1,
+    "question": "Jake makes pink ( ___ ) and spreads it on top."
+   }
+  ]
  },
  {
   "id": "L3-004",
@@ -705,7 +1046,91 @@
    "seeds find new places to grow"
   ],
   "topic": "Seasons & Weather",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "",
+    "post": " cannot walk.",
+    "options": [
+     "Plants",
+     "Seeds"
+    ],
+    "answer": 0,
+    "question": "( ___ ) cannot walk."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "Some ",
+    "post": " ride on the wind.",
+    "options": [
+     "berries",
+     "seeds"
+    ],
+    "answer": 1,
+    "question": "Some ( ___ ) ride on the wind."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "A dandelion seed has a soft top like a tiny kite.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "A dandelion seed has a soft top like a tiny kite."
+   },
+   {
+    "type": "ox",
+    "pi": 7,
+    "s": "In fall, the lost nuts grow into trees!",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "In fall, the lost nuts grow into trees!"
+   },
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "So how do ",
+    "post": " move to new places?",
+    "options": [
+     "seeds",
+     "berries"
+    ],
+    "answer": 0,
+    "question": "So how do ( ___ ) move to new places?"
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "Some seeds ",
+    "post": " on water, like a coconut.",
+    "options": [
+     "float",
+     "dandelion"
+    ],
+    "answer": 0,
+    "question": "Some seeds ( ___ ) on water, like a coconut."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "Some seeds ",
+    "post": " to animal fur and get a free ride.",
+    "options": [
+     "float",
+     "stick"
+    ],
+    "answer": 1,
+    "question": "Some seeds ( ___ ) to animal fur and get a free ride."
+   }
+  ]
  },
  {
   "id": "L3-005",
@@ -848,7 +1273,92 @@
    "fun because Hal tried silly homes"
   ],
   "topic": "Animals",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Hal the ",
+    "post": " crab had a little shell.",
+    "options": [
+     "rock",
+     "hermit"
+    ],
+    "answer": 1,
+    "question": "Hal the ( ___ ) crab had a little shell."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Soon his ",
+    "post": " was too tight.",
+    "options": [
+     "shell",
+     "pail"
+    ],
+    "answer": 0,
+    "question": "Soon his ( ___ ) was too tight."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "It was too small.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "It was too small."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "It was too wet.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "It was too wet."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "Then Hal saw a big shell ",
+    "post": ".",
+    "options": [
+     "on the bed",
+     "by a rock",
+     "in the box"
+    ],
+    "answer": 1,
+    "question": "Then Hal saw a big shell ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "He tried a ",
+    "post": ".",
+    "options": [
+     "tight",
+     "pail"
+    ],
+    "answer": 1,
+    "question": "He tried a ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 6,
+    "pre": "It was too ",
+    "post": "!",
+    "options": [
+     "claw",
+     "smelly"
+    ],
+    "answer": 1,
+    "question": "It was too ( ___ )!"
+   }
+  ]
  },
  {
   "id": "L3-006",
@@ -990,7 +1500,92 @@
    "seals are great swimmers"
   ],
   "topic": "Animals",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "",
+    "post": " live in the sea and on the shore.",
+    "options": [
+     "Flippers",
+     "Seals"
+    ],
+    "answer": 1,
+    "question": "( ___ ) live in the sea and on the shore."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "They have ",
+    "post": " fur and a thick layer of fat.",
+    "options": [
+     "smooth",
+     "pup"
+    ],
+    "answer": 0,
+    "question": "They have ( ___ ) fur and a thick layer of fat."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "The fat keeps them cold in icy water.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "The fat keeps them cold in icy water."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "In the water, they swim fast and dive deep.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "In the water, they swim fast and dive deep."
+   },
+   {
+    "type": "chunk",
+    "pi": 4,
+    "pre": "",
+    "post": ", they wiggle and slide on their bellies.",
+    "options": [
+     "In the water",
+     "In the sea",
+     "On land"
+    ],
+    "answer": 2,
+    "question": "( ______ ), they wiggle and slide on their bellies."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "",
+    "post": " have flippers instead of legs.",
+    "options": [
+     "Seals",
+     "Bellies"
+    ],
+    "answer": 0,
+    "question": "( ___ ) have flippers instead of legs."
+   },
+   {
+    "type": "word",
+    "pi": 6,
+    "pre": "Seals eat fish, crabs and ",
+    "post": ".",
+    "options": [
+     "dive",
+     "squid"
+    ],
+    "answer": 1,
+    "question": "Seals eat fish, crabs and ( ___ )."
+   }
+  ]
  },
  {
   "id": "L3-007",
@@ -1133,7 +1728,92 @@
    "happy because Pete made a friend"
   ],
   "topic": "School & Friends",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Pete was ",
+    "post": " at school.",
+    "options": [
+     "new",
+     "space"
+    ],
+    "answer": 0,
+    "question": "Pete was ( ___ ) at school."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Miss Lane gave him a seat ",
+    "post": " to Gabe.",
+    "options": [
+     "alone",
+     "next"
+    ],
+    "answer": 1,
+    "question": "Miss Lane gave him a seat ( ___ ) to Gabe."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "At lunch, Lily sat alone.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "At lunch, Lily sat alone."
+   },
+   {
+    "type": "ox",
+    "pi": 9,
+    "s": "By the end of the day, Pete had a new friend.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "By the end of the day, Pete had a new friend."
+   },
+   {
+    "type": "chunk",
+    "pi": 3,
+    "pre": "He kept his eyes ",
+    "post": ".",
+    "options": [
+     "on his book",
+     "at lunch",
+     "at school"
+    ],
+    "answer": 0,
+    "question": "He kept his eyes ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 5,
+    "pre": "It was about ",
+    "post": "!",
+    "options": [
+     "space",
+     "alone"
+    ],
+    "answer": 0,
+    "question": "It was about ( ___ )!"
+   },
+   {
+    "type": "word",
+    "pi": 7,
+    "pre": "\"Do you know the ",
+    "post": " of the planets?\"",
+    "options": [
+     "next",
+     "names"
+    ],
+    "answer": 1,
+    "question": "\"Do you know the ( ___ ) of the planets?\""
+   }
+  ]
  },
  {
   "id": "L3-008",
@@ -1276,7 +1956,93 @@
    "a sweet treat for a hot day"
   ],
   "topic": "Cooking & Food",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "First, wash some ",
+    "post": " peaches and grapes.",
+    "options": [
+     "ripe",
+     "slice"
+    ],
+    "answer": 0,
+    "question": "First, wash some ( ___ ) peaches and grapes."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Ask a grown-up to ",
+    "post": " the fruit.",
+    "options": [
+     "slice",
+     "blender"
+    ],
+    "answer": 0,
+    "question": "Ask a grown-up to ( ___ ) the fruit."
+   },
+   {
+    "type": "ox",
+    "pi": 0,
+    "s": "Here is how to make a cold fruit pop.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Here is how to make a cold fruit pop."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "Blend it until it is not smooth.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Blend it until it is not smooth."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "Place a stick ",
+    "post": ".",
+    "options": [
+     "at the park",
+     "on a hot day",
+     "in each cup"
+    ],
+    "answer": 2,
+    "question": "Place a stick ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "It is a sweet treat ",
+    "post": ".",
+    "options": [
+     "in each cup",
+     "on a hot day",
+     "at the park"
+    ],
+    "answer": 1,
+    "question": "It is a sweet treat ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "Put the fruit in a ",
+    "post": " with yogurt and a little honey.",
+    "options": [
+     "slice",
+     "blender"
+    ],
+    "answer": 1,
+    "question": "Put the fruit in a ( ___ ) with yogurt and a little honey."
+   }
+  ]
  },
  {
   "id": "L3-009",
@@ -1420,7 +2186,91 @@
    "always tell the truth"
   ],
   "topic": "Classic Tales",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "A boy had a ",
+    "post": ".",
+    "options": [
+     "hill",
+     "job"
+    ],
+    "answer": 1,
+    "question": "A boy had a ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "One day, he was ",
+    "post": ".",
+    "options": [
+     "laughed",
+     "bored"
+    ],
+    "answer": 1,
+    "question": "One day, he was ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "The next day, he did it again.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "The next day, he did it again."
+   },
+   {
+    "type": "ox",
+    "pi": 10,
+    "s": "The boy was happy.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "The boy was happy."
+   },
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "He took care of the ",
+    "post": ".",
+    "options": [
+     "real",
+     "sheep"
+    ],
+    "answer": 1,
+    "question": "He took care of the ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "",
+    "post": "!\" he yelled.",
+    "options": [
+     "Wolf",
+     "Job"
+    ],
+    "answer": 0,
+    "question": "( ___ )!\" he yelled."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "The people ran up the ",
+    "post": " to help.",
+    "options": [
+     "real",
+     "hill"
+    ],
+    "answer": 1,
+    "question": "The people ran up the ( ___ ) to help."
+   }
+  ]
  },
  {
   "id": "L3-010",
@@ -1563,7 +2413,94 @@
    "a great day because we kept going"
   ],
   "topic": "Fun Adventures",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Mom, Dave and I went on a ",
+    "post": ".",
+    "options": [
+     "hike",
+     "trail"
+    ],
+    "answer": 0,
+    "question": "Mom, Dave and I went on a ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "We took a long trail up the ",
+    "post": ".",
+    "options": [
+     "hill",
+     "lake"
+    ],
+    "answer": 0,
+    "question": "We took a long trail up the ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "My feet were not tired, but I kept going.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "My feet were not tired, but I kept going."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "We ate grapes in the shade of a big pine tree.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "We ate grapes in the shade of a big pine tree."
+   },
+   {
+    "type": "chunk",
+    "pi": 3,
+    "pre": "We saw a snake ",
+    "post": ".",
+    "options": [
+     "to the top",
+     "on a rock",
+     "by the lake"
+    ],
+    "answer": 1,
+    "question": "We saw a snake ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "Then we came ",
+    "post": ".",
+    "options": [
+     "on a rock",
+     "to the top",
+     "by the lake"
+    ],
+    "answer": 1,
+    "question": "Then we came ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "We sat ",
+    "post": " and skipped stones.",
+    "options": [
+     "by the lake",
+     "on the trail",
+     "to the top"
+    ],
+    "answer": 0,
+    "question": "We sat ( ______ ) and skipped stones."
+   }
+  ]
  },
  {
   "id": "L3-011",
@@ -1706,7 +2643,92 @@
    "wheels make our lives easier"
   ],
   "topic": "Machines & Tools",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "A ",
+    "post": " is round, so it can roll.",
+    "options": [
+     "track",
+     "wheel"
+    ],
+    "answer": 1,
+    "question": "A ( ___ ) is round, so it can roll."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "Wheels make it easy to move ",
+    "post": " things.",
+    "options": [
+     "wagon",
+     "heavy"
+    ],
+    "answer": 1,
+    "question": "Wheels make it easy to move ( ___ ) things."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "A bike has two wheels, and a trike has three.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "A bike has two wheels, and a trike has three."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "A wagon helps us pull a small load.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "A wagon helps us pull a small load."
+   },
+   {
+    "type": "chunk",
+    "pi": 3,
+    "pre": "A train has wheels that roll ",
+    "post": ".",
+    "options": [
+     "in the box",
+     "on a track",
+     "at the park"
+    ],
+    "answer": 1,
+    "question": "A train has wheels that roll ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 6,
+    "pre": "Even a ",
+    "post": " has little wheels!",
+    "options": [
+     "suitcase",
+     "track"
+    ],
+    "answer": 0,
+    "question": "Even a ( ___ ) has little wheels!"
+   },
+   {
+    "type": "word",
+    "pi": 7,
+    "pre": "Long ago, people moved ",
+    "post": " stones without wheels.",
+    "options": [
+     "wagon",
+     "heavy"
+    ],
+    "answer": 1,
+    "question": "Long ago, people moved ( ___ ) stones without wheels."
+   }
+  ]
  },
  {
   "id": "L3-012",
@@ -1848,7 +2870,93 @@
    "exciting because a new tooth will grow"
   ],
   "topic": "Health & Body",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Rose had a ",
+    "post": " tooth.",
+    "options": [
+     "pull",
+     "loose"
+    ],
+    "answer": 1,
+    "question": "Rose had a ( ___ ) tooth."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "It ",
+    "post": " when she ate.",
+    "options": [
+     "rinsed",
+     "wiggled"
+    ],
+    "answer": 1,
+    "question": "It ( ___ ) when she ate."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "At lunch, Ivy took a bite of a crisp apple.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "At lunch, Ivy took a bite of a crisp apple."
+   },
+   {
+    "type": "ox",
+    "pi": 8,
+    "s": "Soon a new tooth will grow in its place.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Soon a new tooth will grow in its place."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "Rose rinsed it and put it ",
+    "post": ".",
+    "options": [
+     "on the bed",
+     "in a little case",
+     "at lunch"
+    ],
+    "answer": 1,
+    "question": "Rose rinsed it and put it ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "Now she has a gap ",
+    "post": ".",
+    "options": [
+     "in her smile",
+     "at lunch",
+     "on the bed"
+    ],
+    "answer": 0,
+    "question": "Now she has a gap ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "It ",
+    "post": " when she spoke.",
+    "options": [
+     "rinsed",
+     "wiggled"
+    ],
+    "answer": 1,
+    "question": "It ( ___ ) when she spoke."
+   }
+  ]
  },
  {
   "id": "L3-013",
@@ -1990,7 +3098,95 @@
    "good because Dave kept trying"
   ],
   "topic": "Machines & Tools",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Dave ",
+    "post": " a sheet of paper into a plane.",
+    "options": [
+     "glided",
+     "folded"
+    ],
+    "answer": 1,
+    "question": "Dave ( ___ ) a sheet of paper into a plane."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "He gave it a ",
+    "post": ".",
+    "options": [
+     "wider",
+     "throw"
+    ],
+    "answer": 1,
+    "question": "He gave it a ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 7,
+    "s": "Mr. Gray picked it up and threw it back.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Mr. Gray picked it up and threw it back."
+   },
+   {
+    "type": "chunk",
+    "pi": 1,
+    "pre": "It dove ",
+    "post": ".",
+    "options": [
+     "into the grass",
+     "over the fence",
+     "across the whole yard"
+    ],
+    "answer": 0,
+    "question": "It dove ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "The plane flew ",
+    "post": ".",
+    "options": [
+     "over the fence",
+     "into the grass",
+     "across the whole yard"
+    ],
+    "answer": 2,
+    "question": "The plane flew ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "It glided ",
+    "post": " and landed by Mr. Gray's gate.",
+    "options": [
+     "over the fence",
+     "into a plane",
+     "across the whole yard"
+    ],
+    "answer": 0,
+    "question": "It glided ( ______ ) and landed by Mr. Gray's gate."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Dave made the ",
+    "post": " wider.",
+    "options": [
+     "wings",
+     "tips"
+    ],
+    "answer": 0,
+    "question": "Dave made the ( ___ ) wider."
+   }
+  ]
  },
  {
   "id": "L3-014",
@@ -2138,7 +3334,92 @@
    "the best day because they were together"
   ],
   "topic": "Family and Me",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Gramps and Leo went ",
+    "post": " on the lake.",
+    "options": [
+     "reeled",
+     "fishing"
+    ],
+    "answer": 1,
+    "question": "Gramps and Leo went ( ___ ) on the lake."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "They sat in a little ",
+    "post": ".",
+    "options": [
+     "lake",
+     "boat"
+    ],
+    "answer": 1,
+    "question": "They sat in a little ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "Leo watched a duck float by.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Leo watched a duck float by."
+   },
+   {
+    "type": "ox",
+    "pi": 7,
+    "s": "Then his line gave a small tug!",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Then his line gave a small tug!"
+   },
+   {
+    "type": "chunk",
+    "pi": 2,
+    "pre": "Leo put a worm ",
+    "post": ".",
+    "options": [
+     "on his hook",
+     "at the park",
+     "in a little boat"
+    ],
+    "answer": 0,
+    "question": "Leo put a worm ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "\"",
+    "post": " takes time,\" said Gramps.",
+    "options": [
+     "Boat",
+     "Fishing"
+    ],
+    "answer": 1,
+    "question": "\"( ___ ) takes time,\" said Gramps."
+   },
+   {
+    "type": "word",
+    "pi": 6,
+    "pre": "He watched the clouds ",
+    "post": " by.",
+    "options": [
+     "drift",
+     "lake"
+    ],
+    "answer": 0,
+    "question": "He watched the clouds ( ___ ) by."
+   }
+  ]
  },
  {
   "id": "L3-015",
@@ -2281,7 +3562,91 @@
    "shape can change what floats"
   ],
   "topic": "School & Friends",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Mr. Reed put a big ",
+    "post": " of water on the table.",
+    "options": [
+     "tub",
+     "rock"
+    ],
+    "answer": 0,
+    "question": "Mr. Reed put a big ( ___ ) of water on the table."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "\"Will it float or ",
+    "post": "?\" he asked.",
+    "options": [
+     "sink",
+     "spoon"
+    ],
+    "answer": 0,
+    "question": "\"Will it float or ( ___ )?\" he asked."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "It sank to the bottom.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "It sank to the bottom."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "It floated on bottom.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "It floated on bottom."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "First, we tried a ",
+    "post": ".",
+    "options": [
+     "rock",
+     "sink"
+    ],
+    "answer": 0,
+    "question": "First, we tried a ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "Next, we tried a ",
+    "post": ".",
+    "options": [
+     "leaf",
+     "cork"
+    ],
+    "answer": 0,
+    "question": "Next, we tried a ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "A ",
+    "post": " sank.",
+    "options": [
+     "tub",
+     "spoon"
+    ],
+    "answer": 1,
+    "question": "A ( ___ ) sank."
+   }
+  ]
  },
  {
   "id": "L3-016",
@@ -2424,7 +3789,94 @@
    "fun because Ray used his imagination"
   ],
   "topic": "Seasons & Weather",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "The sky was ",
+    "post": ".",
+    "options": [
+     "sea",
+     "gray"
+    ],
+    "answer": 1,
+    "question": "The sky was ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "\"What can I do?\" he ",
+    "post": ".",
+    "options": [
+     "moaned",
+     "stayed"
+    ],
+    "answer": 0,
+    "question": "\"What can I do?\" he ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 0,
+    "s": "Rain fell all day.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Rain fell all day."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "Dad gave him a big box.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Dad gave him a big box."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "He made a sail ",
+    "post": ".",
+    "options": [
+     "in his boat",
+     "from an old sheet",
+     "at sea"
+    ],
+    "answer": 1,
+    "question": "He made a sail ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "He sat ",
+    "post": " and played he was at sea.",
+    "options": [
+     "on the bed",
+     "in the boat",
+     "from an old sheet"
+    ],
+    "answer": 1,
+    "question": "He sat ( ______ ) and played he was at sea."
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "But Ray stayed ",
+    "post": ".",
+    "options": [
+     "from an old sheet",
+     "in his boat",
+     "at sea"
+    ],
+    "answer": 1,
+    "question": "But Ray stayed ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-017",
@@ -2568,7 +4020,92 @@
    "sweet because Zane became a big brother"
   ],
   "topic": "Family and Me",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Mom and Dad came home with a ",
+    "post": ".",
+    "options": [
+     "sister",
+     "baby"
+    ],
+    "answer": 1,
+    "question": "Mom and Dad came home with a ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "\"This is your ",
+    "post": ", Jo,\" said Mom.",
+    "options": [
+     "busy",
+     "sister"
+    ],
+    "answer": 1,
+    "question": "\"This is your ( ___ ), Jo,\" said Mom."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "Her toes were so small!",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Her toes were so small!"
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "Mom and Dad were busy with her all night.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Mom and Dad were busy with her all night."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "He sat on the stairs ",
+    "post": ".",
+    "options": [
+     "with his toy plane",
+     "in the box",
+     "on the bed"
+    ],
+    "answer": 0,
+    "question": "He sat on the stairs ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Jo was ",
+    "post": ".",
+    "options": [
+     "baby",
+     "tiny"
+    ],
+    "answer": 1,
+    "question": "Jo was ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 8,
+    "pre": "Jo likes ",
+    "post": ",\" said Dad.",
+    "options": [
+     "songs",
+     "toes"
+    ],
+    "answer": 0,
+    "question": "Jo likes ( ___ ),\" said Dad."
+   }
+  ]
  },
  {
   "id": "L3-018",
@@ -2711,7 +4248,91 @@
    "clever thinking can solve problems"
   ],
   "topic": "Classic Tales",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "It was a hot day, and a ",
+    "post": " was very thirsty.",
+    "options": [
+     "beak",
+     "crow"
+    ],
+    "answer": 1,
+    "question": "It was a hot day, and a ( ___ ) was very thirsty."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "She saw a ",
+    "post": " with a little water inside.",
+    "options": [
+     "pebble",
+     "pitcher"
+    ],
+    "answer": 1,
+    "question": "She saw a ( ___ ) with a little water inside."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "It was too heavy.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "It was too heavy."
+   },
+   {
+    "type": "ox",
+    "pi": 9,
+    "s": "At last, the crow could not drink.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "At last, the crow could not drink."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "But her ",
+    "post": " could not reach the water.",
+    "options": [
+     "crow",
+     "beak"
+    ],
+    "answer": 1,
+    "question": "But her ( ___ ) could not reach the water."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "She tried to tip the ",
+    "post": " over.",
+    "options": [
+     "pitcher",
+     "pebble"
+    ],
+    "answer": 0,
+    "question": "She tried to tip the ( ___ ) over."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "Then the ",
+    "post": " had an idea.",
+    "options": [
+     "pitcher",
+     "crow"
+    ],
+    "answer": 1,
+    "question": "Then the ( ___ ) had an idea."
+   }
+  ]
  },
  {
   "id": "L3-019",
@@ -2854,7 +4475,91 @@
    "happy because Dale got a letter"
   ],
   "topic": "Everyday Life",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Every day, Dale ran to the ",
+    "post": ".",
+    "options": [
+     "mail",
+     "mailbox"
+    ],
+    "answer": 1,
+    "question": "Every day, Dale ran to the ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "There were ",
+    "post": " for Mom and ads for Dad.",
+    "options": [
+     "note",
+     "bills"
+    ],
+    "answer": 1,
+    "question": "There were ( ___ ) for Mom and ads for Dad."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "But there was never mail for Dale.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "But there was never mail for Dale."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "So Dale wrote a note to Grandpa.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "So Dale wrote a note to Grandpa."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "\"Why does no one ",
+    "post": " to me?\" he asked.",
+    "options": [
+     "mail",
+     "write"
+    ],
+    "answer": 1,
+    "question": "\"Why does no one ( ___ ) to me?\" he asked."
+   },
+   {
+    "type": "word",
+    "pi": 6,
+    "pre": "He drew a ",
+    "post": " of his cat and put a stamp on it.",
+    "options": [
+     "picture",
+     "mailbox"
+    ],
+    "answer": 0,
+    "question": "He drew a ( ___ ) of his cat and put a stamp on it."
+   },
+   {
+    "type": "word",
+    "pi": 7,
+    "pre": "Then he waited a whole ",
+    "post": ".",
+    "options": [
+     "envelope",
+     "week"
+    ],
+    "answer": 1,
+    "question": "Then he waited a whole ( ___ )."
+   }
+  ]
  },
  {
   "id": "L3-020",
@@ -2996,7 +4701,94 @@
    "a hill of dirt may mean a mole is below"
   ],
   "topic": "Animals",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "A ",
+    "post": " is a small animal that lives under the ground.",
+    "options": [
+     "cozy",
+     "mole"
+    ],
+    "answer": 1,
+    "question": "A ( ___ ) is a small animal that lives under the ground."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "It has soft ",
+    "post": " and tiny eyes.",
+    "options": [
+     "cozy",
+     "fur"
+    ],
+    "answer": 1,
+    "question": "It has soft ( ___ ) and tiny eyes."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "A mole cannot see well, but it can smell and feel.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "A mole cannot see well, but it can smell and feel."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "Its back paws are big and wide, like shovels.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Its back paws are big and wide, like shovels."
+   },
+   {
+    "type": "chunk",
+    "pi": 4,
+    "pre": "A mole digs long tunnels ",
+    "post": ".",
+    "options": [
+     "under the ground",
+     "on the bed",
+     "in the dirt"
+    ],
+    "answer": 2,
+    "question": "A mole digs long tunnels ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "",
+    "post": ", it hunts for worms and bugs.",
+    "options": [
+     "On the bed",
+     "In the tunnels",
+     "Under the ground"
+    ],
+    "answer": 1,
+    "question": "( ______ ), it hunts for worms and bugs."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "A mole makes a cozy nest of leaves deep ",
+    "post": ".",
+    "options": [
+     "in its home",
+     "on the bed",
+     "under the ground"
+    ],
+    "answer": 0,
+    "question": "A mole makes a cozy nest of leaves deep ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-021",
@@ -3139,7 +4931,92 @@
    "exciting because June was a real hero"
   ],
   "topic": "Fun Adventures",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "June had a blue ",
+    "post": ".",
+    "options": [
+     "cape",
+     "hero"
+    ],
+    "answer": 0,
+    "question": "June had a blue ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "When she wore it, she felt ",
+    "post": ".",
+    "options": [
+     "climb",
+     "brave"
+    ],
+    "answer": 1,
+    "question": "When she wore it, she felt ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "A kitten was not stuck up in a tree.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "A kitten was not stuck up in a tree."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "June tried to climb, but the tree was too tall.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "June tried to climb, but the tree was too tall."
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "June smiled ",
+    "post": ".",
+    "options": [
+     "under her cape",
+     "on the bed",
+     "in a tree"
+    ],
+    "answer": 0,
+    "question": "June smiled ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "She ",
+    "post": " around the yard with her arms out wide.",
+    "options": [
+     "ladder",
+     "flew"
+    ],
+    "answer": 1,
+    "question": "She ( ___ ) around the yard with her arms out wide."
+   },
+   {
+    "type": "word",
+    "pi": 6,
+    "pre": "She ran to get Dad and his ",
+    "post": ".",
+    "options": [
+     "ladder",
+     "climb"
+    ],
+    "answer": 0,
+    "question": "She ran to get Dad and his ( ___ )."
+   }
+  ]
  },
  {
   "id": "L3-022",
@@ -3282,7 +5159,94 @@
    "slow and steady wins"
   ],
   "topic": "Fun Adventures",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Luke and his ",
+    "post": " found snails by the pond.",
+    "options": [
+     "pals",
+     "steady"
+    ],
+    "answer": 0,
+    "question": "Luke and his ( ___ ) found snails by the pond."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "\"Let's have a snail ",
+    "post": "!\" said Kate.",
+    "options": [
+     "race",
+     "mud"
+    ],
+    "answer": 0,
+    "question": "\"Let's have a snail ( ___ )!\" said Kate."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "Luke named his snail Fast.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Luke named his snail Fast."
+   },
+   {
+    "type": "ox",
+    "pi": 6,
+    "s": "Kate's snail went fast, but it turned the wrong way.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Kate's snail went fast, but it turned the wrong way."
+   },
+   {
+    "type": "chunk",
+    "pi": 2,
+    "pre": "They drew a line in the mud ",
+    "post": ".",
+    "options": [
+     "under a leaf",
+     "with a stick",
+     "in a straight line"
+    ],
+    "answer": 1,
+    "question": "They drew a line in the mud ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "Gabe's snail went ",
+    "post": " and fell asleep.",
+    "options": [
+     "with a stick",
+     "by the pond",
+     "under a leaf"
+    ],
+    "answer": 2,
+    "question": "Gabe's snail went ( ______ ) and fell asleep."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "Slow went on and on ",
+    "post": ".",
+    "options": [
+     "by the pond",
+     "under a leaf",
+     "in a straight line"
+    ],
+    "answer": 2,
+    "question": "Slow went on and on ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-023",
@@ -3425,7 +5389,94 @@
    "kind because Faye shared"
   ],
   "topic": "Everyday Life",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Mom and Faye had a ",
+    "post": " sale.",
+    "options": [
+     "yard",
+     "dime"
+    ],
+    "answer": 0,
+    "question": "Mom and Faye had a ( ___ ) sale."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "They set old toys, books and ",
+    "post": " on a table.",
+    "options": [
+     "cents",
+     "plates"
+    ],
+    "answer": 1,
+    "question": "They set old toys, books and ( ___ ) on a table."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "A girl got a game for fifty cents.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "A girl got a game for fifty cents."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "Then a little boy came by with his grandpa.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Then a little boy came by with his grandpa."
+   },
+   {
+    "type": "chunk",
+    "pi": 2,
+    "pre": "Faye made a sign: TOYS ",
+    "post": "!",
+    "options": [
+     "with his grandma",
+     "at the boy",
+     "FOR SALE"
+    ],
+    "answer": 2,
+    "question": "Faye made a sign: TOYS ( ______ )!"
+   },
+   {
+    "type": "chunk",
+    "pi": 3,
+    "pre": "A man paid a dollar ",
+    "post": ".",
+    "options": [
+     "with his grandma",
+     "for a lamp",
+     "on a table"
+    ],
+    "answer": 1,
+    "question": "A man paid a dollar ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "Faye looked ",
+    "post": ".",
+    "options": [
+     "at the boy",
+     "with his grandma",
+     "for a lamp"
+    ],
+    "answer": 0,
+    "question": "Faye looked ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-024",
@@ -3568,7 +5619,91 @@
    "Jane teaches us to care for animals"
   ],
   "topic": "Biography",
-  "band": "DRA 6"
+  "band": "DRA 6",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Jane Goodall ",
+    "post": " animals when she was a little girl.",
+    "options": [
+     "loved",
+     "dreamed"
+    ],
+    "answer": 0,
+    "question": "Jane Goodall ( ___ ) animals when she was a little girl."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "When she grew up, her ",
+    "post": " came true.",
+    "options": [
+     "forest",
+     "dream"
+    ],
+    "answer": 1,
+    "question": "When she grew up, her ( ___ ) came true."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "Jane went to live in a yellow forest by a lake.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Jane went to live in a yellow forest by a lake."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "Each day, she sat still and watched the chimps.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Each day, she sat still and watched the chimps."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "She ",
+    "post": " of going to Africa to see them.",
+    "options": [
+     "dreamed",
+     "loved"
+    ],
+    "answer": 0,
+    "question": "She ( ___ ) of going to Africa to see them."
+   },
+   {
+    "type": "word",
+    "pi": 5,
+    "pre": "At first, the ",
+    "post": " ran away from her.",
+    "options": [
+     "tools",
+     "chimps"
+    ],
+    "answer": 1,
+    "question": "At first, the ( ___ ) ran away from her."
+   },
+   {
+    "type": "word",
+    "pi": 6,
+    "pre": "But Jane was ",
+    "post": ".",
+    "options": [
+     "patient",
+     "stick"
+    ],
+    "answer": 0,
+    "question": "But Jane was ( ___ )."
+   }
+  ]
  },
  {
   "id": "L3-025",
@@ -3713,7 +5848,93 @@
    "take care of your heart"
   ],
   "topic": "Health & Body",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Make a ",
+    "post": ".",
+    "options": [
+     "fist",
+     "break"
+    ],
+    "answer": 0,
+    "question": "Make a ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "It sits inside your ",
+    "post": ", a little to the left.",
+    "options": [
+     "muscle",
+     "chest"
+    ],
+    "answer": 1,
+    "question": "It sits inside your ( ___ ), a little to the left."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "Your heart is a weak muscle.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Your heart is a weak muscle."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "Your heart beats all day and all night.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Your heart beats all day and all night."
+   },
+   {
+    "type": "chunk",
+    "pi": 3,
+    "pre": "It pumps blood all ",
+    "post": ".",
+    "options": [
+     "to the left",
+     "over your body",
+     "on your chest"
+    ],
+    "answer": 1,
+    "question": "It pumps blood all ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "Put your hand ",
+    "post": ".",
+    "options": [
+     "on your chest",
+     "over your body",
+     "to the left"
+    ],
+    "answer": 0,
+    "question": "Put your hand ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Your ",
+    "post": " is about that size!",
+    "options": [
+     "heart",
+     "healthy"
+    ],
+    "answer": 0,
+    "question": "Your ( ___ ) is about that size!"
+   }
+  ]
  },
  {
   "id": "L3-026",
@@ -3859,7 +6080,93 @@
    "always wear a helmet"
   ],
   "topic": "Health & Body",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Wade got a new ",
+    "post": " for his birthday.",
+    "options": [
+     "bike",
+     "crack"
+    ],
+    "answer": 0,
+    "question": "Wade got a new ( ___ ) for his birthday."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "\"Don't forget your ",
+    "post": ",\" said Mom.",
+    "options": [
+     "bike",
+     "helmet"
+    ],
+    "answer": 1,
+    "question": "\"Don't forget your ( ___ ),\" said Mom."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "It was blue with black stripes.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "It was blue with black stripes."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "But Mom made him wear it.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "But Mom made him wear it."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "Wade rode down the lane ",
+    "post": ".",
+    "options": [
+     "to the park",
+     "on the ground",
+     "for his birthday"
+    ],
+    "answer": 0,
+    "question": "Wade rode down the lane ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "Wade flew off and landed hard ",
+    "post": ".",
+    "options": [
+     "on the ground",
+     "for his birthday",
+     "to the park"
+    ],
+    "answer": 0,
+    "question": "Wade flew off and landed hard ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "\"Helmets look ",
+    "post": ".\"",
+    "options": [
+     "silly",
+     "stripes"
+    ],
+    "answer": 0,
+    "question": "\"Helmets look ( ___ ).\""
+   }
+  ]
  },
  {
   "id": "L3-027",
@@ -4004,7 +6311,93 @@
    "many people help bring us milk"
   ],
   "topic": "Cooking & Food",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Do you like a cold glass of ",
+    "post": "?",
+    "options": [
+     "cheese",
+     "milk"
+    ],
+    "answer": 1,
+    "question": "Do you like a cold glass of ( ___ )?"
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "Milk comes from cows on a ",
+    "post": " farm.",
+    "options": [
+     "dairy",
+     "cheese"
+    ],
+    "answer": 0,
+    "question": "Milk comes from cows on a ( ___ ) farm."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "Cows eat grass and hay all day.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Cows eat grass and hay all day."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "Three times a day, the farmer milks the cows.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Three times a day, the farmer milks the cows."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "A truck takes the milk ",
+    "post": ".",
+    "options": [
+     "to a plant",
+     "on a dairy farm",
+     "in the box"
+    ],
+    "answer": 0,
+    "question": "A truck takes the milk ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "",
+    "post": ", the milk is heated to kill germs.",
+    "options": [
+     "At the plant",
+     "In the box",
+     "On a dairy farm"
+    ],
+    "answer": 0,
+    "question": "( ______ ), the milk is heated to kill germs."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "Today, most farms use ",
+    "post": " to do the milking.",
+    "options": [
+     "machines",
+     "germs"
+    ],
+    "answer": 0,
+    "question": "Today, most farms use ( ___ ) to do the milking."
+   }
+  ]
  },
  {
   "id": "L3-028",
@@ -4150,7 +6543,92 @@
    "mistakes are okay if you try again"
   ],
   "topic": "Cooking & Food",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Grandma and Paige ",
+    "post": " ripe peaches from the tree.",
+    "options": [
+     "sliced",
+     "picked"
+    ],
+    "answer": 1,
+    "question": "Grandma and Paige ( ___ ) ripe peaches from the tree."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Paige ",
+    "post": " the peaches with a safe knife.",
+    "options": [
+     "picked",
+     "sliced"
+    ],
+    "answer": 1,
+    "question": "Paige ( ___ ) the peaches with a safe knife."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "Grandpa rolled out the crust.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Grandpa rolled out the crust."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "Paige grabbed a white jar and poured it in.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Paige grabbed a white jar and poured it in."
+   },
+   {
+    "type": "chunk",
+    "pi": 12,
+    "pre": "They shared it with the neighbors ",
+    "post": ".",
+    "options": [
+     "on the street",
+     "with a safe knife",
+     "from the tree"
+    ],
+    "answer": 0,
+    "question": "They shared it with the neighbors ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "\"Now add a cup of ",
+    "post": ",\" said Grandma.",
+    "options": [
+     "sugar",
+     "crust"
+    ],
+    "answer": 0,
+    "question": "\"Now add a cup of ( ___ ),\" said Grandma."
+   },
+   {
+    "type": "word",
+    "pi": 7,
+    "pre": "\"Paige, this is ",
+    "post": "!\" she said.",
+    "options": [
+     "salt",
+     "jar"
+    ],
+    "answer": 0,
+    "question": "\"Paige, this is ( ___ )!\" she said."
+   }
+  ]
  },
  {
   "id": "L3-029",
@@ -4296,7 +6774,94 @@
    "Dale is a quiet hero"
   ],
   "topic": "Machines & Tools",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "By morning, the ",
+    "post": " were deep in white.",
+    "options": [
+     "piles",
+     "roads"
+    ],
+    "answer": 1,
+    "question": "By morning, the ( ___ ) were deep in white."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "He climbed into his big orange snow ",
+    "post": ".",
+    "options": [
+     "scrape",
+     "plow"
+    ],
+    "answer": 1,
+    "question": "He climbed into his big orange snow ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 0,
+    "s": "Snow fell all day long.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Snow fell all day long."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "But Dale was up before the sun.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "But Dale was up before the sun."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "The plow had a wide blade ",
+    "post": ".",
+    "options": [
+     "to the hospital",
+     "on the front",
+     "before the sun"
+    ],
+    "answer": 1,
+    "question": "The plow had a wide blade ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "Dale cleared the snow ",
+    "post": ".",
+    "options": [
+     "on the street waved",
+     "before the sun",
+     "from Main Street"
+    ],
+    "answer": 2,
+    "question": "Dale cleared the snow ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "An ambulance needed to get ",
+    "post": ".",
+    "options": [
+     "on the front",
+     "to the hospital",
+     "for Dale"
+    ],
+    "answer": 1,
+    "question": "An ambulance needed to get ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-030",
@@ -4442,7 +7007,93 @@
    "a great teacher can change a life"
   ],
   "topic": "Biography",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Helen Keller was ",
+    "post": " in 1880.",
+    "options": [
+     "teacher",
+     "born"
+    ],
+    "answer": 1,
+    "question": "Helen Keller was ( ___ ) in 1880."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "When she was a baby, she got very ",
+    "post": ".",
+    "options": [
+     "hear",
+     "sick"
+    ],
+    "answer": 1,
+    "question": "When she was a baby, she got very ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 7,
+    "s": "One night, Anne held Helen's hand under a water pump.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "One night, Anne held Helen's hand under a water pump."
+   },
+   {
+    "type": "ox",
+    "pi": 11,
+    "s": "That day, she learned many new words.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "That day, she learned many new words."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "Anne spelled words into Helen's hand ",
+    "post": ".",
+    "options": [
+     "into the other hand",
+     "with her fingers",
+     "under a water pump"
+    ],
+    "answer": 1,
+    "question": "Anne spelled words into Helen's hand ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "Anne spelled W-A-T-E-R ",
+    "post": ".",
+    "options": [
+     "under a water pump",
+     "into the other hand",
+     "with her fingers"
+    ],
+    "answer": 1,
+    "question": "Anne spelled W-A-T-E-R ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "After that, she could not see or ",
+    "post": ".",
+    "options": [
+     "hear",
+     "teacher"
+    ],
+    "answer": 0,
+    "question": "After that, she could not see or ( ___ )."
+   }
+  ]
  },
  {
   "id": "L3-031",
@@ -4587,7 +7238,92 @@
    "water goes around and around"
   ],
   "topic": "Seasons & Weather",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Have you ever ",
+    "post": " where rain comes from?",
+    "options": [
+     "wondered",
+     "heats"
+    ],
+    "answer": 0,
+    "question": "Have you ever ( ___ ) where rain comes from?"
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "The sun heats water in ",
+    "post": ", lakes and rivers.",
+    "options": [
+     "rises",
+     "seas"
+    ],
+    "answer": 1,
+    "question": "The sun heats water in ( ___ ), lakes and rivers."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "It starts with the sun.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "It starts with the sun."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "The cold water turns into a gas called water vapor.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "The cold water turns into a gas called water vapor."
+   },
+   {
+    "type": "chunk",
+    "pi": 4,
+    "pre": "You cannot see it, but it rises up ",
+    "post": ".",
+    "options": [
+     "in the box",
+     "with the sun",
+     "into the sky"
+    ],
+    "answer": 2,
+    "question": "You cannot see it, but it rises up ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 6,
+    "pre": "The ",
+    "post": " cools and turns into tiny drops of water.",
+    "options": [
+     "heavy",
+     "vapor"
+    ],
+    "answer": 1,
+    "question": "The ( ___ ) cools and turns into tiny drops of water."
+   },
+   {
+    "type": "word",
+    "pi": 7,
+    "pre": "Lots of tiny ",
+    "post": " make a cloud.",
+    "options": [
+     "drops",
+     "heats"
+    ],
+    "answer": 0,
+    "question": "Lots of tiny ( ___ ) make a cloud."
+   }
+  ]
  },
  {
   "id": "L3-032",
@@ -4732,7 +7468,93 @@
    "snakes are amazing, but never pick one up"
   ],
   "topic": "Animals",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "",
+    "post": " are long animals with no legs.",
+    "options": [
+     "Snakes",
+     "Scales"
+    ],
+    "answer": 0,
+    "question": "( ___ ) are long animals with no legs."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "A snake's ",
+    "post": " is covered with dry scales.",
+    "options": [
+     "swallow",
+     "skin"
+    ],
+    "answer": 1,
+    "question": "A snake's ( ___ ) is covered with dry scales."
+   },
+   {
+    "type": "ox",
+    "pi": 7,
+    "s": "As a snake grows, it gets too big for its skin.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "As a snake grows, it gets too big for its skin."
+   },
+   {
+    "type": "ox",
+    "pi": 8,
+    "s": "It wiggles out of the new skin and leaves it behind.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "It wiggles out of the new skin and leaves it behind."
+   },
+   {
+    "type": "chunk",
+    "pi": 3,
+    "pre": "Snakes smell ",
+    "post": "!",
+    "options": [
+     "in the sun",
+     "with their tongues",
+     "for its skin"
+    ],
+    "answer": 1,
+    "question": "Snakes smell ( ______ )!"
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "Snakes like to rest on warm rocks ",
+    "post": ".",
+    "options": [
+     "for its skin",
+     "with their tongues",
+     "in the sun"
+    ],
+    "answer": 2,
+    "question": "Snakes like to rest on warm rocks ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "They move by ",
+    "post": " their bodies from side to side.",
+    "options": [
+     "bending",
+     "whole"
+    ],
+    "answer": 0,
+    "question": "They move by ( ___ ) their bodies from side to side."
+   }
+  ]
  },
  {
   "id": "L3-033",
@@ -4877,7 +7699,94 @@
    "funny and clever"
   ],
   "topic": "Animals",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Gabe the ",
+    "post": " lived on a farm.",
+    "options": [
+     "goat",
+     "line"
+    ],
+    "answer": 0,
+    "question": "Gabe the ( ___ ) lived on a farm."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "He ate the ",
+    "post": ".",
+    "options": [
+     "hay",
+     "letter"
+    ],
+    "answer": 0,
+    "question": "He ate the ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "He ate and ate all day.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "He ate and ate all day."
+   },
+   {
+    "type": "ox",
+    "pi": 7,
+    "s": "The next day, the farm was empty of tall weeds.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "The next day, the farm was empty of tall weeds."
+   },
+   {
+    "type": "chunk",
+    "pi": 3,
+    "pre": "Then he ate the shirts hanging ",
+    "post": "!",
+    "options": [
+     "on the line",
+     "from the mailbox",
+     "to the weedy field"
+    ],
+    "answer": 0,
+    "question": "Then he ate the shirts hanging ( ______ )!"
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "He even ate a letter ",
+    "post": ".",
+    "options": [
+     "from the mailbox",
+     "on the line",
+     "to the weedy field"
+    ],
+    "answer": 0,
+    "question": "He even ate a letter ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "He led Gabe ",
+    "post": ".",
+    "options": [
+     "on the line",
+     "to the weedy field",
+     "from the mailbox"
+    ],
+    "answer": 1,
+    "question": "He led Gabe ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-034",
@@ -5022,7 +7931,92 @@
    "cranes make big jobs safer"
   ],
   "topic": "Machines & Tools",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Look up at a ",
+    "post": " site.",
+    "options": [
+     "port",
+     "building"
+    ],
+    "answer": 1,
+    "question": "Look up at a ( ___ ) site."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "A ",
+    "post": " is a machine that lifts heavy things.",
+    "options": [
+     "crane",
+     "safer"
+    ],
+    "answer": 0,
+    "question": "A ( ___ ) is a machine that lifts heavy things."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "A crane has a long arm called a jib.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "A crane has a long arm called a jib."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "A weak cable hangs from the jib.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "A weak cable hangs from the jib."
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "",
+    "post": ", cranes lift boxes off huge ships.",
+    "options": [
+     "From the jib",
+     "In the box",
+     "At the port"
+    ],
+    "answer": 2,
+    "question": "( ______ ), cranes lift boxes off huge ships."
+   },
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Do you see a tall ",
+    "post": "?",
+    "options": [
+     "safer",
+     "crane"
+    ],
+    "answer": 1,
+    "question": "Do you see a tall ( ___ )?"
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "It can lift ",
+    "post": " beams that no person could move.",
+    "options": [
+     "steel",
+     "cab"
+    ],
+    "answer": 0,
+    "question": "It can lift ( ___ ) beams that no person could move."
+   }
+  ]
  },
  {
   "id": "L3-035",
@@ -5168,7 +8162,93 @@
    "fun because Jane stayed calm"
   ],
   "topic": "Fun Adventures",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "It was the fall ",
+    "post": " at Mapleton Farm.",
+    "options": [
+     "corn",
+     "fair"
+    ],
+    "answer": 1,
+    "question": "It was the fall ( ___ ) at Mapleton Farm."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "Jane and her friend Gabi ran into the corn ",
+    "post": ".",
+    "options": [
+     "path",
+     "maze"
+    ],
+    "answer": 1,
+    "question": "Jane and her friend Gabi ran into the corn ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "The corn was not taller than their heads.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "The corn was not taller than their heads."
+   },
+   {
+    "type": "ox",
+    "pi": 6,
+    "s": "She could see a scarecrow on a pole.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "She could see a scarecrow on a pole."
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "They walked and walked, keeping ",
+    "post": ".",
+    "options": [
+     "to the right",
+     "by the hay rides",
+     "at Mapleton Farm"
+    ],
+    "answer": 0,
+    "question": "They walked and walked, keeping ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 11,
+    "pre": "At last, they came out ",
+    "post": "!",
+    "options": [
+     "on a pole",
+     "by the hay rides",
+     "at Mapleton Farm"
+    ],
+    "answer": 1,
+    "question": "At last, they came out ( ______ )!"
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "Every ",
+    "post": " looked the same.",
+    "options": [
+     "path",
+     "voice"
+    ],
+    "answer": 0,
+    "question": "Every ( ___ ) looked the same."
+   }
+  ]
  },
  {
   "id": "L3-036",
@@ -5314,7 +8394,92 @@
    "smart because Jake followed the rule"
   ],
   "topic": "School & Friends",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Jake's class took a bus to the ",
+    "post": ".",
+    "options": [
+     "museum",
+     "dinosaur"
+    ],
+    "answer": 0,
+    "question": "Jake's class took a bus to the ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Jake's ",
+    "post": " was Wade.",
+    "options": [
+     "buddy",
+     "museum"
+    ],
+    "answer": 0,
+    "question": "Jake's ( ___ ) was Wade."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "Jake gazed up at its short tail and sharp teeth.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Jake gazed up at its short tail and sharp teeth."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "When he turned around, his class was gone!",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "When he turned around, his class was gone!"
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "Jake went ",
+    "post": " and told the guard his name.",
+    "options": [
+     "to the desk",
+     "in the box",
+     "at its long tail"
+    ],
+    "answer": 0,
+    "question": "Jake went ( ______ ) and told the guard his name."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "\"Stay with your ",
+    "post": ",\" said Mrs. Hale.",
+    "options": [
+     "museum",
+     "buddy"
+    ],
+    "answer": 1,
+    "question": "\"Stay with your ( ___ ),\" said Mrs. Hale."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "First, they saw the ",
+    "post": " bones of a dinosaur.",
+    "options": [
+     "desk",
+     "huge"
+    ],
+    "answer": 1,
+    "question": "First, they saw the ( ___ ) bones of a dinosaur."
+   }
+  ]
  },
  {
   "id": "L3-037",
@@ -5461,7 +8626,92 @@
    "hopeful because spring always comes"
   ],
   "topic": "Seasons & Weather",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "There was a big ",
+    "post": " tree outside Daisy's window.",
+    "options": [
+     "bare",
+     "maple"
+    ],
+    "answer": 1,
+    "question": "There was a big ( ___ ) tree outside Daisy's window."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "In ",
+    "post": ", its leaves turned red and gold.",
+    "options": [
+     "maple",
+     "fall"
+    ],
+    "answer": 1,
+    "question": "In ( ___ ), its leaves turned red and gold."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "Soon, just one leaf was left on the tree.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Soon, just one leaf was left on the tree."
+   },
+   {
+    "type": "ox",
+    "pi": 7,
+    "s": "Then one gray night, the leaf was gone.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Then one gray night, the leaf was gone."
+   },
+   {
+    "type": "chunk",
+    "pi": 12,
+    "pre": "Daisy saw tiny green buds ",
+    "post": "!",
+    "options": [
+     "in the box",
+     "on every branch",
+     "at the park"
+    ],
+    "answer": 1,
+    "question": "Daisy saw tiny green buds ( ______ )!"
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Then, one by one, they began to ",
+    "post": ".",
+    "options": [
+     "maple",
+     "drop"
+    ],
+    "answer": 1,
+    "question": "Then, one by one, they began to ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 8,
+    "pre": "The tree looked ",
+    "post": " and cold.",
+    "options": [
+     "bare",
+     "left"
+    ],
+    "answer": 0,
+    "question": "The tree looked ( ___ ) and cold."
+   }
+  ]
  },
  {
   "id": "L3-038",
@@ -5607,7 +8857,94 @@
    "good because Kate kept trying"
   ],
   "topic": "School & Friends",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "The ",
+    "post": " fair was in one week.",
+    "options": [
+     "vinegar",
+     "science"
+    ],
+    "answer": 1,
+    "question": "The ( ___ ) fair was in one week."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "Kate wanted to make a ",
+    "post": ".",
+    "options": [
+     "volcano",
+     "cone"
+    ],
+    "answer": 0,
+    "question": "Kate wanted to make a ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "She shaped clay into a short cone with a hole on top.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "She shaped clay into a short cone with a hole on top."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "She painted it brown and gray.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "She painted it brown and gray."
+   },
+   {
+    "type": "chunk",
+    "pi": 4,
+    "pre": "Then she tried it out ",
+    "post": ".",
+    "options": [
+     "on her volcano",
+     "in the hole",
+     "at home"
+    ],
+    "answer": 2,
+    "question": "Then she tried it out ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "She put baking soda ",
+    "post": " and added a drop of vinegar.",
+    "options": [
+     "in the hole",
+     "at home",
+     "on her volcano"
+    ],
+    "answer": 0,
+    "question": "She put baking soda ( ______ ) and added a drop of vinegar."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "Kate poured ",
+    "post": ".",
+    "options": [
+     "at home",
+     "on her volcano",
+     "in a whole cup"
+    ],
+    "answer": 2,
+    "question": "Kate poured ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-039",
@@ -5753,7 +9090,94 @@
    "warm and bright"
   ],
   "topic": "World & Culture",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "Today is Diwali, the ",
+    "post": " of lights!",
+    "options": [
+     "festival",
+     "sand"
+    ],
+    "answer": 0,
+    "question": "Today is Diwali, the ( ___ ) of lights!"
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "Then she and Mom made a ",
+    "post": " by the front door.",
+    "options": [
+     "rangoli",
+     "pattern"
+    ],
+    "answer": 0,
+    "question": "Then she and Mom made a ( ___ ) by the front door."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "In the morning, Rani helped clean the whole house.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "In the morning, Rani helped clean the whole house."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "Grandpa made sweets with milk, nuts and sugar.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Grandpa made sweets with milk, nuts and sugar."
+   },
+   {
+    "type": "chunk",
+    "pi": 0,
+    "pre": "Rani lives ",
+    "post": ".",
+    "options": [
+     "in India",
+     "by the front door",
+     "with a boom"
+    ],
+    "answer": 0,
+    "question": "Rani lives ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "She placed them ",
+    "post": " and by the windows.",
+    "options": [
+     "on the steps",
+     "in India",
+     "with a boom"
+    ],
+    "answer": 0,
+    "question": "She placed them ( ______ ) and by the windows."
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "Rani gave sweets ",
+    "post": ".",
+    "options": [
+     "with a boom",
+     "to the neighbors",
+     "by the windows"
+    ],
+    "answer": 1,
+    "question": "Rani gave sweets ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-040",
@@ -5898,7 +9322,93 @@
    "never give up on your dream"
   ],
   "topic": "Biography",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Wilbur and Orville Wright were ",
+    "post": ".",
+    "options": [
+     "brothers",
+     "gliders"
+    ],
+    "answer": 0,
+    "question": "Wilbur and Orville Wright were ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "It was made of paper, sticks and a ",
+    "post": " band.",
+    "options": [
+     "flight",
+     "rubber"
+    ],
+    "answer": 1,
+    "question": "It was made of paper, sticks and a ( ___ ) band."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "When they were boys, their mom gave them a toy that could fly.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "When they were boys, their mom gave them a toy that could fly."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "Then they made a new one!",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Then they made a new one!"
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "At last, they built a plane ",
+    "post": ".",
+    "options": [
+     "on the bed",
+     "in the world",
+     "with a motor"
+    ],
+    "answer": 2,
+    "question": "At last, they built a plane ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 11,
+    "pre": "It was the first plane flight ",
+    "post": "!",
+    "options": [
+     "on the bed",
+     "in the world",
+     "with a motor"
+    ],
+    "answer": 1,
+    "question": "It was the first plane flight ( ______ )!"
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "The boys played with it until it ",
+    "post": ".",
+    "options": [
+     "broke",
+     "shop"
+    ],
+    "answer": 0,
+    "question": "The boys played with it until it ( ___ )."
+   }
+  ]
  },
  {
   "id": "L3-041",
@@ -6044,7 +9554,94 @@
    "smart because Theo got help"
   ],
   "topic": "Animals",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Theo and his mom went to the park to ",
+    "post": " the ducks.",
+    "options": [
+     "scooped",
+     "feed"
+    ],
+    "answer": 1,
+    "question": "Theo and his mom went to the park to ( ___ ) the ducks."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Then Theo heard loud ",
+    "post": ".",
+    "options": [
+     "ducklings",
+     "quacks"
+    ],
+    "answer": 1,
+    "question": "Then Theo heard loud ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "A mother duck swam by with five little ducklings.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "A mother duck swam by with five little ducklings."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "The mother hen was flapping her wings by the drain.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "The mother hen was flapping her wings by the drain."
+   },
+   {
+    "type": "chunk",
+    "pi": 4,
+    "pre": "One duckling was stuck ",
+    "post": "!",
+    "options": [
+     "with a long net",
+     "in the grate",
+     "to its mother"
+    ],
+    "answer": 1,
+    "question": "One duckling was stuck ( ______ )!"
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "The ranger came ",
+    "post": ".",
+    "options": [
+     "by the drain",
+     "with a long net",
+     "to its mother"
+    ],
+    "answer": 1,
+    "question": "The ranger came ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 11,
+    "pre": "It paddled back ",
+    "post": ".",
+    "options": [
+     "to its mother",
+     "by the drain",
+     "in the grate"
+    ],
+    "answer": 0,
+    "question": "It paddled back ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-042",
@@ -6192,7 +9789,93 @@
    "sweet because the twins cared"
   ],
   "topic": "Family and Me",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Hope had ",
+    "post": " brothers, Luke and Leo.",
+    "options": [
+     "loud",
+     "twin"
+    ],
+    "answer": 1,
+    "question": "Hope had ( ___ ) brothers, Luke and Leo."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "They looked the same and ",
+    "post": " the same.",
+    "options": [
+     "creaked",
+     "acted"
+    ],
+    "answer": 1,
+    "question": "They looked the same and ( ___ ) the same."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "They were always quiet and messy.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "They were always quiet and messy."
+   },
+   {
+    "type": "ox",
+    "pi": 6,
+    "s": "Then one day, Hope got sick with a fever.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Then one day, Hope got sick with a fever."
+   },
+   {
+    "type": "chunk",
+    "pi": 4,
+    "pre": "They even put a frog ",
+    "post": "!",
+    "options": [
+     "in her backpack",
+     "with a fever",
+     "on the bed"
+    ],
+    "answer": 0,
+    "question": "They even put a frog ( ______ )!"
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "She had to stay ",
+    "post": ".",
+    "options": [
+     "on the bed",
+     "with a fever",
+     "in bed all day"
+    ],
+    "answer": 2,
+    "question": "She had to stay ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "They hid her shoes and used her ",
+    "post": ".",
+    "options": [
+     "paints",
+     "card"
+    ],
+    "answer": 0,
+    "question": "They hid her shoes and used her ( ___ )."
+   }
+  ]
  },
  {
   "id": "L3-043",
@@ -6340,7 +10023,96 @@
    "clever because Jade thought it through"
   ],
   "topic": "Everyday Life",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "\"Where are my ",
+    "post": "?\" Mom cried.",
+    "options": [
+     "keys",
+     "pillows"
+    ],
+    "answer": 0,
+    "question": "\"Where are my ( ___ )?\" Mom cried."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "\"I will be late for ",
+    "post": "!\"",
+    "options": [
+     "work",
+     "detective"
+    ],
+    "answer": 0,
+    "question": "\"I will be late for ( ___ )!\""
+   },
+   {
+    "type": "ox",
+    "pi": 13,
+    "s": "Mom laughed and gave Jade a big hug.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Mom laughed and gave Jade a big hug."
+   },
+   {
+    "type": "chunk",
+    "pi": 2,
+    "pre": "Jade put ",
+    "post": ".",
+    "options": [
+     "on her detective hat",
+     "by her cup",
+     "under the pillows"
+    ],
+    "answer": 0,
+    "question": "Jade put ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "They looked ",
+    "post": ".",
+    "options": [
+     "in the cat's bed",
+     "under the pillows",
+     "on her detective hat"
+    ],
+    "answer": 1,
+    "question": "They looked ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "They looked ",
+    "post": " and in the cat's bed.",
+    "options": [
+     "by the cat's dish",
+     "under the pillows",
+     "on her detective hat"
+    ],
+    "answer": 0,
+    "question": "They looked ( ______ ) and in the cat's bed."
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "They looked on the table ",
+    "post": ".",
+    "options": [
+     "on her detective hat",
+     "in the cat's bed",
+     "by her cup"
+    ],
+    "answer": 2,
+    "question": "They looked on the table ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-044",
@@ -6486,7 +10258,93 @@
    "every home fits its place"
   ],
   "topic": "World & Culture",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "But ",
+    "post": " are not all the same.",
+    "options": [
+     "bricks",
+     "homes"
+    ],
+    "answer": 1,
+    "question": "But ( ___ ) are not all the same."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "People build homes to ",
+    "post": " the weather and the land.",
+    "options": [
+     "fit",
+     "blocks"
+    ],
+    "answer": 0,
+    "question": "People build homes to ( ___ ) the weather and the land."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "Long ago in the far north, people made igloos.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Long ago in the far north, people made igloos."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "An igloo is not made of blocks of snow and ice.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "An igloo is not made of blocks of snow and ice."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "",
+    "post": ", homes stand on tall poles.",
+    "options": [
+     "On the bed",
+     "In some wet places",
+     "At the park"
+    ],
+    "answer": 1,
+    "question": "( ______ ), homes stand on tall poles."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "",
+    "post": ", some people live in gers.",
+    "options": [
+     "On the bed",
+     "In Mongolia",
+     "At the park"
+    ],
+    "answer": 1,
+    "question": "( ______ ), some people live in gers."
+   },
+   {
+    "type": "word",
+    "pi": 6,
+    "pre": "The ",
+    "post": " keep them safe from floods.",
+    "options": [
+     "poles",
+     "bricks"
+    ],
+    "answer": 0,
+    "question": "The ( ___ ) keep them safe from floods."
+   }
+  ]
  },
  {
   "id": "L3-045",
@@ -6633,7 +10491,94 @@
    "fun and a little scary"
   ],
   "topic": "Family and Me",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Jay and Dad went ",
+    "post": " by a lake.",
+    "options": [
+     "camping",
+     "flashlight"
+    ],
+    "answer": 0,
+    "question": "Jay and Dad went ( ___ ) by a lake."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "It was Jay's first time in a ",
+    "post": ".",
+    "options": [
+     "tent",
+     "gooey"
+    ],
+    "answer": 0,
+    "question": "It was Jay's first time in a ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "They packed sleeping bags, food and a small flashlight.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "They packed sleeping bags, food and a small flashlight."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "Setting up the tent was hard.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Setting up the tent was hard."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "They cooked hot dogs ",
+    "post": ".",
+    "options": [
+     "by a lake",
+     "over the fire",
+     "into the tent"
+    ],
+    "answer": 1,
+    "question": "They cooked hot dogs ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "When it got dark, they crawled ",
+    "post": ".",
+    "options": [
+     "over the fire",
+     "at the stars",
+     "into the tent"
+    ],
+    "answer": 2,
+    "question": "When it got dark, they crawled ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 13,
+    "pre": "Then he gazed up ",
+    "post": " and fell asleep.",
+    "options": [
+     "at the stars",
+     "in a tent",
+     "over the fire"
+    ],
+    "answer": 0,
+    "question": "Then he gazed up ( ______ ) and fell asleep."
+   }
+  ]
  },
  {
   "id": "L3-046",
@@ -6778,7 +10723,94 @@
    "many people help mail travel"
   ],
   "topic": "Everyday Life",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "You write a note and put it in an ",
+    "post": ".",
+    "options": [
+     "envelope",
+     "carrier"
+    ],
+    "answer": 0,
+    "question": "You write a note and put it in an ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "You write the address on the front and add a ",
+    "post": ".",
+    "options": [
+     "carrier",
+     "stamp"
+    ],
+    "answer": 1,
+    "question": "You write the address on the front and add a ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 8,
+    "s": "At the last post office, it is not sorted again.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "At the last post office, it is not sorted again."
+   },
+   {
+    "type": "ox",
+    "pi": 10,
+    "s": "The carrier walks or drives it to the right home.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "The carrier walks or drives it to the right home."
+   },
+   {
+    "type": "chunk",
+    "pi": 2,
+    "pre": "Then you drop it ",
+    "post": ".",
+    "options": [
+     "on a plane",
+     "in a mailbox",
+     "at the post office"
+    ],
+    "answer": 1,
+    "question": "Then you drop it ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 3,
+    "pre": "A mail carrier picks it up and takes it ",
+    "post": ".",
+    "options": [
+     "in an envelope",
+     "to the post office",
+     "on a plane"
+    ],
+    "answer": 1,
+    "question": "A mail carrier picks it up and takes it ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 4,
+    "pre": "",
+    "post": ", machines read the address.",
+    "options": [
+     "In an envelope",
+     "At the post office",
+     "On the front"
+    ],
+    "answer": 1,
+    "question": "( ______ ), machines read the address."
+   }
+  ]
  },
  {
   "id": "L3-047",
@@ -6924,7 +10956,92 @@
    "fun and surprising"
   ],
   "topic": "Fun Adventures",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Dave and his ",
+    "post": " Rose found an old map in the attic.",
+    "options": [
+     "wall",
+     "cousin"
+    ],
+    "answer": 1,
+    "question": "Dave and his ( ___ ) Rose found an old map in the attic."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "It had a big X and some ",
+    "post": ".",
+    "options": [
+     "marbles",
+     "arrows"
+    ],
+    "answer": 1,
+    "question": "It had a big X and some ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "They followed the first arrow to the small pine tree.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "They followed the first arrow to the small pine tree."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "Then they took ten steps to the stone wall.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Then they took ten steps to the stone wall."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "They dug under it ",
+    "post": ".",
+    "options": [
+     "with a shovel",
+     "to the stone wall",
+     "in the attic"
+    ],
+    "answer": 0,
+    "question": "They dug under it ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "\"It's a ",
+    "post": " map!\" said Rose.",
+    "options": [
+     "treasure",
+     "attic"
+    ],
+    "answer": 0,
+    "question": "\"It's a ( ___ ) map!\" said Rose."
+   },
+   {
+    "type": "word",
+    "pi": 8,
+    "pre": "The ",
+    "post": " hit a tin box.",
+    "options": [
+     "shovel",
+     "cousin"
+    ],
+    "answer": 0,
+    "question": "The ( ___ ) hit a tin box."
+   }
+  ]
  },
  {
   "id": "L3-048",
@@ -7071,7 +11188,92 @@
    "gentle can be stronger than rough"
   ],
   "topic": "Classic Tales",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "The Wind and the Sun liked to ",
+    "post": ".",
+    "options": [
+     "blew",
+     "brag"
+    ],
+    "answer": 1,
+    "question": "The Wind and the Sun liked to ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "\"No, I am ",
+    "post": ",\" said the Sun.",
+    "options": [
+     "tight",
+     "stronger"
+    ],
+    "answer": 1,
+    "question": "\"No, I am ( ___ ),\" said the Sun."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "Then they saw a man on the road in a long coat.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Then they saw a man on the road in a long coat."
+   },
+   {
+    "type": "ox",
+    "pi": 10,
+    "s": "Then the Moon came out and shone warm and bright.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Then the Moon came out and shone warm and bright."
+   },
+   {
+    "type": "chunk",
+    "pi": 12,
+    "pre": "He took off his coat and sat ",
+    "post": ".",
+    "options": [
+     "in the shade",
+     "on the bed",
+     "at the park"
+    ],
+    "answer": 0,
+    "question": "He took off his coat and sat ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "\"I am ",
+    "post": " than you,\" said the Wind.",
+    "options": [
+     "stronger",
+     "tight"
+    ],
+    "answer": 0,
+    "question": "\"I am ( ___ ) than you,\" said the Wind."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "\"Let's see who can take off his ",
+    "post": ",\" said the Sun.",
+    "options": [
+     "coat",
+     "tight"
+    ],
+    "answer": 0,
+    "question": "\"Let's see who can take off his ( ___ ),\" said the Sun."
+   }
+  ]
  },
  {
   "id": "L3-049",
@@ -7218,7 +11420,93 @@
    "do not trust someone sly"
   ],
   "topic": "Classic Tales",
-  "band": "DRA 8"
+  "band": "DRA 8",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "An old woman ",
+    "post": " a gingerbread man.",
+    "options": [
+     "trusted",
+     "baked"
+    ],
+    "answer": 1,
+    "question": "An old woman ( ___ ) a gingerbread man."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "She gave him ",
+    "post": " eyes and a candy smile.",
+    "options": [
+     "catch",
+     "raisin"
+    ],
+    "answer": 1,
+    "question": "She gave him ( ___ ) eyes and a candy smile."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "The new woman ran after him, but he was too fast.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "The new woman ran after him, but he was too fast."
+   },
+   {
+    "type": "ox",
+    "pi": 6,
+    "s": "A pig ran after him, too.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "A pig ran after him, too."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "Then he came ",
+    "post": ".",
+    "options": [
+     "in the box",
+     "onto the nose",
+     "to a wide river"
+    ],
+    "answer": 2,
+    "question": "Then he came ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 11,
+    "pre": "The Gingerbread Man hopped up ",
+    "post": ".",
+    "options": [
+     "to a wide river",
+     "in the box",
+     "onto the nose"
+    ],
+    "answer": 2,
+    "question": "The Gingerbread Man hopped up ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "When she opened the ",
+    "post": ", he jumped out and ran!",
+    "options": [
+     "gingerbread",
+     "oven"
+    ],
+    "answer": 1,
+    "question": "When she opened the ( ___ ), he jumped out and ran!"
+   }
+  ]
  },
  {
   "id": "L3-050",
@@ -7366,7 +11654,94 @@
    "exciting and a little scary"
   ],
   "topic": "Fun Adventures",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "While Mom and Dad set up lunch, the kids ",
+    "post": " the rocks.",
+    "options": [
+     "whispered",
+     "explored"
+    ],
+    "answer": 1,
+    "question": "While Mom and Dad set up lunch, the kids ( ___ ) the rocks."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Behind a big gray ",
+    "post": ", Mae spotted a dark hole.",
+    "options": [
+     "damp",
+     "boulder"
+    ],
+    "answer": 1,
+    "question": "Behind a big gray ( ___ ), Mae spotted a dark hole."
+   },
+   {
+    "type": "ox",
+    "pi": 0,
+    "s": "Jake and his brother Mae were on a beach trip with their parents.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Jake and his brother Mae were on a beach trip with their parents."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "The air was cool and damp.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "The air was cool and damp."
+   },
+   {
+    "type": "chunk",
+    "pi": 4,
+    "pre": "Jake took his flashlight ",
+    "post": ".",
+    "options": [
+     "from his backpack",
+     "to the beach",
+     "around his feet"
+    ],
+    "answer": 0,
+    "question": "Jake took his flashlight ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "Drip, drip went the water ",
+    "post": ".",
+    "options": [
+     "around his feet",
+     "from the ceiling",
+     "to the beach"
+    ],
+    "answer": 1,
+    "question": "Drip, drip went the water ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "Jake shined the light ",
+    "post": ".",
+    "options": [
+     "from the ceiling",
+     "on the walls",
+     "with their parents"
+    ],
+    "answer": 1,
+    "question": "Jake shined the light ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-051",
@@ -7515,7 +11890,94 @@
    "funny and clever"
   ],
   "topic": "School & Friends",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Every day, part of Trey's lunch went ",
+    "post": ".",
+    "options": [
+     "peanuts",
+     "missing"
+    ],
+    "answer": 1,
+    "question": "Every day, part of Trey's lunch went ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "\"Who is taking my lunch?\" Trey said with a ",
+    "post": ".",
+    "options": [
+     "frown",
+     "windowsill"
+    ],
+    "answer": 0,
+    "question": "\"Who is taking my lunch?\" Trey said with a ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "On Monday, his grapes were gone.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "On Monday, his grapes were gone."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "On Tuesday, half his sandwich was not gone.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "On Tuesday, half his sandwich was not gone."
+   },
+   {
+    "type": "chunk",
+    "pi": 3,
+    "pre": "",
+    "post": ", someone nibbled his cheese crackers.",
+    "options": [
+     "Around the classroom",
+     "At the open window",
+     "On Wednesday"
+    ],
+    "answer": 2,
+    "question": "( ______ ), someone nibbled his cheese crackers."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "They looked for clues ",
+    "post": ".",
+    "options": [
+     "around the classroom",
+     "at the open window",
+     "on Monday"
+    ],
+    "answer": 0,
+    "question": "They looked for clues ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "Mia found crumbs ",
+    "post": ".",
+    "options": [
+     "at the open window",
+     "on the windowsill",
+     "around the classroom"
+    ],
+    "answer": 1,
+    "question": "Mia found crumbs ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-052",
@@ -7663,7 +12125,93 @@
    "their long trip is amazing"
   ],
   "topic": "Animals",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "",
+    "post": " are orange and black butterflies.",
+    "options": [
+     "Chrysalis",
+     "Monarchs"
+    ],
+    "answer": 1,
+    "question": "( ___ ) are orange and black butterflies."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "They lay eggs on ",
+    "post": " plants.",
+    "options": [
+     "striped",
+     "milkweed"
+    ],
+    "answer": 1,
+    "question": "They lay eggs on ( ___ ) plants."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "They have a very short trip to make each year.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "They have a very short trip to make each year."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "In summer, monarchs live in Canada and the United States.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "In summer, monarchs live in Canada and the United States."
+   },
+   {
+    "type": "chunk",
+    "pi": 10,
+    "pre": "They rest in tall pine trees high ",
+    "post": ".",
+    "options": [
+     "at the park",
+     "on the way",
+     "in the mountains"
+    ],
+    "answer": 2,
+    "question": "They rest in tall pine trees high ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 13,
+    "pre": "",
+    "post": ", they lay eggs, and the trip starts over.",
+    "options": [
+     "On the way",
+     "In the mountains",
+     "In Canada"
+    ],
+    "answer": 0,
+    "question": "( ______ ), they lay eggs, and the trip starts over."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "The eggs ",
+    "post": " into striped caterpillars that eat and eat.",
+    "options": [
+     "milkweed",
+     "hatch"
+    ],
+    "answer": 1,
+    "question": "The eggs ( ___ ) into striped caterpillars that eat and eat."
+   }
+  ]
  },
  {
   "id": "L3-053",
@@ -7811,7 +12359,94 @@
    "rest helps us get well"
   ],
   "topic": "Health & Body",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Jane woke up with a ",
+    "post": " throat and a hot face.",
+    "options": [
+     "sore",
+     "blanket"
+    ],
+    "answer": 0,
+    "question": "Jane woke up with a ( ___ ) throat and a hot face."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "\"You have a ",
+    "post": ".",
+    "options": [
+     "soup",
+     "fever"
+    ],
+    "answer": 1,
+    "question": "\"You have a ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "Mom felt her head.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Mom felt her head."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "Jane stayed in bed with her hard blanket.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Jane stayed in bed with her hard blanket."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "",
+    "post": ", Dad brought her warm chicken soup.",
+    "options": [
+     "With a sore throat",
+     "In the afternoon",
+     "At lunch"
+    ],
+    "answer": 2,
+    "question": "( ______ ), Dad brought her warm chicken soup."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "It felt good ",
+    "post": ".",
+    "options": [
+     "at lunch",
+     "with her soft blanket",
+     "on her sore throat"
+    ],
+    "answer": 2,
+    "question": "It felt good ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "",
+    "post": ", Jane felt bored.",
+    "options": [
+     "With a sore throat",
+     "In the afternoon",
+     "On her sore throat"
+    ],
+    "answer": 1,
+    "question": "( ______ ), Jane felt bored."
+   }
+  ]
  },
  {
   "id": "L3-054",
@@ -7959,7 +12594,94 @@
    "good because friends helped"
   ],
   "topic": "Cooking & Food",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Our school ",
+    "post": " needed new books.",
+    "options": [
+     "shelf",
+     "library"
+    ],
+    "answer": 1,
+    "question": "Our school ( ___ ) needed new books."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "\"Let's have a bake ",
+    "post": "!\" said Mr. Day.",
+    "options": [
+     "tray",
+     "sale"
+    ],
+    "answer": 1,
+    "question": "\"Let's have a bake ( ___ )!\" said Mr. Day."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "Mae made her famous oatmeal cookies with Grandma.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Mae made her famous oatmeal cookies with Grandma."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "On the day of the sale, Mae carried her tray to the table.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "On the day of the sale, Mae carried her tray to the table."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "Then she tripped ",
+    "post": "!",
+    "options": [
+     "to the table",
+     "with Grandpa",
+     "on her lace"
+    ],
+    "answer": 2,
+    "question": "Then she tripped ( ______ )!"
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "The cookies flew off the tray and landed ",
+    "post": ".",
+    "options": [
+     "to school",
+     "with Grandpa",
+     "on the floor"
+    ],
+    "answer": 2,
+    "question": "The cookies flew off the tray and landed ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 11,
+    "pre": "They rolled the dough, baked the cookies and raced back ",
+    "post": ".",
+    "options": [
+     "with Grandpa",
+     "to school",
+     "on the floor"
+    ],
+    "answer": 1,
+    "question": "They rolled the dough, baked the cookies and raced back ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-055",
@@ -8107,7 +12829,93 @@
    "women can do brave things"
   ],
   "topic": "Biography",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "As a girl, she liked to ",
+    "post": " trees and slide down hills on a sled.",
+    "options": [
+     "ocean",
+     "climb"
+    ],
+    "answer": 1,
+    "question": "As a girl, she liked to ( ___ ) trees and slide down hills on a sled."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "She took a short ride in a ",
+    "post": ", and she knew what she wanted to do.",
+    "options": [
+     "bought",
+     "plane"
+    ],
+    "answer": 1,
+    "question": "She took a short ride in a ( ___ ), and she knew what she wanted to do."
+   },
+   {
+    "type": "ox",
+    "pi": 0,
+    "s": "Amelia Earhart was born in Kansas in 1897.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Amelia Earhart was born in Kansas in 1897."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "When she was not twenty-three, she went to an air show.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "When she was not twenty-three, she went to an air show."
+   },
+   {
+    "type": "chunk",
+    "pi": 12,
+    "pre": "Her plane shook in the wind, and ice formed ",
+    "post": ".",
+    "options": [
+     "to an air show",
+     "in Ireland",
+     "on the wings"
+    ],
+    "answer": 2,
+    "question": "Her plane shook in the wind, and ice formed ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 13,
+    "pre": "But she landed safely in a field ",
+    "post": ".",
+    "options": [
+     "on the wings",
+     "in Ireland",
+     "to an air show"
+    ],
+    "answer": 1,
+    "question": "But she landed safely in a field ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 5,
+    "pre": "Amelia worked hard and saved her money for flying ",
+    "post": ".",
+    "options": [
+     "pilots",
+     "lessons"
+    ],
+    "answer": 1,
+    "question": "Amelia worked hard and saved her money for flying ( ___ )."
+   }
+  ]
  },
  {
   "id": "L3-056",
@@ -8255,7 +13063,94 @@
    "proud of her family"
   ],
   "topic": "Family and Me",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Mae's teacher gave the class a fun ",
+    "post": ".",
+    "options": [
+     "task",
+     "poster"
+    ],
+    "answer": 0,
+    "question": "Mae's teacher gave the class a fun ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "She put her name on the ",
+    "post": ".",
+    "options": [
+     "proud",
+     "trunk"
+    ],
+    "answer": 1,
+    "question": "She put her name on the ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "Mae drew a small tree on a poster.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Mae drew a small tree on a poster."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "Then she added Mom, Dad and her baby sister on the branches.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Then she added Mom, Dad and her baby sister on the branches."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "Then he called Grandpa ",
+    "post": ".",
+    "options": [
+     "on the phone",
+     "across the sea",
+     "at school"
+    ],
+    "answer": 0,
+    "question": "Then he called Grandpa ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 13,
+    "pre": "",
+    "post": ", she told the class about her great-great-grandma.",
+    "options": [
+     "On the branches",
+     "At school",
+     "Across the sea"
+    ],
+    "answer": 1,
+    "question": "( ______ ), she told the class about her great-great-grandma."
+   },
+   {
+    "type": "chunk",
+    "pi": 14,
+    "pre": "Mae felt proud of the brave girl who came ",
+    "post": ".",
+    "options": [
+     "on the branches",
+     "across the sea",
+     "at school"
+    ],
+    "answer": 1,
+    "question": "Mae felt proud of the brave girl who came ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-057",
@@ -8404,7 +13299,93 @@
    "funny because Robo made silly mistakes"
   ],
   "topic": "Machines & Tools",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Ray loved to build things in the ",
+    "post": ".",
+    "options": [
+     "robot",
+     "garage"
+    ],
+    "answer": 1,
+    "question": "Ray loved to build things in the ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "One day, he built a ",
+    "post": " from old cans, wires and a lamp.",
+    "options": [
+     "robot",
+     "screw"
+    ],
+    "answer": 0,
+    "question": "One day, he built a ( ___ ) from old cans, wires and a lamp."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "He named it Kate.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "He named it Kate."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "Robo beeped two times and rolled away on its squeaky wheels.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Robo beeped two times and rolled away on its squeaky wheels."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "But it put a red sock in ",
+    "post": ".",
+    "options": [
+     "with the white shirts",
+     "at the wires",
+     "on its squeaky wheels"
+    ],
+    "answer": 0,
+    "question": "But it put a red sock in ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 12,
+    "pre": "He opened Robo's back and looked closely ",
+    "post": ".",
+    "options": [
+     "in the garage",
+     "with the white shirts",
+     "at the wires"
+    ],
+    "answer": 2,
+    "question": "He opened Robo's back and looked closely ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "\"Robo, please help Mom with the ",
+    "post": ",\" said Ray.",
+    "options": [
+     "chores",
+     "wires"
+    ],
+    "answer": 0,
+    "question": "\"Robo, please help Mom with the ( ___ ),\" said Ray."
+   }
+  ]
  },
  {
   "id": "L3-058",
@@ -8552,7 +13533,93 @@
    "a bike is a simple, clever machine"
   ],
   "topic": "Machines & Tools",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "A bike is a ",
+    "post": " machine that makes riding fast and fun.",
+    "options": [
+     "simple",
+     "seat"
+    ],
+    "answer": 0,
+    "question": "A bike is a ( ___ ) machine that makes riding fast and fun."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "When you push down on the ",
+    "post": ", they turn a wheel with teeth called a gear.",
+    "options": [
+     "handlebars",
+     "pedals"
+    ],
+    "answer": 1,
+    "question": "When you push down on the ( ___ ), they turn a wheel with teeth called a gear."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "As the pedals turn, the chain pulls the back wheel around.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "As the pedals turn, the chain pulls the back wheel around."
+   },
+   {
+    "type": "ox",
+    "pi": 8,
+    "s": "The brakes press on the wheels and fast them down.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "The brakes press on the wheels and fast them down."
+   },
+   {
+    "type": "chunk",
+    "pi": 1,
+    "pre": "You sit ",
+    "post": " and hold the handlebars.",
+    "options": [
+     "on the seat",
+     "around the front gear",
+     "in the box"
+    ],
+    "answer": 0,
+    "question": "You sit ( ______ ) and hold the handlebars."
+   },
+   {
+    "type": "chunk",
+    "pi": 3,
+    "pre": "A chain wraps ",
+    "post": " and a gear on the back wheel.",
+    "options": [
+     "on the seat",
+     "on the wheels",
+     "around the front gear"
+    ],
+    "answer": 2,
+    "question": "A chain wraps ( ______ ) and a gear on the back wheel."
+   },
+   {
+    "type": "word",
+    "pi": 6,
+    "pre": "You use the ",
+    "post": " to steer left and right.",
+    "options": [
+     "tires",
+     "handlebars"
+    ],
+    "answer": 1,
+    "question": "You use the ( ___ ) to steer left and right."
+   }
+  ]
  },
  {
   "id": "L3-059",
@@ -8700,7 +13767,94 @@
    "dolphins are smart and friendly"
   ],
   "topic": "Animals",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "",
+    "post": " live in the sea, but they are not fish.",
+    "options": [
+     "Clicks",
+     "Dolphins"
+    ],
+    "answer": 1,
+    "question": "( ___ ) live in the sea, but they are not fish."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Dolphins ",
+    "post": " air through a blowhole on top of their heads.",
+    "options": [
+     "breathe",
+     "echo"
+    ],
+    "answer": 0,
+    "question": "Dolphins ( ___ ) air through a blowhole on top of their heads."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "They are not mammals, like dogs, cats and people.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "They are not mammals, like dogs, cats and people."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "They swim up to the top of the water to take a breath.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "They swim up to the top of the water to take a breath."
+   },
+   {
+    "type": "chunk",
+    "pi": 4,
+    "pre": "Baby dolphins drink milk ",
+    "post": ".",
+    "options": [
+     "on the waves",
+     "in the sea",
+     "from their moms"
+    ],
+    "answer": 2,
+    "question": "Baby dolphins drink milk ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "They leap out of the water and ride ",
+    "post": ".",
+    "options": [
+     "in the sea",
+     "on the waves",
+     "from their moms"
+    ],
+    "answer": 1,
+    "question": "They leap out of the water and ride ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 14,
+    "pre": "Dolphins are some of the friendliest animals ",
+    "post": ".",
+    "options": [
+     "on the waves",
+     "in the sea",
+     "from their moms"
+    ],
+    "answer": 1,
+    "question": "Dolphins are some of the friendliest animals ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-060",
@@ -8848,7 +14002,94 @@
    "an amazing wall made by people"
   ],
   "topic": "World & Culture",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "The Great ",
+    "post": " of China is one of the longest walls in the world.",
+    "options": [
+     "Bricks",
+     "Wall"
+    ],
+    "answer": 1,
+    "question": "The Great ( ___ ) of China is one of the longest walls in the world."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "Back then, China had ",
+    "post": " to the north.",
+    "options": [
+     "signals",
+     "enemies"
+    ],
+    "answer": 1,
+    "question": "Back then, China had ( ___ ) to the north."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "It snakes over mountains, hills and deserts in the north of China.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "It snakes over mountains, hills and deserts in the north of China."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "With all its parts, it is more than twenty thousand kilometers short!",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "With all its parts, it is more than twenty thousand kilometers short!"
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "",
+    "post": ", there are tall towers.",
+    "options": [
+     "Along the wall",
+     "In the world",
+     "To the north"
+    ],
+    "answer": 0,
+    "question": "( ______ ), there are tall towers."
+   },
+   {
+    "type": "chunk",
+    "pi": 13,
+    "pre": "Instead, millions of people visit to walk ",
+    "post": ".",
+    "options": [
+     "along the top",
+     "to the north",
+     "in the world"
+    ],
+    "answer": 0,
+    "question": "Instead, millions of people visit to walk ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 14,
+    "pre": "",
+    "post": ", they can see for miles and miles.",
+    "options": [
+     "In the world",
+     "To the north",
+     "From the wall"
+    ],
+    "answer": 2,
+    "question": "( ______ ), they can see for miles and miles."
+   }
+  ]
  },
  {
   "id": "L3-061",
@@ -8996,7 +14237,92 @@
    "firefighters keep us safe"
   ],
   "topic": "Everyday Life",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "",
+    "post": " are brave people who help keep us safe.",
+    "options": [
+     "Ladders",
+     "Firefighters"
+    ],
+    "answer": 1,
+    "question": "( ___ ) are brave people who help keep us safe."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "They work at a fire ",
+    "post": ".",
+    "options": [
+     "heat",
+     "station"
+    ],
+    "answer": 1,
+    "question": "They work at a fire ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "When an alarm rings, they must get ready fast.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "When an alarm rings, they must get ready fast."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "They pull on thin coats, pants and boots that can stand the heat.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "They pull on thin coats, pants and boots that can stand the heat."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "Some wear masks and carry tanks of air ",
+    "post": ".",
+    "options": [
+     "at a fire station",
+     "on their backs",
+     "in the box"
+    ],
+    "answer": 1,
+    "question": "Some wear masks and carry tanks of air ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 7,
+    "pre": "The truck has long ",
+    "post": " that spray lots of water.",
+    "options": [
+     "hoses",
+     "tanks"
+    ],
+    "answer": 0,
+    "question": "The truck has long ( ___ ) that spray lots of water."
+   },
+   {
+    "type": "word",
+    "pi": 8,
+    "pre": "It also has tall ",
+    "post": " to reach high windows.",
+    "options": [
+     "tanks",
+     "ladders"
+    ],
+    "answer": 1,
+    "question": "It also has tall ( ___ ) to reach high windows."
+   }
+  ]
  },
  {
   "id": "L3-062",
@@ -9144,7 +14470,94 @@
    "honest is best"
   ],
   "topic": "Everyday Life",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Luke loved his ",
+    "post": " book about sharks.",
+    "options": [
+     "library",
+     "seat"
+    ],
+    "answer": 0,
+    "question": "Luke loved his ( ___ ) book about sharks."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "He read it at ",
+    "post": ", in the bath and in bed.",
+    "options": [
+     "seat",
+     "breakfast"
+    ],
+    "answer": 1,
+    "question": "He read it at ( ___ ), in the bath and in bed."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "But one night, he could not find it anywhere.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "But one night, he could not find it anywhere."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "The book was due back on Friday.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "The book was due back on Friday."
+   },
+   {
+    "type": "chunk",
+    "pi": 3,
+    "pre": "He looked ",
+    "post": " and in his backpack.",
+    "options": [
+     "under his bed",
+     "in Grandma's car",
+     "with his heart pounding"
+    ],
+    "answer": 0,
+    "question": "He looked ( ______ ) and in his backpack."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "He wanted to hide and never go ",
+    "post": ".",
+    "options": [
+     "to the library again",
+     "on Monday",
+     "with his heart pounding"
+    ],
+    "answer": 0,
+    "question": "He wanted to hide and never go ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "",
+    "post": ", Luke walked up to the desk with his heart pounding.",
+    "options": [
+     "On Friday",
+     "To the library again",
+     "Under his bed"
+    ],
+    "answer": 0,
+    "question": "( ______ ), Luke walked up to the desk with his heart pounding."
+   }
+  ]
  },
  {
   "id": "L3-063",
@@ -9292,7 +14705,94 @@
    "everyone has something special"
   ],
   "topic": "Animals",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Bo was the smallest ",
+    "post": " on Hope Farm.",
+    "options": [
+     "pony",
+     "calf"
+    ],
+    "answer": 0,
+    "question": "Bo was the smallest ( ___ ) on Hope Farm."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "Bo hung his head and went to stand by the ",
+    "post": ".",
+    "options": [
+     "gate",
+     "island"
+    ],
+    "answer": 0,
+    "question": "Bo hung his head and went to stand by the ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "The small horses liked to tease him.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "The small horses liked to tease him."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "One night, a huge storm hit the farm.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "One night, a huge storm hit the farm."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "",
+    "post": ", Farmer Jane could not find the baby calf.",
+    "options": [
+     "By the gate",
+     "In the morning",
+     "On Hope Farm"
+    ],
+    "answer": 1,
+    "question": "( ______ ), Farmer Jane could not find the baby calf."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "The calf was stuck on a little island ",
+    "post": "!",
+    "options": [
+     "in the creek",
+     "on Hope Farm",
+     "by the gate"
+    ],
+    "answer": 0,
+    "question": "The calf was stuck on a little island ( ______ )!"
+   },
+   {
+    "type": "chunk",
+    "pi": 10,
+    "pre": "Their hooves sank ",
+    "post": ".",
+    "options": [
+     "along the thin path",
+     "in the mud",
+     "by the gate"
+    ],
+    "answer": 1,
+    "question": "Their hooves sank ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-064",
@@ -9440,7 +14940,93 @@
    "the tilt of the Earth makes seasons"
   ],
   "topic": "Seasons & Weather",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "In spring, flowers ",
+    "post": ".",
+    "options": [
+     "tilt",
+     "bloom"
+    ],
+    "answer": 1,
+    "question": "In spring, flowers ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "It has to do with the ",
+    "post": " and the sun.",
+    "options": [
+     "Half",
+     "Earth"
+    ],
+    "answer": 1,
+    "question": "It has to do with the ( ___ ) and the sun."
+   },
+   {
+    "type": "ox",
+    "pi": 0,
+    "s": "In summer, it is cold.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "In summer, it is cold."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "In fall, leaves drop.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "In fall, leaves drop."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "For part of the year, our half of the Earth leans ",
+    "post": ".",
+    "options": [
+     "in the box",
+     "with the Earth",
+     "toward the sun"
+    ],
+    "answer": 2,
+    "question": "For part of the year, our half of the Earth leans ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 10,
+    "pre": "For another part of the year, our half leans away ",
+    "post": ".",
+    "options": [
+     "with the Earth",
+     "from the sun",
+     "in the box"
+    ],
+    "answer": 1,
+    "question": "For another part of the year, our half leans away ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Why do the ",
+    "post": " change?",
+    "options": [
+     "seasons",
+     "leans"
+    ],
+    "answer": 0,
+    "question": "Why do the ( ___ ) change?"
+   }
+  ]
  },
  {
   "id": "L3-065",
@@ -9588,7 +15174,94 @@
    "cozy because the family was together"
   ],
   "topic": "Seasons & Weather",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "The TV said a big ",
+    "post": " was on the way.",
+    "options": [
+     "storm",
+     "shadow"
+    ],
+    "answer": 0,
+    "question": "The TV said a big ( ___ ) was on the way."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "Mom filled ",
+    "post": " with water.",
+    "options": [
+     "jugs",
+     "flashlights"
+    ],
+    "answer": 0,
+    "question": "Mom filled ( ___ ) with water."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "Mom brought the bikes inside.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Mom brought the bikes inside."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "Luke helped find flashlights and put new batteries in them.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Luke helped find flashlights and put new batteries in them."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "Dad lit a candle and set it ",
+    "post": ".",
+    "options": [
+     "on the table",
+     "with his hands",
+     "in the morning"
+    ],
+    "answer": 0,
+    "question": "Dad lit a candle and set it ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "Then he made shadow animals on the wall ",
+    "post": ".",
+    "options": [
+     "on the way",
+     "with his hands",
+     "in the morning"
+    ],
+    "answer": 1,
+    "question": "Then he made shadow animals on the wall ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 14,
+    "pre": "",
+    "post": ", the sun was out, and they all cleaned up the yard together.",
+    "options": [
+     "On the way",
+     "With water",
+     "In the morning"
+    ],
+    "answer": 2,
+    "question": "( ______ ), the sun was out, and they all cleaned up the yard together."
+   }
+  ]
  },
  {
   "id": "L3-066",
@@ -9736,7 +15409,94 @@
    "happy because Raj made a new friend"
   ],
   "topic": "World & Culture",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "In Raj's city in India, there is a kite ",
+    "post": " every January.",
+    "options": [
+     "wound",
+     "festival"
+    ],
+    "answer": 1,
+    "question": "In Raj's city in India, there is a kite ( ___ ) every January."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "They used ",
+    "post": " sticks, bright orange paper and glue.",
+    "options": [
+     "january",
+     "thin"
+    ],
+    "answer": 1,
+    "question": "They used ( ___ ) sticks, bright orange paper and glue."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "On that day, the sky is full of kites of every color.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "On that day, the sky is full of kites of every color."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "Raj and his grandma made a kite together.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Raj and his grandma made a kite together."
+   },
+   {
+    "type": "chunk",
+    "pi": 4,
+    "pre": "Grandpa wound the string ",
+    "post": ".",
+    "options": [
+     "around a wooden spool",
+     "over the houses",
+     "on that day"
+    ],
+    "answer": 0,
+    "question": "Grandpa wound the string ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "People stood ",
+    "post": " and waving.",
+    "options": [
+     "on every roof, shouting",
+     "around a wooden spool",
+     "into the sky"
+    ],
+    "answer": 0,
+    "question": "People stood ( ______ ) and waving."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "Raj let out the string, and his kite rose high ",
+    "post": ".",
+    "options": [
+     "around a wooden spool",
+     "on every roof, shouting",
+     "into the sky"
+    ],
+    "answer": 2,
+    "question": "Raj let out the string, and his kite rose high ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-067",
@@ -9885,7 +15645,93 @@
    "bees work hard to make honey"
   ],
   "topic": "Cooking & Food",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Honey is sweet and ",
+    "post": ".",
+    "options": [
+     "nectar",
+     "sticky"
+    ],
+    "answer": 1,
+    "question": "Honey is sweet and ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "One ",
+    "post": " can have more than fifty thousand bees.",
+    "options": [
+     "hive",
+     "worker"
+    ],
+    "answer": 0,
+    "question": "One ( ___ ) can have more than fifty thousand bees."
+   },
+   {
+    "type": "ox",
+    "pi": 7,
+    "s": "When it is full, a bee flies back to the hive.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "When it is full, a bee flies back to the hive."
+   },
+   {
+    "type": "ox",
+    "pi": 11,
+    "s": "The bees fan their wings over the rooms to wet the nectar.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "The bees fan their wings over the rooms to wet the nectar."
+   },
+   {
+    "type": "chunk",
+    "pi": 2,
+    "pre": "Honey bees live together ",
+    "post": ".",
+    "options": [
+     "with a wax lid",
+     "on the bed",
+     "in a hive"
+    ],
+    "answer": 2,
+    "question": "Honey bees live together ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 13,
+    "pre": "Then they seal each room ",
+    "post": ".",
+    "options": [
+     "in a hive",
+     "to the hive",
+     "with a wax lid"
+    ],
+    "answer": 2,
+    "question": "Then they seal each room ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "",
+    "post": " bees fly from flower to flower.",
+    "options": [
+     "Hive",
+     "Worker"
+    ],
+    "answer": 1,
+    "question": "( ___ ) bees fly from flower to flower."
+   }
+  ]
  },
  {
   "id": "L3-068",
@@ -10033,7 +15879,93 @@
    "the best birthday ever"
   ],
   "topic": "Fun Adventures",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "For her ninth birthday, Daisy got a big ",
+    "post": ".",
+    "options": [
+     "lighter",
+     "surprise"
+    ],
+    "answer": 1,
+    "question": "For her ninth birthday, Daisy got a big ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "They drove to a wide ",
+    "post": " before the sun came up.",
+    "options": [
+     "field",
+     "surprise"
+    ],
+    "answer": 0,
+    "question": "They drove to a wide ( ___ ) before the sun came up."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "A huge balloon with red and yellow stripes lay on the grass.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "A huge balloon with red and yellow stripes lay on the grass."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "Small fans blew air into it, and it slowly rose up.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Small fans blew air into it, and it slowly rose up."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "Daisy and Mom climbed into a basket ",
+    "post": ".",
+    "options": [
+     "on the grass",
+     "under the balloon",
+     "for her ninth birthday"
+    ],
+    "answer": 1,
+    "question": "Daisy and Mom climbed into a basket ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 12,
+    "pre": "She could see a river winding ",
+    "post": ".",
+    "options": [
+     "under the balloon",
+     "on the grass",
+     "through the green fields"
+    ],
+    "answer": 2,
+    "question": "She could see a river winding ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "\"We are going for a ride in a hot air ",
+    "post": "!\" said Mom.",
+    "options": [
+     "balloon",
+     "pilot"
+    ],
+    "answer": 0,
+    "question": "\"We are going for a ride in a hot air ( ___ )!\" said Mom."
+   }
+  ]
  },
  {
   "id": "L3-069",
@@ -10181,7 +16113,93 @@
    "brave because Kate did it even though she was scared"
   ],
   "topic": "School & Friends",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Each kid in Mrs. Lane's class had to give a ",
+    "post": ".",
+    "options": [
+     "pretend",
+     "speech"
+    ],
+    "answer": 1,
+    "question": "Each kid in Mrs. Lane's class had to give a ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "But she was ",
+    "post": ".",
+    "options": [
+     "practiced",
+     "scared"
+    ],
+    "answer": 1,
+    "question": "But she was ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "At home, she practiced in front of the mirror.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "At home, she practiced in front of the mirror."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "Then she practiced for her cat and her baby sister.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Then she practiced for her cat and her baby sister."
+   },
+   {
+    "type": "chunk",
+    "pi": 10,
+    "pre": "She found her best friend, Faye, ",
+    "post": ".",
+    "options": [
+     "for her cat",
+     "at Faye",
+     "in the second row"
+    ],
+    "answer": 2,
+    "question": "She found her best friend, Faye, ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 12,
+    "pre": "Kate looked ",
+    "post": " and began.",
+    "options": [
+     "in the second row",
+     "for her cat",
+     "at Faye"
+    ],
+    "answer": 2,
+    "question": "Kate looked ( ______ ) and began."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "Kate ",
+    "post": " to talk about her pet snake, Ziggy.",
+    "options": [
+     "row",
+     "chose"
+    ],
+    "answer": 1,
+    "question": "Kate ( ___ ) to talk about her pet snake, Ziggy."
+   }
+  ]
  },
  {
   "id": "L3-070",
@@ -10329,7 +16347,92 @@
    "Jackie was very brave"
   ],
   "topic": "Biography",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Jackie Robinson was ",
+    "post": " in 1919.",
+    "options": [
+     "born",
+     "rude"
+    ],
+    "answer": 0,
+    "question": "Jackie Robinson was ( ___ ) in 1919."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Jackie was great at ",
+    "post": ".",
+    "options": [
+     "sports",
+     "league"
+    ],
+    "answer": 0,
+    "question": "Jackie was great at ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "He grew up in California with his dad and four brothers and sisters.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "He grew up in California with his dad and four brothers and sisters."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "He could run, jump and hit a ball far.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "He could run, jump and hit a ball far."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "In 1947, Jackie became the first Black player ",
+    "post": ".",
+    "options": [
+     "with his mom",
+     "in the major leagues",
+     "on the bed"
+    ],
+    "answer": 1,
+    "question": "In 1947, Jackie became the first Black player ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "In those days, there were ",
+    "post": " rules in baseball.",
+    "options": [
+     "team",
+     "unfair"
+    ],
+    "answer": 1,
+    "question": "In those days, there were ( ___ ) rules in baseball."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "Black players were not ",
+    "post": " to play on the big league teams.",
+    "options": [
+     "calm",
+     "allowed"
+    ],
+    "answer": 1,
+    "question": "Black players were not ( ___ ) to play on the big league teams."
+   }
+  ]
  },
  {
   "id": "L3-071",
@@ -10478,7 +16581,94 @@
    "kindness brings good things"
   ],
   "topic": "Classic Tales",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "The ",
+    "post": ", named Dale, was kind but very poor.",
+    "options": [
+     "youngest",
+     "golden"
+    ],
+    "answer": 0,
+    "question": "The ( ___ ), named Dale, was kind but very poor."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "One day, Dale went into the ",
+    "post": " to chop wood.",
+    "options": [
+     "woods",
+     "feathers"
+    ],
+    "answer": 0,
+    "question": "One day, Dale went into the ( ___ ) to chop wood."
+   },
+   {
+    "type": "ox",
+    "pi": 0,
+    "s": "Once there were four brothers.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Once there were four brothers."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "Dale had only dry bread and water, but he shared it.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Dale had only dry bread and water, but he shared it."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "Dale took the goose ",
+    "post": ".",
+    "options": [
+     "on the bed",
+     "in the line",
+     "to town"
+    ],
+    "answer": 2,
+    "question": "Dale took the goose ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "But her hand stuck ",
+    "post": "!",
+    "options": [
+     "in the line",
+     "on the bed",
+     "to the goose"
+    ],
+    "answer": 2,
+    "question": "But her hand stuck ( ______ )!"
+   },
+   {
+    "type": "chunk",
+    "pi": 11,
+    "pre": "Then a baker and a farmer got stuck ",
+    "post": ".",
+    "options": [
+     "to the goose",
+     "in the line",
+     "to town"
+    ],
+    "answer": 1,
+    "question": "Then a baker and a farmer got stuck ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-072",
@@ -10626,7 +16816,93 @@
    "water keeps us healthy"
   ],
   "topic": "Health & Body",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Did you know that more than ",
+    "post": " of your body is water?",
+    "options": [
+     "half",
+     "thirsty"
+    ],
+    "answer": 0,
+    "question": "Did you know that more than ( ___ ) of your body is water?"
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "Your blood, your muscles and even your ",
+    "post": " have water in them.",
+    "options": [
+     "bones",
+     "joints"
+    ],
+    "answer": 0,
+    "question": "Your blood, your muscles and even your ( ___ ) have water in them."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "When you get hot, you sweat.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "When you get hot, you sweat."
+   },
+   {
+    "type": "ox",
+    "pi": 6,
+    "s": "It also keeps your joints hard so you can bend and move.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "It also keeps your joints hard so you can bend and move."
+   },
+   {
+    "type": "chunk",
+    "pi": 2,
+    "pre": "Your body needs water ",
+    "post": ".",
+    "options": [
+     "on the bed",
+     "in the box",
+     "to work well"
+    ],
+    "answer": 2,
+    "question": "Your body needs water ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "Every day, you lose water when you sweat, breathe and go ",
+    "post": ".",
+    "options": [
+     "on the bed",
+     "to the bathroom",
+     "in the box"
+    ],
+    "answer": 1,
+    "question": "Every day, you lose water when you sweat, breathe and go ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "As the ",
+    "post": " dries on your skin, it cools you down.",
+    "options": [
+     "bottle",
+     "sweat"
+    ],
+    "answer": 1,
+    "question": "As the ( ___ ) dries on your skin, it cools you down."
+   }
+  ]
  },
  {
   "id": "L3-073",
@@ -10775,7 +17051,94 @@
    "sweet because Jake learned to share"
   ],
   "topic": "Family and Me",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Jake would have to ",
+    "post": " a room with his little brother, Ben.",
+    "options": [
+     "album",
+     "share"
+    ],
+    "answer": 1,
+    "question": "Jake would have to ( ___ ) a room with his little brother, Ben."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "\"That's not ",
+    "post": "!\" Jake said, and he stomped up the stairs.",
+    "options": [
+     "fair",
+     "rise"
+    ],
+    "answer": 0,
+    "question": "\"That's not ( ___ )!\" Jake said, and he stomped up the stairs."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "Ben snored and kicked all day.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Ben snored and kicked all day."
+   },
+   {
+    "type": "ox",
+    "pi": 7,
+    "s": "One rainy day, Jake knocked on Grandma's door.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "One rainy day, Jake knocked on Grandma's door."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "He even talked ",
+    "post": "!",
+    "options": [
+     "on Grandma's door",
+     "after school",
+     "in his sleep"
+    ],
+    "answer": 2,
+    "question": "He even talked ( ______ )!"
+   },
+   {
+    "type": "chunk",
+    "pi": 10,
+    "pre": "She told him about riding a train ",
+    "post": " and fishing in a lake.",
+    "options": [
+     "to school",
+     "on Grandma's door",
+     "in his sleep"
+    ],
+    "answer": 0,
+    "question": "She told him about riding a train ( ______ ) and fishing in a lake."
+   },
+   {
+    "type": "chunk",
+    "pi": 13,
+    "pre": "Soon Jake went to Grandma's room every day ",
+    "post": ".",
+    "options": [
+     "on Grandma's door",
+     "after school",
+     "in his sleep"
+    ],
+    "answer": 1,
+    "question": "Soon Jake went to Grandma's room every day ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-074",
@@ -10924,7 +17287,93 @@
    "clever and brave"
   ],
   "topic": "Classic Tales",
-  "band": "DRA 10"
+  "band": "DRA 10",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Once upon a time, there were three ",
+    "post": " goats named Gruff.",
+    "options": [
+     "billy",
+     "ugly"
+    ],
+    "answer": 0,
+    "question": "Once upon a time, there were three ( ___ ) goats named Gruff."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Across the river, the ",
+    "post": " was green and sweet.",
+    "options": [
+     "troll",
+     "grass"
+    ],
+    "answer": 1,
+    "question": "Across the river, the ( ___ ) was green and sweet."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "They lived on a hill where the grass was dry and brown.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "They lived on a hill where the grass was dry and brown."
+   },
+   {
+    "type": "ox",
+    "pi": 11,
+    "s": "TRIP, TRAP went his light hooves.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "TRIP, TRAP went his light hooves."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "Trip, trap went his feet ",
+    "post": ".",
+    "options": [
+     "on the bridge",
+     "across the river",
+     "into the river"
+    ],
+    "answer": 0,
+    "question": "Trip, trap went his feet ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 13,
+    "pre": "But the big goat lowered his horns and butted the troll ",
+    "post": ".",
+    "options": [
+     "on the bridge",
+     "in the box",
+     "into the river"
+    ],
+    "answer": 2,
+    "question": "But the big goat lowered his horns and butted the troll ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "But to get there, they had to cross a ",
+    "post": ".",
+    "options": [
+     "bridge",
+     "river"
+    ],
+    "answer": 0,
+    "question": "But to get there, they had to cross a ( ___ )."
+   }
+  ]
  },
  {
   "id": "L3-075",
@@ -11078,7 +17527,94 @@
    "clever and fun"
   ],
   "topic": "Fun Adventures",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Kate found a ",
+    "post": " note on the kitchen table.",
+    "options": [
+     "strange",
+     "detective"
+    ],
+    "answer": 0,
+    "question": "Kate found a ( ___ ) note on the kitchen table."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "\"Maybe it's a secret ",
+    "post": ",\" he said with a sly grin.",
+    "options": [
+     "bakery",
+     "code"
+    ],
+    "answer": 1,
+    "question": "\"Maybe it's a secret ( ___ ),\" he said with a sly grin."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "She showed it to her big sister, Jay.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "She showed it to her big sister, Jay."
+   },
+   {
+    "type": "ox",
+    "pi": 16,
+    "s": "Kate cracked it fast.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Kate cracked it fast."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "Kate sat down ",
+    "post": " and paper.",
+    "options": [
+     "with a pencil",
+     "on the corner",
+     "to a letter"
+    ],
+    "answer": 0,
+    "question": "Kate sat down ( ______ ) and paper."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "What if each number stood ",
+    "post": "?",
+    "options": [
+     "to the park",
+     "on the corner",
+     "for a letter"
+    ],
+    "answer": 2,
+    "question": "What if each number stood ( ______ )?"
+   },
+   {
+    "type": "chunk",
+    "pi": 10,
+    "pre": "Then she matched each number ",
+    "post": ".",
+    "options": [
+     "with a pencil",
+     "to a letter",
+     "on the kitchen table"
+    ],
+    "answer": 1,
+    "question": "Then she matched each number ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-076",
@@ -11232,7 +17768,93 @@
    "fun because the family played together"
   ],
   "topic": "Family and Me",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Dad ",
+    "post": " the car, and Mom made a big bag of snacks.",
+    "options": [
+     "bored",
+     "packed"
+    ],
+    "answer": 1,
+    "question": "Dad ( ___ ) the car, and Mom made a big bag of snacks."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "Then they got ",
+    "post": ".",
+    "options": [
+     "bored",
+     "packed"
+    ],
+    "answer": 0,
+    "question": "Then they got ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 0,
+    "s": "Luke's family was driving to see Grandma at the beach.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Luke's family was driving to see Grandma at the beach."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "The trip would take six whole hours.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "The trip would take six whole hours."
+   },
+   {
+    "type": "chunk",
+    "pi": 3,
+    "pre": "",
+    "post": ", Luke and his little sister, Kate, played with their toys.",
+    "options": [
+     "For the first hour",
+     "At the beach",
+     "After lunch"
+    ],
+    "answer": 0,
+    "question": "( ______ ), Luke and his little sister, Kate, played with their toys."
+   },
+   {
+    "type": "chunk",
+    "pi": 17,
+    "pre": "",
+    "post": ", Kate fell asleep with her head on her pillow.",
+    "options": [
+     "After lunch",
+     "With their toys",
+     "At the beach"
+    ],
+    "answer": 0,
+    "question": "( ______ ), Kate fell asleep with her head on her pillow."
+   },
+   {
+    "type": "word",
+    "pi": 7,
+    "pre": "\"Stop ",
+    "post": " my seat!\" Luke said to Kate.",
+    "options": [
+     "license",
+     "kicking"
+    ],
+    "answer": 1,
+    "question": "\"Stop ( ___ ) my seat!\" Luke said to Kate."
+   }
+  ]
  },
  {
   "id": "L3-077",
@@ -11385,7 +18007,94 @@
    "exercise is fun and good for you"
   ],
   "topic": "Health & Body",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "When you move your body, you are getting ",
+    "post": ".",
+    "options": [
+     "exercise",
+     "mind"
+    ],
+    "answer": 0,
+    "question": "When you move your body, you are getting ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Exercise is one of the best things you can do to stay ",
+    "post": ".",
+    "options": [
+     "powerful",
+     "healthy"
+    ],
+    "answer": 1,
+    "question": "Exercise is one of the best things you can do to stay ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 7,
+    "s": "Exercise also helps your muscles and bones grow strong.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Exercise also helps your muscles and bones grow strong."
+   },
+   {
+    "type": "ox",
+    "pi": 9,
+    "s": "Swinging on the monkey bars makes your arms weak.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Swinging on the monkey bars makes your arms weak."
+   },
+   {
+    "type": "chunk",
+    "pi": 4,
+    "pre": "It pumps more blood all ",
+    "post": ".",
+    "options": [
+     "for your mind, too",
+     "over your body",
+     "at night"
+    ],
+    "answer": 1,
+    "question": "It pumps more blood all ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 11,
+    "pre": "Exercise is good ",
+    "post": ".",
+    "options": [
+     "in your living room",
+     "at night",
+     "for your mind, too"
+    ],
+    "answer": 2,
+    "question": "Exercise is good ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 13,
+    "pre": "It can help you think clearly and sleep well ",
+    "post": ".",
+    "options": [
+     "in your living room",
+     "at night",
+     "for your mind, too"
+    ],
+    "answer": 1,
+    "question": "It can help you think clearly and sleep well ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-078",
@@ -11538,7 +18247,93 @@
    "King Sejong cared about his people"
   ],
   "topic": "Biography",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Long ago, a ",
+    "post": " king named Sejong ruled Korea.",
+    "options": [
+     "wise",
+     "study"
+    ],
+    "answer": 0,
+    "question": "Long ago, a ( ___ ) king named Sejong ruled Korea."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "At that time, Koreans wrote with Chinese ",
+    "post": ".",
+    "options": [
+     "thousands",
+     "characters"
+    ],
+    "answer": 1,
+    "question": "At that time, Koreans wrote with Chinese ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "He became king in 1418, when he was just twenty-one years new.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "He became king in 1418, when he was just twenty-one years new."
+   },
+   {
+    "type": "ox",
+    "pi": 9,
+    "s": "This made the king sad.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "This made the king sad."
+   },
+   {
+    "type": "chunk",
+    "pi": 14,
+    "pre": "At last, in 1446, King Sejong shared the new letters ",
+    "post": ".",
+    "options": [
+     "with the people",
+     "in Korea can read",
+     "at that time"
+    ],
+    "answer": 0,
+    "question": "At last, in 1446, King Sejong shared the new letters ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 18,
+    "pre": "Thanks to King Sejong, almost everyone ",
+    "post": " and write.",
+    "options": [
+     "with the people",
+     "in Korea can read",
+     "at that time"
+    ],
+    "answer": 1,
+    "question": "Thanks to King Sejong, almost everyone ( ______ ) and write."
+   },
+   {
+    "type": "word",
+    "pi": 5,
+    "pre": "There were ",
+    "post": " of them, and they took many years to learn.",
+    "options": [
+     "thousands",
+     "characters"
+    ],
+    "answer": 0,
+    "question": "There were ( ___ ) of them, and they took many years to learn."
+   }
+  ]
  },
  {
   "id": "L3-079",
@@ -11692,7 +18487,94 @@
    "doing the right thing feels good"
   ],
   "topic": "Everyday Life",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "Near a ",
+    "post": ", Faye saw something brown on the grass.",
+    "options": [
+     "bench",
+     "address"
+    ],
+    "answer": 0,
+    "question": "Near a ( ___ ), Faye saw something brown on the grass."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "There were three twenty-dollar ",
+    "post": ", some cards and a photo of a little girl.",
+    "options": [
+     "reward",
+     "bills"
+    ],
+    "answer": 1,
+    "question": "There were three twenty-dollar ( ___ ), some cards and a photo of a little girl."
+   },
+   {
+    "type": "ox",
+    "pi": 0,
+    "s": "Faye and her big brother, Dave, were walking home from the park.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Faye and her big brother, Dave, were walking home from the park."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "It was not a wallet!",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "It was not a wallet!"
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "Faye thought about the toy horse she wanted ",
+    "post": ".",
+    "options": [
+     "with a name",
+     "at the store",
+     "on the grass"
+    ],
+    "answer": 1,
+    "question": "Faye thought about the toy horse she wanted ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "",
+    "post": ", she could buy it today.",
+    "options": [
+     "Near a bench",
+     "On the grass",
+     "With this money"
+    ],
+    "answer": 2,
+    "question": "( ______ ), she could buy it today."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "But then she looked ",
+    "post": ".",
+    "options": [
+     "on the grass",
+     "with a name",
+     "at the photo again"
+    ],
+    "answer": 2,
+    "question": "But then she looked ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-080",
@@ -11846,7 +18728,92 @@
    "warm because the quilt was full of memories"
   ],
   "topic": "Family and Me",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Faye's Nana had a big ",
+    "post": " full of old clothes.",
+    "options": [
+     "basket",
+     "plaid"
+    ],
+    "answer": 0,
+    "question": "Faye's Nana had a big ( ___ ) full of old clothes."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "She cut the clothes into small ",
+    "post": ".",
+    "options": [
+     "squares",
+     "dots"
+    ],
+    "answer": 0,
+    "question": "She cut the clothes into small ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "Faye picked up a blue square with white dots.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Faye picked up a blue square with white dots."
+   },
+   {
+    "type": "ox",
+    "pi": 7,
+    "s": "Faye picked up a square of hard green plaid.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Faye picked up a square of hard green plaid."
+   },
+   {
+    "type": "chunk",
+    "pi": 19,
+    "pre": "They gave it to Faye's new baby cousin, wrapped ",
+    "post": ".",
+    "options": [
+     "at the park",
+     "on the bed",
+     "in a big bow"
+    ],
+    "answer": 2,
+    "question": "They gave it to Faye's new baby cousin, wrapped ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "\"I am going to make a ",
+    "post": ",\" said Nana.",
+    "options": [
+     "quilt",
+     "sew"
+    ],
+    "answer": 0,
+    "question": "\"I am going to make a ( ___ ),\" said Nana."
+   },
+   {
+    "type": "word",
+    "pi": 11,
+    "pre": "\"I will teach you to ",
+    "post": ".\"",
+    "options": [
+     "quilt",
+     "sew"
+    ],
+    "answer": 1,
+    "question": "\"I will teach you to ( ___ ).\""
+   }
+  ]
  },
  {
   "id": "L3-081",
@@ -12000,7 +18967,94 @@
    "warm because the kids helped"
   ],
   "topic": "Seasons & Weather",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "The ",
+    "post": " said, \"All schools are closed today because of the snowstorm.\"",
+    "options": [
+     "carrot",
+     "radio"
+    ],
+    "answer": 1,
+    "question": "The ( ___ ) said, \"All schools are closed today because of the snowstorm.\""
+   },
+   {
+    "type": "word",
+    "pi": 5,
+    "pre": "Outside, the snow came up past his ",
+    "post": ".",
+    "options": [
+     "shovels",
+     "knees"
+    ],
+    "answer": 1,
+    "question": "Outside, the snow came up past his ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "Snow was falling so hard that he could not see the street!",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Snow was falling so hard that he could not see the street!"
+   },
+   {
+    "type": "ox",
+    "pi": 6,
+    "s": "His friends Rosa and Mae were already making a snowman.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "His friends Rosa and Mae were already making a snowman."
+   },
+   {
+    "type": "chunk",
+    "pi": 12,
+    "pre": "Jake saw her face ",
+    "post": ".",
+    "options": [
+     "from Jake's garage",
+     "past his knees",
+     "in the window"
+    ],
+    "answer": 2,
+    "question": "Jake saw her face ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 14,
+    "pre": "The three friends grabbed shovels ",
+    "post": ".",
+    "options": [
+     "with a big smile",
+     "by her warm fire",
+     "from Jake's garage"
+    ],
+    "answer": 2,
+    "question": "The three friends grabbed shovels ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 15,
+    "pre": "They dug a path from her door all the way ",
+    "post": ".",
+    "options": [
+     "to the street",
+     "with a big smile",
+     "by her warm fire"
+    ],
+    "answer": 0,
+    "question": "They dug a path from her door all the way ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-082",
@@ -12154,7 +19208,94 @@
    "small kindness can make a big change"
   ],
   "topic": "School & Friends",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "Lee was very ",
+    "post": ".",
+    "options": [
+     "note",
+     "quiet"
+    ],
+    "answer": 1,
+    "question": "Lee was very ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Wade wanted to say hi, but he felt ",
+    "post": ".",
+    "options": [
+     "shy",
+     "artist"
+    ],
+    "answer": 0,
+    "question": "Wade wanted to say hi, but he felt ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 0,
+    "s": "There was a new boy in Wade's class named Lee.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "There was a new boy in Wade's class named Lee."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "One day, Wade had an idea.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "One day, Wade had an idea."
+   },
+   {
+    "type": "chunk",
+    "pi": 1,
+    "pre": "He sat alone ",
+    "post": " and at recess.",
+    "options": [
+     "around the room",
+     "on his face",
+     "at lunch"
+    ],
+    "answer": 2,
+    "question": "He sat alone ( ______ ) and at recess."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "When Lee found the note, he looked ",
+    "post": ".",
+    "options": [
+     "at lunch",
+     "on his face",
+     "around the room"
+    ],
+    "answer": 2,
+    "question": "When Lee found the note, he looked ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "Then a tiny smile showed ",
+    "post": ".",
+    "options": [
+     "on, Wade",
+     "on his face",
+     "around the room"
+    ],
+    "answer": 1,
+    "question": "Then a tiny smile showed ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-083",
@@ -12307,7 +19448,94 @@
    "volcanoes are powerful and shape the land"
   ],
   "topic": "Seasons & Weather",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "A ",
+    "post": " is a mountain that can blow its top!",
+    "options": [
+     "lava",
+     "volcano"
+    ],
+    "answer": 1,
+    "question": "A ( ___ ) is a mountain that can blow its top!"
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "It is so hot that rock melts into a thick, glowing ",
+    "post": ".",
+    "options": [
+     "liquid",
+     "magma"
+    ],
+    "answer": 0,
+    "question": "It is so hot that rock melts into a thick, glowing ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "Deep under the ground, it is very, very cold.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Deep under the ground, it is very, very cold."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "Melted rock under the ground is called magma.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Melted rock under the ground is called magma."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "Sometimes it collects in a big space ",
+    "post": ".",
+    "options": [
+     "into the sky",
+     "before a big eruption",
+     "under a mountain"
+    ],
+    "answer": 2,
+    "question": "Sometimes it collects in a big space ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "Ash and steam shoot high ",
+    "post": ".",
+    "options": [
+     "under a mountain",
+     "before a big eruption",
+     "into the sky"
+    ],
+    "answer": 2,
+    "question": "Ash and steam shoot high ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 18,
+    "pre": "This helps them warn people to move away ",
+    "post": ".",
+    "options": [
+     "under a mountain",
+     "before a big eruption",
+     "into the sky"
+    ],
+    "answer": 1,
+    "question": "This helps them warn people to move away ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-084",
@@ -12460,7 +19688,94 @@
    "exciting and brave"
   ],
   "topic": "Machines & Tools",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "On a rocky island, there stood a tall white ",
+    "post": ".",
+    "options": [
+     "lighthouse",
+     "beam"
+    ],
+    "answer": 0,
+    "question": "On a rocky island, there stood a tall white ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "Old Ray was the lighthouse ",
+    "post": ".",
+    "options": [
+     "granddaughter",
+     "keeper"
+    ],
+    "answer": 1,
+    "question": "Old Ray was the lighthouse ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "Every night, he climbed one hundred steps to the top.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Every night, he climbed one hundred steps to the top."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "There, he turned on a dark lamp inside a ring of glass.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "There, he turned on a dark lamp inside a ring of glass."
+   },
+   {
+    "type": "chunk",
+    "pi": 4,
+    "pre": "The glass made the light strong enough to shine far out ",
+    "post": ".",
+    "options": [
+     "to sea",
+     "for Ray",
+     "on a rocky island"
+    ],
+    "answer": 0,
+    "question": "The glass made the light strong enough to shine far out ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "Waves crashed against the rocks, and rain beat ",
+    "post": ".",
+    "options": [
+     "in a wooden chest",
+     "across the dark waves",
+     "on the windows"
+    ],
+    "answer": 2,
+    "question": "Waves crashed against the rocks, and rain beat ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 13,
+    "pre": "Ray found the old backup lamp ",
+    "post": ".",
+    "options": [
+     "to the top",
+     "on the windows",
+     "in a wooden chest"
+    ],
+    "answer": 2,
+    "question": "Ray found the old backup lamp ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-085",
@@ -12613,7 +19928,94 @@
    "one brave person can change the world"
   ],
   "topic": "Biography",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "When Rosa was young, there were ",
+    "post": " laws in her state.",
+    "options": [
+     "unfair",
+     "movement"
+    ],
+    "answer": 0,
+    "question": "When Rosa was young, there were ( ___ ) laws in her state."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "Even on city buses, Black ",
+    "post": " had to sit in the back.",
+    "options": [
+     "laws",
+     "riders"
+    ],
+    "answer": 1,
+    "question": "Even on city buses, Black ( ___ ) had to sit in the back."
+   },
+   {
+    "type": "ox",
+    "pi": 0,
+    "s": "Rosa Parks was not born in Alabama in 1913.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Rosa Parks was not born in Alabama in 1913."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "Black people and white people had to use different schools and parks.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Black people and white people had to use different schools and parks."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "On a cold day in December 1955, Rosa got on a bus ",
+    "post": ".",
+    "options": [
+     "after work",
+     "through the city",
+     "to work, rode bikes"
+    ],
+    "answer": 0,
+    "question": "On a cold day in December 1955, Rosa got on a bus ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 13,
+    "pre": "The news spread fast ",
+    "post": ".",
+    "options": [
+     "after work",
+     "through the city",
+     "in her state"
+    ],
+    "answer": 1,
+    "question": "The news spread fast ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 15,
+    "pre": "They walked ",
+    "post": " and shared cars.",
+    "options": [
+     "to work, rode bikes",
+     "in her state",
+     "after work"
+    ],
+    "answer": 0,
+    "question": "They walked ( ______ ) and shared cars."
+   }
+  ]
  },
  {
   "id": "L3-086",
@@ -12765,7 +20167,94 @@
    "rice is loved all over the world"
   ],
   "topic": "Cooking & Food",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Rice is a tiny ",
+    "post": ", but it feeds more than half of the people in the world!",
+    "options": [
+     "grain",
+     "shell"
+    ],
+    "answer": 0,
+    "question": "Rice is a tiny ( ___ ), but it feeds more than half of the people in the world!"
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Many farmers grow rice in fields filled with water called ",
+    "post": ".",
+    "options": [
+     "feeds",
+     "paddies"
+    ],
+    "answer": 1,
+    "question": "Many farmers grow rice in fields filled with water called ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "Rice grows best in warm, wet places.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Rice grows best in warm, wet places."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "Old rice plants poke up out of the water in neat green rows.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Old rice plants poke up out of the water in neat green rows."
+   },
+   {
+    "type": "chunk",
+    "pi": 4,
+    "pre": "",
+    "post": ", the plants turn gold.",
+    "options": [
+     "After a few months",
+     "In the world",
+     "With water called paddies"
+    ],
+    "answer": 0,
+    "question": "( ______ ), the plants turn gold."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "Then the farmers cut the plants and dry the grains ",
+    "post": ".",
+    "options": [
+     "after a few months",
+     "with water called paddies",
+     "in the sun"
+    ],
+    "answer": 2,
+    "question": "Then the farmers cut the plants and dry the grains ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "",
+    "post": ", rice is served with almost every meal.",
+    "options": [
+     "With water called paddies",
+     "In Korea",
+     "After a few months"
+    ],
+    "answer": 1,
+    "question": "( ______ ), rice is served with almost every meal."
+   }
+  ]
  },
  {
   "id": "L3-087",
@@ -12918,7 +20407,94 @@
    "good because Jade did not give up"
   ],
   "topic": "Cooking & Food",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Every fall, the town of Maple Lake held a pie ",
+    "post": ".",
+    "options": [
+     "mushy",
+     "contest"
+    ],
+    "answer": 1,
+    "question": "Every fall, the town of Maple Lake held a pie ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "Jade's grandma had won first prize five years in a ",
+    "post": ".",
+    "options": [
+     "row",
+     "mushy"
+    ],
+    "answer": 0,
+    "question": "Jade's grandma had won first prize five years in a ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "This year, Jade wanted to enter, too.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "This year, Jade wanted to enter, too."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "Her first try was not a mess.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Her first try was not a mess."
+   },
+   {
+    "type": "chunk",
+    "pi": 6,
+    "pre": "Jade sat ",
+    "post": " and frowned.",
+    "options": [
+     "to the long table",
+     "for the best taste",
+     "on the kitchen floor"
+    ],
+    "answer": 2,
+    "question": "Jade sat ( ______ ) and frowned."
+   },
+   {
+    "type": "chunk",
+    "pi": 14,
+    "pre": "On contest day, Jade carried her pie ",
+    "post": ".",
+    "options": [
+     "for the best taste",
+     "on the kitchen floor",
+     "to the long table"
+    ],
+    "answer": 2,
+    "question": "On contest day, Jade carried her pie ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 19,
+    "pre": "But Jade won the ribbon ",
+    "post": "!",
+    "options": [
+     "for the best taste",
+     "on the kitchen floor",
+     "in a row"
+    ],
+    "answer": 0,
+    "question": "But Jade won the ribbon ( ______ )!"
+   }
+  ]
  },
  {
   "id": "L3-088",
@@ -13070,7 +20646,92 @@
    "the pyramids are amazing wonders"
   ],
   "topic": "World & Culture",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "In the hot, sandy ",
+    "post": " of Egypt stand some of the oldest buildings in the world.",
+    "options": [
+     "desert",
+     "base"
+    ],
+    "answer": 0,
+    "question": "In the hot, sandy ( ___ ) of Egypt stand some of the oldest buildings in the world."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "A pyramid has a square ",
+    "post": " and four sides shaped like triangles.",
+    "options": [
+     "million",
+     "base"
+    ],
+    "answer": 1,
+    "question": "A pyramid has a square ( ___ ) and four sides shaped like triangles."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "They are called the pyramids.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "They are called the pyramids."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "The sides meet at a point at the very bottom.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "The sides meet at a point at the very bottom."
+   },
+   {
+    "type": "chunk",
+    "pi": 15,
+    "pre": "For almost four thousand years, the Great Pyramid was the tallest building ",
+    "post": ".",
+    "options": [
+     "on Earth",
+     "in the hot",
+     "at the very top"
+    ],
+    "answer": 0,
+    "question": "For almost four thousand years, the Great Pyramid was the tallest building ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "The ",
+    "post": " were built about four thousand five hundred years ago.",
+    "options": [
+     "pyramids",
+     "ramps"
+    ],
+    "answer": 0,
+    "question": "The ( ___ ) were built about four thousand five hundred years ago."
+   },
+   {
+    "type": "word",
+    "pi": 5,
+    "pre": "Back then, Egypt was ruled by kings called ",
+    "post": ".",
+    "options": [
+     "pharaohs",
+     "ramps"
+    ],
+    "answer": 0,
+    "question": "Back then, Egypt was ruled by kings called ( ___ )."
+   }
+  ]
  },
  {
   "id": "L3-089",
@@ -13223,7 +20884,94 @@
    "never give up when things do not work"
   ],
   "topic": "Biography",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "As a boy, he asked so many ",
+    "post": " that his teacher got upset.",
+    "options": [
+     "inventions",
+     "questions"
+    ],
+    "answer": 1,
+    "question": "As a boy, he asked so many ( ___ ) that his teacher got upset."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "At twelve, he sold ",
+    "post": " and snacks on a train.",
+    "options": [
+     "materials",
+     "newspapers"
+    ],
+    "answer": 1,
+    "question": "At twelve, he sold ( ___ ) and snacks on a train."
+   },
+   {
+    "type": "ox",
+    "pi": 0,
+    "s": "Thomas Edison was born in Ohio in 1847.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Thomas Edison was born in Ohio in 1847."
+   },
+   {
+    "type": "ox",
+    "pi": 7,
+    "s": "An inventor is a person who makes old things that did not exist before.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "An inventor is a person who makes old things that did not exist before."
+   },
+   {
+    "type": "chunk",
+    "pi": 2,
+    "pre": "So his mother taught him ",
+    "post": ".",
+    "options": [
+     "in his life",
+     "on a train",
+     "at home instead"
+    ],
+    "answer": 2,
+    "question": "So his mother taught him ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 3,
+    "pre": "Thomas loved to read and do science tests ",
+    "post": ".",
+    "options": [
+     "on a train",
+     "in the basement",
+     "for a long time"
+    ],
+    "answer": 1,
+    "question": "Thomas loved to read and do science tests ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "Back then, people used candles and gas lamps ",
+    "post": ".",
+    "options": [
+     "at night",
+     "in the basement",
+     "for a long time"
+    ],
+    "answer": 0,
+    "question": "Back then, people used candles and gas lamps ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-090",
@@ -13376,7 +21124,94 @@
    "we must protect elephants"
   ],
   "topic": "Animals",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "A grown elephant can ",
+    "post": " as much as five cars!",
+    "options": [
+     "weigh",
+     "dust"
+    ],
+    "answer": 0,
+    "question": "A grown elephant can ( ___ ) as much as five cars!"
+   },
+   {
+    "type": "word",
+    "pi": 5,
+    "pre": "The ",
+    "post": " is very strong, but it can also pick up a single peanut.",
+    "options": [
+     "trunk",
+     "weigh"
+    ],
+    "answer": 0,
+    "question": "The ( ___ ) is very strong, but it can also pick up a single peanut."
+   },
+   {
+    "type": "ox",
+    "pi": 0,
+    "s": "Elephants are not the biggest animals that live on land.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Elephants are not the biggest animals that live on land."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "There are two main kinds: African elephants and Asian elephants.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "There are two main kinds: African elephants and Asian elephants."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "They suck up water and then spray it ",
+    "post": ".",
+    "options": [
+     "for water",
+     "in a day",
+     "into their mouths"
+    ],
+    "answer": 2,
+    "question": "They suck up water and then spray it ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "",
+    "post": ", they spray water or dust on their backs to stay cool.",
+    "options": [
+     "On a hot day",
+     "Into their mouths",
+     "For water"
+    ],
+    "answer": 0,
+    "question": "( ______ ), they spray water or dust on their backs to stay cool."
+   },
+   {
+    "type": "chunk",
+    "pi": 11,
+    "pre": "They use their tusks to dig ",
+    "post": " and peel bark off trees.",
+    "options": [
+     "on a hot day",
+     "for water",
+     "into their mouths"
+    ],
+    "answer": 1,
+    "question": "They use their tusks to dig ( ______ ) and peel bark off trees."
+   }
+  ]
  },
  {
   "id": "L3-091",
@@ -13529,7 +21364,92 @@
    "not scary because the dentist was kind"
   ],
   "topic": "Health & Body",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Mae had a ",
+    "post": " visit on Tuesday.",
+    "options": [
+     "nurse",
+     "dentist"
+    ],
+    "answer": 1,
+    "question": "Mae had a ( ___ ) visit on Tuesday."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "It was her first time, and she felt butterflies in her ",
+    "post": ".",
+    "options": [
+     "paste",
+     "tummy"
+    ],
+    "answer": 1,
+    "question": "It was her first time, and she felt butterflies in her ( ___ )."
+   },
+   {
+    "type": "ox",
+    "pi": 4,
+    "s": "In the waiting room, there was a fish tank with bright red fish.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "In the waiting room, there was a fish tank with bright red fish."
+   },
+   {
+    "type": "ox",
+    "pi": 7,
+    "s": "Mae climbed into a big chair that could go up and down.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Mae climbed into a big chair that could go up and down."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "Dr. Kay came in ",
+    "post": ".",
+    "options": [
+     "on Tuesday",
+     "in her tummy",
+     "with a friendly smile"
+    ],
+    "answer": 2,
+    "question": "Dr. Kay came in ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "\"The ",
+    "post": " just wants to help keep your teeth healthy,\" Mom said.",
+    "options": [
+     "nurse",
+     "dentist"
+    ],
+    "answer": 1,
+    "question": "\"The ( ___ ) just wants to help keep your teeth healthy,\" Mom said."
+   },
+   {
+    "type": "word",
+    "pi": 6,
+    "pre": "Then a ",
+    "post": " called, \"Mae Lee?\"",
+    "options": [
+     "sprayer",
+     "nurse"
+    ],
+    "answer": 1,
+    "question": "Then a ( ___ ) called, \"Mae Lee?\""
+   }
+  ]
  },
  {
   "id": "L3-092",
@@ -13683,7 +21603,94 @@
    "exciting and joyful"
   ],
   "topic": "World & Culture",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "Every year, Rio has a huge party called ",
+    "post": ".",
+    "options": [
+     "Parade",
+     "Carnival"
+    ],
+    "answer": 1,
+    "question": "Every year, Rio has a huge party called ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "He was part of a ",
+    "post": " school, a group that dances and plays music together.",
+    "options": [
+     "rhythm",
+     "samba"
+    ],
+    "answer": 1,
+    "question": "He was part of a ( ___ ) school, a group that dances and plays music together."
+   },
+   {
+    "type": "ox",
+    "pi": 0,
+    "s": "Luis lives in Rio de Janeiro, a big city in Brazil.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Luis lives in Rio de Janeiro, a big city in Brazil."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "This year, Luis was going to play a drum in the small parade!",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "This year, Luis was going to play a drum in the small parade!"
+   },
+   {
+    "type": "chunk",
+    "pi": 2,
+    "pre": "For days, people dance and sing ",
+    "post": ".",
+    "options": [
+     "with his grandpa",
+     "in the streets",
+     "on his green"
+    ],
+    "answer": 1,
+    "question": "For days, people dance and sing ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 5,
+    "pre": "For months, Luis practiced ",
+    "post": ".",
+    "options": [
+     "in the streets",
+     "with his grandpa",
+     "on his green"
+    ],
+    "answer": 1,
+    "question": "For months, Luis practiced ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 11,
+    "pre": "Luis put ",
+    "post": " and gold shirt and held his drum tight.",
+    "options": [
+     "at the end",
+     "in the streets",
+     "on his green"
+    ],
+    "answer": 2,
+    "question": "Luis put ( ______ ) and gold shirt and held his drum tight."
+   }
+  ]
  },
  {
   "id": "L3-093",
@@ -13837,7 +21844,94 @@
    "fun because they solved the problem"
   ],
   "topic": "Fun Adventures",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "\"Let's build a ",
+    "post": " and float down the river,\" he told his friends, Mae and Gabe.",
+    "options": [
+     "canoe",
+     "raft"
+    ],
+    "answer": 1,
+    "question": "\"Let's build a ( ___ ) and float down the river,\" he told his friends, Mae and Gabe."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "Gabe brought ",
+    "post": ", and Mae brought four empty plastic jugs.",
+    "options": [
+     "rope",
+     "paddle"
+    ],
+    "answer": 0,
+    "question": "Gabe brought ( ___ ), and Mae brought four empty plastic jugs."
+   },
+   {
+    "type": "ox",
+    "pi": 0,
+    "s": "It was the first week of summer, and Luke had a small plan.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "It was the first week of summer, and Luke had a small plan."
+   },
+   {
+    "type": "ox",
+    "pi": 2,
+    "s": "They found old boards in Luke's garage.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "They found old boards in Luke's garage."
+   },
+   {
+    "type": "chunk",
+    "pi": 4,
+    "pre": "They tied the boards together ",
+    "post": ".",
+    "options": [
+     "in a square",
+     "on a log",
+     "from the shore"
+    ],
+    "answer": 0,
+    "question": "They tied the boards together ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "They carried the raft ",
+    "post": " and set it in the water.",
+    "options": [
+     "from a broom handle",
+     "in Luke's garage",
+     "to the river"
+    ],
+    "answer": 2,
+    "question": "They carried the raft ( ______ ) and set it in the water."
+   },
+   {
+    "type": "chunk",
+    "pi": 10,
+    "pre": "Cold water came up ",
+    "post": ".",
+    "options": [
+     "to the shore",
+     "from the shore",
+     "over their feet"
+    ],
+    "answer": 2,
+    "question": "Cold water came up ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-094",
@@ -13989,7 +22083,94 @@
    "rockets help us explore space"
   ],
   "topic": "Machines & Tools",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Have you ever seen a rocket ",
+    "post": " off on TV?",
+    "options": [
+     "blast",
+     "force"
+    ],
+    "answer": 0,
+    "question": "Have you ever seen a rocket ( ___ ) off on TV?"
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "",
+    "post": " is very far above the clouds, where there is no air to breathe.",
+    "options": [
+     "Blast",
+     "Space"
+    ],
+    "answer": 1,
+    "question": "( ___ ) is very far above the clouds, where there is no air to breathe."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "To get there, a rocket must go very, very slow.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "To get there, a rocket must go very, very slow."
+   },
+   {
+    "type": "ox",
+    "pi": 6,
+    "s": "A rocket carries a lot of fuel inside its long body.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "A rocket carries a lot of fuel inside its long body."
+   },
+   {
+    "type": "chunk",
+    "pi": 1,
+    "pre": "Rockets are the only machines that can carry people and things ",
+    "post": ".",
+    "options": [
+     "into space",
+     "on TV",
+     "inside its long body"
+    ],
+    "answer": 0,
+    "question": "Rockets are the only machines that can carry people and things ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 4,
+    "pre": "It has to fly faster than a speeding bullet to break free ",
+    "post": ".",
+    "options": [
+     "on TV",
+     "from Earth",
+     "into the sky"
+    ],
+    "answer": 1,
+    "question": "It has to fly faster than a speeding bullet to break free ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "This pushes the rocket up ",
+    "post": ".",
+    "options": [
+     "into the sky",
+     "inside its long body",
+     "on Earth"
+    ],
+    "answer": 0,
+    "question": "This pushes the rocket up ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-095",
@@ -14143,7 +22324,94 @@
    "pen pals can become good friends"
   ],
   "topic": "World & Culture",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Daisy's class had pen ",
+    "post": " in Japan.",
+    "options": [
+     "serve",
+     "pals"
+    ],
+    "answer": 1,
+    "question": "Daisy's class had pen ( ___ ) in Japan."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "Two weeks later, a ",
+    "post": " with a pretty stamp came in the mail.",
+    "options": [
+     "ramen",
+     "letter"
+    ],
+    "answer": 1,
+    "question": "Two weeks later, a ( ___ ) with a pretty stamp came in the mail."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "Daisy's pen pal was a girl named Kenji.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Daisy's pen pal was a girl named Kenji."
+   },
+   {
+    "type": "ox",
+    "pi": 6,
+    "s": "Kenji wrote that kids at his school clean their own classrooms each day.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Kenji wrote that kids at his school clean their own classrooms each day."
+   },
+   {
+    "type": "chunk",
+    "pi": 2,
+    "pre": "",
+    "post": ", Daisy wrote about her dog, her school and her favorite food, pizza.",
+    "options": [
+     "For the first time",
+     "To each other",
+     "In her first letter"
+    ],
+    "answer": 2,
+    "question": "( ______ ), Daisy wrote about her dog, her school and her favorite food, pizza."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "They also serve lunch ",
+    "post": ".",
+    "options": [
+     "in the mail",
+     "over her bed",
+     "to each other"
+    ],
+    "answer": 2,
+    "question": "They also serve lunch ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "",
+    "post": ", Daisy told Kenji about Thanksgiving.",
+    "options": [
+     "Over her bed",
+     "In her next letter",
+     "To each other"
+    ],
+    "answer": 1,
+    "question": "( ______ ), Daisy told Kenji about Thanksgiving."
+   }
+  ]
  },
  {
   "id": "L3-096",
@@ -14297,7 +22565,94 @@
    "fun and brave"
   ],
   "topic": "School & Friends",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Mr. Day's class rode a yellow bus to Green ",
+    "post": " Farm.",
+    "options": [
+     "Valley",
+     "Hayride"
+    ],
+    "answer": 0,
+    "question": "Mr. Day's class rode a yellow bus to Green ( ___ ) Farm."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "Today you will help me with my ",
+    "post": ",\" he said.",
+    "options": [
+     "chores",
+     "barn"
+    ],
+    "answer": 0,
+    "question": "Today you will help me with my ( ___ ),\" he said."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "Farmer Ray met them at the gate with a big smile.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "Farmer Ray met them at the gate with a big smile."
+   },
+   {
+    "type": "ox",
+    "pi": 6,
+    "s": "Next, they went to the duck house.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "Next, they went to the duck house."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "They searched ",
+    "post": " and found brown and white eggs.",
+    "options": [
+     "to the hen house",
+     "with the little goat",
+     "in the straw"
+    ],
+    "answer": 2,
+    "question": "They searched ( ______ ) and found brown and white eggs."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "Mae found six eggs and put them gently ",
+    "post": ".",
+    "options": [
+     "to the hen house",
+     "in a basket",
+     "across the fields"
+    ],
+    "answer": 1,
+    "question": "Mae found six eggs and put them gently ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 10,
+    "pre": "There were three tiny baby goats ",
+    "post": ".",
+    "options": [
+     "in a pen",
+     "with a big smile",
+     "to the hen house"
+    ],
+    "answer": 0,
+    "question": "There were three tiny baby goats ( ______ )."
+   }
+  ]
  },
  {
   "id": "L3-097",
@@ -14451,7 +22806,93 @@
    "hard work pays off"
   ],
   "topic": "Everyday Life",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Jake wanted a new bike, but it ",
+    "post": " one hundred dollars.",
+    "options": [
+     "cost",
+     "leash"
+    ],
+    "answer": 0,
+    "question": "Jake wanted a new bike, but it ( ___ ) one hundred dollars."
+   },
+   {
+    "type": "word",
+    "pi": 3,
+    "pre": "Jake made a ",
+    "post": ": DOG WALKER.",
+    "options": [
+     "leash",
+     "sign"
+    ],
+    "answer": 1,
+    "question": "Jake made a ( ___ ): DOG WALKER."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "FIVE DOLLARS A WALK.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "FIVE DOLLARS A WALK."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "The next night, Mrs. Lane called.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "The next night, Mrs. Lane called."
+   },
+   {
+    "type": "chunk",
+    "pi": 4,
+    "pre": "He put it on the board ",
+    "post": ".",
+    "options": [
+     "through a puddle",
+     "into a bush",
+     "at the corner store"
+    ],
+    "answer": 2,
+    "question": "He put it on the board ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 8,
+    "pre": "He dragged Jake ",
+    "post": " and into a bush.",
+    "options": [
+     "through a puddle",
+     "in the box",
+     "at the corner store"
+    ],
+    "answer": 0,
+    "question": "He dragged Jake ( ______ ) and into a bush."
+   },
+   {
+    "type": "word",
+    "pi": 1,
+    "pre": "\"How can I ",
+    "post": " money?\" he asked Mom.",
+    "options": [
+     "earn",
+     "leash"
+    ],
+    "answer": 0,
+    "question": "\"How can I ( ___ ) money?\" he asked Mom."
+   }
+  ]
  },
  {
   "id": "L3-098",
@@ -14605,7 +23046,94 @@
    "exciting and a little scary"
   ],
   "topic": "Classic Tales",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "Jack and his mother were very ",
+    "post": ".",
+    "options": [
+     "poor",
+     "sell"
+    ],
+    "answer": 0,
+    "question": "Jack and his mother were very ( ___ )."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "\"I will ",
+    "post": " you five magic beans for your cow,\" said the man.",
+    "options": [
+     "trade",
+     "beanstalk"
+    ],
+    "answer": 0,
+    "question": "\"I will ( ___ ) you five magic beans for your cow,\" said the man."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "All they had left was a new cow named Daisy.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "All they had left was a new cow named Daisy."
+   },
+   {
+    "type": "ox",
+    "pi": 3,
+    "s": "On the way, Jack met a strange man with a long gray beard.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "On the way, Jack met a strange man with a long gray beard."
+   },
+   {
+    "type": "chunk",
+    "pi": 9,
+    "pre": "",
+    "post": ", a giant beanstalk reached up into the clouds!",
+    "options": [
+     "In the morning",
+     "On the table",
+     "On, Jack"
+    ],
+    "answer": 0,
+    "question": "( ______ ), a giant beanstalk reached up into the clouds!"
+   },
+   {
+    "type": "chunk",
+    "pi": 10,
+    "pre": "Jack climbed up, up, up until he came ",
+    "post": ".",
+    "options": [
+     "to a huge castle",
+     "on, Jack",
+     "at the bottom"
+    ],
+    "answer": 0,
+    "question": "Jack climbed up, up, up until he came ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 13,
+    "pre": "Jack hid ",
+    "post": " and stayed very still.",
+    "options": [
+     "in a big pot",
+     "into the clouds",
+     "on the way"
+    ],
+    "answer": 0,
+    "question": "Jack hid ( ______ ) and stayed very still."
+   }
+  ]
  },
  {
   "id": "L3-099",
@@ -14759,6 +23287,92 @@
    "if you want to share, you should help"
   ],
   "topic": "Classic Tales",
-  "band": "DRA 12"
+  "band": "DRA 12",
+  "qz": [
+   {
+    "type": "word",
+    "pi": 0,
+    "pre": "A little red ",
+    "post": " lived on a farm with a cat, a dog and a duck.",
+    "options": [
+     "sack",
+     "hen"
+    ],
+    "answer": 1,
+    "question": "A little red ( ___ ) lived on a farm with a cat, a dog and a duck."
+   },
+   {
+    "type": "word",
+    "pi": 2,
+    "pre": "\"Who will help me ",
+    "post": " these seeds?\" she asked.",
+    "options": [
+     "flour",
+     "plant"
+    ],
+    "answer": 1,
+    "question": "\"Who will help me ( ___ ) these seeds?\" she asked."
+   },
+   {
+    "type": "ox",
+    "pi": 1,
+    "s": "One day, the hen found some seeds of wheat on the ground.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 0,
+    "question": "One day, the hen found some seeds of wheat on the ground."
+   },
+   {
+    "type": "ox",
+    "pi": 5,
+    "s": "The wheat grew short and gold.",
+    "options": [
+     "O",
+     "X"
+    ],
+    "answer": 1,
+    "question": "The wheat grew short and gold."
+   },
+   {
+    "type": "chunk",
+    "pi": 7,
+    "pre": "They were too busy napping ",
+    "post": ".",
+    "options": [
+     "in the shade",
+     "on the ground",
+     "across the farm"
+    ],
+    "answer": 0,
+    "question": "They were too busy napping ( ______ )."
+   },
+   {
+    "type": "chunk",
+    "pi": 16,
+    "pre": "Soon a warm, sweet smell drifted ",
+    "post": ".",
+    "options": [
+     "in the shade",
+     "across the farm",
+     "on the ground"
+    ],
+    "answer": 1,
+    "question": "Soon a warm, sweet smell drifted ( ______ )."
+   },
+   {
+    "type": "word",
+    "pi": 4,
+    "pre": "\"Then I will ",
+    "post": " them myself,\" said the little red hen.",
+    "options": [
+     "plant",
+     "flour"
+    ],
+    "answer": 0,
+    "question": "\"Then I will ( ___ ) them myself,\" said the little red hen."
+   }
+  ]
  }
 ]
