@@ -1,0 +1,87 @@
+=== Why We Need Sleep | moon | nonfiction
+S: 잠을 자는 동안 우리 몸과 뇌에서 일어나는 일, 잠이 부족하면 생기는 문제, 그리고 잘 자는 방법을 알려 주는 글이에요.
+F: 설명문(건강) : 수면의 중요성
+P: You spend about one third of your life asleep. If you live to be 90, that's about 30 years of sleeping! That might seem like a waste of time. But scientists have learned that sleep is one of the most important things you can do for your body and your brain.
+P: When you fall asleep, your body doesn't just shut off. It goes through stages, again and again, all night long. In light sleep, your muscles relax and your heartbeat slows down. In deep sleep, it's very hard to wake you up. Your body uses this time to grow and repair itself.
+P: Then comes a special stage called REM sleep. REM stands for "rapid eye movement." During REM sleep, your eyes move quickly back and forth under your eyelids. Your brain becomes very active. This is when most dreams happen. You go through all of these stages about four to six times each night.
+P: While you sleep, your brain is busy organizing what you learned during the day. It's like a librarian putting books back on the right shelves. Scientists have found that students who sleep well after studying remember more than students who stay up late. Sleep helps you learn.
+P: Sleep also helps your body grow. During deep sleep, your body releases a special chemical called growth hormone. It helps children and teenagers grow taller and stronger. Sleep also helps your body fight germs. When you don't get enough sleep, you are more likely to catch a cold.
+P: What happens if you don't get enough sleep? You might feel grumpy and have trouble paying attention. It becomes harder to solve problems and control your feelings. You might be clumsy and make more mistakes. Over a long time, not getting enough sleep can make people sick.
+P: How much sleep do you need? It depends on your age. Babies need up to 16 hours a day. Children between 6 and 12 years old need about 9 to 12 hours each night. Teenagers need about 8 to 10 hours. Adults need about 7 to 9 hours. Many people don't get as much as they need.
+P: Screens can make it harder to fall asleep. Phones, tablets and computers give off a kind of blue light. This light tricks your brain into thinking it's still daytime. It stops your body from making melatonin, a chemical that makes you feel sleepy. That's why it's a good idea to turn off screens an hour before bed.
+P: Here are some tips for a good night's sleep. Go to bed at the same time every night. Keep your bedroom cool, dark and quiet. Don't eat a big meal right before bed. Read a book instead of looking at a screen. Sleep is not wasted time. It's when your body and brain get ready for tomorrow.
+V: muscle=근육; relax=긴장을 풀다; heartbeat=심장 박동; repair=회복하다, 고치다; rapid=빠른; eyelid=눈꺼풀; organize=정리하다; release=내보내다; hormone=호르몬; germ=세균; grumpy=짜증 난; clumsy=서투른
+Q: c | What happens during REM sleep? | Your body stops moving and you do not dream. | *Your eyes move quickly and most dreams happen. | Your heart stops.
+Q: c | How does sleep help you learn? | It makes your eyes stronger. | *Your brain organizes what you learned during the day. | It gives you more time to study.
+Q: c | How much sleep do children aged 6 to 12 need? | 5 to 6 hours | *9 to 12 hours | 16 hours
+Q: c | Why can screens make it hard to fall asleep? | They are too loud. | *Their blue light tricks your brain into thinking it is daytime. | They make you hungry.
+Q: v | 'grumpy'의 뜻은? | 행복한 | *짜증 난 | 졸린
+Q: v | 'rapid'의 뜻은? | 느린 | *빠른 | 조용한
+Q: v | 'germ'의 뜻은? | *세균 | 근육 | 꿈
+T: 잠이 부족하면 어떤 일이 생기나요? || 나는 잠을 잘 자기 위해 무엇을 바꿀 수 있을까요?
+
+=== The Boy and the Wolf Pup | fox | fiction
+S: 눈 덮인 숲에서 덫에 걸린 늑대 새끼를 발견한 소년 아릭은 마을 사람들의 반대에도 늑대를 치료해 줘요. 훗날 늑대가 은혜를 갚아요.
+F: 동물, 용기 : 편견을 넘어선 우정
+P: In a village at the edge of a great northern forest, people were afraid of wolves. On winter nights, they heard them howling in the hills. The villagers told stories of wolves stealing sheep and chasing travelers. "Wolves are dangerous," they told their children. "Stay away from the forest."
+P: Arik was eleven years old. One snowy morning, he went into the forest to collect firewood. Deep among the pine trees, he heard a whimper. He followed the sound and found a wolf pup. Its back leg was caught in a metal trap. The pup was thin and shivering, and it looked at Arik with frightened golden eyes.
+P: Arik's first thought was to run. But the pup looked so small and helpless. Carefully, he knelt down. "I won't hurt you," he said softly. The pup growled, but it was too weak to fight. Arik pried open the trap with a strong stick. He wrapped the pup in his coat and carried it home.
+P: When the villagers saw the wolf pup, they were horrified. "Get rid of it!" shouted the blacksmith. "When it grows up, it will eat our sheep!" Even Arik's father frowned. But Arik's grandmother looked at the pup's injured leg. "The boy has a kind heart," she said. "Let him heal it. Then it must go back to the forest."
+P: Arik cared for the pup in the barn. He cleaned its wound and wrapped it with bandages. He fed it scraps of meat and gave it water. At first, the pup hid in the corner. But after a week, it began to wag its tail when Arik came in. Arik named it Shadow, because it followed him everywhere.
+P: After a month, Shadow's leg had healed. It was time to say goodbye. Arik walked with Shadow to the edge of the forest. "Go home," he said, his voice breaking. "Go find your family." Shadow looked at him for a long moment. Then the young wolf turned and ran into the trees.
+P: The next winter was the hardest anyone could remember. One evening, a terrible blizzard swept over the village. Arik's little sister, Lena, had been playing near the forest. She didn't come home. The men searched for hours, but the snow was too thick. They couldn't see their own hands in front of their faces.
+P: Late that night, the villagers heard a howl right outside the village. Arik ran to the door. In the swirling snow stood a large gray wolf with golden eyes. Beside it, wrapped in its warm fur, was Lena. She was cold and scared, but she was alive. The wolf had found her and kept her warm in the storm.
+P: Arik knew those golden eyes at once. "Shadow," he whispered. The wolf looked at him, then turned and disappeared into the forest. After that night, no one in the village ever set a wolf trap again. And sometimes, on quiet winter nights, Arik heard a single howl from the hills, and he knew his friend was saying hello.
+V: howl=울부짖다; traveler=여행자; firewood=장작; pine=소나무; pup=새끼; helpless=무력한; pry=비틀어 열다; horrified=겁에 질린; blacksmith=대장장이; injured=다친; heal=낫게 하다; wound=상처
+Q: c | Why were the villagers afraid of wolves? | Wolves were very big. | *They believed wolves stole sheep and chased travelers. | Wolves came into their houses.
+Q: c | What was wrong with the wolf pup? | It was lost. | *Its leg was caught in a metal trap. | It was sick from eating snow.
+Q: c | Who said Arik could heal the pup? | his father | the blacksmith | *his grandmother
+Q: c | How did Shadow help the village? | He scared away bears. | *He found Lena in the blizzard and kept her warm. | He brought food in the winter.
+Q: v | 'heal'의 뜻은? | 다치게 하다 | *낫게 하다 | 버리다
+Q: v | 'injured'의 뜻은? | 건강한 | *다친 | 배고픈
+Q: v | 'helpless'의 뜻은? | *무력한 | 사나운 | 용감한
+T: 마을 사람들의 늑대에 대한 생각은 어떻게 바뀌었나요? || 나쁘다고 생각했던 것이 사실은 그렇지 않았던 경험이 있나요?
+
+=== The Worst Haircut Ever | star | fiction
+S: 혼자 앞머리를 자르다 망친 클로이는 학교 사진 찍는 날에 숨고 싶어요. 하지만 친구들의 반응은 뜻밖이었고, 클로이는 자신감을 배워요.
+F: 유머, 자신감 : 실수를 웃음으로 넘기기
+P: The night before school picture day, Chloe looked in the mirror. Her bangs were too long. They hung right in her eyes. Her mom was working late, and the hair salon was closed. "How hard can it be?" Chloe said to herself. She found a pair of scissors in the kitchen drawer.
+P: She held up a piece of hair and snipped. It looked a little crooked. So she snipped the other side to make it even. Now that side was shorter. She snipped the first side again. Snip, snip, snip. When she finally stopped and looked in the mirror, she gasped. Her bangs were about one centimeter long and completely uneven.
+P: Chloe screamed. Her little brother, Max, ran in and burst out laughing. "You look like a porcupine!" he said. Chloe threw a pillow at him. Then she tried to fix it with water. She tried a headband. She tried brushing her hair forward. Nothing helped. The bangs stuck straight up like a little fence.
+P: When her mom came home, she looked at Chloe for a long moment. She bit her lip, trying not to laugh. "Oh, sweetie," she said. "It will grow back." "But tomorrow is picture day!" Chloe wailed. "Everyone will see it! The picture will be in the yearbook forever!"
+P: The next morning, Chloe wore a big wool hat to school. But Mrs. Kemp, her teacher, said hats were not allowed in class. Slowly, Chloe took it off. She waited for everyone to laugh. A few kids giggled. Chloe wanted to sink into the floor. Then her friend Tessa leaned over.
+P: "I like it," Tessa said. "It's like a rock star haircut." Chloe looked at her. "Really?" Tessa nodded. "Really. It's bold." Then a boy named Jamal said, "Yeah, it's kind of cool. Like you're in a punk band." Chloe touched her short, spiky bangs. Maybe it wasn't so terrible after all.
+P: When it was time for the class photo, Chloe stood in the back row. The photographer said, "Everyone smile!" Chloe was about to give a small, nervous smile. Then she thought about what Tessa said. She stood up straight, pushed her shoulders back and gave the biggest, boldest grin she had ever made.
+P: A few weeks later, the pictures came back. Chloe was nervous to look. But when she saw it, she laughed. Her bangs looked silly, but her smile was so big and happy that it was the best picture of her ever taken. Her mom put it on the fridge. "That's my brave girl," she said.
+P: Chloe's bangs grew back in two months. She never cut her own hair again. But she learned something important. Everyone makes silly mistakes sometimes. You can hide and feel embarrassed. Or you can laugh, hold your head up high and smile. And as it turns out, a big smile looks good with any haircut.
+V: bangs=앞머리; salon=미용실; scissors=가위; drawer=서랍; snip=싹둑 자르다; uneven=고르지 않은; porcupine=호저; headband=머리띠; yearbook=졸업 앨범; bold=대담한; spiky=뾰족뾰족한; photographer=사진사
+Q: c | Why did Chloe cut her own hair? | She wanted a new style. | *Her bangs were too long and the salon was closed. | Her brother dared her.
+Q: c | What did Max say Chloe looked like? | a rock star | *a porcupine | a lion
+Q: c | What did Tessa say about the haircut? | It was terrible. | *It was like a rock star haircut. | Chloe should hide it.
+Q: c | What made Chloe's picture the best one ever? | Her new hat | *Her big, bold smile | Her mom fixed her hair
+Q: v | 'bold'의 뜻은? | 겁 많은 | *대담한 | 조용한
+Q: v | 'uneven'의 뜻은? | *고르지 않은 | 똑바른 | 깨끗한
+Q: v | 'scissors'의 뜻은? | 빗 | *가위 | 칼
+T: 클로이는 실수에 어떻게 대처했나요? || 실수를 웃음으로 넘긴 경험이 있나요?
+
+=== Into the Rainforest | tree | nonfiction
+S: 지구의 허파라 불리는 열대 우림의 층별 구조와 그곳에 사는 동식물, 그리고 열대 우림이 위험에 처한 이유를 알려 주는 글이에요.
+F: 설명문 : 열대 우림의 생태계
+P: Imagine walking through a forest so thick that hardly any sunlight reaches the ground. The air is hot and wet. You hear birds calling, frogs croaking and monkeys howling. Water drips from giant leaves. You are in a tropical rainforest, one of the most amazing places on Earth.
+P: Tropical rainforests grow near the equator, where it is warm all year round. They get a huge amount of rain, often more than 250 centimeters a year. The largest rainforest in the world is the Amazon in South America. It is so big that it covers parts of nine different countries.
+P: Rainforests cover only about six percent of the Earth's land. But more than half of all the kinds of plants and animals in the world live there! Scientists think there are millions of rainforest species that haven't even been discovered yet. A single tree can be home to hundreds of different kinds of insects.
+P: A rainforest has four layers, like floors in a building. The top floor is the emergent layer. Here, a few giant trees poke up above the rest. Some are more than 60 meters tall. Eagles build their nests here, and butterflies flutter in the bright sunlight.
+P: Below that is the canopy. The canopy is like a thick green roof made of treetops. Most rainforest animals live here, high above the ground. There are monkeys, sloths, toucans, parrots and tree frogs. There is plenty of fruit to eat, and the animals rarely need to come down.
+P: The third layer is the understory. It is dark and shady, because the canopy blocks most of the sunlight. Plants here have very large leaves to catch what little light there is. Jaguars rest on branches here. Snakes wrap around vines. Colorful birds dart between the plants.
+P: The bottom layer is the forest floor. It is very dark and damp. Only about two percent of the sunlight reaches it. Fallen leaves rot quickly here and feed the soil. Giant anteaters, beetles and many kinds of fungi live on the forest floor. Ants march in long lines, carrying pieces of leaves.
+P: Rainforests are important for the whole planet. Their trees take in carbon dioxide and give off oxygen. Many medicines come from rainforest plants. Rainforests also help control the weather around the world. Some people call the Amazon "the lungs of the Earth."
+P: Sadly, rainforests are being cut down very quickly. People clear land for farms, cattle ranches and roads. Every minute, an area of rainforest the size of many soccer fields disappears. When the forest goes, the animals lose their homes. Protecting rainforests is one of the most important things we can do for our planet.
+V: tropical=열대의; equator=적도; species=종; emergent layer=돌출층; canopy=임관층(숲 지붕); sloth=나무늘보; toucan=큰부리새; understory=하층; vine=덩굴; fungi=곰팡이·버섯류; carbon dioxide=이산화탄소; cattle ranch=목장
+Q: c | Where do tropical rainforests grow? | near the North Pole | *near the equator | in deserts
+Q: c | In which layer do most rainforest animals live? | the forest floor | *the canopy | the understory
+Q: c | How much sunlight reaches the forest floor? | about half | *about two percent | all of it
+Q: c | Why are rainforests disappearing? | Too much rain | *People clear land for farms, ranches and roads. | The animals eat the trees.
+Q: v | 'species'의 뜻은? | *종 | 나무 | 비
+Q: v | 'vine'의 뜻은? | 꽃 | *덩굴 | 뿌리
+Q: v | 'tropical'의 뜻은? | 추운 | *열대의 | 건조한
+T: 열대 우림의 네 층에는 각각 어떤 동물이 살까요? || 왜 아마존을 '지구의 허파'라고 부를까요?

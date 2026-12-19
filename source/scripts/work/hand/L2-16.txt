@@ -1,0 +1,94 @@
+=== The Chest in the Shed | house | fiction
+S: 찰리는 헛간에서 잠긴 상자를 발견해요. 열쇠를 찾아 열어 보니 엄마가 어릴 때 쓰던 스케이트가 들어 있어요.
+F: ch, sh, sk : chest, shed, skate, check, latch
+P: Charlie checks the shed for his bat. Then he spots a big chest in the back, under a sheet.
+P: The chest has a latch and a lock. It will not budge.
+P: Charlie dashes to Mom. "There is a chest in the shed! Do you have the key?" Mom's eyes get big.
+P: Mom checks a jar on the shelf. She tips it. Clink! A small key drops in her hand.
+P: Click! In the chest are two white skates with pink laces.
+P: "I had these when I was a kid," says Mom. "I skated on the pond each winter."
+P: Mom laces the skates on Charlie. They fit! That winter, Mom and Charlie skate on the frozen pond, hand in hand.
+V: shed=헛간; chest=상자, 궤; sheet=천, 시트; latch=걸쇠; lock=자물쇠; key=열쇠; jar=단지; skate=스케이트; lace=끈, 끈을 매다; frozen=얼어붙은
+Q: c | What was Charlie looking for in the shed? | a chest | *his bat | a key
+Q: c | Where did Mom keep the key? | in the shed | *in a jar on the shelf | in her bag
+Q: c | What was in the chest? | toys | *two white skates | a bat
+Q: v | 'latch'의 뜻은? | *걸쇠 | 열쇠 | 끈
+Q: v | 'jar'의 뜻은? | 상자 | *단지 | 컵
+Q: v | 'frozen'의 뜻은? | 따뜻한 | 깊은 | *얼어붙은
+T: 엄마는 스케이트를 보고 어떤 기억이 떠올랐을까요? || 부모님이 어렸을 때 무엇을 하고 놀았는지 물어본 적이 있나요?
+
+=== Brave Little Wren | bird | fiction
+S: 작은 굴뚝새 렌은 덩치 큰 새들 사이에서 늘 무시당해요. 고양이가 둥지에 다가오자 큰 소리로 경고해 모두를 구해요.
+F: br, wr, sh : brave, Wren, branch, shriek, rush
+P: Wren is a small brown bird. The big birds on the branch think she is too small.
+P: Wren sits on a twig. She has a big voice, but no one will listen.
+P: One day, Wren spots a black shape in the grass. It is a cat! It is creeping up the trunk to the nests.
+P: The big birds are napping. Wren must be brave.
+P: Wren hops on the top branch. "CHEEP! CAT!" It is a big, sharp shriek!
+P: The big birds jump up. They flap and squawk.
+P: The chicks are safe. The big birds turn to Wren. "Thank you, Wren. You are small, but you are so brave." Wren puffs up her small brown chest.
+V: brave=용감한; brown=갈색의; branch=나뭇가지; voice=목소리; shape=모양, 형체; creep=살금살금 기어가다; trunk=나무 몸통; shriek=날카로운 비명; squawk=꽥꽥거리다; safe=안전한
+Q: c | Why did the big birds not listen to Wren? | She was mean. | *She was small. | She was asleep.
+Q: c | What did Wren spot in the grass? | a dog | *a cat | a snake
+Q: c | How did Wren warn the birds? | She flew off. | *She gave a big, sharp shriek. | She pecked them.
+Q: v | 'brave'의 뜻은? | *용감한 | 작은 | 겁 많은
+Q: v | 'creep'의 뜻은? | 날다 | *살금살금 기어가다 | 뛰다
+Q: v | 'voice'의 뜻은? | 날개 | 둥지 | *목소리
+T: 렌의 용기는 어떤 결과를 가져왔나요? || 작지만 큰 일을 해낸 적이 있나요?
+
+=== Snow Day Sled Hill | snow | fiction
+S: 눈 오는 날 학교가 쉬어요. 아이들이 썰매 언덕에 모이고, 썰매가 없는 친구와 함께 썰매를 나눠 타요.
+F: sn, sl, st : snow, sled, slope, stop, steep
+P: It snowed and snowed. The school is shut! It is a snow day!
+P: Stella grabs her sled. She rushes to the steep slope by the park. Lots of kids are there with sleds.
+P: Whoosh! Stella zips down the slope. She stops at the bottom in a puff of snow. "Again!"
+P: Then Stella spots Glen. He stands at the top with no sled. He just watches.
+P: Stella trudges up. "Do you want to ride with me?" Glen grins. "Yes!"
+P: Glen sits in the front. Push! The sled slides down. They spin. They tip. Plop! Into a snow drift!
+P: Stella and Glen sit up with snow on their caps. They laugh and laugh. "Again!" They ride and ride till the sun sets.
+V: snow=눈; shut=닫힌; sled=썰매; steep=가파른; slope=비탈; bottom=바닥, 아래; watch=지켜보다; trudge=터벅터벅 걷다; slide=미끄러지다; drift=눈더미
+Q: c | Why is there no school? | It is a holiday. | *It snowed a lot. | The teacher is sick.
+Q: c | Why was Glen just watching? | He was cold. | *He had no sled. | He was afraid.
+Q: c | Where did they land? | on a rock | *in a snow drift | in the pond
+Q: v | 'steep'의 뜻은? | *가파른 | 평평한 | 긴
+Q: v | 'trudge'의 뜻은? | 뛰다 | *터벅터벅 걷다 | 미끄러지다
+Q: v | 'bottom'의 뜻은? | 꼭대기 | 가운데 | *아래
+T: 스텔라는 글렌에게 어떤 친절을 베풀었나요? || 친구와 함께 나눠서 더 즐거웠던 일이 있나요?
+
+=== The Drum Band | star | fiction
+S: 아이들이 집에 있는 물건으로 드럼 밴드를 만들어요. 동네 축제에서 연주해서 모두를 춤추게 해요.
+F: dr, nd, mp : drum, band, stomp, thump, hand
+P: Drew wants a band. But he has no drums. "We can make drums!" says his pal Fran.
+P: Drew gets a big tin can. Fran gets a box and a wooden spoon. Trent gets two pot lids. Clang!
+P: They make a band in Drew's yard. Thump, thump! Tap, tap! The dog runs and hides.
+P: Then they hear the block party will have a band contest. "Let's play!"
+P: The drum band stands on the stage. Drew taps a beat. Fran stomps.
+P: The kids clap their hands. The moms and dads stomp their feet. Even Gramps on the bench taps his cane.
+P: The drum band wins a prize for the most fun band. They get a big drum. A real drum! Thump, THUMP!
+V: band=밴드, 악단; drum=북, 드럼; wooden=나무로 된; lid=뚜껑; yard=마당; block party=동네 축제; stage=무대; beat=박자; stomp=발을 구르다; prize=상
+Q: c | Why did they make drums? | Drums are bad. | *They had no drums. | Mom said to.
+Q: c | Where did they play? | at school | *at the block party | at the beach
+Q: c | What prize did they win? | a cup | *a real drum | a hat
+Q: v | 'stage'의 뜻은? | *무대 | 마당 | 의자
+Q: v | 'beat'의 뜻은? | 노래 | *박자 | 상
+Q: v | 'prize'의 뜻은? | 밴드 | 북 | *상
+T: 아이들의 밴드가 사람들을 즐겁게 한 이유는 무엇일까요? || 친구들과 밴드를 만든다면 어떤 악기를 맡고 싶나요?
+
+=== Whiskers Goes Fishing | cat | fiction
+S: 고양이 위스커스가 할아버지를 따라 낚시를 가요. 물고기를 기다리다 지쳐 잠들었는데, 깨어 보니 할아버지가 잡은 물고기를 나눠 줘요.
+F: sh, wh, ch : fish, whiskers, which, catch, ship
+P: Whiskers is a cat. She wants a fish. Grandpa Chet has a fishing rod. "Can I come?" Whiskers mews.
+P: They sit on the dock. Grandpa Chet casts his line. Plop! Whiskers stares at the water. Which fish will he catch?
+P: They wait. And wait. A ship drifts past. A gull flaps past.
+P: Whiskers's eyes droop. The sun is warm. She curls up on the dock and naps.
+P: Then, splash! Grandpa Chet reels in a fish. Then a fish! Then a fish! Whiskers naps on.
+P: Whiskers wakes up. She sniffs. Grandpa Chet grins. "You missed it, Whiskers. But I kept a fish for you."
+P: Whiskers munches her fish. Then she rubs on Grandpa's leg. Purr, purr. Fishing trips are the best!
+V: fishing rod=낚싯대; dock=부두; cast=던지다; line=낚싯줄; stare=빤히 보다; catch=잡다; droop=처지다; warm=따뜻한; reel in=감아올리다; purr=그르렁거리다
+Q: c | Where did they sit? | on a boat | *on the dock | on the sand
+Q: c | What did Whiskers do while Grandpa caught fish? | She helped. | *She napped. | She swam.
+Q: c | What did Grandpa keep for Whiskers? | a toy | *a fish | a hat
+Q: v | 'cast'의 뜻은? | *던지다 | 잡다 | 감다
+Q: v | 'warm'의 뜻은? | 차가운 | *따뜻한 | 젖은
+Q: v | 'purr'의 뜻은? | 짖다 | 울다 | *그르렁거리다
+T: 할아버지는 왜 위스커스를 위해 물고기를 남겨 두었을까요? || 가족과 함께 간 여행에서 기억에 남는 일이 있나요?

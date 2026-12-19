@@ -1,0 +1,87 @@
+=== The New Kid in Class | book | fiction
+S: 한국에서 이사 온 민호는 영어가 서툴러 학교에서 외로워요. 같은 반 엠마가 먼저 다가가고, 서로의 언어를 가르쳐 주며 친구가 돼요.
+F: 학교생활, 우정 : 낯선 환경에 적응하기
+P: Minho stood at the door of Room 12. His backpack felt heavy on his shoulders. Two weeks ago, he had lived in Seoul. Now he lived in a small town in Oregon, and today was his first day at a new school.
+P: The teacher, Mrs. Collins, smiled and said something. Minho understood the word "welcome," but nothing else. Twenty faces turned to look at him. Some kids whispered. Minho's cheeks felt hot. He wanted to disappear.
+P: Mrs. Collins showed him to a desk by the window. All morning, Minho tried to follow the lessons. The math was easy. Numbers were the same in every language. But reading and science were hard. The words went by too fast, like cars on a highway.
+P: At lunch, Minho sat alone at the end of a long table. He opened his lunch box. Inside was kimbap that his mom had made that morning. A boy across the table wrinkled his nose. "What is that?" he asked. Minho did not know how to explain. He closed the lid.
+P: Then a girl with curly red hair sat down next to him. "Hi, I'm Emma," she said slowly. She pointed to herself. "Emma." Minho pointed to himself. "Minho." Emma smiled. She looked at his closed lunch box. "Can I see?"
+P: Minho opened it again. Emma looked at the neat rolls of rice, egg and vegetables. "They look like little flowers," she said. Minho held one out to her. She took a bite. Her eyes went wide. "This is delicious!" Minho did not know the word, but he understood her face.
+P: After that, Emma sat with Minho every day. She taught him English words. She pointed to things and said their names. Window. Pencil. Basketball. In return, Minho taught her Korean words. Chang-mun. Yeon-pil. Nong-gu. Emma practiced them over and over, and Minho laughed at her funny accent.
+P: Slowly, school got easier. Minho began to understand more of the lessons. He raised his hand in science for the first time. Other kids started to talk to him too. Even the boy who had wrinkled his nose asked to try kimbap one day.
+P: At the end of the year, Mrs. Collins asked each student to write about their best day. Minho wrote in careful English: "My best day was the day Emma sat down next to me. She did not speak my language, but she spoke the language of kindness." When he read it out loud, Emma's face turned as red as her hair.
+V: backpack=배낭; shoulder=어깨; understand=이해하다; whisper=속삭이다; disappear=사라지다; highway=고속도로; wrinkle=찡그리다; explain=설명하다; lid=뚜껑; delicious=맛있는; accent=말투, 억양; kindness=친절
+Q: c | Where did Minho live before? | Tokyo | *Seoul | Oregon
+Q: c | Which subject was easy for Minho? | reading | science | *math
+Q: c | What was in Minho's lunch box? | sandwiches | *kimbap | noodles
+Q: c | What did Minho write about his best day? | the day he raised his hand | *the day Emma sat down next to him | the last day of school
+Q: v | 'disappear'의 뜻은? | 나타나다 | *사라지다 | 숨 쉬다
+Q: v | 'kindness'의 뜻은? | 용기 | *친절 | 언어
+Q: v | 'explain'의 뜻은? | *설명하다 | 질문하다 | 대답하다
+T: 엠마는 어떻게 민호를 도왔나요? 민호에게 '친절의 언어'란 무엇이었을까요? || 새로운 친구가 왔을 때 나는 어떻게 다가갈 수 있을까요?
+
+=== Grandpa's Fishing Hat | fish | fiction
+S: 할아버지가 돌아가신 뒤 샘은 할아버지의 낚시 모자를 물려받아요. 할아버지와의 추억이 깃든 호수에서 아빠와 함께 할아버지를 기억해요.
+F: 가족, 그리움 : 소중한 사람을 기억하는 방법
+P: Sam's grandpa had a fishing hat. It was old and green, with a wide, floppy brim. There were little hooks and feathers pinned all over it. Grandpa wore it every time he went fishing, which was almost every Saturday.
+P: When Sam was little, Grandpa took him to Pine Lake. They sat in a small wooden boat in the middle of the water. Grandpa taught him how to put a worm on a hook, how to cast the line and how to wait. "Fishing is mostly waiting," Grandpa said. "And waiting is a good time to think."
+P: Last winter, Grandpa got very sick. He was in the hospital for a long time. In March, he died. Sam felt like a big hole had opened in his chest. He did not want to talk. He did not want to play. He did not even want to think about fishing.
+P: In June, Grandma gave Sam a box. Inside was the green fishing hat. "Grandpa wanted you to have this," she said. Sam held the hat. It smelled like Grandpa, like pine trees and lake water and peppermint gum. Sam put it on. It was much too big. It fell over his eyes.
+P: That Saturday, Dad knocked on Sam's door. "I was thinking," Dad said, "maybe we could go to Pine Lake." Sam was not sure. Going to the lake without Grandpa felt wrong. But Dad looked so hopeful. Sam nodded and grabbed the green hat.
+P: The lake looked exactly the same. The tall pines still stood around the water. The dock still creaked. Dad rented a small wooden boat, just like the one Grandpa always used. They rowed out to the middle of the lake.
+P: Sam put a worm on the hook, just like Grandpa had taught him. He cast the line. Then they waited. The water was calm. A loon called from across the lake. Sam thought about Grandpa's big laugh, his rough hands and his terrible jokes. For the first time in months, Sam smiled.
+P: Suddenly, Sam's line jerked. "I got one!" he shouted. He reeled and reeled. Dad grabbed the net. Out of the water came a big, shiny trout. It was the biggest fish Sam had ever caught. Dad whooped. "Grandpa would be so proud!"
+P: They let the fish go, the way Grandpa always did. Sam watched it swim away into the dark water. Then he pushed the green hat back from his eyes. "Dad," he said, "can we come here every Saturday?" Dad put his arm around him. "Every Saturday," he said. And Sam knew that Grandpa was still with them, in the lake, the pines and the old green hat.
+V: wide=넓은; floppy=축 늘어진; brim=(모자의) 챙; cast=(낚싯줄을) 던지다; hospital=병원; chest=가슴; peppermint=박하; hopeful=기대하는; rent=빌리다; loon=아비(물새); jerk=홱 당겨지다; reel=(줄을) 감다
+Q: c | What color is Grandpa's fishing hat? | brown | *green | blue
+Q: c | What did Grandpa say fishing is mostly about? | catching fish | *waiting | rowing
+Q: c | What did the hat smell like? | soap and flowers | *pine trees, lake water and peppermint gum | smoke
+Q: c | What did they do with the trout? | They ate it. | They took it home. | *They let it go.
+Q: v | 'hopeful'의 뜻은? | *기대하는 | 슬픈 | 화난
+Q: v | 'rent'의 뜻은? | 사다 | *빌리다 | 고치다
+Q: v | 'cast'의 뜻은? | 감다 | *던지다 | 자르다
+T: 샘은 왜 호수에서 처음으로 미소를 지었을까요? || 소중한 사람을 기억하는 나만의 방법이 있나요?
+
+=== The Great Pancake Disaster | cake | fiction
+S: 엄마 생일에 아침을 차려 주려던 남매가 팬케이크를 만들다 부엌을 엉망으로 만들어요. 엄마는 그 혼란 속에서도 가장 행복한 생일을 보내요.
+F: 가족, 유머 : 실수를 웃음으로 바꾸기
+P: It was Mom's birthday, and Leo and his little sister Ruby had a plan. They would make Mom breakfast in bed. Not just any breakfast. They would make pancakes, Mom's favorite. Dad had gone to work early, so they were on their own.
+P: The kids woke up at six in the morning and tiptoed into the kitchen. Leo found the recipe in Mom's cookbook. "Two cups of flour, two eggs, one cup of milk, a spoonful of sugar," he read. "Easy!" Ruby got out the biggest bowl she could find.
+P: Things went wrong right away. Leo opened the flour bag too fast. Poof! A white cloud filled the air. When it cleared, Ruby looked like a little ghost. Flour was on her hair, her nose and her pajamas. She sneezed, and more flour flew everywhere.
+P: Next came the eggs. Ruby wanted to crack them. She hit the first egg on the bowl too hard. It exploded in her hand. The second egg slipped out of her fingers and landed on the floor with a splat. The dog, Biscuit, ran over and licked it up happily.
+P: Finally, they got the batter mixed. Leo heated the pan, just like he had seen Mom do. He poured in some batter. It sizzled. "Now we flip it," he said. He grabbed the spatula and flipped as hard as he could. The pancake flew up into the air, spun around and stuck to the ceiling.
+P: Ruby stared up at it with her mouth open. Leo stared too. Then they both started to laugh. They laughed so hard they had to hold on to the counter. Biscuit barked and wagged his tail, waiting for the pancake to fall.
+P: They kept trying. The second pancake was burned black. The third one was raw in the middle. The fourth one was shaped like a mushroom. But the fifth one was golden and round and perfect. "We did it!" Ruby cheered. They made four more good ones, stacked them on a plate and poured syrup all over the top.
+P: They carried the tray upstairs. Mom was still asleep. "Happy birthday!" they shouted. Mom sat up and rubbed her eyes. She looked at the pancakes. She looked at Ruby, still covered in flour. She looked at Leo, who had syrup on his elbows. "What happened to you two?" she asked.
+P: "Nothing!" said Leo. "Just... cooking," said Ruby. Mom took a bite of pancake. "These are wonderful," she said. Later, when Mom went downstairs and saw the kitchen, and the pancake on the ceiling, she laughed so hard she cried. "This," she said, wiping her eyes, "is the best birthday present I have ever had."
+V: recipe=요리법; flour=밀가루; ghost=유령; sneeze=재채기하다; crack=깨다; explode=터지다; batter=반죽; sizzle=지글거리다; spatula=뒤집개; ceiling=천장; raw=날것의; stack=쌓다
+Q: c | Why were the kids making breakfast? | It was Mother's Day. | *It was Mom's birthday. | Mom was sick.
+Q: c | What did Biscuit do? | He ate the flour. | *He licked up the egg. | He knocked over the bowl.
+Q: c | Where did the first pancake go? | on the floor | *on the ceiling | out the window
+Q: c | Which pancake was perfect? | the first | the third | *the fifth
+Q: v | 'raw'의 뜻은? | 탄 | *날것의 | 달콤한
+Q: v | 'stack'의 뜻은? | *쌓다 | 자르다 | 뿌리다
+Q: v | 'explode'의 뜻은? | 굴러가다 | *터지다 | 녹다
+T: 엄마는 왜 엉망이 된 부엌을 보고도 행복해했을까요? || 가족을 위해 무언가를 준비하다가 실수한 경험이 있나요?
+
+=== How Bats See in the Dark | bird | nonfiction
+S: 박쥐가 어둠 속에서 소리의 메아리로 길을 찾고 먹이를 잡는 반향정위의 원리와 박쥐가 생태계에 주는 도움을 알려 주는 글이에요.
+F: 설명문 : 동물의 특별한 능력, 반향정위
+P: When the sun goes down, most birds go to sleep. But another kind of flying animal is just waking up. Bats leave their caves and trees and fly out into the night sky. They swoop and dive and catch bugs in the dark. But how can they see where they are going?
+P: Many people think bats are blind. That is not true. Most bats can see quite well. But in the dark of night, eyes are not very useful. So many bats use a different sense. They "see" with their ears, using something called echolocation.
+P: Here is how it works. As a bat flies, it makes very high squeaking sounds. These sounds are so high that people cannot hear them. The sounds travel through the air. When they hit something, like a tree or a moth, they bounce back. The bouncing sound is called an echo.
+P: The bat listens for the echoes with its big ears. The echoes tell the bat a lot. If an echo comes back fast, the object is close. If it comes back slowly, the object is far away. The echoes even tell the bat how big the object is, what shape it is and which way it is moving.
+P: Bats are amazing hunters. Some bats can catch a thousand mosquitoes in one hour! When a bat gets close to a bug, it makes squeaks faster and faster. This helps it know exactly where the bug is. Then, snap! The bat grabs the bug in midair.
+P: You can try a kind of echolocation yourself. Stand in a big, empty room or a tunnel and clap your hands. Listen carefully. Can you hear the echo? A bat does the same thing, but much faster and with much better ears.
+P: Bats are very helpful to people. They eat huge numbers of insects that bite us or eat crops. Some bats help plants by carrying pollen from flower to flower, just like bees. Other bats eat fruit and spread the seeds, which helps new trees grow in forests.
+P: Sadly, many kinds of bats are in danger. People cut down the forests where they live. They block caves. Some bats get sick from a disease. Scientists are working hard to protect bats and the places they live.
+P: You can help bats too. Some people build bat houses and hang them on trees or the sides of buildings. A bat house gives bats a safe place to sleep during the day. So the next time you see a bat at dusk, do not be afraid. Wave hello to one of nature's best night hunters!
+V: swoop=급강하하다; blind=눈이 먼; sense=감각; echolocation=반향정위; squeak=찍찍 소리; bounce=튀어 오르다; echo=메아리; object=물체; mosquito=모기; crop=농작물; pollen=꽃가루; dusk=해 질 녘
+Q: c | Are bats really blind? | Yes, all bats are blind. | *No, most bats can see quite well. | Only baby bats are blind.
+Q: c | What is an echo? | a bat's food | *a sound that bounces back | a kind of cave
+Q: c | How many mosquitoes can some bats catch in one hour? | ten | a hundred | *a thousand
+Q: c | How do some bats help plants? | They water them. | *They carry pollen and spread seeds. | They eat the leaves.
+Q: v | 'echo'의 뜻은? | *메아리 | 날개 | 동굴
+Q: v | 'crop'의 뜻은? | 곤충 | *농작물 | 꽃
+Q: v | 'dusk'의 뜻은? | 새벽 | 한낮 | *해 질 녘
+T: 박쥐는 메아리로 어떤 정보를 알 수 있나요? || 박쥐를 보호하기 위해 우리가 할 수 있는 일은 무엇인가요?

@@ -1,0 +1,87 @@
+=== The Great Wall of China | map | nonfiction
+S: 만리장성이 왜, 어떻게 지어졌는지, 그리고 성벽 위에서 군인들이 어떻게 생활하고 연락했는지 알려 주는 글이에요.
+F: 설명문(역사) : 세계의 문화유산
+P: Stretching across the mountains, deserts and grasslands of northern China is one of the greatest structures ever built by people. It is the Great Wall of China. If you added up all of its parts, it would be more than 21,000 kilometers long. That's about half of the way around the Earth!
+P: The Great Wall is not one single wall. It is many walls built over about 2,000 years. The first walls were built more than 2,500 years ago, when China was divided into many small states. Each state built walls to protect itself from its neighbors.
+P: About 2,200 years ago, a ruler named Qin Shi Huang united China and became its first emperor. He ordered his workers to connect many of the old walls. He wanted to protect his empire from attacks by tribes from the north. These tribes rode fast horses and often raided Chinese farms and towns.
+P: Building the wall was very hard work. Hundreds of thousands of soldiers, farmers and prisoners worked on it. They carried heavy stones up steep mountains. In the desert, they built walls from packed earth and sticks. Many workers died from the cold, hunger and exhaustion. Some people call the wall "the longest cemetery on Earth."
+P: The parts of the wall that most visitors see today were built much later, during the Ming dynasty, about 500 years ago. The Ming builders used bricks and stone. They made the wall taller and stronger. In some places, it is about eight meters high and wide enough for five horses to walk side by side.
+P: Along the wall, there are thousands of watchtowers. Soldiers lived in the towers and watched for enemies. When they saw an enemy coming, they sent signals to the other towers. During the day, they burned wolf dung, which made thick smoke. At night, they lit fires. A message could travel hundreds of kilometers in just a few hours.
+P: Did the wall work? Sometimes it did, and sometimes it didn't. The wall slowed down attackers and made it harder for them to steal horses and bring them back over the wall. But some armies got through anyway. Sometimes they simply paid guards to open the gates.
+P: There is a famous myth that you can see the Great Wall from space. But that is not true! Astronauts say it is very hard to see the wall from space without a camera. It is very long, but it is also quite narrow, and it is about the same color as the land around it.
+P: Today, the Great Wall is a World Heritage Site. Millions of people visit it every year. Some parts have been repaired, but other parts are falling apart because of wind, rain and visitors. People are working to protect it so that future generations can walk along this amazing piece of history.
+V: structure=구조물; divide=나누다; ruler=통치자; unite=통일하다; emperor=황제; empire=제국; tribe=부족; raid=습격하다; prisoner=죄수; dynasty=왕조; watchtower=감시탑; myth=잘못된 믿음, 신화
+Q: c | Who connected many of the old walls? | the Ming builders | *Qin Shi Huang | the northern tribes
+Q: c | What did soldiers burn to make smoke signals during the day? | leaves | *wolf dung | paper
+Q: c | When were the parts most visitors see today built? | 2,500 years ago | *about 500 years ago, during the Ming dynasty | 100 years ago
+Q: c | Can you easily see the Great Wall from space? | Yes, very easily. | *No, it is very hard to see without a camera. | Only at night.
+Q: v | 'emperor'의 뜻은? | 군인 | *황제 | 농부
+Q: v | 'unite'의 뜻은? | 나누다 | *통일하다 | 공격하다
+Q: v | 'myth'의 뜻은? | *잘못된 믿음, 신화 | 사실 | 지도
+T: 만리장성을 쌓은 사람들은 어떤 어려움을 겪었을까요? || 만리장성에 가 본다면 무엇을 해 보고 싶나요?
+
+=== The Missing Library Book | book | fiction
+S: 도서관에서 빌린 책을 잃어버린 소피는 사서 선생님께 말하기가 두려워요. 거짓말을 할지 고민하다 정직하게 말하고 해결책을 찾아요.
+F: 학교, 정직 : 실수를 솔직하게 인정하기
+P: Sophie loved the school library. Every Friday, she borrowed two new books. Her favorite was a thick book about horses with shiny color pictures. She had borrowed it three times. Mrs. Lin, the librarian, always smiled when Sophie checked it out. "This book must be your best friend," she said.
+P: One Friday, Sophie went to return the horse book. She looked in her backpack. It wasn't there. She looked in her desk. It wasn't there either. She searched her whole bedroom that night. She looked under her bed, in her closet and even in the bathtub. The book was gone.
+P: Sophie felt sick. The book was very expensive. Mrs. Lin had told her it was the library's only copy. What would she say? Would Sophie be banned from the library? Would she have to pay a lot of money? She didn't sleep well all weekend.
+P: On Monday, her friend Grace had an idea. "Just don't say anything," Grace said. "Mrs. Lin has hundreds of books. She won't even notice. Or you could say that you already returned it and someone else must have taken it." Sophie thought about it. It would be so much easier.
+P: At library time, Mrs. Lin looked at her computer. "Sophie, I see you still have the horse book," she said. "Are you finished with it?" Sophie opened her mouth. The lie was right there on her tongue. "I already returned it," she could say. But she looked at Mrs. Lin's kind face, and she couldn't do it.
+P: "I lost it," Sophie said. Her voice was shaking. "I looked everywhere. I'm so sorry. I know it was the only copy." Tears ran down her cheeks. She waited for Mrs. Lin to be angry. But Mrs. Lin came around the desk and put a hand on her shoulder.
+P: "Thank you for telling me the truth," Mrs. Lin said. "That took courage. Books get lost sometimes. It happens to grown-ups too. Let's think about how to fix this together." Sophie wiped her eyes. "I could do jobs to earn money for a new copy," she said. Mrs. Lin smiled. "That's a fine idea."
+P: For the next month, Sophie helped in the library every day at lunch. She put returned books back on the shelves. She fixed torn pages with tape. She read stories to the kindergarten kids. She saved her allowance too. By the end of the month, she had enough money for a new copy of the horse book.
+P: Then, the very next day, Sophie's dad found the old book. It had slipped behind the back seat of the car. Sophie brought both books to Mrs. Lin. Mrs. Lin laughed. "Now the library has two copies," she said. "And I have a new helper, if you'd like to keep coming." Sophie grinned. Being honest had been hard, but it had led somewhere wonderful.
+V: borrow=빌리다; librarian=사서; check out=대출하다; return=반납하다; search=찾다; expensive=비싼; copy=(책의) 한 권; ban=금지하다; courage=용기; earn=벌다; kindergarten=유치원; allowance=용돈
+Q: c | What was Sophie's favorite library book about? | dogs | *horses | dinosaurs
+Q: c | What did Grace tell Sophie to do? | tell the truth | *not say anything or say she already returned it | buy a new book
+Q: c | How did Sophie earn money for a new copy? | She sold her toys. | *She helped in the library and saved her allowance. | Her parents paid for it.
+Q: c | Where was the lost book? | in her closet | *behind the back seat of the car | at Grace's house
+Q: v | 'borrow'의 뜻은? | 빌려주다 | *빌리다 | 사다
+Q: v | 'courage'의 뜻은? | 두려움 | *용기 | 슬픔
+Q: v | 'expensive'의 뜻은? | 싼 | *비싼 | 무거운
+T: 소피가 거짓말을 했다면 어떻게 되었을까요? || 실수를 솔직하게 말하기 어려웠던 적이 있나요?
+
+=== Bear's Long Winter Nap | bear | fiction
+S: 겨울잠을 자야 하는 아기 곰 버디는 친구들이 겨울에 무엇을 하는지 궁금해 잠을 자지 않으려 해요. 결국 겨울잠이 왜 필요한지 깨달아요.
+F: 동물, 자연 : 겨울잠과 계절의 변화
+P: It was late autumn in the forest. The leaves had turned red and gold, and most of them had already fallen. The air was getting colder every day. Mama Bear was busy getting the den ready. She filled it with soft leaves and moss. "It's almost time for our winter sleep, Buddy," she said.
+P: Buddy was a young bear. This was his second winter, but he didn't remember his first one very well. "Why do we have to sleep all winter?" he asked. "I'm not even tired. I want to see what the other animals do in the winter. I want to see the snow!"
+P: Mama Bear sighed. "Bears sleep through the winter because there is very little food," she said. "The berries and nuts are gone. The fish are under the ice. If we sleep, our bodies use very little energy. We live on the fat we stored in the fall." But Buddy was not convinced.
+P: That night, when Mama Bear fell asleep, Buddy crept out of the den. The first snow was falling. It was beautiful. Big, soft flakes drifted down and covered the ground. Buddy caught one on his tongue. "This is wonderful!" he said. "Why would anyone sleep through this?"
+P: Buddy went to visit his friends. He found Squirrel in her tree, nibbling on an acorn from her secret pile. "Want to play?" asked Buddy. "I can't," said Squirrel. "It's too cold. I'm staying in my nest." Then he found Rabbit. Rabbit's fur had turned white. "I can't play," said Rabbit. "I have to find food, and there isn't much."
+P: Buddy walked on. The snow got deeper. The wind got colder. His stomach began to growl. He looked for berries, but the bushes were bare. He went to the river to fish, but it was covered in thick ice. He tried to dig for roots, but the ground was frozen solid. He was hungry, cold and very tired.
+P: Then he met Old Owl, sitting on a snowy branch. "Young bear," she hooted, "what are you doing out here? You should be in your den." Buddy's teeth chattered. "I wanted to see winter," he said. "But winter is hard. There's nothing to eat, and everyone is too busy surviving to play."
+P: "Every animal has its own way to get through the winter," said Old Owl. "Squirrels store food. Rabbits change color. Birds fly south. And bears sleep. Your way is a good way, Buddy. When you wake up, the forest will be full of food again." Buddy yawned a huge yawn. Suddenly, his den sounded wonderful.
+P: Buddy trudged back home through the snow. He curled up next to Mama Bear in the warm, soft leaves. She opened one eye. "Did you see the snow?" she murmured. "Yes," said Buddy. "It was beautiful. But I think I'll see more of it next year." And he fell into a long, deep sleep until the first flowers of spring.
+V: autumn=가을; den=굴; moss=이끼; convinced=확신하는; crept=살금살금 나갔다; drift=떠다니다; nibble=조금씩 갉아먹다; bare=텅 빈, 헐벗은; root=뿌리; chatter=(이가) 딱딱 부딪치다; trudge=터벅터벅 걷다; murmur=중얼거리다
+Q: c | Why do bears sleep through the winter? | They are lazy. | *There is very little food in the winter. | The snow is too deep.
+Q: c | What happened to Rabbit's fur? | It fell out. | *It turned white. | It got longer.
+Q: c | Why couldn't Buddy catch fish? | He did not know how. | *The river was covered in thick ice. | The fish swam away.
+Q: c | Who told Buddy that every animal has its own way to get through winter? | Squirrel | Rabbit | *Old Owl
+Q: v | 'bare'의 뜻은? | 가득 찬 | *텅 빈, 헐벗은 | 따뜻한
+Q: v | 'den'의 뜻은? | 둥지 | *굴 | 강
+Q: v | 'nibble'의 뜻은? | 크게 삼키다 | *조금씩 갉아먹다 | 뱉다
+T: 동물들은 각자 어떤 방법으로 겨울을 나나요? || 겨울잠을 잘 수 있다면 자고 싶나요?
+
+=== Mia's Big Move | bus | fiction
+S: 시골로 이사 간 마야는 도시가 그리워 새 학교에 적응하지 못해요. 스쿨버스에서 만난 친구 덕분에 시골 생활의 즐거움을 발견해요.
+F: 성장 : 새로운 환경에 적응하기
+P: Mia had lived in the city her whole life. She loved the tall buildings, the busy streets and the noodle shop on the corner. She loved taking the subway with her best friend, Zara. So when her parents said they were moving to a small farm town, Mia cried for a week.
+P: The new house was at the end of a long dirt road. There were no tall buildings. There was no subway. There was no noodle shop. There was just a big field, a red barn, a lot of trees and a cow staring at her over the fence. "This is the worst," Mia told her mom.
+P: On her first day of school, Mia had to ride a yellow school bus for forty minutes. It bumped along the country roads. Mia sat alone and stared out the window. She texted Zara: "I hate it here. There's nothing to do." Zara wrote back: "I miss you!! Come back!"
+P: At the next stop, a girl with muddy boots and two long braids got on the bus. She looked around. Every seat was full except the one next to Mia. "Can I sit here?" she asked. Mia shrugged. The girl sat down. "I'm Hazel," she said. "You're the new kid from the city, right?"
+P: Hazel asked a million questions about the city. Had Mia been to the top of a skyscraper? Had she ridden the subway? Had she seen a famous person? Mia found herself talking and talking. Then she asked, "What do you do for fun here?" Hazel grinned. "Come over on Saturday, and I'll show you."
+P: On Saturday, Mia went to Hazel's farm. Hazel showed her how to collect eggs from the chicken coop. They fed a baby goat from a bottle. They climbed to the top of a hay bale and jumped off into a big pile of hay. Mia laughed so hard her stomach hurt. She had never done anything like this before.
+P: In the afternoon, they went to the creek. They caught frogs and looked for crayfish under the rocks. Hazel showed her a secret spot where wild blackberries grew. They ate until their fingers and lips were purple. Then they lay in the grass and watched hawks circling in the sky.
+P: That night, Mia sat on her porch. It was very dark, and she could see more stars than she had ever seen in the city. Fireflies blinked in the field. Frogs were singing by the pond. It wasn't quiet at all. It was just a different kind of noise. Mia took out her phone and texted Zara.
+P: "I still miss you," she wrote. "But you have to come visit. I want to show you the farm. There's a baby goat named Biscuit, and you can see a million stars." Zara wrote back right away: "Really? You like it there now?" Mia looked at the fireflies. "Yeah," she typed. "I think I really do."
+V: subway=지하철; dirt road=흙길; barn=헛간; bump=덜컹거리다; braid=땋은 머리; skyscraper=고층 빌딩; chicken coop=닭장; hay bale=건초 더미; creek=개울; crayfish=가재; hawk=매; firefly=반딧불이
+Q: c | What did Mia miss about the city? | the farm animals | *the tall buildings, busy streets and noodle shop | the school bus
+Q: c | How did Mia meet Hazel? | at the store | *on the school bus | at the creek
+Q: c | What did they eat at Hazel's secret spot? | apples | *wild blackberries | noodles
+Q: c | How did Mia feel about the farm at the end? | She still hated it. | *She liked it and wanted Zara to visit. | She wanted to move again.
+Q: v | 'barn'의 뜻은? | 학교 | *헛간 | 지하철
+Q: v | 'skyscraper'의 뜻은? | 작은 집 | *고층 빌딩 | 다리
+Q: v | 'firefly'의 뜻은? | 나비 | *반딧불이 | 벌
+T: 미아가 시골 생활을 좋아하게 된 계기는 무엇인가요? || 새로운 곳에 적응하기 위해서는 무엇이 필요할까요?

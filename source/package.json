@@ -1,0 +1,33 @@
+{
+  "name": "english-reader",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "books:plan": "node scripts/generate-books.mjs plan",
+    "books:estimate": "node scripts/generate-books.mjs estimate",
+    "books:pilot": "node scripts/generate-books.mjs pilot",
+    "books:all": "node scripts/generate-books.mjs all",
+    "books:status": "node scripts/generate-books.mjs status",
+    "books:collect": "node scripts/generate-books.mjs collect",
+    "books:retry": "node scripts/generate-books.mjs retry",
+    "dict:all": "node scripts/build-dict.mjs all",
+    "add-teacher": "node scripts/admin.mjs add-teacher",
+    "reset-password": "node scripts/admin.mjs reset-password",
+    "emulators": "firebase emulators:start --only auth,firestore --project demo-reader",
+    "build:local": "vite build --config vite.local.config.js",
+    "books:compile": "node scripts/compile-books.mjs && node scripts/generate-books.mjs write"
+  },
+  "dependencies": {
+    "firebase": "13.5.0"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "1.20.0",
+    "firebase-admin": "14.6.0",
+    "firebase-tools": "^15.39.0",
+    "vite": "8.4.2"
+  }
+}

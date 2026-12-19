@@ -1,0 +1,119 @@
+=== Three Bees and a Tree | flower | fiction
+S: 꿀벌 세 마리가 꽃이 없는 나무를 걱정해요. 씨앗을 심어 이듬해 꽃이 가득한 정원을 만들어요.
+F: ee/ea : bee, tree, three, need, seed, sweet
+P: Three bees live in a big tree. They need flowers to make sweet honey.
+P: But this year, there are no flowers near the tree. The field is dry and brown.
+P: "We need to fly far to find flowers," says the first bee. They fly and fly. Their wings get tired.
+P: The second bee has an idea. "What if we plant seeds near our tree?"
+P: The bees ask a kind girl named Jean for help. Jean has a bag of flower seeds.
+P: Jean plants the seeds in neat rows. She waters them each week. The bees buzz and cheer.
+P: When spring comes, the field is green. Then red, yellow and pink flowers peek out.
+P: The three bees are so happy. They make lots of sweet honey. They give a jar to Jean to say thank you.
+V: bee=벌; honey=꿀; field=들판; wing=날개; idea=생각, 아이디어; plant=심다; seed=씨앗; neat=깔끔한; row=줄; cheer=환호하다
+Q: c | Why did the bees fly far? | to play | *to find flowers | to see a friend
+Q: c | Who planted the seeds? | the bees | *Jean | a farmer
+Q: c | What did the bees give Jean? | a flower | *a jar of honey | a seed
+Q: v | 'seed'의 뜻은? | *씨앗 | 꿀 | 날개
+Q: v | 'plant'의 뜻은? | 뽑다 | *심다 | 자르다
+Q: v | 'field'의 뜻은? | 숲 | 강 | *들판
+T: 벌들은 문제를 어떻게 해결했나요? || 식물을 길러 본 적이 있나요?
+
+=== The Seal at the Sea | fish | fiction
+S: 바닷가에서 그물에 걸린 물개를 발견한 아이들이 구조대를 불러 물개를 구해요.
+F: ee/ea : seal, sea, beach, Dean, free, need
+P: Dean and Leah walk on the beach. The sea is blue. The sand is warm under their feet.
+P: They hear a sad sound. "Arf, arf!" It is a seal. It is stuck in an old fishing net.
+P: "We need to help it," says Leah. Dean reaches for the net. But the seal barks and shows its teeth.
+P: "Wait," says Leah. "A seal can bite. We need someone who knows what to do."
+P: Dean calls the beach rescue team. Two women come in a jeep. They have gloves and a knife.
+P: They speak softly to the seal. They cut the net, bit by bit. The seal stays still.
+P: At last, the seal is free! It flaps its flippers. It slides into the sea and swims away.
+P: "Thank you for calling us," say the women. "You did the right thing." Dean and Leah wave to the seal.
+V: seal=물개; sea=바다; beach=해변; stuck=걸린; net=그물; bite=물다; rescue=구조; glove=장갑; free=자유로운; flipper=지느러미발
+Q: c | What was the seal stuck in? | a box | *a fishing net | the sand
+Q: c | Why did Leah tell Dean to wait? | The seal was asleep. | *The seal could bite. | They were late.
+Q: c | Who cut the net? | Dean | Leah | *the rescue team
+Q: v | 'rescue'의 뜻은? | *구조 | 수영 | 낚시
+Q: v | 'free'의 뜻은? | 갇힌 | *자유로운 | 졸린
+Q: v | 'beach'의 뜻은? | 산 | *해변 | 숲
+T: 리아는 왜 직접 그물을 풀지 않았나요? || 다친 동물을 보면 어떻게 해야 할까요?
+
+=== Pete's Green Jeans | house | fiction
+S: 피트는 좋아하는 초록 청바지에 구멍이 나서 슬퍼요. 할머니가 멋진 무늬 천을 덧대어 고쳐 줘요.
+F: ee/ea : Pete, green, jeans, knee, need, neat
+P: Pete has green jeans. He wears them every week. They are his best jeans.
+P: One day, Pete plays soccer in the street. He slips and falls. Rip! There is a hole in the knee.
+P: Pete feels sad. "My green jeans are ruined," he says. He shows them to his gran.
+P: "We do not need to throw them away," says Gran. "We can fix them."
+P: Gran opens her sewing box. She picks a patch with yellow stars on it.
+P: Gran sews the patch on the knee. Her needle goes in and out, neat and quick.
+P: Pete puts on the jeans. "They look even better now!" he says. He spins around.
+P: The next day, his friends see the star patch. "Cool jeans, Pete!" they say. Pete beams.
+V: jeans=청바지; soccer=축구; slip=미끄러지다; rip=찢어지다; knee=무릎; ruined=망가진; sewing=바느질; patch=덧대는 천; needle=바늘; beam=활짝 웃다
+Q: c | How did Pete rip his jeans? | He climbed a tree. | *He fell playing soccer. | The dog bit them.
+Q: c | What was on the patch? | hearts | *yellow stars | dots
+Q: c | Who fixed the jeans? | Mom | *Gran | Pete
+Q: v | 'knee'의 뜻은? | 발 | *무릎 | 팔꿈치
+Q: v | 'needle'의 뜻은? | *바늘 | 실 | 가위
+Q: v | 'ruined'의 뜻은? | 새로운 | 깨끗한 | *망가진
+T: 할머니는 망가진 바지를 어떻게 바꿨나요? || 고쳐서 다시 쓴 물건이 있나요?
+
+=== Sleepy Jean Cannot Sleep | moon | fiction
+S: 진은 잠이 오지 않아 이것저것 해 봐요. 마지막엔 아빠와 별을 세다 스르르 잠이 들어요.
+F: ee/ea : sleep, Jean, dream, read, tea, three
+P: It is late. Jean is in bed, but she cannot sleep. Her eyes are wide open.
+P: She counts sheep. One sheep, two sheep, three sheep... She gets to one hundred. She is still awake.
+P: She reads a book. It is a funny book. She giggles and giggles. Now she is even more awake!
+P: Jean gets up. She goes to the kitchen. Dad is there. "I cannot sleep," she says.
+P: Dad makes her a cup of warm milk with honey. They sit by the window and drink it.
+P: "Let's count the stars," says Dad. Jean looks up at the sky. "One star, two stars, three stars..."
+P: Jean leans on Dad. Her eyes feel heavy. "Twelve stars... thirteen..." Her voice gets soft.
+P: Dad carries Jean to bed. He tucks her in. Jean smiles in her sleep. She dreams of stars.
+V: sleep=잠자다; awake=깨어 있는; sheep=양; hundred=백(100); kitchen=부엌; honey=꿀; heavy=무거운; carry=안고 가다; tuck in=이불을 덮어 주다; dream=꿈꾸다
+Q: c | What did Jean count first? | stars | *sheep | books
+Q: c | What did Dad make for Jean? | tea | *warm milk with honey | juice
+Q: c | What did Jean dream of? | sheep | *stars | books
+Q: v | 'awake'의 뜻은? | 잠든 | *깨어 있는 | 아픈
+Q: v | 'carry'의 뜻은? | *안고 가다 | 깨우다 | 부르다
+Q: v | 'dream'의 뜻은? | 웃다 | 울다 | *꿈꾸다
+T: 진은 무엇을 하다가 잠이 들었나요? || 잠이 안 올 때 어떻게 하나요?
+
+=== The Peach Tree | tree | fiction
+S: 리는 씨앗을 심고 몇 년을 기다려 복숭아나무를 키워요. 첫 복숭아를 이웃과 나누며 기뻐해요.
+F: ee/ea : peach, tree, Lee, seed, each, eat
+P: Lee eats a sweet peach. He sees the big seed in the middle. "Can I plant this?" he asks.
+P: "Yes," says Mom. "But a peach tree takes a long time to grow." Lee plants the seed in the yard.
+P: Each day, Lee waters the seed. Weeks go by. At last, a tiny green leaf pokes up.
+P: The little tree grows each year. Lee grows too. He builds a small fence around it.
+P: When Lee is ten, the tree has pink flowers. "Peaches are coming!" says Mom.
+P: In summer, the tree is full of round peaches. They are pink and yellow and very sweet.
+P: Lee picks a big basket of peaches. "We have too many to eat," he says.
+P: So Lee gives a peach to each neighbor on the street. "Thank you, Lee!" they say. Lee feels proud of his tree.
+V: peach=복숭아; seed=씨앗; grow=자라다; water=물을 주다; tiny=아주 작은; leaf=잎; poke=쑥 내밀다; fence=울타리; neighbor=이웃; proud=자랑스러운
+Q: c | Where did Lee plant the seed? | in a pot | *in the yard | at school
+Q: c | How old was Lee when the tree had flowers? | five | *ten | twelve
+Q: c | What did Lee do with the extra peaches? | sold them | *gave them to neighbors | threw them away
+Q: v | 'neighbor'의 뜻은? | *이웃 | 친척 | 선생님
+Q: v | 'proud'의 뜻은? | 슬픈 | *자랑스러운 | 무서운
+Q: v | 'grow'의 뜻은? | 시들다 | *자라다 | 자르다
+T: 복숭아나무가 열매를 맺기까지 무엇이 필요했나요? || 오래 기다려서 얻은 것이 있나요?
+
+=== Team Green Cleans the Street | house | fiction
+S: 동네 아이들이 '팀 그린'을 만들어 지저분한 거리를 청소해요. 이웃들도 함께하며 거리가 깨끗해져요.
+F: ee/ea : team, green, clean, street, need, sweep
+P: The street where Neal lives is a mess. There are cans, cups and bags on the ground.
+P: "We need to clean it up," says Neal. He asks three friends to help. They name their team "Team Green."
+P: Team Green meets on Saturday. They have gloves, bags and a broom.
+P: They pick up cans. They pick up cups. Neal sweeps the sidewalk. Swish, swish!
+P: A neighbor sees them. "What are you doing?" he asks. "We are cleaning our street," says Neal.
+P: The neighbor gets his rake. He helps too. Then a lady brings a big trash can. Then more people come!
+P: By noon, the street is clean. The grass is green. A bird sings in a tree.
+P: "Let's meet each month," says Neal. Now Team Green has twenty people on it!
+V: mess=엉망; ground=땅; glove=장갑; broom=빗자루; sweep=쓸다; sidewalk=보도, 인도; rake=갈퀴; trash=쓰레기; noon=정오; meet=만나다
+Q: c | What did they name their team? | Team Clean | *Team Green | Team Street
+Q: c | What did the first neighbor bring? | a broom | *a rake | a trash can
+Q: c | How many people are on the team at the end? | four | ten | *twenty
+Q: v | 'sweep'의 뜻은? | *쓸다 | 닦다 | 줍다
+Q: v | 'trash'의 뜻은? | 보물 | *쓰레기 | 꽃
+Q: v | 'noon'의 뜻은? | 자정 | *정오 | 아침
+T: 이웃들은 왜 팀 그린을 도왔을까요? || 우리 동네를 위해 할 수 있는 일은 무엇일까요?

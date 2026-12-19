@@ -1,0 +1,107 @@
+=== Ben and the Pet | dog | fiction
+S: 벤은 애완동물을 원해요. 엄마와 동물 가게에 가서 작은 강아지를 데려와요.
+F: 단모음 e : Ben, pet, vet, ten, yes
+P: Ben wants a pet. "Can I get a pet?"
+P: "Yes," said Mom. Ben and Mom get in the cab.
+P: Ben can see a hen.
+P: Ben can see ten pups in a pen.
+P: A pup is wet. It is a red pup. The pup licks Ben.
+P: "Get set, pup!" Ben has a pet. The pet has Ben.
+V: pet=애완동물; cab=택시; hen=암탉; ten=10, 열; pen=우리, 울타리; wet=젖은; lick=핥다; set=준비된
+Q: c | What does Ben want? | a hen | *a pet | a cab
+Q: c | How many pups are in the pen? | *ten | six | two
+Q: c | What did the red pup do? | It ran. | It hid. | *It licked Ben.
+Q: v | 'pet'의 뜻은? | 암탉 | *애완동물 | 택시
+Q: v | 'lick'의 뜻은? | *핥다 | 물다 | 달리다
+Q: v | 'ten'의 뜻은? | 여섯 | *열 | 둘
+T: 벤은 왜 빨간 강아지를 골랐을까요? || 키우고 싶은 동물이 있다면 무엇인가요?
+
+=== Kim Has a Kit | kite | fiction
+S: 킴은 연 만들기 세트를 받아요. 바람이 불어서 연이 높이 날아요.
+F: 단모음 i : Kim, kit, big, wind, lift
+P: Kim has a kit. It is a big kit.
+P: Kim can fix it. Snip, snip! Kim cuts and fits it.
+P: It is a flag kit! Kim has a flag.
+P: The wind is in the flag. Lift, flag, lift!
+P: The flag is up on a big stick. It is up, up, up!
+P: Kim is glad. Kim did it!
+V: kit=만들기 세트; fix=고치다, 만들다; snip=싹둑 자르다; cut=자르다; fit=맞추다; wind=바람; lift=들어 올리다; glad=기쁜
+Q: c | What does Kim get? | a hat | *a kit | a pig
+Q: c | What lifts the flag? | Kim's dad | *the wind | a bird
+Q: c | How does Kim feel at the end? | sad | mad | *glad
+Q: v | 'wind'의 뜻은? | *바람 | 비 | 해
+Q: v | 'cut'의 뜻은? | 고치다 | *자르다 | 들어 올리다
+Q: v | 'glad'의 뜻은? | 화난 | 슬픈 | *기쁜
+T: 킴은 연을 만들 때 어떤 마음이었을까요? || 내 손으로 직접 만들어 본 것이 있나요?
+
+=== The Fox in the Box | fox | fiction
+S: 여우가 상자 안에 숨어요. 밥과 친구들이 여우를 찾아내고 함께 놀아요.
+F: 단모음 o : fox, box, Bob, hop, top
+P: A fox is in a box. The box is on a rock.
+P: Bob can see the box. "Is it a sock? Is it a top?"
+P: Bob taps the box. Tap, tap!
+P: Pop! The fox hops up.
+P: The fox runs to the pond.
+P: The fox and Bob sit on a log. Not in a box. On a log!
+V: fox=여우; box=상자; rock=바위, 흔들리다; sock=양말; top=팽이, 위; pop=펑, 튀어나오다; pond=연못; log=통나무
+Q: c | Where is the box? | on a log | *on a rock | in the pond
+Q: c | What pops up from the box? | a sock | a frog | *a fox
+Q: c | Where do the fox and Bob sit at the end? | in a box | *on a log | on a rock
+Q: v | 'pond'의 뜻은? | *연못 | 바위 | 상자
+Q: v | 'sock'의 뜻은? | 팽이 | *양말 | 여우
+Q: v | 'rock'의 뜻은? | 통나무 | 연못 | *바위
+T: 여우는 왜 상자에 숨었을까요? || 숨바꼭질을 할 때 나는 어디에 숨나요?
+
+=== Bud the Bug | bug | fiction
+S: 작은 벌레 버드는 컵 속에 갇혀요. 친구 덕이 컵을 들어 올려 버드를 구해 줘요.
+F: 단모음 u : Bud, bug, cup, stuck, duck
+P: Bud is a bug. Bud is a fun bug.
+P: Bud runs and runs. Bud runs in a cup!
+P: The cup is up on Bud. Bud is stuck. Bud is in the dusk.
+P: "Help! Help!" A duck is in the pond.
+P: The duck tugs the cup.
+P: Bud is not stuck. Bud and the duck run in the sun.
+V: bug=벌레; fun=재미있는; cup=컵; stuck=갇힌, 꼼짝 못하는; dusk=어둠, 해질녘; duck=오리; tug=잡아당기다; sun=해, 햇볕
+Q: c | Where is Bud stuck? | in a box | *in a cup | in the mud
+Q: c | Who helps Bud? | *a duck | a cat | a hen
+Q: c | Where do Bud and the duck run? | in the mud | *in the sun | in the cup
+Q: v | 'stuck'의 뜻은? | 신난 | *갇힌, 꼼짝 못하는 | 젖은
+Q: v | 'duck'의 뜻은? | 개 | 벌레 | *오리
+Q: v | 'cup'의 뜻은? | *컵 | 모자 | 상자
+T: 버드가 컵 안에 갇혔을 때 어떤 기분이었을까요? || 내가 도움이 필요했을 때 누가 도와주었나요?
+
+=== Jam on a Ham | cake | fiction
+S: 잭과 팸은 간식을 만들다 잼을 햄 위에 발라 버려요. 맛을 보니 의외로 맛있어요.
+F: 단모음 a : jam, ham, Jack, pan, yum
+P: Jack and Pam can fix a snack.
+P: Jack has a ham. Pam has jam.
+P: The ham is in the pan. The jam is in a can.
+P: Pam slips. Splat! The jam is on the ham!
+P: "Bad! Bad!" said Jack. Jack has a lick. Pam has a lick.
+P: "Yum! Jam on a ham is a fab snack!"
+V: snack=간식; ham=햄; jam=잼; pan=프라이팬; can=통, 깡통; slip=미끄러지다; lick=핥기; fab=멋진
+Q: c | What does Jack have? | jam | *ham | a can
+Q: c | What happened when Pam slipped? | The pan fell. | *Jam got on the ham. | Jack ran.
+Q: c | Did they like the snack? | *Yes, it was yum. | No, it was bad. | They did not taste it.
+Q: v | 'snack'의 뜻은? | 저녁 | *간식 | 그릇
+Q: v | 'slip'의 뜻은? | 뛰다 | *미끄러지다 | 앉다
+Q: v | 'pan'의 뜻은? | 컵 | 깡통 | *프라이팬
+T: 실수로 만든 간식이 왜 맛있었을까요? || 실수했는데 좋은 결과가 나온 적이 있나요?
+
+=== Meg and the Nest | bird | fiction
+S: 멕은 나무에서 둥지를 발견해요. 아기 새들이 배고파해서 엄마 새가 올 때까지 지켜 줘요.
+F: 단모음 e : Meg, nest, egg, help, rest
+P: Meg is on a step. Meg can see a nest.
+P: The nest is on a stem. It has six eggs.
+P: Crack! Six chicks yell.
+P: Meg can not get the chicks. Meg can help.
+P: Meg sits and sits. A big bird is back. The bird has a bug.
+P: The chicks get the bug. Meg can rest. The nest is set.
+V: step=계단; nest=둥지; egg=알; crack=탁, 깨지다; yell=소리치다; help=돕다; rest=쉬다; stem=줄기
+Q: c | How many eggs are in the nest? | ten | *six | two
+Q: c | What did the big bird have? | an egg | *a bug | a stem
+Q: c | What did Meg do? | took the chicks | *sat and waited | ran to Mom
+Q: v | 'nest'의 뜻은? | *둥지 | 알 | 나무
+Q: v | 'yell'의 뜻은? | 자다 | *소리치다 | 먹다
+Q: v | 'rest'의 뜻은? | 달리다 | 돕다 | *쉬다
+T: 멕은 왜 아기 새를 만지지 않았을까요? || 동물을 도와준 경험을 이야기해 보세요.

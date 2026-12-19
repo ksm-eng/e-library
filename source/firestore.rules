@@ -1,0 +1,39 @@
+rules_version = '2';
+// 학생: 자기 기록만 읽고 쓴다. 선생님: 자기가 만든 학생의 기록만 본다.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function signedIn() { return request.auth != null; }
+    function isTeacher() {
+      return signedIn() && exists(/databases/$(db)/documents/teachers/$(request.auth.uid));
+    }
+    function myStudent(uid) {
+      return isTeacher() && get(/databases/$(db)/documents/users/$(uid)).data.teacherId == request.auth.uid;
+    }
+
+    // 선생님 명단은 관리자 도구(npm run add-teacher)나 Firebase 콘솔에서만 만든다.
+    match /teachers/{tid} {
+      allow read: if signedIn() && request.auth.uid == tid;
+      allow write: if false;
+    }
+
+    match /users/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid
+                    || (isTeacher() && resource.data.teacherId == request.auth.uid));
+      allow create: if isTeacher()
+                    && request.resource.data.teacherId == request.auth.uid
+                    && request.resource.data.role == 'student';
+      // 학생은 자기 통계만, 선생님은 이름·반·레벨·사용 여부만 바꾼다.
+      allow update: if (signedIn() && request.auth.uid == uid
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['stats', 'lastActive']))
+                    || (isTeacher() && resource.data.teacherId == request.auth.uid
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'className', 'level', 'active']));
+      allow delete: if isTeacher() && resource.data.teacherId == request.auth.uid;
+
+      // 읽은 책 진도(books)와 단어장(words)
+      match /{sub}/{docId} {
+        allow read: if signedIn() && (request.auth.uid == uid || myStudent(uid));
+        allow write: if signedIn() && request.auth.uid == uid && (sub == 'books' || sub == 'words');
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+=== Fluff the Sheep Dog | dog | fiction
+S: 양치기 개 플러프는 양을 우리에 넣는 일이 서툴러요. 양들에게 겁을 주는 대신 노래를 불러 양들을 우리로 데려가요.
+F: fl, sh, ck : Fluff, flock, sheep, check, flash
+P: Fluff is a sheep dog. He has a big job. He must get the flock of sheep into the pen.
+P: Fluff barks and dashes. "Get in! Get in!" The sheep run in all ways. Flash! Dash!
+P: Fluff flops on the grass. He is so sad.
+P: Then Fluff hums a soft song. Hmm, hmm, hmm. A sheep lifts its head. Then a sheep steps up.
+P: Fluff hums and walks to the pen. The sheep trot after him. Clip, clop, clip, clop.
+P: Fluff steps into the pen. The sheep step in, too. Farmer Chad shuts the gate. Click!
+P: Farmer Chad checks the flock. All the sheep! "Fluff, you are the best sheep dog!" Fluff wags. Soft songs, not barks!
+V: sheep dog=양치기 개; flock=무리, 양 떼; pen=우리; bark=짖다; dash=휙 달리다; flop=털썩 눕다; hum=콧노래 부르다; trot=총총 걷다; gate=문; wag=꼬리를 흔들다
+Q: c | What is Fluff's job? | to dig | *to get the sheep into the pen | to guard the house
+Q: c | What happened when Fluff barked? | The sheep went in. | *The sheep ran in all ways. | The sheep slept.
+Q: c | How did Fluff get the sheep in? | He chased them. | *He hummed a soft song. | He gave them food.
+Q: v | 'flock'의 뜻은? | *무리, 양 떼 | 우리 | 농장
+Q: v | 'bark'의 뜻은? | 노래하다 | *짖다 | 자다
+Q: v | 'wag'의 뜻은? | 깨물다 | 짖다 | *꼬리를 흔들다
+T: 플러프는 어떤 방법이 더 효과가 있다는 것을 알았나요? || 화내기보다 부드럽게 말해서 잘된 일이 있나요?
+
+=== The Hidden Path | tree | fiction
+S: 남매가 숲에서 덤불 사이에 숨겨진 길을 발견해요. 길 끝에서 아름다운 연못과 오두막을 찾아 그들만의 비밀 장소로 삼아요.
+F: th, nd, sh : path, hidden, bend, shrub, thick
+P: Beth and her brother Thad are in the woods. They spot a gap in the thick shrubs.
+P: "Is that a path?" asks Thad. Beth pushes a branch back. It bends past the trees.
+P: They step on the path. Crunch, crunch, go the twigs.
+P: Then the path ends. In front of them is a small pond. Frogs sit on the lily pads.
+P: By the pond is an old hut. It has a bench and a tin cup on a shelf.
+P: Beth and Thad sit on the bench. A frog hops up. A dragonfly zips past. It is so still.
+P: "This is our spot," says Thad. "Our hidden spot!" Beth grins. They will come back with a picnic next time.
+V: woods=숲; gap=틈; thick=빽빽한; shrub=관목, 덤불; branch=나뭇가지; path=길; bend=구부러지다; lily pad=수련 잎; hut=오두막; dragonfly=잠자리
+Q: c | Where did Beth and Thad find the path? | by the shops | *in a gap in the shrubs | in the park
+Q: c | What was at the end of the path? | a road | *a pond and a hut | a farm
+Q: c | What will they bring next time? | a dog | *a picnic | a map
+Q: v | 'shrub'의 뜻은? | *관목, 덤불 | 꽃 | 나무
+Q: v | 'gap'의 뜻은? | 언덕 | *틈 | 연못
+Q: v | 'dragonfly'의 뜻은? | 나비 | 벌 | *잠자리
+T: 베스와 새드의 비밀 장소는 어떤 곳인가요? || 나만의 비밀 장소가 있다면 어떤 곳이면 좋겠나요?
+
+=== Crispy Crust | cake | fiction
+S: 크리스와 할아버지가 피자를 만들어요. 반죽이 계속 찢어지지만 할아버지의 조언대로 천천히 펴서 바삭한 피자를 완성해요.
+F: cr, sp, st : crust, crispy, Chris, spread, stretch
+P: Chris and Grandpa want to make a pizza. Grandpa gets the flour. Chris gets a jug of water.
+P: They mix and mix. They press the dough. It is soft and sticky. 
+P: Chris stretches the dough fast. Rip! It has a big hole. "Oh no!" 
+P: Grandpa grins. "Do not rush. Stretch it slowly, like this." He presses it with his fingers. Press, press, stretch. 
+P: Chris tries. Press, press, stretch. The dough gets flat and round. No rips!
+P: They spread red sauce. They add cheese and strips of green pepper. Then the pizza goes in the hot oven.
+P: Ding! The crust is crispy and brown. Crunch! "This is the best pizza," says Chris. Grandpa nods. "You made it!"
+V: pizza=피자; flour=밀가루; mix=섞다; dough=반죽; sticky=끈적한; stretch=늘이다; rip=찢어짐; round=둥근; sauce=소스; crust=빵 껍질, 크러스트
+Q: c | What happened when Chris stretched fast? | It got round. | *It got a big hole. | It got crispy.
+Q: c | What did Grandpa tell Chris? | Go fast. | *Do not rush. Stretch it slowly. | Add more water.
+Q: c | What color was the crust at the end? | white | *brown | red
+Q: v | 'dough'의 뜻은? | *반죽 | 밀가루 | 치즈
+Q: v | 'stretch'의 뜻은? | 자르다 | *늘이다 | 굽다
+Q: v | 'round'의 뜻은? | 네모난 | 긴 | *둥근
+T: 크리스는 실수에서 무엇을 배웠나요? || 가족과 함께 만들고 싶은 음식은 무엇인가요?
+
+=== Thistle the Moth | moon | fiction
+S: 나방은 낮에 날아다니는 나비가 부러워요. 낮에 나가 보지만 너무 눈부셔서, 달빛 아래서 날아다니는 것이 자기에게 맞는다는 걸 알아요.
+F: th, wh, sh : moth, when, white, shine, think
+P: Thistle is a white moth. She flaps at night by the moon. But she thinks, "When can I flap in the sun?"
+P: She sees butterflies in the morning. They flash red and blue and yellow in the sunshine. "I wish I could flap in the sun!"
+P: One day, Thistle flaps out at lunch time. The sun shines so bright! She squints. She can not see!
+P: Thistle bumps a branch. A bird spots her white wings. "Snack!" She dashes into a crack in the bark.
+P: Thistle waits in the crack.
+P: The night is cool and soft. She glides and swoops.
+P: "The sun is for butterflies," she thinks. "The moon is for me." Thistle dances in the moonlight.
+V: moth=나방; white=흰; flap=날다, 퍼덕이다; butterflies=나비들 (butterfly의 복수); sunshine=햇빛; bright=밝은; squint=눈을 찡그리다; bark=나무껍질; glide=미끄러지듯 날다; moonlight=달빛
+Q: c | What does Thistle wish for? | to swim | *to flap in the sun | to be a bird
+Q: c | What was the trouble in the sun? | It was cold. | *It was too bright, and a bird spotted her. | It rained.
+Q: c | When does Thistle like to fly at the end? | in the day | *at night | never
+Q: v | 'bright'의 뜻은? | *밝은 | 어두운 | 차가운
+Q: v | 'butterflies'의 뜻은? | 나방들 | *나비들 | 벌들
+Q: v | 'glide'의 뜻은? | 떨어지다 | 부딪히다 | *미끄러지듯 날다
+T: 시슬은 다른 이를 부러워하다가 무엇을 깨달았나요? || 다른 사람이 부러웠다가 내가 가진 것이 좋다는 걸 안 적이 있나요?
+
+=== Stamp Collection | map | fiction
+S: 스탠은 할아버지에게 우표 모음집을 물려받아요. 우표 속 나라들을 지도에서 찾아보며 세계 여행을 꿈꿔요.
+F: st, mp, nd : stamp, Stan, land, stand, spot
+P: Gramps hands Stan a thick black book. "This is my stamp book. Now it is yours."
+P: Stan flips it. It has lots and lots of stamps. Stamps with ships. Stamps with kings!
+P: "Each stamp is from a land far off," says Gramps.
+P: Stan picks a stamp with a red and white flag.
+P: Stan picks a stamp with a big, black and white bear. "China! That is a panda."
+P: They spot stamps from Brazil, from Egypt, from Kenya. Stan sticks a red dot on the map for each land.
+P: The map has lots of red dots. Stan grins. "When I get big, I will visit all of them." Gramps hands him a fresh stamp. "Then start with this one!"
+V: stamp=우표; book=책, 앨범; flip=휙휙 넘기다; ship=배; king=왕; land=나라, 땅; map=지도; flag=깃발; panda=판다; visit=방문하다
+Q: c | What did Gramps give Stan? | a map | *a stamp book | a flag
+Q: c | Which land has a stamp with a panda? | Canada | *China | Kenya
+Q: c | What did Stan stick on the map? | stamps | *red dots | flags
+Q: v | 'stamp'의 뜻은? | *우표 | 지도 | 편지
+Q: v | 'visit'의 뜻은? | 그리다 | *방문하다 | 모으다
+Q: v | 'flag'의 뜻은? | 왕 | 배 | *깃발
+T: 할아버지는 왜 스탠에게 우표책을 주었을까요? || 가 보고 싶은 나라는 어디인가요?

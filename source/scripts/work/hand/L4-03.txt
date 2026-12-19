@@ -1,0 +1,104 @@
+=== The First Bird | bird | fiction
+S: 커트는 봄이 오면 처음 돌아오는 새를 기다려요. 할아버지와 함께 새집을 만들고 첫 새를 맞이해요.
+F: er/ir/ur : first, bird, Kurt, her, return, turn
+P: Every spring, Kurt waits for the first bird to return. All winter, the trees are bare and the yard is quiet. Kurt misses the birds' songs.
+P: "When will the birds come back?" Kurt asks his grandpa. "When the weather turns warm," says Grandpa. "But we can help them. Let's build a birdhouse."
+P: They go to the garage. Grandpa cuts the wood. Kurt sands the edges until they are smooth. They nail the pieces together. Grandpa makes a small round hole in the front. "That is the door," he says.
+P: Kurt paints the birdhouse green with a brown roof. He puts some dry grass and soft fur inside. "Birds like a comfy nest," says Grandpa.
+P: They hang the birdhouse on the big birch tree. Then they wait. Every morning, Kurt looks out the window. Days pass, and nothing comes. Kurt starts to worry.
+P: One morning, Kurt hears a chirp. He runs to the window. A small bird is sitting on the roof of the birdhouse! It has a red chest and a brown back. "It is a robin!" says Grandpa.
+P: The robin hops inside. Then another robin comes. Soon they are flying back and forth with twigs and mud. They are making a nest! Kurt watches them all day.
+P: A few weeks later, Kurt hears tiny peeps. There are baby birds in the house! Kurt feels very proud. "Our first birds came back," he says. Grandpa smiles. "And they will return every spring."
+V: return=돌아오다; bare=앙상한; weather=날씨; birdhouse=새집; sand=사포질하다; edge=가장자리; nail=못을 박다; comfy=편안한; birch=자작나무; chirp=짹짹 소리; robin=울새; twig=잔가지
+Q: c | What color did Kurt paint the birdhouse? | blue with a red roof | *green with a brown roof | white
+Q: c | What did they put inside the birdhouse? | seeds | *dry grass and soft fur | water
+Q: c | What kind of bird came? | a crow | *a robin | an owl
+Q: c | What did Kurt hear a few weeks later? | a song | *tiny peeps of baby birds | rain
+Q: v | 'return'의 뜻은? | 떠나다 | *돌아오다 | 날다
+Q: v | 'twig'의 뜻은? | 잎 | *잔가지 | 깃털
+Q: v | 'bare'의 뜻은? | *앙상한 | 푸른 | 높은
+T: 커트는 새들을 돕기 위해 무엇을 했나요? || 봄이 왔다는 것을 어떻게 알 수 있나요?
+
+=== Shirley and the Purple Skirt | flower | fiction
+S: 셜리는 보라색 치마를 입고 학교에 가기 부끄러워해요. 하지만 치마에 얽힌 엄마의 이야기를 듣고 당당해져요.
+F: er/ir/ur : Shirley, skirt, purple, her, first, turn
+P: Shirley has a purple skirt. It has tiny white birds on it. It was her mother's skirt when she was a girl. Now it is Shirley's.
+P: But Shirley does not want to wear it. "It is too old," she says. "The other girls wear jeans. They will laugh at me." She hides the skirt in the back of her closet.
+P: Her mother sees the skirt in the closet. She sits on the bed next to Shirley. "Do you want to hear the story of that skirt?" she asks. Shirley nods.
+P: "When I was your age, I was very shy," says Mom. "My grandma made this skirt for me. She said, 'Each bird is a wish for you to be brave.' I wore it on my first day at a new school."
+P: "Were you scared?" asks Shirley. "Very scared," says Mom. "But a girl came up to me. She said, 'I love your skirt!' She became my best friend. Her name was Ruth." Shirley gasps. "Aunt Ruth?" Mom laughs. "Yes!"
+P: The next morning, Shirley takes out the purple skirt. She puts it on and turns around in front of the mirror. The little birds seem to fly when she twirls.
+P: At school, Shirley's heart beats fast. Then a girl named Pearl comes over. "Your skirt is so pretty!" she says. "Are those birds?" Shirley smiles. "They are wishes," she says. "Wishes to be brave."
+P: Shirley and Pearl play together at recess. They become good friends. That night, Shirley tells her mom about Pearl. "The skirt worked again," says Mom. Shirley hugs her mother tight.
+V: purple=보라색; skirt=치마; closet=옷장; shy=수줍음을 타는; age=나이; brave=용감한; scared=겁나는; mirror=거울; twirl=빙그르르 돌다; heart=심장; beat=뛰다; recess=쉬는 시간
+Q: c | What is on the skirt? | flowers | *tiny white birds | stars
+Q: c | Who made the skirt? | Mom | *Mom's grandma | Aunt Ruth
+Q: c | Who is Aunt Ruth? | Shirley's teacher | *Mom's best friend from school | Pearl's mom
+Q: c | What did Shirley say the birds are? | toys | *wishes to be brave | pets
+Q: v | 'shy'의 뜻은? | *수줍음을 타는 | 용감한 | 시끄러운
+Q: v | 'recess'의 뜻은? | 수업 | *쉬는 시간 | 점심
+Q: v | 'twirl'의 뜻은? | 넘어지다 | *빙그르르 돌다 | 숨다
+T: 셜리는 왜 치마를 입기로 마음을 바꾸었나요? || 가족에게 물려받은 소중한 물건이 있나요?
+
+=== The Turtle Who Was in a Hurry | fish | fiction
+S: 거북 버트는 느린 게 싫어서 서두르다 실수를 해요. 천천히 해도 괜찮다는 것을 배워요.
+F: er/ir/ur : turtle, hurry, Burt, turn, first, her
+P: Burt is a turtle. He lives by a pond with his friends, a bird named Kirby and a squirrel named Pearl. Burt is always the slowest. He is tired of being last.
+P: "Today, I will hurry!" says Burt. "I will be first at everything." He rushes to the pond for breakfast. But he goes so fast that he trips over a root. He rolls onto his back!
+P: Kirby flies down and helps him turn over. "Slow down, Burt," she says. But Burt does not listen. "No! I must hurry!" He rushes off again.
+P: At lunch, Pearl is sorting nuts. Burt wants to help. He grabs the nuts and throws them in a pile. But he mixes the good nuts with the bad nuts. "Burt!" says Pearl. "Now I have to sort them all again."
+P: In the afternoon, the friends play a game. They must carry a leaf across the pond without dropping it. Burt rushes. Splash! The leaf falls in the water. He comes in last again.
+P: Burt sits on a rock. He feels terrible. "Everything I hurry, I mess up," he says. Kirby lands next to him. "Burt, you are good at many things," she says. "But only when you take your time."
+P: "Remember when you found the lost key at the bottom of the pond?" says Pearl. "Nobody else could find it. You looked slowly and carefully. That is your super power!"
+P: Burt thinks about it. The next day, he does not hurry. He takes his time. He sorts nuts with Pearl, and he does not make one mistake. "Slow and careful," Burt says. "That is the Burt way."
+V: turtle=거북; hurry=서두르다; slowest=가장 느린; rush=급히 가다; trip=걸려 넘어지다; root=뿌리; sort=분류하다; pile=더미; mix=섞다; terrible=끔찍한; carefully=조심스럽게; mistake=실수
+Q: c | What did Burt trip over? | a rock | *a root | a leaf
+Q: c | What did Burt mix up at lunch? | leaves | *good nuts and bad nuts | water and mud
+Q: c | What did Burt find at the bottom of the pond before? | a coin | *a lost key | a shell
+Q: c | What is Burt's "super power"? | being fast | *being slow and careful | swimming
+Q: v | 'hurry'의 뜻은? | *서두르다 | 쉬다 | 기다리다
+Q: v | 'sort'의 뜻은? | 섞다 | *분류하다 | 던지다
+Q: v | 'terrible'의 뜻은? | 멋진 | *끔찍한 | 졸린
+T: 버트는 서두를 때 어떤 일이 생겼나요? || 천천히 했을 때 더 잘 된 일이 있나요?
+
+=== Herbert the Nervous Bus Driver | bus | fiction
+S: 첫 출근하는 버스 기사 허버트는 긴장해서 실수를 해요. 승객들이 도와주며 즐거운 첫날을 보내요.
+F: er/ir/ur : Herbert, nervous, first, turn, her, curb
+P: Herbert is a new bus driver. Today is his first day. He wears a blue shirt and a cap. But his hands are shaking. He is very nervous.
+P: Herbert starts the bus. He drives to the first stop. A lady with a purple hat gets on. "Good morning!" she says. Herbert tries to say hello, but his voice comes out as a squeak.
+P: At the next corner, Herbert has to turn left. But he turns right! "Oh no," he says. Now the bus is on the wrong street. The passengers look at each other.
+P: "Don't worry," says the lady in the purple hat. "I have lived here for forty years. Turn left at the bakery, and you will be back on track." Herbert follows her directions. It works!
+P: At the third stop, a boy named Curtis gets on. He sits right behind Herbert. "I ride this bus every day," says Curtis. "I can tell you all the stops." He calls out each stop before they get there.
+P: Then the bus gets to a tricky part of the road. There is a sharp turn and a high curb. Herbert slows down. He turns the wheel very carefully. The bus goes around the curve without a bump. The passengers cheer!
+P: Herbert starts to relax. He waves to people on the street. He smiles at the passengers. When a baby cries, he even sings a little song. The baby stops crying and giggles.
+P: At the end of the day, Herbert parks the bus. He feels tired but happy. "I was nervous," he says, "but everyone helped me." Tomorrow, he will drive the bus again, and he can't wait.
+V: driver=운전사; nervous=긴장한; squeak=삑 소리; corner=모퉁이; passenger=승객; direction=길 안내; on track=제 길로; tricky=까다로운; curb=연석; curve=굽은 길; relax=긴장을 풀다; park=주차하다
+Q: c | Why were Herbert's hands shaking? | He was cold. | *He was nervous. | He was sick.
+Q: c | Who helped Herbert after the wrong turn? | Curtis | *the lady in the purple hat | a policeman
+Q: c | What did Curtis do? | He drove the bus. | *He called out each stop. | He sold tickets.
+Q: c | What did Herbert do when the baby cried? | He stopped the bus. | *He sang a little song. | He called the mom.
+Q: v | 'nervous'의 뜻은? | 신난 | *긴장한 | 화난
+Q: v | 'passenger'의 뜻은? | 운전사 | *승객 | 경찰
+Q: v | 'relax'의 뜻은? | *긴장을 풀다 | 서두르다 | 걱정하다
+T: 버스 승객들은 허버트를 어떻게 도왔나요? || 처음 해 보는 일 때문에 긴장한 적이 있나요?
+
+=== Earthworms Are Workers | bug | nonfiction
+S: 지렁이가 흙 속에서 하는 일과 정원과 농장에 얼마나 도움이 되는지 알려 주는 글이에요.
+F: er/ir/ur/ear : earthworm, dirt, under, turn, burrow, first
+P: Have you ever seen an earthworm after it rains? Earthworms are long, thin and pink. They have no legs, no eyes and no bones. But they are some of the hardest workers on Earth!
+P: Earthworms live under the ground. They dig tunnels in the dirt called burrows. They push through the soil by stretching and squeezing their bodies. Tiny hairs on their bodies help them grip the dirt.
+P: Earthworms eat dead leaves, old plants and bits of food in the soil. When they eat, they also swallow dirt. The dirt goes through their bodies and comes out the other end. This waste is called castings.
+P: Castings are very good for plants. They are full of things that help plants grow big and strong. Farmers and gardeners are happy when they see lots of earthworms in their soil.
+P: Earthworms also help by digging. Their burrows let air and water get down into the soil. This helps plant roots to breathe and drink. Earthworms turn and mix the soil like tiny farmers.
+P: Why do earthworms come out after rain? Their burrows fill with water. Earthworms breathe through their skin, so they come up to get air. But they must be careful. If their skin dries in the sun, they cannot survive.
+P: Many animals eat earthworms. Birds, frogs, moles and even some fish like to eat them. That is why earthworms come out mostly at night or when it is wet and dark.
+P: If you find an earthworm on the sidewalk, you can help it. Gently pick it up and put it on the dirt or grass. You will be helping one of the best workers in the garden!
+V: earthworm=지렁이; thin=가느다란; burrow=굴; soil=흙; stretch=늘이다; squeeze=조이다; grip=꽉 잡다; swallow=삼키다; waste=배설물; breathe=숨 쉬다; skin=피부; survive=살아남다
+Q: c | What are earthworm tunnels called? | caves | *burrows | castings
+Q: c | Why are castings good? | They smell nice. | *They help plants grow. | They keep birds away.
+Q: c | Why do earthworms come up after rain? | to eat | *to get air because their burrows fill with water | to play
+Q: c | How do earthworms breathe? | through their mouths | *through their skin | through their noses
+Q: v | 'swallow'의 뜻은? | 뱉다 | *삼키다 | 씹다
+Q: v | 'survive'의 뜻은? | *살아남다 | 숨다 | 자라다
+Q: v | 'soil'의 뜻은? | *흙 | 잎 | 물
+T: 지렁이는 정원에 어떤 도움을 주나요? || 길에서 지렁이를 보면 어떻게 하고 싶나요?

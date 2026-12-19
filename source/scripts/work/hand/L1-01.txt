@@ -1,0 +1,107 @@
+=== The Big Red Bag | cat | fiction
+S: 팸은 크고 빨간 가방을 가지고 있어요. 가방 안에서 고양이가 나와 팸을 깜짝 놀라게 해요.
+F: 단모음 a : bag, cat, Pam, had, nap
+P: Pam has a bag. It is a big red bag.
+P: Pam can tap the bag.
+P: The bag can not sit. The bag can jig!
+P: Pam is sad. Pam is mad. "Bad bag!"
+P: Pam can look in the bag. A cat! A fat cat!
+P: The cat had a nap in the bag. Pam and the cat sat on the mat.
+V: bag=가방; big=큰; red=빨간; tap=톡톡 두드리다; sad=슬픈; mad=화난; fat=통통한; nap=낮잠
+Q: c | What color is the bag? | blue | *red | tan
+Q: c | What did Pam find in the bag? | a dog | a hat | *a cat
+Q: c | What did the cat do in the bag? | *had a nap | ran fast | ate jam
+Q: v | 'bag'의 뜻은? | 모자 | *가방 | 상자
+Q: v | 'sad'의 뜻은? | *슬픈 | 화난 | 기쁜
+Q: v | 'nap'의 뜻은? | 지도 | 매트 | *낮잠
+T: 가방이 움직일 때 팸은 어떤 기분이었을까요? || 내 가방 속에 무엇이 들어 있으면 좋을까요?
+
+=== Ted and the Wet Hen | farm | fiction
+S: 테드의 암탉이 비에 젖었어요. 테드는 암탉을 닦아 주고 따뜻한 곳에 둬요.
+F: 단모음 e : Ted, hen, wet, red, bed
+P: Ted has a hen. The hen is red.
+P: The hen is in the pen. It is wet.
+P: Ted gets a rag. Ted rubs the hen.
+P: The hen is not wet. The hen is fed.
+P: Ted sets the hen in a bed. The bed is in the den.
+P: The hen can rest. Ted and the hen get ten eggs!
+V: hen=암탉; wet=젖은; pen=우리, 울타리; rag=걸레, 천; rub=문지르다; fed=먹이를 먹었다 (feed의 과거); den=작은 방, 굴; ten=10, 열
+Q: c | What color is the hen? | *red | tan | black
+Q: c | Why did Ted get a rag? | The pen was big. | *The hen was wet. | The bed was red.
+Q: c | How many eggs did they get? | six | *ten | one
+Q: v | 'wet'의 뜻은? | 마른 | *젖은 | 빨간
+Q: v | 'hen'의 뜻은? | *암탉 | 여우 | 개
+Q: v | 'ten'의 뜻은? | 하나 | 여섯 | *열
+T: 테드는 왜 암탉을 침대에 두었을까요? || 비에 젖었을 때 나를 도와준 사람이 있나요?
+
+=== Tim Can Dig | bug | fiction
+S: 팀은 흙을 파서 벌레를 찾아요. 벌레들이 구멍에서 나와 팀과 놀아요.
+F: 단모음 i : Tim, dig, pit, big, six
+P: Tim can dig. Dig, dig, dig!
+P: Tim digs a pit. It is a big pit.
+P: Is it a lid? Is it a pin? It is not.
+P: It is a bug! Six bugs sit in the pit.
+P: The bugs did a jig. Tim and the bugs did a jig.
+P: Tim fills in the pit. "Big hug, bugs!"
+V: dig=파다; pit=구덩이; lid=뚜껑; pin=핀; six=6, 여섯; jig=춤; fill=채우다; hug=포옹
+Q: c | What did Tim dig? | a box | *a pit | a pot
+Q: c | How many bugs were in the pit? | *six | ten | two
+Q: c | What did Tim and the bugs do? | had a nap | *did a jig | ran up a hill
+Q: v | 'dig'의 뜻은? | 달리다 | *파다 | 앉다
+Q: v | 'lid'의 뜻은? | *뚜껑 | 구덩이 | 상자
+Q: v | 'six'의 뜻은? | 열 | 셋 | *여섯
+T: 구덩이 안에 무엇이 있을 거라고 생각했나요? || 땅을 판다면 무엇을 찾고 싶나요?
+
+=== Dot and the Pot | frog | fiction
+S: 도트는 냄비에 수프를 끓여요. 개구리가 뛰어들려고 해서 도트가 뚜껑을 덮어요.
+F: 단모음 o : Dot, pot, hot, top, hop
+P: Dot has a pot. The pot is hot.
+P: Dot sets the pot on top of the box.
+P: A frog is on a log. The frog can hop.
+P: Hop, hop, hop! The frog hops to the pot.
+P: "Stop! It is hot!" said Dot. Dot gets the lid.
+P: The frog did not get hot. Dot and the frog sit on the log.
+V: pot=냄비; hot=뜨거운; top=위, 꼭대기; log=통나무; hop=깡충 뛰다; stop=멈추다; lid=뚜껑; frog=개구리
+Q: c | How is the pot? | It is cold. | *It is hot. | It is wet.
+Q: c | Who hops to the pot? | a dog | *a frog | a cat
+Q: c | What did Dot put on the pot? | *the lid | a log | a hat
+Q: v | 'hot'의 뜻은? | *뜨거운 | 차가운 | 젖은
+Q: v | 'hop'의 뜻은? | 파다 | 자다 | *깡충 뛰다
+Q: v | 'log'의 뜻은? | 냄비 | *통나무 | 뚜껑
+T: 도트는 왜 "멈춰!"라고 말했을까요? || 위험한 일을 막아 준 적이 있나요?
+
+=== Gus the Pup | dog | fiction
+S: 강아지 거스는 진흙에서 뛰놀다 더러워져요. 목욕을 하고 나서 다시 진흙으로 달려가요.
+F: 단모음 u : Gus, pup, mud, tub, sun
+P: Gus is a pup. Gus has fun in the sun.
+P: Gus runs in the mud. Gus is a mud pup!
+P: Mom gets a tub. Gus is in the tub.
+P: Rub, rub, rub. Gus is not a mud pup.
+P: Gus gets a hug. Gus is snug.
+P: Gus runs up the hill. Is Gus in the mud? Yes! Run, Gus, run!
+V: pup=강아지; fun=재미; sun=해, 햇볕; mud=진흙; tub=욕조; rub=문지르다; hug=포옹; snug=포근한
+Q: c | Where does Gus run? | in the tub | *in the mud | in the bed
+Q: c | What did Mom get? | *a tub | a rag | a bus
+Q: c | What happened at the end? | Gus had a nap. | Gus sat in the tub. | *Gus ran to the mud again.
+Q: v | 'mud'의 뜻은? | 해 | *진흙 | 욕조
+Q: v | 'pup'의 뜻은? | *강아지 | 고양이 | 벌레
+Q: v | 'snug'의 뜻은? | 슬픈 | 젖은 | *포근한
+T: 거스는 왜 다시 진흙으로 달려갔을까요? || 깨끗하게 씻은 뒤에 다시 놀고 싶었던 적이 있나요?
+
+=== Sam and the Van | bus | fiction
+S: 샘은 아빠와 밴을 타고 가다가 바퀴가 진흙에 빠져요. 친구들이 함께 밀어서 밴을 꺼내요.
+F: 단모음 a : van, Sam, Dad, map, pal
+P: Sam and Dad get in the van. Sam has a map.
+P: The van can go fast.
+P: The van is in a dip. The van is in the mud.
+P: Dad is sad. "Can a pal help?"
+P: Pam and Max run to the van. Max has a cap.
+P: Tug, tug, tug! The van is up! Sam and Dad hug the pals.
+V: van=승합차, 밴; map=지도; fast=빠르게; dip=움푹 꺼진 곳; mud=진흙; pal=친구; cap=모자; tug=잡아당기다
+Q: c | What does Sam have? | a cap | *a map | a pot
+Q: c | Why can't the van go? | It has no gas. | *It is in the mud. | Dad is sad.
+Q: c | Who helps Sam and Dad? | a cat | *Pam and Max | Mom
+Q: v | 'van'의 뜻은? | *승합차, 밴 | 지도 | 모자
+Q: v | 'pal'의 뜻은? | 아빠 | *친구 | 진흙
+Q: v | 'tug'의 뜻은? | 밀다 | 앉다 | *잡아당기다
+T: 친구들이 오지 않았다면 어떻게 되었을까요? || 내가 친구를 도와준 일을 말해 보세요.

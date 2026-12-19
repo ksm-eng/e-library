@@ -1,0 +1,9 @@
+node_modules/
+dist/
+scripts/service-account.json
+scripts/work/state.json
+scripts/work/dict-state.json
+.firebase/
+.firebaserc
+*.log
+.env*

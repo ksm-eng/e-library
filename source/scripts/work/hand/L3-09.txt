@@ -1,0 +1,119 @@
+=== The Nice Mice in the Space Race | rocket | fiction
+S: 생쥐들이 종이 로켓을 만들어 우주 경주를 해요. 가장 작은 생쥐가 지혜로 우승해요.
+F: soft c : mice, race, space, nice, place, face
+P: The mice in the city have a big race. It is a space race! Each mouse makes a rocket.
+P: Bruce makes a huge rocket. It has ten engines. "Mine will go the fastest," he says.
+P: Grace makes a shiny rocket with a lace flag. Lucy, the smallest mouse, makes a small paper rocket.
+P: "Your rocket is too small," says Bruce. Lucy just smiles. "We will see," she says.
+P: The race begins. Bruce's rocket roars. But it is too heavy. It goes up a bit and then plops down.
+P: Grace's rocket spins in circles. The lace flag gets tangled. It lands in a puddle.
+P: Lucy's rocket is light. She throws it, and it glides up into the air. It flies over the fence and lands in first place!
+P: "How did you do that?" asks Bruce. "A light rocket can fly far," says Lucy. Bruce shakes her hand. "Nice job!"
+V: race=경주; space=우주; rocket=로켓; engine=엔진; lace=레이스; roar=으르렁거리다, 굉음을 내다; spin=빙빙 돌다; circle=원; tangled=엉킨; glide=미끄러지듯 날다
+Q: c | How many engines did Bruce's rocket have? | two | five | *ten
+Q: c | Why did Bruce's rocket fall? | It had no fuel. | *It was too heavy. | It hit a tree.
+Q: c | What kind of rocket did Lucy make? | metal | *paper | wood
+Q: v | 'space'의 뜻은? | 땅 | *우주 | 바다
+Q: v | 'tangled'의 뜻은? | *엉킨 | 찢어진 | 깨끗한
+Q: v | 'glide'의 뜻은? | 떨어지다 | *미끄러지듯 날다 | 멈추다
+T: 루시의 로켓이 이긴 이유는 무엇인가요? || 크고 화려한 것이 항상 좋은 것일까요?
+
+=== The Giant Gentle Giraffe | tree | fiction
+S: 키 큰 기린 진저는 다른 동물들이 자신을 무서워해서 슬퍼요. 높은 곳의 열매를 따 주며 친구가 돼요.
+F: soft g : giant, gentle, giraffe, Ginger, huge, large
+P: Ginger is a giraffe. She is a giant. Her neck is so long that her head is up in the trees.
+P: The small animals are scared of Ginger. "She is too large," says the hedgehog. "She might step on us."
+P: But Ginger is gentle. She walks with care. She never steps on anyone.
+P: One day, there is no rain. The grass is dry. The small animals are hungry. The only fruit is high in the trees.
+P: The monkeys try to climb up. The branches are too thin. The rabbits try to jump. The fruit is too high.
+P: Ginger stretches her long neck. She picks the fruit with her gentle lips. She drops it to the ground.
+P: The animals eat and eat. "Thank you, Ginger," says the hedgehog. "We were wrong about you."
+P: From then on, the small animals ride on Ginger's back. They are not scared of the gentle giant anymore.
+V: giraffe=기린; giant=거인; neck=목; large=큰; hedgehog=고슴도치; gentle=온순한, 부드러운; care=조심; branch=나뭇가지; stretch=쭉 뻗다; lip=입술
+Q: c | Why were the small animals scared of Ginger? | She was mean. | *She was very large. | She was loud.
+Q: c | Why couldn't the monkeys get the fruit? | They were sleepy. | *The branches were too thin. | It was night.
+Q: c | Where do the small animals ride at the end? | on a log | *on Ginger's back | on a boat
+Q: v | 'gentle'의 뜻은? | *온순한 | 사나운 | 빠른
+Q: v | 'stretch'의 뜻은? | 굽히다 | *쭉 뻗다 | 숨기다
+Q: v | 'branch'의 뜻은? | 뿌리 | 잎 | *나뭇가지
+T: 작은 동물들이 진저에 대해 틀렸던 점은 무엇인가요? || 겉모습만 보고 오해한 적이 있나요?
+
+=== The Magic Pencil | book | fiction
+S: 세실은 그리는 대로 진짜가 되는 마법 연필을 얻어요. 욕심을 부리다 혼란이 생기고 나누는 법을 배워요.
+F: soft c : pencil, Cecil, ice, rice, city, juice
+P: Cecil finds a pencil on the sidewalk. It is gold. When he draws a cup of juice, a real cup of juice appears!
+P: "A magic pencil!" says Cecil. He draws a big bowl of rice. It appears too. He draws a bike. It appears!
+P: Cecil draws and draws. He draws ten bikes, a hundred toys and a mountain of ice cream.
+P: Soon his room is full. Toys pile up to the ceiling. The ice cream melts on the floor. What a mess!
+P: Cecil cannot move. "I have too much," he says. "I do not even need all this."
+P: Cecil looks out the window. He sees kids in the city with no bikes and no toys.
+P: He opens his door. "Come in!" he calls. "Take what you need." The kids smile and pick toys and bikes.
+P: Then Cecil draws one more thing. He draws a big park for everyone in the city. And he puts the pencil away.
+V: pencil=연필; sidewalk=보도; draw=그리다; real=진짜의; appear=나타나다; magic=마법의; pile up=쌓이다; ceiling=천장; melt=녹다; mess=엉망
+Q: c | What color is the pencil? | silver | *gold | red
+Q: c | What melted on the floor? | juice | *ice cream | rice
+Q: c | What was the last thing Cecil drew? | a bike | a toy | *a big park
+Q: v | 'appear'의 뜻은? | 사라지다 | *나타나다 | 부서지다
+Q: v | 'melt'의 뜻은? | *녹다 | 얼다 | 쌓이다
+Q: v | 'real'의 뜻은? | 가짜의 | *진짜의 | 작은
+T: 세실은 왜 연필을 치워 버렸을까요? || 마법 연필이 있다면 무엇을 그리고 싶나요?
+
+=== The Gem in the Hedge | rabbit | fiction
+S: 토끼 지나는 덤불 속에서 반짝이는 보석을 찾아요. 그런데 그것이 까치의 보물이라는 것을 알고 돌려줘요.
+F: soft g/dge : gem, hedge, Gina, edge, page, huge
+P: Gina is a rabbit. She lives by a big hedge at the edge of a farm.
+P: One day, Gina sees something shine in the hedge. She hops over. It is a red gem! It is huge and bright.
+P: "This gem is mine now," she says. She takes it home. She puts it by her bed.
+P: The next day, Gina hears a magpie crying. "My gem! My red gem is gone!" The magpie looks so sad.
+P: Gina looks at the gem. She looks at the magpie. She feels a lump in her throat.
+P: Gina hops to the magpie. "I found this in the hedge," she says. "I did not know it was yours."
+P: The magpie is so happy. "I keep it in my nest at the top of the hedge. It must have fallen."
+P: The magpie gives Gina a gift. It is a page from an old book with a picture of a rabbit on it. Gina loves it more than any gem.
+V: hedge=산울타리; edge=가장자리; gem=보석; huge=커다란; magpie=까치; gone=사라진; lump=덩어리; throat=목구멍; nest=둥지; page=(책의) 한 장
+Q: c | What color is the gem? | blue | green | *red
+Q: c | Whose gem was it? | a fox's | *a magpie's | the farmer's
+Q: c | What did the magpie give Gina? | a gem | a carrot | *a page with a rabbit picture
+Q: v | 'nest'의 뜻은? | *둥지 | 굴 | 가지
+Q: v | 'edge'의 뜻은? | *가장자리 | 가운데 | 꼭대기
+Q: v | 'gone'의 뜻은? | 찾은 | *사라진 | 깨진
+T: 지나는 왜 보석을 돌려주었나요? || 주운 물건을 돌려준 적이 있나요?
+
+=== Grace Goes to Space | rocket | fiction
+S: 그레이스는 우주비행사가 되어 우주정거장에 가요. 무중력 상태에서 먹고 자는 신기한 경험을 해요.
+F: soft c : space, Grace, place, face, rice, juice
+P: Grace is an astronaut. Today she goes to space! She puts on her space suit and her helmet.
+P: Five, four, three, two, one... Blast off! The rocket shakes. Grace is pushed back in her seat.
+P: Soon the shaking stops. Grace looks out the window. She sees Earth. It is a blue and white ball.
+P: Grace goes to the space station. It is a strange place. Everything floats! Her hair floats up around her face.
+P: At lunch, Grace has rice in a bag. Juice comes in a pouch with a straw. If she lets go, her spoon floats away!
+P: At night, Grace sleeps in a bag tied to the wall. If it were not tied, she would float around the room.
+P: Grace does tests to learn about space. She grows plants. She checks how they grow with no up or down.
+P: After six months, Grace comes home. She walks on the ground again. "Space was amazing," she says. "But it is nice to have my feet on the ground!"
+V: astronaut=우주비행사; suit=옷; helmet=헬멧; blast off=발사하다; Earth=지구; station=정거장; strange=이상한, 낯선; float=떠다니다; pouch=작은 주머니; tied=묶인
+Q: c | What does Earth look like from space? | a red ball | *a blue and white ball | a star
+Q: c | Where does Grace sleep? | on a bed | *in a bag tied to the wall | in a chair
+Q: c | How long was Grace in space? | six days | six weeks | *six months
+Q: v | 'astronaut'의 뜻은? | 조종사 | *우주비행사 | 과학자
+Q: v | 'float'의 뜻은? | *떠다니다 | 떨어지다 | 걷다
+Q: v | 'strange'의 뜻은? | 익숙한 | *낯선 | 작은
+T: 우주에서는 왜 물건들이 떠다닐까요? || 우주에 간다면 가장 해 보고 싶은 것은 무엇인가요?
+
+=== Review: The Lake Race | duck | fiction
+S: 오리 형제들이 호수를 가로지르는 경주를 해요. 가장 느린 오리가 길을 잃은 새끼를 돕느라 꼴찌로 들어와요.
+F: 장모음 복습 : lake, race, slow, team, line, true
+P: The ducks on the lake have a race each June. They line up by the reeds. Who will win this time?
+P: There is Dale, who is big and strong. There is Kay, who is quick. And there is Joe, who is slow but kind.
+P: "Ready, set, go!" quacks the old goose. The ducks paddle fast. Splash, splash, splash!
+P: Dale is in the lead. Kay is right behind him. Joe is far at the back. He paddles slow and steady.
+P: Then Joe hears a peep. A tiny duckling is stuck in some weeds. It cannot get out.
+P: Joe stops. He pulls the weeds away with his beak. The duckling is free! It swims close to Joe.
+P: Joe swims to the end of the race with the duckling. He is last. But the duckling's mom is waiting there.
+P: "You saved my baby," she says. All the ducks cheer for Joe. "Joe is the true winner of the lake race!"
+V: lake=호수; reeds=갈대; quick=빠른; quack=꽥꽥거리다; goose=거위; paddle=물장구치다; lead=선두; peep=삐약 소리; duckling=새끼 오리; weeds=수초, 잡초
+Q: c | Who was in the lead? | Kay | *Dale | Joe
+Q: c | Where was the duckling stuck? | in a net | *in some weeds | on a rock
+Q: c | Who said "Ready, set, go"? | Dale | *the old goose | the mom duck
+Q: v | 'quick'의 뜻은? | *빠른 | 느린 | 약한
+Q: v | 'duckling'의 뜻은? | 거위 | *새끼 오리 | 백조
+Q: v | 'paddle'의 뜻은? | 날다 | *물장구치다 | 걷다
+T: 왜 조가 '진짜 승자'라고 불렸나요? || 경쟁보다 더 중요한 것이 있다고 느낀 적이 있나요?

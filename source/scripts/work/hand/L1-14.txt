@@ -1,0 +1,89 @@
+=== Zak and the Yak | mountain | fiction
+S: 잭은 산에서 야크를 만나요. 야크의 등에 짐을 싣고 함께 산을 넘어요.
+F: 단모음 a : Zak, yak, pack, back, camp
+P: Zak is on a hill. Zak has a big pack.
+P: Zak can not go up. Zak sits on a rock.
+P: A yak trots up. The yak has a big back.
+P: Zak pats the yak. Zak sets the pack on its back.
+P: Zak and the yak trot up and up.
+P: They get to the camp. Zak and the yak have a snack!
+V: hill=언덕, 산; pack=짐, 배낭; rock=바위; yak=야크(소의 한 종류); trot=총총 걷다; back=등; pat=토닥이다; camp=야영지
+Q: c | Why did Zak sit on a rock? | He was lost. | *The pack was too heavy. | He saw a yak.
+Q: c | Where did Zak put the pack? | in a box | *on the yak's back | on the rock
+Q: c | Where did they go? | to a pond | *to the camp | to a shop
+Q: v | 'back'의 뜻은? | *등 | 배 | 다리
+Q: v | 'trot'의 뜻은? | 날다 | *총총 걷다 | 수영하다
+Q: v | 'camp'의 뜻은? | 언덕 | 가게 | *야영지
+T: 야크는 잭에게 어떤 도움을 주었나요? || 나를 도와준 사람에게 어떻게 고마움을 표현하나요?
+
+=== Vic Fixes the Tap | house | fiction
+S: 수도꼭지에서 물이 똑똑 떨어져요. 빅은 아빠와 함께 도구를 들고 수도꼭지를 고쳐요.
+F: 단모음 i : Vic, fix, drip, kit, quick
+P: Drip, drip, drip. The tap drips and drips.
+P: Vic can not nap. Drip, drip! "Dad, the tap!"
+P: Dad gets his kit. Vic gets a rag. Vic and Dad fix the tap.
+P: Dad twists. Vic hands Dad a bit. Dad twists and twists.
+P: The tap is fixed! No drip. Not a drip!
+P: Vic naps. Then... Tick, tick, tick! "Dad, the clock!"
+V: tap=수도꼭지; drip=똑똑 떨어지다; nap=낮잠 자다; kit=도구 상자; rag=걸레; twist=돌리다; bit=작은 부품; clock=시계
+Q: c | What is wrong with the tap? | It is hot. | *It drips. | It is lost.
+Q: c | What did Vic get? | a kit | *a rag | a cup
+Q: c | What noise wakes Vic at the end? | the tap | *the clock | the dog
+Q: v | 'tap'의 뜻은? | *수도꼭지 | 시계 | 도구
+Q: v | 'drip'의 뜻은? | 끓다 | *똑똑 떨어지다 | 넘치다
+Q: v | 'clock'의 뜻은? | 문 | 침대 | *시계
+T: 마지막 장면이 왜 웃길까요? || 시끄러워서 잠을 못 잔 적이 있나요?
+
+=== Bess and the Mess | house | fiction
+S: 베스의 방이 너무 지저분해서 강아지를 찾을 수 없어요. 방을 치우자 강아지가 나타나요.
+F: 단모음 e : Bess, mess, desk, bed, pet
+P: Bess has a mess.
+P: Socks on the bed. Pens on the desk. Bags on the rug.
+P: "Pip! Pip!" Bess can not get her pet.
+P: Bess sets the socks in a bin. Bess sets the pens in a cup.
+P: Bess sets the bags on a peg.
+P: Yip! Pip is in a bag! Bess hugs Pip. "No mess. Yes, Pip!"
+V: mess=어질러진 것, 엉망; sock=양말; bed=침대; desk=책상; pet=애완동물; bin=통; peg=걸이; rug=깔개
+Q: c | Who is Pip? | Bess's mom | *Bess's pet | a sock
+Q: c | Where did Bess put the pens? | in a bin | *in a cup | on a peg
+Q: c | Where was Pip? | under the bed | *in a bag | on the desk
+Q: v | 'mess'의 뜻은? | *엉망 | 양말 | 가방
+Q: v | 'peg'의 뜻은? | 컵 | *걸이 | 깔개
+Q: v | 'bin'의 뜻은? | 책상 | 침대 | *통
+T: 방을 치우니 어떤 좋은 일이 생겼나요? || 내 방에서 정리가 필요한 곳은 어디인가요?
+
+=== Lots of Dots | ball | fiction
+S: 도트는 점무늬를 좋아해요. 옷, 공, 케이크까지 점으로 꾸미다가 자기 얼굴에도 점이 생겨요.
+F: 단모음 o : Dot, dots, lots, pot, top
+P: Dot has lots of dots. Dot has a top with dots.
+P: Dot has a pen. Dot sets dots on a ball.
+P: Dot sets dots on a pot. Dot sets dots on a box.
+P: Mom has a cake.
+P: Dot looks in the glass. Dot has dots on her chin!
+P: Mom grins. "Dot has dots!" Dot and Mom giggle.
+V: dot=점; lots=많은; top=윗옷, 위; pen=펜; pot=화분, 냄비; box=상자; glass=거울; chin=턱
+Q: c | What does Dot love? | stars | *dots | hats
+Q: c | What did Dot put dots on? | *a ball, a pot and a box | a dog | Dad
+Q: c | Where are the dots at the end? | on the cat | *on Dot's chin | on the rug
+Q: v | 'chin'의 뜻은? | *턱 | 코 | 손
+Q: v | 'dot'의 뜻은? | 선 | *점 | 별
+Q: v | 'glass'의 뜻은? | 모자 | 공 | *거울
+T: 도트의 얼굴에는 왜 점이 생겼을까요? || 내가 좋아하는 무늬나 색깔은 무엇인가요?
+
+=== Cubs in a Tub | bear | fiction
+S: 아기 곰 세 마리가 욕조에서 놀아요. 거품이 넘쳐 엄마 곰까지 거품투성이가 돼요.
+F: 단모음 u : cub, tub, suds, rub, fun
+P: Six cubs jump in a tub. Splish, splash!
+P: Mom adds suds. It is fun!
+P: The cubs rub and scrub. Rub-a-dub!
+P: The suds run on the rug.
+P: Mom runs in. Plop! Mom slips in the suds. Mom has suds on her snout!
+P: The cubs giggle. Mom giggles. Mom jumps in the tub. Rub-a-dub-dub!
+V: cub=새끼 곰; tub=욕조; suds=비누 거품; add=넣다; rub=문지르다; scrub=문질러 닦다; slip=미끄러지다; snout=주둥이, 코
+Q: c | How many cubs are in the tub? | two | three | *six
+Q: c | Where did the suds go? | in a cup | *on the rug and to the den | up a tree
+Q: c | What did Mom do at the end? | got mad | *jumped in the tub | went to bed
+Q: v | 'suds'의 뜻은? | *비누 거품 | 물 | 진흙
+Q: v | 'snout'의 뜻은? | 꼬리 | *주둥이 | 발
+Q: v | 'slip'의 뜻은? | 웃다 | 뛰다 | *미끄러지다
+T: 엄마 곰은 왜 화를 내지 않았을까요? || 목욕 시간에 하는 재미있는 놀이가 있나요?

@@ -1,0 +1,119 @@
+=== The Stone Home | house | fiction
+S: 작은 생쥐 로즈는 추운 겨울을 위해 돌 틈에 집을 지어요. 친구들을 초대해 따뜻하게 겨울을 보내요.
+F: 매직 e (o_e) : stone, home, Rose, hole, close, those
+P: Rose is a small mouse. Winter is coming, and she needs a home. The wind is cold.
+P: She finds a hole under a big stone. "This will be my home," says Rose.
+P: Rose fills the hole with soft grass and bits of cloth. She drags in seeds and nuts.
+P: Then the snow comes. Rose is warm in her stone home. But she hears a sad sound.
+P: It is Mole and Toad. They are close to the stone, shaking in the snow. "We have no home," says Mole.
+P: "Come in," says Rose. "My home is small, but it is warm. We can share."
+P: All winter, the three friends tell jokes and eat seeds. They sleep close together.
+P: When spring comes, Mole and Toad help Rose make her home bigger. Now there is room for those who need it.
+V: winter=겨울; hole=구멍; stone=돌; cloth=천; drag=끌다; seed=씨앗; shake=떨다; close=가까이; joke=농담; spring=봄
+Q: c | Where is Rose's home? | in a tree | *under a big stone | in a barn
+Q: c | Who came to Rose's home? | Cat and Dog | *Mole and Toad | Bird and Fox
+Q: c | What did they do in spring? | They left. | *They made the home bigger. | They had a party.
+Q: v | 'seed'의 뜻은? | *씨앗 | 잎 | 돌
+Q: v | 'share'의 뜻은? | 숨다 | *함께 쓰다 | 떠나다
+Q: v | 'close'의 뜻은? | 먼 | *가까이 | 높이
+T: 로즈는 왜 친구들을 들어오게 했을까요? || 어려운 친구를 도와준 적이 있나요?
+
+=== Cole and the Lost Note | book | fiction
+S: 콜은 친구에게 줄 쪽지를 잃어버려요. 바람에 날아간 쪽지를 따라가다 뜻밖의 친구를 만나요.
+F: 매직 e (o_e) : Cole, note, wrote, rode, hope, those
+P: Cole wrote a note to his best friend, Joe. It said, "Will you come to my home on Sunday?"
+P: Cole held the note as he rode his bike. Then the wind blew. Whoosh! The note flew away.
+P: "Oh no!" Cole jumped off his bike. He ran after the note. It flew over a fence and a pole.
+P: The note landed in a yard. A girl picked it up. She had a red rose in her hair.
+P: "Is this yours?" she asked. "Yes," said Cole. "It is a note for my friend Joe."
+P: "Joe is my cousin!" said the girl. "My name is Tess. I can give it to him. He lives with us."
+P: On Sunday, Joe came to Cole's home. Tess came too. They played and laughed all day.
+P: "I lost a note," said Cole, "but I found a new friend." He hoped Tess would come back again.
+V: note=쪽지; wrote=썼다; held=쥐고 있었다; rode=탔다; blew=불었다; fence=울타리; pole=막대기, 기둥; land=떨어지다, 내려앉다; yard=마당; cousin=사촌
+Q: c | Who did Cole write the note to? | Tess | *Joe | his mom
+Q: c | What did the girl have in her hair? | a bow | *a red rose | a clip
+Q: c | How is Tess connected to Joe? | sister | *cousin | classmate
+Q: v | 'wrote'의 뜻은? | 읽었다 | *썼다 | 잃었다
+Q: v | 'cousin'의 뜻은? | *사촌 | 이웃 | 선생님
+Q: v | 'yard'의 뜻은? | 지붕 | 부엌 | *마당
+T: 쪽지를 잃어버린 일이 어떻게 좋은 일이 되었나요? || 우연히 새 친구를 사귄 적이 있나요?
+
+=== The Mule Who Was Rude | farm | fiction
+S: 농장의 노새 루크는 다른 동물에게 무례하게 굴어요. 혼자가 되어 외로움을 느끼고 사과하는 법을 배워요.
+F: 매직 e (u_e) : mule, rude, Luke, huge, cute, use
+P: Luke is a huge mule on Pete's farm. He is strong, but he is rude.
+P: "Get out of my way!" Luke yells at the cute little goat. He kicks dirt at the hens.
+P: The animals do not like Luke. When he comes, they run away. Nobody plays with him.
+P: One day, Luke sees the animals having a picnic by the pond. They laugh and share apples.
+P: Luke wants to join them. But they turn away. Luke feels lonely. He hangs his head.
+P: Then the little goat comes over. "Why are you so rude, Luke?" she asks.
+P: "I did not know how to be nice," Luke says. "I am sorry. I will use kind words now."
+P: The goat smiles. "Then come and eat an apple with us." From that day, Luke is a kind and gentle mule.
+V: mule=노새; huge=거대한; rude=무례한; cute=귀여운; dirt=흙; hen=암탉; picnic=소풍; join=함께하다; lonely=외로운; gentle=온화한
+Q: c | How did Luke treat the animals at first? | kindly | *rudely | quietly
+Q: c | Who came to talk to Luke? | a hen | Pete | *the little goat
+Q: c | What did the animals share at the picnic? | carrots | *apples | corn
+Q: v | 'rude'의 뜻은? | 친절한 | *무례한 | 조용한
+Q: v | 'lonely'의 뜻은? | *외로운 | 신나는 | 배부른
+Q: v | 'huge'의 뜻은? | 작은 | 빠른 | *거대한
+T: 루크는 왜 외로움을 느꼈나요? || 친구에게 사과해 본 적이 있나요?
+
+=== June's Flute | bird | fiction
+S: 준은 플루트를 배우지만 소리가 잘 나지 않아요. 매일 연습해서 새들과 함께 노래하는 날이 와요.
+F: 매직 e (u_e) : June, flute, tune, cute, use, huge
+P: June got a flute for her birthday. It is shiny and silver. She wants to play a tune.
+P: She blows into the flute. Squeak! It makes a funny sound. Her dog covers his ears.
+P: "It is no use," June says. "I cannot play this flute." She puts it in its case.
+P: Grandma comes in. "When I was young, I could not play at first, too," she says. "Try a little each day."
+P: So June practices every day after school. At first, she plays one note. Then she plays three notes.
+P: After a month, June can play a whole tune. It is a sweet, soft tune about the sun.
+P: One morning, June plays by the window. A cute little bird lands on the sill. It sings along!
+P: June smiles. "Grandma was right. A little each day makes a huge change."
+V: flute=플루트; shiny=반짝이는; tune=곡, 선율; squeak=끽 소리; cover=가리다; use=소용, 쓰다; practice=연습하다; whole=전체의; sill=창턱; change=변화
+Q: c | What color is June's flute? | gold | *silver | black
+Q: c | What did Grandma tell June to do? | stop playing | *try a little each day | buy a new flute
+Q: c | Who sang along with June? | her dog | Grandma | *a little bird
+Q: v | 'practice'의 뜻은? | *연습하다 | 포기하다 | 듣다
+Q: v | 'tune'의 뜻은? | 악기 | *곡, 선율 | 소음
+Q: v | 'whole'의 뜻은? | 반쪽의 | *전체의 | 작은
+T: 준이 플루트를 잘 불게 된 비결은 무엇인가요? || 꾸준히 연습해서 잘하게 된 것이 있나요?
+
+=== The Robot and the Cube | robot | fiction
+S: 꼬마 로봇은 퍼즐 큐브를 맞추지 못해 속상해요. 친구 소녀가 도와주며 함께 푸는 기쁨을 배워요.
+F: 매직 e (u_e, o_e) : cube, robot, use, those, hope, note
+P: Zole is a little robot. He has blue lights and wheels. He lives with a girl named Hope.
+P: Hope gives Zole a puzzle cube. Each side has a different color. "Can you solve it?" she asks.
+P: Zole turns the cube. Click, click. But the colors get mixed up. His lights flash red.
+P: "I am a robot," he says. "Robots must solve things fast. I am no use!"
+P: Hope sits next to him. "Nobody solves it fast the first time," she says. "Let's do it together."
+P: Hope shows him how to make one side all white. Zole makes a note in his memory.
+P: They work all afternoon. Zole turns, and Hope helps. At last, every side has one color.
+P: Zole's lights flash green. "Solving it with a friend is the best part," he beeps.
+V: robot=로봇; wheel=바퀴; puzzle=퍼즐; side=면, 옆; different=다른; solve=풀다; flash=번쩍이다; together=함께; memory=기억; afternoon=오후
+Q: c | What did Hope give Zole? | a ball | *a puzzle cube | a book
+Q: c | What color did Zole's lights flash when he was upset? | green | *red | blue
+Q: c | What side did Hope show him first? | *all white | all red | all blue
+Q: v | 'solve'의 뜻은? | 망가뜨리다 | *풀다 | 던지다
+Q: v | 'together'의 뜻은? | 혼자 | *함께 | 빨리
+Q: v | 'different'의 뜻은? | *다른 | 같은 | 큰
+T: 조울의 불빛은 왜 초록색으로 바뀌었나요? || 어려운 것을 친구와 함께 해낸 적이 있나요?
+
+=== The Bone in the Globe | dog | fiction
+S: 강아지 코코가 뼈다귀를 숨길 곳을 찾다 지구본 속에 넣어요. 가족은 엉뚱한 곳에서 뼈를 발견하고 웃어요.
+F: 매직 e (o_e) : bone, globe, Coco, home, hole, rope
+P: Coco is a small dog with a big bone. She wants to hide it so no one can take it.
+P: She tries to dig a hole in the yard. But the dirt is too hard. She cannot dig.
+P: She tries to put it in her bed. But the cat sniffs around. That is not safe.
+P: Then Coco sees the big globe in the den. It has a hole on the top. She drops the bone in!
+P: That night, Dad picks up the globe. "Why is this globe so heavy?" He shakes it. Clunk, clunk!
+P: Dad opens the globe. Out falls a bone! Everyone laughs. "Coco, you hid your bone in the whole world!"
+P: Coco barks and grabs her bone. She runs to her bed with it.
+P: The next day, Dad gives Coco a box with a rope handle. "Here is a home for your bone," he says.
+V: bone=뼈; hide=숨기다; dig=파다; dirt=흙; sniff=킁킁 냄새 맡다; globe=지구본; den=거실, 서재; heavy=무거운; whole=전체의; handle=손잡이
+Q: c | Where did Coco finally hide her bone? | in the yard | in her bed | *in the globe
+Q: c | Who found the bone? | Mom | *Dad | the cat
+Q: c | What did Dad give Coco the next day? | a new bone | *a box with a rope handle | a ball
+Q: v | 'heavy'의 뜻은? | 가벼운 | *무거운 | 빠른
+Q: v | 'sniff'의 뜻은? | *냄새 맡다 | 짖다 | 물다
+Q: v | 'globe'의 뜻은? | 공 | *지구본 | 상자
+T: 코코는 왜 뼈를 숨기고 싶었을까요? || 소중한 물건을 어디에 보관하나요?

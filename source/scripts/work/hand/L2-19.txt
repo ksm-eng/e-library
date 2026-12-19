@@ -1,0 +1,94 @@
+=== The Lost Mitten Mystery | snow | fiction
+S: 반에서 장갑이 하나씩 사라져요. 아이들이 단서를 따라가 보니 교실 햄스터가 장갑으로 둥지를 만들고 있었어요.
+F: st, nd, sh : mitten, mystery, clue, stash, find
+P: In Miss Flint's class, mittens go missing. Stella's red mitten. Josh's black mitten. Ming's pink mitten. 
+P: "It is a mystery!" says Josh. "Let's find the clues."
+P: Stella spots a thread of red wool on the rug. Ming spots a bit of pink fluff by the shelf.
+P: Josh follows the threads. They lead past the desks, past the sink... to the hamster tank!
+P: The kids peek in. Fudge the hamster has a big, soft nest. It is made of red, black and pink mittens!
+P: Fudge blinks. He is snug in the stash of mittens. The kids giggle. "Fudge is the mitten thief!"
+P: Miss Flint gets Fudge a box of soft cotton for his nest. The kids get their mittens back. Mystery solved!
+V: mitten=벙어리장갑; missing=없어진; mystery=수수께끼; clue=단서; thread=실, 가닥; wool=털실; fluff=보풀; hamster=햄스터; thief=도둑; solve=풀다, 해결하다
+Q: c | What went missing? | pencils | *mittens | snacks
+Q: c | What did the kids follow? | footprints | *threads of wool | a map
+Q: c | Who took the mittens? | Josh | *Fudge the hamster | Miss Flint
+Q: v | 'clue'의 뜻은? | *단서 | 장갑 | 둥지
+Q: v | 'thief'의 뜻은? | 친구 | *도둑 | 선생님
+Q: v | 'missing'의 뜻은? | 새로운 | 따뜻한 | *없어진
+T: 햄스터는 왜 장갑을 가져갔을까요? || 탐정처럼 단서를 따라 무언가를 찾아본 적이 있나요?
+
+=== Clip-Clop Pony | farm | fiction
+S: 조랑말 클립은 경주에서 늘 꼴찌예요. 그런데 아이들을 태우는 일에서는 누구보다 침착하고 부드러워 인기가 많아요.
+F: cl, tr, pl : Clip, clop, trot, plod, gentle
+P: Clip is a small brown pony. At the farm fair, the horses trot in a race. Clip plods.
+P: The big horses dash past. Clip is last. Again! "I am not good at anything," Clip sighs.
+P: Then the farmer brings Clip to the kids' ring. "Clip, will you give the kids rides?"
+P: A small girl gets on. She is scared. Clip walks slow and gentle.
+P: Next is a small boy. He grips the mane. Clip stands still till he is set. Then she trots a soft trot.
+P: The kids line up. "Clip! Clip!"
+P: At the end of the day, Clip gets a blue ribbon: Best Pony Pal. Clip swishes her tail. She is good at something after all.
+V: pony=조랑말; fair=축제; trot=빠른 걸음; race=경주; plod=터벅터벅 걷다; last=꼴찌; ride=태워 주기; gentle=부드러운, 온순한; mane=갈기; ribbon=리본, 상
+Q: c | Where did Clip finish in the race? | first | *last | second
+Q: c | Why did the kids want Clip? | She was fast. | *She gave slow, gentle rides. | She was big.
+Q: c | What did Clip get at the end? | a carrot | *a blue ribbon | a new saddle
+Q: v | 'gentle'의 뜻은? | *부드러운 | 빠른 | 무서운
+Q: v | 'mane'의 뜻은? | 꼬리 | *갈기 | 발굽
+Q: v | 'race'의 뜻은? | 노래 | 축제 | *경주
+T: 클립은 어떤 점을 잘한다는 것을 알게 되었나요? || 내가 잘하는 것은 무엇인지 생각해 보세요.
+
+=== Shopping List | cake | fiction
+S: 미치는 엄마 심부름으로 장을 봐요. 목록을 잃어버려서 기억을 더듬어 사지만 하나를 빠뜨려 재미있는 저녁이 돼요.
+F: sh, ch, st : shop, list, cheese, check, fresh
+P: Mom hands Mitch a list. "Can you shop for me? Get fresh fish, cheese, six eggs and a bunch of grapes."
+P: Mitch grabs a cart. Then he checks his pocket. No list! It slipped out on the steps.
+P: Mitch thinks hard. "Fish. Eggs... six. And a bunch of... of... I think it was bananas!"
+P: Mitch picks fresh fish. He picks a block of cheese. He picks six eggs. He picks a bunch of bananas.
+P: At home, Mom checks the bags. "Fish, cheese, eggs. And... bananas?" Mitch blushes. "Was it grapes?"
+P: Mom laughs. "It was grapes. But we can make banana splits for dessert!"
+P: That night they munch fish and cheese. Then they make banana splits with whipped cream. "Best mistake!" says Mitch.
+V: list=목록; shop=장을 보다; fresh=신선한; cheese=치즈; bunch=송이; grape=포도; cart=카트; pocket=주머니; dessert=후식; mistake=실수
+Q: c | What did Mitch lose? | his cart | *the list | the money
+Q: c | What did Mitch get by mistake? | apples | *bananas | milk
+Q: c | What did they make for dessert? | a cake | *banana splits | jam
+Q: v | 'list'의 뜻은? | *목록 | 가방 | 영수증
+Q: v | 'dessert'의 뜻은? | 저녁 | 아침 | *후식
+Q: v | 'mistake'의 뜻은? | 계획 | 선물 | *실수
+T: 엄마는 미치의 실수에 어떻게 반응했나요? || 심부름을 해 본 적이 있나요? 어떤 일이 있었나요?
+
+=== Stomp, Stomp, Dinosaur | mountain | fiction
+S: 꼬마 공룡 스톰프는 발소리가 너무 커서 다른 공룡들이 싫어해요. 큰 발소리로 다른 공룡들에게 위험을 알려 영웅이 돼요.
+F: st, mp, nd : stomp, Stompy, land, ground, thump
+P: Stompy is a little dinosaur with big feet. When he walks, the ground thumps. STOMP!
+P: The other dinosaurs frown. "Shh, Stompy! You stomp too much. You scare the bugs. You shake the eggs."
+P: Stompy is sad. He walks on his toes. Tip, tip, tip. He can not run and play.
+P: One day, Stompy spots a big rock rolling down the hill. It is rolling to the nests! The dinosaurs are napping.
+P: Stompy stomps! STOMP! STOMP! The dinosaurs jump up. "What is it?"
+P: They see the rock! They grab their eggs and dash. CRASH! The rock smashes into the nests. But the eggs are safe!
+P: The dinosaurs hug Stompy. "Stomp all you want, Stompy! Your stomps saved us!" Stompy stomps for joy.
+V: dinosaur=공룡; feet=발 (foot의 복수); ground=땅; thump=쿵쿵 울리다; frown=얼굴을 찡그리다; toe=발가락; roll=굴러가다; nest=둥지; smash=부딪쳐 부수다; joy=기쁨
+Q: c | Why didn't the dinosaurs like Stompy's stomps? | They were too quiet. | *They scared the bugs and shook the eggs. | They were too fast.
+Q: c | What was rolling down the hill? | a log | *a big rock | a ball
+Q: c | What happened to the eggs? | They broke. | *They were safe. | They rolled away.
+Q: v | 'ground'의 뜻은? | *땅 | 하늘 | 언덕
+Q: v | 'roll'의 뜻은? | 날다 | *굴러가다 | 멈추다
+Q: v | 'joy'의 뜻은? | 슬픔 | 두려움 | *기쁨
+T: 스톰피의 큰 발소리는 어떻게 쓸모가 있었나요? || 남들이 싫어하던 나의 특징이 도움이 된 적이 있나요?
+
+=== Thank You, Bus Driver | bus | fiction
+S: 세스는 매일 버스 기사님께 인사해요. 기사님의 생일에 반 친구들과 함께 감사 카드를 만들어 드려요.
+F: th, nk, ch : thank, think, Seth, check, chat
+P: Each day, Seth hops on the bus. "Hi, Mr. Banks!" Mr. Banks is the bus driver.
+P: Mr. Banks checks that each kid is in a seat. He drives slow on the bumps. He stops for the ducks on the path.
+P: One day, Mr. Banks says, "This is a big day for me. I am sixty!"
+P: Seth thinks. "Mr. Banks helps us each day. Let's thank him!"
+P: The kids make a big card. They draw the bus. They write, "Thank you, Mr. Banks! You are the best!"
+P: The next day, Seth hands Mr. Banks the card.
+P: "Thank you, kids," he says. He pins the card by his seat. Now each day, it rides with them on the bus.
+V: driver=운전기사; seat=좌석; drive=운전하다; bump=턱, 요철; path=길; sixty=60; card=카드; draw=그리다; write=쓰다; pin=핀으로 꽂다
+Q: c | What does Mr. Banks do? | He is a teacher. | *He drives the school bus. | He is a chef.
+Q: c | How old is Mr. Banks? | sixteen | *sixty | six
+Q: c | Where did Mr. Banks put the card? | in his bag | *by his seat | at home
+Q: v | 'driver'의 뜻은? | *운전기사 | 승객 | 선생님
+Q: v | 'seat'의 뜻은? | 창문 | *좌석 | 문
+Q: v | 'pin'의 뜻은? | 버리다 | 찢다 | *핀으로 꽂다
+T: 아이들은 기사님께 어떻게 고마움을 표현했나요? || 내가 고마움을 전하고 싶은 사람은 누구인가요?

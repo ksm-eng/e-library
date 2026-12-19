@@ -1,0 +1,143 @@
+=== Pat Can Nap | cat | fiction
+S: 팻은 낮잠을 자고 싶지만 주변이 너무 시끄러워요. 결국 조용한 곳을 찾아 잠이 들어요.
+F: 단모음 a : Pat, nap, cat, bat, mat
+P: Pat is a cat. Pat wants a nap.
+P: Pat naps on a mat. A man has a bat and a ball.
+P: Pat can not nap. Pat runs to a van.
+P: Pat naps in the van. A dad and a lad clap and sing.
+P: Pat can not nap.
+P: It is not bad in a bag. Pat naps and naps. Zzz!
+V: nap=낮잠, 낮잠 자다; mat=매트; bat=야구 방망이; van=승합차; lad=소년; clap=손뼉 치다; bag=가방; bad=나쁜
+Q: c | What does Pat want? | a snack | *a nap | a ball
+Q: c | Why can't Pat nap in the van? | It is cold. | *It is loud. | It is wet.
+Q: c | Where does Pat nap at the end? | on a mat | in a van | *in a bag
+Q: v | 'clap'의 뜻은? | *손뼉 치다 | 노래하다 | 달리다
+Q: v | 'bat'의 뜻은? | 공 | *야구 방망이 | 가방
+Q: v | 'bad'의 뜻은? | 좋은 | 큰 | *나쁜
+T: 팻이 잠을 자지 못한 까닭은 무엇이었나요? || 내가 잠이 잘 오는 곳은 어디인가요?
+
+=== The Red Sled | snow | fiction
+S: 눈이 오자 젠은 빨간 썰매를 꺼내요. 언덕에서 미끄러지다 눈더미에 빠지지만 즐겁게 웃어요.
+F: 단모음 e : sled, red, Jen, Ken, fell
+P: Jen has a sled. The sled is red.
+P: Jen and Ken get on the sled. Get set!
+P: The sled is fast. It slips and spins.
+P: Bump! Jen fell off. The sled is on its end.
+P: Jen and Ken are wet.
+P: "Yes! Let us get on the sled!" Jen and Ken said. The red sled is the best.
+V: sled=썰매; red=빨간; fast=빠른; slip=미끄러지다; spin=빙글 돌다; fell=떨어졌다 (fall의 과거); wet=젖은; best=최고의
+Q: c | What color is the sled? | *red | tan | blue
+Q: c | What happened after the bump? | They had a nap. | *Jen and Ken fell off. | The sled was lost.
+Q: c | What do Jen and Ken want to do at the end? | go home | *ride the sled again | get a new sled
+Q: v | 'sled'의 뜻은? | 자전거 | *썰매 | 버스
+Q: v | 'fell'의 뜻은? | *떨어졌다 | 달렸다 | 앉았다
+Q: v | 'best'의 뜻은? | 가장 나쁜 | *최고의 | 빨간
+T: 넘어지고도 젠과 켄이 다시 타고 싶었던 이유는 무엇일까요? || 넘어졌지만 다시 도전한 경험이 있나요?
+
+=== Tip the Pig | farm | fiction
+S: 아기 돼지 팁은 진흙탕에 들어가고 싶어요. 엄마 돼지를 따라 진흙에서 신나게 놀아요.
+F: 단모음 i : Tip, pig, dip, hill, big
+P: Tip is a pig. Tip is a little pig.
+P: Big Pig is in a pit of mud. "Dip in, Tip!"
+P: Tip sits on the hill.
+P: Tip slips! Tip is in the pit!
+P: Tip is in the mud. The mud is fun. Tip kicks and kicks.
+P: Big Pig and Tip sit in the mud. Tip is a mud pig!
+V: pig=돼지; pit=웅덩이; mud=진흙; dip=담그다, 들어가다; hill=언덕; slip=미끄러지다; kick=차다, 발길질하다; fun=재미있는
+Q: c | Who is in the pit of mud first? | Tip | *Big Pig | a cat
+Q: c | How did Tip get into the pit? | Tip ran. | *Tip slipped. | Tip hopped.
+Q: c | How did Tip feel in the mud? | sad | mad | *It was fun.
+Q: v | 'hill'의 뜻은? | *언덕 | 진흙 | 돼지
+Q: v | 'kick'의 뜻은? | 먹다 | *차다 | 자다
+Q: v | 'pit'의 뜻은? | 언덕 | 나무 | *웅덩이
+T: 팁은 처음에 왜 진흙에 들어가지 못했을까요? || 처음엔 무서웠지만 해 보니 재미있었던 일이 있나요?
+
+=== Mom and the Pots | house | fiction
+S: 엄마는 냄비들을 두드려 소리를 내요. 아이들도 따라 해서 집 안이 음악회가 돼요.
+F: 단모음 o : pot, Mom, top, Tom, lot
+P: Mom has a lot of pots. Pots on top of pots!
+P: Mom taps a pot. Dong!
+P: Tom gets a pot. Tom taps the pot. Bong!
+P: Dot gets a lid. Dot hits the lid. Clang!
+P: Mom, Tom and Dot can not stop.
+P: Dad is on the cot. Dad hops up. Dad gets a pot. It is a pot band!
+V: pot=냄비; lot=많음 (a lot of=많은); top=위; tap=톡톡 치다; lid=뚜껑; hit=치다; stop=멈추다; cot=간이침대
+Q: c | What does Mom have a lot of? | lids | *pots | cots
+Q: c | What did Dot hit? | a pot | *a lid | a cot
+Q: c | What did Dad do? | He had a nap. | He was mad. | *He got a pot and played too.
+Q: v | 'pot'의 뜻은? | *냄비 | 뚜껑 | 침대
+Q: v | 'hit'의 뜻은? | 듣다 | *치다 | 멈추다
+Q: v | 'stop'의 뜻은? | 시작하다 | 두드리다 | *멈추다
+T: 냄비 소리를 듣고 아빠는 어떤 기분이었을까요? || 집에 있는 물건으로 악기를 만든다면 무엇을 쓸까요?
+
+=== Up, Up, Pup | ball | fiction
+S: 강아지가 공을 잡으려고 점프해요. 계속 실패하다 마침내 공을 잡아요.
+F: 단모음 u : pup, up, jump, Russ, cup
+P: Russ has a pup. The pup is Nub.
+P: Russ has a ball. Up, up! The ball is up.
+P: Nub jumps. Nub can not get it. Thud!
+P: Up, up! Nub jumps and jumps. Thud! Thud!
+P: Up, up! Nub runs and jumps. Nub has the ball!
+P: Russ hugs Nub. Nub is the best pup. Nub gets a cup of milk.
+V: pup=강아지; ball=공; up=위로; jump=뛰어오르다; thud=쿵; hug=안아 주다; best=최고의; milk=우유
+Q: c | What is the pup's name? | Russ | *Nub | Gus
+Q: c | What sound does Nub make when he falls? | bam | *thud | clang
+Q: c | What did Nub get at the end? | a bun | a hat | *a cup of milk
+Q: v | 'jump'의 뜻은? | 걷다 | *뛰어오르다 | 앉다
+Q: v | 'pup'의 뜻은? | *강아지 | 공 | 고양이
+Q: v | 'hug'의 뜻은? | 밀다 | 부르다 | *안아 주다
+T: 너브가 몇 번이나 다시 뛰었나요? 왜 포기하지 않았을까요? || 여러 번 연습해서 해낸 일이 있나요?
+
+=== Can a Cat Swim? | fish | fiction
+S: 고양이는 물고기처럼 수영하고 싶어요. 물에 빠질 뻔하지만 친구 오리의 도움으로 배를 타요.
+F: 단모음 a, i : cat, can, swim, fish, raft
+P: A cat sits on a raft. A fish swims.
+P: "Can a cat swim?" The cat dips a leg in.
+P: Splash! The cat is in!
+P: "Help! Help!" A duck swims to the cat.
+P: The duck tugs the cat back to the raft.
+P: The cat sits on the raft. The cat is wet. "A cat can not swim. A cat can sit."
+V: raft=뗏목; swim=수영하다; fish=물고기; dip=담그다; leg=다리; splash=첨벙; duck=오리; tug=끌어당기다
+Q: c | Where does the cat sit? | on a log | *on a raft | on a hill
+Q: c | Who helps the cat? | a fish | *a duck | a frog
+Q: c | What does the cat learn? | Cats can swim. | *Cats can not swim. | Ducks can not swim.
+Q: v | 'raft'의 뜻은? | *뗏목 | 오리 | 다리
+Q: v | 'swim'의 뜻은? | 날다 | 달리다 | *수영하다
+Q: v | 'leg'의 뜻은? | 팔 | *다리 | 꼬리
+T: 고양이는 왜 수영을 해 보고 싶었을까요? || 다른 친구가 잘하는 것을 따라 해 본 적이 있나요?
+
+=== Ned Gets a Vest | bear | fiction
+S: 곰 네드는 추워서 조끼를 원해요. 엄마가 빨간 조끼를 만들어 주자 따뜻해져요.
+F: 단모음 e : Ned, vest, red, wet, bed
+P: Ned is a cub. Ned is in the den.
+P: It is wet. It is not hot. Ned is cold. Ned can not get to bed.
+P: "Mom, can I get a vest?" said Ned.
+P: Mom gets a red rag. Mom cuts and mends.
+P: It is a red vest!
+P: Ned is not cold. Ned is snug. Ned gets in bed. The end.
+V: cub=새끼 (곰·사자 등); den=굴; wet=축축한; vest=조끼; rag=천 조각; cut=자르다; mend=꿰매다, 고치다; snug=포근한
+Q: c | Where does Ned live? | in a van | *in a den | in a nest
+Q: c | What did Mom make? | a hat | a bed | *a red vest
+Q: c | How does Ned feel at the end? | cold | *snug | sad
+Q: v | 'vest'의 뜻은? | 모자 | *조끼 | 침대
+Q: v | 'mend'의 뜻은? | *꿰매다, 고치다 | 자르다 | 버리다
+Q: v | 'cub'의 뜻은? | 굴 | 엄마 | *새끼
+T: 엄마는 왜 조끼를 직접 만들어 주었을까요? || 가족이 나를 위해 만들어 준 것이 있나요?
+
+=== Six in a Tent | tree | fiction
+S: 여섯 친구가 텐트 하나에 들어가요. 너무 비좁아서 텐트가 무너지지만 모두 별을 보며 웃어요.
+F: 단모음 i, e : six, tent, in, fit, kids
+P: Six kids get a tent. It is a big tent.
+P: Jim gets in. Lin gets in. It fits.
+P: Meg gets in. Ben gets in. It is a bit snug.
+P: Kim gets in. It can not fit.
+P: Rip! Flop! The tent is flat. Six kids sit in a lump.
+P: The kids look up. Lots of stars! "No tent is fun!"
+V: six=6, 여섯; tent=텐트; fit=꼭 맞다, 들어가다; bit=조금; snug=꼭 끼는, 아늑한; rip=찢어지는 소리; flat=납작한; stars=별들
+Q: c | How many kids get in the tent? | ten | *six | two
+Q: c | What happened to the tent? | It flew. | *It fell flat. | It got wet.
+Q: c | What do the kids see at the end? | the sun | *lots of stars | a cat
+Q: v | 'tent'의 뜻은? | 침대 | *텐트 | 집
+Q: v | 'flat'의 뜻은? | *납작한 | 큰 | 젖은
+Q: v | 'fit'의 뜻은? | 찢어지다 | 떨어지다 | *꼭 맞다
+T: 텐트가 무너졌는데도 아이들은 왜 즐거웠을까요? || 친구들과 계획대로 안 됐지만 재미있었던 일이 있나요?

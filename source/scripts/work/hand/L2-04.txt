@@ -1,0 +1,75 @@
+=== Thump in the Night | moon | fiction
+S: 한밤중에 쿵 소리가 나서 세스는 무서워해요. 손전등을 들고 가 보니 고양이가 책을 떨어뜨린 거였어요.
+F: th : thump, Seth, thing, this, then
+P: Seth is in bed. It is late. Then, thump! Seth sits up. 
+P: "What is that thing?" Seth thinks. Thump! Thump! 
+P: Seth gets his flashlight. Click! He tiptoes to the den. 
+P: Seth checks the bench. No thing. He checks the bath. No thing.
+P: Thump! It is on the shelf. Seth shines the flashlight on it.
+P: It is Beth the cat! Beth swats a thick book off the shelf. Thump!
+P: Seth grins. "So this is the thing that thumps!" Seth and Beth snuggle in bed. 
+V: thump=쿵; late=늦은; think=생각하다; flashlight=손전등; tiptoe=발끝으로 살금살금 걷다; den=거실; shelf=선반; shine=비추다; swat=탁 치다; snuggle=파고들다
+Q: c | When did Seth hear the thump? | in the morning | *at night | at lunch
+Q: c | What made the thump? | a dog | *Beth the cat | Dad
+Q: c | What was Beth knocking off the shelf? | a cup | *a thick book | a lamp
+Q: v | 'flashlight'의 뜻은? | *손전등 | 책 | 침대
+Q: v | 'tiptoe'의 뜻은? | 뛰다 | *발끝으로 살금살금 걷다 | 기어가다
+Q: v | 'shelf'의 뜻은? | 침대 | 욕조 | *선반
+T: 세스는 무서웠지만 어떻게 행동했나요? || 밤에 이상한 소리를 들으면 나는 어떻게 하나요?
+
+=== Whip the Cream | cake | fiction
+S: 휘트니와 아빠가 생크림을 휘저어요. 너무 세게 젓다가 크림이 튀어 얼굴에 묻지만 맛있는 케이크를 완성해요.
+F: wh, th, ch : whip, whisk, which, then, chef
+P: Whit and Dad are chefs. It is Mom's big day. "Let us make a cake!"
+P: Dad sets the cake on a dish. "Which job is mine?" asks Whit.
+P: Dad hands Whit a whisk. "Whip the cream!" 
+P: Whit whips and whips. Swish, swish! The cream gets thick.
+P: Then Whit whips too fast. Splat! The cream is on Whit's chin. The cream is on Dad's chest!
+P: Dad and Whit laugh. Then Whit whips slowly. The cream is thick and white.
+P: Whit puts the cream on the cake. Mom gets home. "What a cake!" Mom hugs her two chefs.
+V: chef=요리사; dish=접시; which=어느; whisk=거품기; whip=휘젓다; cream=크림; thick=걸쭉한; chin=턱; chest=가슴; white=흰
+Q: c | Whose big day is it? | Dad's | *Mom's | Whit's
+Q: c | What happened when Whit whipped too fast? | The cake fell. | *Cream splashed on them. | The whisk broke.
+Q: c | What did Mom say? | Oh no! | *What a cake! | Stop!
+Q: v | 'whisk'의 뜻은? | *거품기 | 접시 | 숟가락
+Q: v | 'chest'의 뜻은? | 턱 | *가슴 | 손
+Q: v | 'thick'의 뜻은? | 묽은 | 차가운 | *걸쭉한
+T: 휘트가 두 번째로 휘저을 때는 무엇을 바꿨나요? || 가족과 함께 요리해 본 적이 있나요?
+
+=== Duck in the Pond | duck | fiction
+S: 아기 오리 잭은 물에 들어가는 것이 무서워요. 형제들이 헤엄치는 걸 보고 용기를 내 퐁당 뛰어들어요.
+F: ck : duck, Jack, quack, stuck, back
+P: Jack is a duck. Jack has six sisters. The sisters swim in the pond.
+P: "Quack! Jump in, Jack!" Jack sits on the dock. Jack is stuck.
+P: "It is wet. It is deep. I can not," Jack thinks.
+P: Mom Duck pats Jack on the back. "Kick your legs. You can do it."
+P: Jack steps to the edge. He looks back at Mom. Mom nods.
+P: Jack jumps. Splash! Jack kicks and kicks. Jack can swim!
+P: "Quack, quack!" Jack swims to his sisters. They swim and splash and quack till dusk.
+V: duck=오리; sister=자매, 누나; pond=연못; dock=부두; stuck=꼼짝 못하는; deep=깊은; back=등; kick=차다; edge=가장자리; nod=고개를 끄덕이다
+Q: c | How many sisters does Jack have? | two | *six | ten
+Q: c | Why didn't Jack jump in at first? | He was hungry. | *He was afraid. | He was sick.
+Q: c | Who helped Jack? | his sisters | *Mom Duck | a frog
+Q: v | 'deep'의 뜻은? | *깊은 | 얕은 | 차가운
+Q: v | 'edge'의 뜻은? | 가운데 | *가장자리 | 바닥
+Q: v | 'nod'의 뜻은? | 웃다 | 울다 | *고개를 끄덕이다
+T: 잭이 용기를 낼 수 있었던 이유는 무엇인가요? || 처음 해 보는 일을 할 때 누가 나에게 용기를 주나요?
+
+=== Clam and Crab | fish | fiction
+S: 조개와 게는 서로 다투어요. 갈매기가 다가오자 서로 도와 위기를 벗어나고 친구가 돼요.
+F: cl, cr : clam, crab, clap, crash, cross
+P: Clam and Crab sit on a rock by the sea. Clam and Crab are cross.
+P: "My shell is the best," snaps Crab. "No, my shell is!" claps Clam.
+P: Crash! A wave hits the rock. Crab and Clam slip into a crack.
+P: Then a gull swoops at them! The gull has a big black bill.
+P: Crab pinches the gull with his claw. Clam clamps shut on the gull's foot.
+P: "Squawk!" The gull flaps off. 
+P: Crab and Clam grin. "Your shell is grand," says Crab. "Your claw is grand," says Clam. The crab and the clam are pals.
+V: clam=조개; crab=게; cross=화가 난; wave=파도; crack=틈; gull=갈매기; swoop=급강하하다; pinch=꼬집다; claw=집게발; clamp=꽉 물다
+Q: c | Why were Clam and Crab cross? | They were hungry. | *They each said their shell was best. | It was cold.
+Q: c | What did Crab do to the gull? | bit it | *pinched it with his claw | yelled at it
+Q: c | What are Crab and Clam at the end? | still cross | *pals | lost
+Q: v | 'claw'의 뜻은? | *집게발 | 부리 | 껍데기
+Q: v | 'wave'의 뜻은? | 바위 | *파도 | 모래
+Q: v | 'swoop'의 뜻은? | 헤엄치다 | 걷다 | *급강하하다
+T: 게와 조개는 어떻게 친구가 되었나요? || 다툰 친구와 화해한 적이 있나요?

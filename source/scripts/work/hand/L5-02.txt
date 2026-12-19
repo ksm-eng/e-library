@@ -1,0 +1,87 @@
+=== The Mystery of the Missing Lunches | book | fiction
+S: 교실에서 점심 도시락이 하나씩 사라지는 사건이 일어나요. 탐정 놀이를 좋아하는 나디아가 단서를 모아 뜻밖의 범인을 찾아내요.
+F: 미스터리 : 단서를 모아 추리하기
+P: It started on a Monday. When the lunch bell rang, Jake opened his cubby. His lunch bag was gone. "Someone took my lunch!" he cried. Mr. Patel looked everywhere, but the bag was not there. Jake had to eat crackers from the office.
+P: On Tuesday, it happened again. This time, it was Lily's lunch. On Wednesday, it was Omar's. The whole class was upset. Kids started to look at each other with suspicious eyes. "Who is the lunch thief?" they whispered.
+P: Nadia loved mystery books. She had read every detective story in the school library. "I am going to solve this case," she told her best friend, Theo. She took out a small notebook and a pencil. On the first page, she wrote: "The Case of the Missing Lunches."
+P: Nadia started by looking for clues. She looked at the cubbies where the lunches had been. On the floor, she found some tiny crumbs. She also found a few short, brown hairs. "Interesting," she said, and wrote it down.
+P: Next, she made a list of facts. The lunches always went missing in the morning, between nine and eleven o'clock. That was when the class went to music in another room. The classroom was empty then. And every missing lunch had meat in it, like ham or turkey.
+P: Theo had an idea. "What if we set a trap?" he said. The next morning, Nadia put a lunch bag in her cubby. Inside, she put a turkey sandwich. She also put a little bell on the zipper. Then the class went to music. Nadia asked to use the bathroom and came back to hide behind the door.
+P: For a long time, nothing happened. Then Nadia heard a soft sound. Jingle, jingle. She peeked around the door. A small brown dog was standing on its back legs at the cubbies. It had her lunch bag in its mouth! It was the school janitor's dog, Peanut.
+P: Nadia laughed out loud. Peanut froze, then wagged his tail. Nadia followed him down the hall to the janitor's closet. There, behind a mop bucket, was a pile of empty lunch bags. Mr. Diaz, the janitor, looked very surprised. "Peanut! What have you been doing?" he said.
+P: Mr. Diaz said sorry to the class and paid for all the lunches. He also bought a gate so Peanut could not leave the closet. The class gave Nadia a round of applause. Mr. Patel even made her a badge that said "Class Detective." Nadia pinned it to her shirt. She could not wait for her next case.
+V: cubby=사물함; upset=속상한; suspicious=의심하는; thief=도둑; detective=탐정; solve=해결하다; clue=단서; crumb=부스러기; fact=사실; trap=함정; janitor=관리인; applause=박수
+Q: c | When did the lunches go missing? | at lunch time | *between nine and eleven in the morning | after school
+Q: c | What did every missing lunch have in it? | fruit | *meat | cookies
+Q: c | What did Nadia put on the zipper of her lunch bag? | a lock | *a little bell | a sticker
+Q: c | Who was the lunch thief? | Theo | Mr. Diaz | *Peanut the dog
+Q: v | 'clue'의 뜻은? | *단서 | 도둑 | 함정
+Q: v | 'suspicious'의 뜻은? | 행복한 | *의심하는 | 졸린
+Q: v | 'applause'의 뜻은? | 웃음 | *박수 | 상
+T: 나디아는 어떤 단서들로 범인을 알아냈나요? || 탐정이 된다면 어떤 사건을 해결해 보고 싶나요?
+
+=== The Ant and the Grasshopper, Again | bug | fiction
+S: 이솝 우화를 새롭게 쓴 이야기예요. 일만 하는 개미와 노래만 하는 메뚜기가 서로에게 필요한 것을 배우며 함께 겨울을 보내요.
+F: 우화 : 일과 즐거움의 균형
+P: You may know the old story of the ant and the grasshopper. The ant works hard all summer, and the grasshopper plays. When winter comes, the ant has food and the grasshopper does not. But this story is a little different.
+P: In a big green meadow, there lived an ant named Annie. Annie worked from sunrise to sunset. She carried seeds and crumbs to her nest. She never stopped to rest. She never stopped to look at the flowers. She never even stopped to smile.
+P: In the same meadow lived a grasshopper named Gus. Gus played his fiddle all day long. He played songs about the sun, the rain and the clouds. The other bugs loved his music. They danced and clapped whenever he played.
+P: "You should be working," Annie told him one day. "Winter is coming." Gus laughed. "And you should be living," he said. "Summer is here! Listen to the birds. Smell the flowers. You work so much that you miss all the beautiful things." Annie shook her head and marched away with a seed on her back.
+P: Then winter came. Snow covered the meadow. Gus was cold and hungry. He had not saved any food. He knocked on Annie's door. "Please," he said, shivering. "Can I come in? I have nothing to eat."
+P: Annie looked at him. She had plenty of food. But her nest was quiet and gray. For months, she had been working so hard, and now that winter was here, she had nothing to do. She was bored and lonely. "You can come in," she said, "on one condition. You must play your fiddle for me."
+P: So Gus came in. Annie gave him seeds and berries. And every evening, Gus played his fiddle. He played the songs of summer. Annie closed her eyes and listened. She could almost feel the warm sun and smell the flowers. For the first time in a long time, she smiled. Then she laughed. Then she danced.
+P: The other ants heard the music and came to join them. Soon, Annie's nest was the happiest place in the whole meadow. The winter did not feel so long or so cold anymore.
+P: When spring came, Gus and Annie made a deal. Gus would help Annie gather food every morning. And every afternoon, Annie would take a break to listen to music and smell the flowers. They both learned something. Work keeps us alive, but joy makes life worth living.
+V: meadow=초원; sunrise=해돋이; sunset=해넘이; nest=집, 둥지; fiddle=바이올린; march=행진하다; shiver=떨다; plenty=풍부함; bored=지루한; condition=조건; join=함께하다; worth=~할 가치가 있는
+Q: c | What did Gus do all summer? | He gathered seeds. | *He played his fiddle. | He slept.
+Q: c | How did Annie feel in winter, even with plenty of food? | happy and busy | *bored and lonely | scared
+Q: c | What was Annie's condition for letting Gus in? | He must work. | *He must play his fiddle. | He must bring food.
+Q: c | What deal did they make in spring? | Gus would leave. | *Gus would help work in the mornings and Annie would enjoy the afternoons. | They would never talk again.
+Q: v | 'condition'의 뜻은? | *조건 | 음식 | 노래
+Q: v | 'plenty'의 뜻은? | 부족함 | *풍부함 | 조금
+Q: v | 'worth'의 뜻은? | 쓸모없는 | *~할 가치가 있는 | 어려운
+T: 원래 이야기와 이 이야기는 어떻게 다른가요? || 나에게 일(공부)과 즐거움의 균형은 어떤가요?
+
+=== The Snow Day Experiment | snow | fiction
+S: 눈 오는 날 학교가 쉬자 남매는 눈으로 과학 실험을 해요. 어떤 물질이 눈을 가장 빨리 녹이는지 알아보며 과학자처럼 생각하는 법을 배워요.
+F: 과학 활동 : 실험과 관찰
+P: Maya woke up and looked out the window. Everything was white! Snow covered the cars, the trees and the road. Her phone buzzed with a message from school: "No school today. Snow day!" Maya cheered so loud that she woke up her brother, Kai.
+P: After breakfast, they built a snowman and had a snowball fight. But by eleven o'clock, their fingers were frozen. They came inside, took off their wet boots and drank hot cocoa. "Now what?" said Kai. "I'm bored."
+P: Maya had an idea. "Let's do a science experiment," she said. "Let's find out what makes snow melt the fastest." Kai liked that idea. Their mom said yes, as long as they cleaned up afterward. They got four clear cups and filled each one with the same amount of snow.
+P: "A good experiment needs a question," said Maya. She wrote it in her notebook: "What will melt snow fastest: salt, sugar, sand or nothing?" Then she wrote her guess. "I think salt will be the fastest, because people put salt on roads in winter." Kai guessed sugar. "Because sugar is sweet, and everything likes sweet things," he said.
+P: They labeled the cups. In cup one, they put a spoonful of salt. In cup two, a spoonful of sugar. In cup three, a spoonful of sand from the garden. Cup four got nothing. "That is the control," Maya explained. "We need it to compare with the others."
+P: They set all four cups on the kitchen table, away from the window and the heater. Maya set a timer. Every five minutes, they looked at the cups and wrote down what they saw. Kai drew pictures. Maya wrote notes.
+P: After ten minutes, the snow in the salt cup was already turning into slush. After twenty minutes, it was almost all water. The sugar cup was melting too, but more slowly. The sand cup and the plain cup looked almost the same. The snow in them was just starting to drip.
+P: "Salt wins!" said Maya. Kai was a little disappointed. "Sugar was second, though," he said. They looked online to find out why. Salt and sugar both mix with the water on the snow. This makes it harder for the water to stay frozen. But salt works better because it breaks into more tiny pieces in water.
+P: That night, Maya showed Dad their notebook. "We asked a question, made a guess, tested it and found the answer," she said. Dad was impressed. "You thought like real scientists," he said. Kai grinned. "Can we have another snow day tomorrow? I have more questions!"
+V: experiment=실험; frozen=꽁꽁 언; melt=녹다; amount=양; guess=추측; label=이름표를 붙이다; control=비교 대상(대조군); compare=비교하다; heater=난방기; slush=진창눈; disappointed=실망한; impressed=감명받은
+Q: c | Why didn't Maya and Kai go to school? | It was Sunday. | *It was a snow day. | They were sick.
+Q: c | What did Kai guess would melt snow fastest? | salt | *sugar | sand
+Q: c | Why did they have a cup with nothing in it? | They ran out of things. | *To compare with the others. | It was a mistake.
+Q: c | Which melted the snow fastest? | *salt | sugar | sand
+Q: v | 'experiment'의 뜻은? | 숙제 | *실험 | 놀이
+Q: v | 'compare'의 뜻은? | *비교하다 | 섞다 | 녹이다
+Q: v | 'disappointed'의 뜻은? | 신난 | *실망한 | 화난
+T: 마야와 카이는 과학자처럼 어떤 단계로 실험했나요? || 집에서 해 보고 싶은 실험이 있나요?
+
+=== The Fox Who Wanted to Fly | fox | fiction
+S: 하늘을 날고 싶은 여우 핀은 여러 방법을 시도하다 실패해요. 결국 기러기 친구들의 도움으로 높은 언덕에서 하늘을 나는 기분을 느껴요.
+F: 우정, 꿈 : 친구의 도움으로 꿈에 다가가기
+P: Finn was a young red fox who lived at the edge of a big forest. Every autumn, he watched the geese fly south. They flew in a perfect V across the sky, honking to each other. Finn would sit on a hill and watch them until they were tiny dots. "I wish I could fly," he would say.
+P: The other foxes laughed at him. "Foxes don't fly," said his big brother. "Foxes run and hunt and dig. That is what foxes do." But Finn could not stop dreaming. At night, he dreamed of floating above the trees, looking down at the whole world.
+P: Finn decided to try. First, he climbed to the top of a big rock and flapped his front legs as fast as he could. He jumped. For one second, he was in the air. Then he landed in a pile of leaves with a thump. "Ouch," he said.
+P: Next, he tied leaves to his legs to make wings. He ran down a hill and jumped. The leaves fell off, and he rolled all the way to the bottom. A family of rabbits watched and giggled. Finn's ears turned even redder than his fur.
+P: One day, a young goose landed near Finn's den. Her name was Gwen. Her wing was hurt, and she could not keep up with her flock. Finn brought her water and berries. He let her rest in his den. Every day, he helped her stretch her wing. Slowly, it got stronger.
+P: "Why are you helping me?" Gwen asked. "Foxes usually chase geese." Finn shrugged. "I like birds," he said. "I've always wanted to fly like you." He told her about the rock and the leaves. Gwen did not laugh. She listened carefully.
+P: When Gwen's wing was healed, she flew away. Finn was sad. But two days later, she came back with five other geese. They carried a big, old blanket in their beaks. "Climb on, Finn," said Gwen. "We are going to give you a ride."
+P: Finn stepped onto the middle of the blanket. The six geese each held a corner and an edge. They flapped their wings hard. Slowly, the blanket rose off the ground with Finn on top. Up, up, up they went, higher than the trees.
+P: Finn looked down. He could see the forest, the river, his den and the hill where he always sat. Everything looked tiny and beautiful. The wind ruffled his fur. "I'm flying!" he shouted. The geese honked with joy. It was only a short ride. But Finn would remember it for the rest of his life. Sometimes, he thought, the only way to reach your dream is with a little help from your friends.
+V: edge=가장자리; goose=기러기, 거위(복수형 geese); honk=끼룩 울다; float=떠다니다; flap=퍼덕이다; den=굴; flock=무리; stretch=펴다; shrug=어깨를 으쓱하다; heal=낫다; beak=부리; ruffle=헝클어뜨리다
+Q: c | What did Finn watch every autumn? | the rabbits | *the geese flying south | the leaves falling
+Q: c | What did Finn tie to his legs? | sticks | *leaves | feathers
+Q: c | Why couldn't Gwen keep up with her flock? | She was too young. | *Her wing was hurt. | She was lost.
+Q: c | How did Finn fly? | with leaf wings | *on a blanket carried by geese | from a big rock
+Q: v | 'flock'의 뜻은? | 굴 | *무리 | 날개
+Q: v | 'heal'의 뜻은? | 다치다 | *낫다 | 날다
+Q: v | 'float'의 뜻은? | *떠다니다 | 떨어지다 | 달리다
+T: 핀이 하늘을 날 수 있었던 진짜 이유는 무엇일까요? || 친구의 도움으로 이룬 꿈이나 목표가 있나요?

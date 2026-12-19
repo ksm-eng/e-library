@@ -1,0 +1,94 @@
+=== The Shed with a Leak | rain | fiction
+S: 비가 오자 헛간 지붕이 새요. 아이들과 할아버지가 양동이로 물을 받고 판자로 지붕을 고쳐요.
+F: sh, ck : shed, shelf, bucket, check, plank
+P: Drip! Drip! It is wet. Josh checks the shed. Drip! There is a leak in the shed!
+P: The drips land on the shelf. They land on the sacks of seeds. "Gramps! The shed!"
+P: Gramps rushes in. He gets a bucket. Plink, plink! The drips drop in the bucket.
+P: But the leak gets big. Drip, drip, drip! The bucket fills up fast.
+P: Gramps gets a plank and a box of tacks. Josh holds the ladder. Gramps taps the plank on the leak. Tap, tap, tap!
+P: The drips stop. Josh checks the bucket. No more drips! The seeds are not wet.
+P: Gramps and Josh sit in the shed. Drip, drop, drip on the roof. But no drips in the shed! Snug!
+V: shed=헛간; leak=새는 곳; shelf=선반; sack=자루; seed=씨앗; bucket=양동이; plank=널빤지; tack=압정, 작은 못; ladder=사다리; roof=지붕
+Q: c | Where is the leak? | in the van | *in the shed | in the den
+Q: c | What did Gramps use to catch the drips? | a cup | *a bucket | a sack
+Q: c | What did Josh hold? | the bucket | *the ladder | the plank
+Q: v | 'leak'의 뜻은? | *새는 곳 | 창문 | 바닥
+Q: v | 'ladder'의 뜻은? | 망치 | *사다리 | 양동이
+Q: v | 'seed'의 뜻은? | 돌 | 흙 | *씨앗
+T: 할아버지와 조시는 어떤 순서로 문제를 해결했나요? || 집에서 무언가 고장 났을 때 도와 본 적이 있나요?
+
+=== Brick by Brick | house | fiction
+S: 세 친구가 벽돌로 작은 오두막을 지어요. 서두르다 무너지자 천천히 다시 지어 튼튼한 집을 완성해요.
+F: br, bl, nd : brick, Brad, bland, stand, build
+P: Brad, Brenda and Bram want a hut. "Let's build it with bricks!"
+P: They get a pile of red bricks. Brad stacks them fast. Brick, brick, brick!
+P: Bram brings a plank for the top. He sets it on the bricks. CRASH! The bricks drop. 
+P: Brenda thinks. "We must not rush. Brick by brick. Then mud to stick them."
+P: They mix mud in a bucket. Brick, mud. Brick, mud. Slow and still. 
+P: The next day, the mud is hard. Bram sets the plank on top. The hut stands!
+P: Brad, Brenda and Bram sit in the hut. The wind blows. The hut does not budge. "Brick by brick!" they cheer.
+V: build=짓다; brick=벽돌; pile=더미; stack=쌓다; plank=널빤지; rush=서두르다; mud=진흙; bucket=양동이; hard=단단한; budge=꿈쩍하다
+Q: c | Why did the first hut fall? | It rained. | *They rushed and did not use mud. | A dog hit it.
+Q: c | What did they use to stick the bricks? | glue | *mud | string
+Q: c | What happened when the wind blew? | The hut fell. | *The hut did not budge. | They ran home.
+Q: v | 'build'의 뜻은? | *짓다 | 부수다 | 쌓다
+Q: v | 'hard'의 뜻은? | 부드러운 | *단단한 | 젖은
+Q: v | 'pile'의 뜻은? | 지붕 | 벽 | *더미
+T: 브렌다의 말은 왜 중요했나요? || 천천히 했더니 더 잘된 일이 있나요?
+
+=== Whisker the Kitten | cat | fiction
+S: 새끼 고양이 위스커는 높은 선반에 올라갔다 내려오지 못해요. 형제들이 쿠션을 쌓아 안전하게 내려오게 도와요.
+F: wh, sh : Whisker, shelf, which, when, shake
+P: Whisker is a kitten. She has white whiskers and a long tail.
+P: Whisker jumps on the bench. She jumps on the desk. Then she jumps on the shelf. It is high!
+P: Whisker looks down. Her legs shake. "Mew! Mew!" She can not get down.
+P: Her sisters, Smudge and Chip, run in. "Which way can she get down?"
+P: Smudge pushes a cushion. Chip pushes a cushion. Then they push a pillow. They stack them under the shelf.
+P: "Jump, Whisker!" Whisker shuts her eyes. She jumps. Flump! She lands on the soft stack.
+P: Whisker is safe! She licks Smudge. She licks Chip. Then she naps on the cushions. No more shelf!
+V: kitten=새끼 고양이; whisker=수염; tail=꼬리; high=높은; shake=떨리다; cushion=쿠션; pillow=베개; stack=쌓다; land=떨어지다; safe=안전한
+Q: c | Where did Whisker get stuck? | on the bench | on the desk | *on the shelf
+Q: c | What did her sisters stack? | boxes | *cushions and a pillow | books
+Q: c | What did Whisker do at the end? | jumped up again | *napped on the cushions | ran outside
+Q: v | 'whisker'의 뜻은? | *수염 | 꼬리 | 발
+Q: v | 'high'의 뜻은? | 낮은 | *높은 | 넓은
+Q: v | 'pillow'의 뜻은? | 이불 | 상자 | *베개
+T: 형제들은 위스커를 어떻게 도왔나요? || 높은 곳에 올라갔다가 무서웠던 적이 있나요?
+
+=== Splish Splash Bath | duck | fiction
+S: 아기 코끼리가 목욕을 하며 물을 뿜어요. 친구들이 모두 젖지만 더운 날이라 오히려 고마워해요.
+F: spl, spr, sh : splash, spray, shower, trunk, stand
+P: Bash is a baby elephant. He has a long trunk. It is a hot, hot day.
+P: Bash steps in the pond. Splish, splash! He fills his trunk. Then he sprays it up. Splash!
+P: The spray lands on the zebra. "Bash!" The zebra is wet. 
+P: Bash sprays again. Splash! It lands on the lions. "Bash!" The lions are wet.
+P: Bash thinks the animals are cross. He stops. His trunk droops.
+P: But the zebra grins. "It is so hot. That shower is the best!" The lions nod. "More, Bash!"
+P: Bash sprays and sprays. The animals stand in the spray. Splish, splash! It is the best bath in the land.
+V: baby=아기; elephant=코끼리; trunk=코끼리 코; pond=연못; spray=뿜다, 물보라; zebra=얼룩말; lion=사자; cross=화가 난; droop=축 처지다; shower=샤워
+Q: c | What did Bash spray? | mud | *water | sand
+Q: c | Why did Bash stop? | He was tired. | *He thought the animals were cross. | The pond was dry.
+Q: c | Why did the animals like the spray? | It was cold. | *It was a hot day. | They were dirty.
+Q: v | 'trunk'의 뜻은? | *코끼리 코 | 꼬리 | 귀
+Q: v | 'droop'의 뜻은? | 올라가다 | *축 처지다 | 흔들리다
+Q: v | 'spray'의 뜻은? | 마시다 | 숨기다 | *뿜다
+T: 동물들의 반응은 배시가 생각한 것과 어떻게 달랐나요? || 더운 날 시원해지는 나만의 방법은 무엇인가요?
+
+=== The Black Trunk | house | fiction
+S: 다락방에서 할아버지의 오래된 상자를 발견해요. 상자 속 물건들을 보며 할아버지의 어린 시절 이야기를 들어요.
+F: tr, gr, nk : trunk, Gramps, drum, think, thing
+P: Trent and Gramps go up to the attic. In the dust, Trent spots a big black trunk.
+P: "What is in it?" asks Trent. "Let's check." Creak! The lid lifts.
+P: Trent grabs a thing. It is a tin drum! "I had that drum when I was six," says Gramps.
+P: Trent grabs a thing. It is a cap with a badge. "I had that cap on my first job," says Gramps.
+P: Trent grabs a snap. It is a kid with a big grin and a frog in his hand. "Is that you?" "It is!"
+P: Gramps tells Trent lots of tales.
+P: Trent drums on the tin drum. Rat-a-tat! "Can I put my things in this trunk, Gramps?" "Yes, you can."
+V: attic=다락방; dust=먼지; trunk=큰 상자, 트렁크; lid=뚜껑; drum=북; badge=배지; job=일, 직업; snap=사진; tale=이야기; creak=삐걱
+Q: c | Where did Trent find the trunk? | in the shed | *in the attic | in the van
+Q: c | What did Trent find first? | a cap | *a tin drum | a snap
+Q: c | Who is the kid in the snap? | Trent | Dad | *Gramps
+Q: v | 'attic'의 뜻은? | *다락방 | 지하실 | 부엌
+Q: v | 'dust'의 뜻은? | 물 | *먼지 | 모래
+Q: v | 'badge'의 뜻은? | 모자 | 사진 | *배지
+T: 트렁크 속 물건들은 할아버지에게 어떤 의미가 있었을까요? || 나중에 보관하고 싶은 나의 물건은 무엇인가요?

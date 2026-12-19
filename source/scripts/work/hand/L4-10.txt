@@ -1,0 +1,104 @@
+=== The Paw Prints in the Snow | fox | fiction
+S: 눈 위에 찍힌 발자국을 따라간 남매는 다친 여우를 발견해요. 동물 구조대와 함께 여우를 돕고 봄에 숲으로 돌려보내요.
+F: aw/au : paw, saw, dawn, straw, caught, haul
+P: At dawn, Shawn looks out his window. Fresh snow covers the yard. He sees a line of small paw prints. They go from the fence, across the yard and into the woods. "Let's follow them!" he says to his sister Laura.
+P: They put on their boots, coats and hats. They follow the prints past the shed and into the trees. The prints are small and round, with four toes. "It might be a fox," says Laura.
+P: Deep in the woods, the prints get messy. There is a spot where the snow is pressed down. And there are little drops of red. "It is hurt," says Shawn. They walk more slowly now.
+P: Under a fallen log, they see a red fox. It is curled in a ball. Its back paw is caught in an old wire fence. The fox looks at them with scared eyes. It growls softly.
+P: "We should not touch it," says Laura. "A scared animal might bite." Shawn nods. "Let's get help." They run home as fast as they can. Mom calls the wildlife rescue center.
+P: Two rescue workers come in a truck. They have thick gloves and a soft blanket. They cut the wire very carefully. They wrap the fox in the blanket and put it in a big box full of straw. "You found it just in time," says one worker.
+P: All winter, the fox stays at the rescue center. Shawn and Laura visit once a week. They watch through the glass. Its paw gets better. The fox gets stronger. The workers call it Dawn, because the kids found it at dawn.
+P: In spring, the workers bring Dawn back to the woods. They open the box. Dawn sniffs the air. She looks back at Shawn and Laura for a moment. Then she runs into the trees, her bushy tail waving. "Goodbye, Dawn!" the kids call.
+V: dawn=새벽; paw print=발자국; follow=따라가다; shed=창고; messy=어지러운; pressed=눌린; fallen=쓰러진; wire=철사; growl=으르렁거리다; wildlife=야생동물; rescue=구조; bushy=털이 숱 많은
+Q: c | When did Shawn see the paw prints? | at night | *at dawn | at noon
+Q: c | What was the fox's paw caught in? | a trap | *an old wire fence | a hole
+Q: c | Why didn't Laura want to touch the fox? | It was dirty. | *A scared animal might bite. | It was asleep.
+Q: c | Why did the workers name the fox Dawn? | It was red. | *The kids found it at dawn. | It was a girl.
+Q: v | 'rescue'의 뜻은? | *구조 | 사냥 | 먹이
+Q: v | 'growl'의 뜻은? | 웃다 | *으르렁거리다 | 짖다
+Q: v | 'follow'의 뜻은? | 앞서다 | *따라가다 | 숨다
+T: 남매는 다친 동물을 발견했을 때 어떻게 했나요? || 다친 동물을 발견하면 어떻게 해야 할까요?
+
+=== The Haunted Laundry Room | house | fiction
+S: 지하 세탁실에서 이상한 소리가 나서 아이들이 유령이라 생각해요. 용기를 내어 내려가 보니 소리의 정체는 따로 있었어요.
+F: aw/au : haunted, laundry, awful, because, taught, pause
+P: In the basement of Paula's house, there is a laundry room. It is dark and damp, with a big washing machine and a dryer. Paula never goes down there alone. Her cousin Austin says it is haunted.
+P: One night, Paula and Austin are watching a movie. Suddenly, they hear an awful noise from the basement. Thump! Thump! Bang! Then a long, low moan. "Wooooo." The kids freeze.
+P: "It is the ghost!" whispers Austin. Paula's heart pounds. "There is no such thing as ghosts," she says. But her voice shakes. Thump! Thump! The noise gets louder.
+P: Paula's grandpa taught her that the best way to beat fear is to face it. "We need to see what it is," she says. Austin shakes his head. "No way!" But Paula grabs a flashlight. "Come on. We will go together."
+P: They tiptoe down the stairs. Each step creaks. The noise is coming from behind the laundry room door. Paula pauses. She takes a breath. Then she pushes the door open and shines the light.
+P: The washing machine is shaking and jumping! Thump! Bang! It is walking across the floor all by itself. Inside, they can see something big and white tumbling around. "Wooooo," moans the machine as it spins.
+P: Paula laughs so hard. "It is not a ghost! It is the washing machine!" Austin looks closer. "But what is inside?" Paula's mom comes down the stairs. "Oh no," she says. "I put the big winter blanket in there. It is too heavy, so it makes the machine bump around."
+P: Mom stops the machine and fixes the blanket. The noise stops. Paula and Austin go back upstairs. "So, the laundry room is not haunted after all," says Austin. Paula grins. "Nope. But I bet the blanket was scared of us!"
+V: basement=지하실; laundry=세탁; damp=눅눅한; haunted=유령이 나오는; awful=끔찍한; moan=신음 소리; freeze=얼어붙다; taught=가르쳤다; beat=이기다; fear=두려움; pause=잠시 멈추다; tumble=굴러다니다
+Q: c | Who said the laundry room was haunted? | Paula | *Austin | Mom
+Q: c | What did Paula's grandpa teach her? | to run away | *to face her fears | to call for help
+Q: c | What was making the noise? | a ghost | a cat | *the washing machine
+Q: c | What was inside the machine? | clothes | *a big winter blanket | shoes
+Q: v | 'basement'의 뜻은? | 다락방 | *지하실 | 부엌
+Q: v | 'fear'의 뜻은? | 용기 | *두려움 | 기쁨
+Q: v | 'pause'의 뜻은? | *잠시 멈추다 | 달리다 | 소리치다
+T: 폴라는 어떻게 두려움을 이겨 냈나요? || 무서운 소리의 정체를 알아낸 경험이 있나요?
+
+=== The Square Bear Chair | bear | fiction
+S: 아빠 곰은 가족을 위해 의자를 만들지만 네모난 의자가 불편해요. 가족의 의견을 들어 모두에게 맞는 의자를 만들어요.
+F: air/are/ear : chair, square, bear, care, pair, repair
+P: In a cabin in the woods, there lives a family of bears. There is Papa Bear, Mama Bear and their little cub, Clair. Papa Bear loves to make things with wood. He can repair anything.
+P: One day, the old family chair breaks. Crack! It falls into pieces. "Do not worry," says Papa Bear. "I will make a new one. It will be the best chair ever."
+P: Papa Bear works in his shed for three days. He saws and hammers. He sands the wood with care. At last, he carries out his new chair. It is a big, wooden square. Square seat, square back, square legs.
+P: Mama Bear sits in it. "Hmm," she says. "It is very sturdy. But it is a bit hard." Clair sits in it. Her feet do not reach the floor. "It is too big for me," she says. Papa Bear frowns.
+P: Papa Bear sits in it. The sharp corners poke his back. "Ouch!" he says. He has to admit it. "This chair is not very comfortable." He feels a little sad. He worked so hard.
+P: "Let's fix it together," says Mama Bear. "What if it had a soft cushion?" says Clair. "And round corners," says Mama. "And a little step for my feet," says Clair. Papa Bear listens to every idea.
+P: Papa Bear goes back to his shed. This time, Clair and Mama help. They round off the corners. Mama sews a big, soft cushion. Clair paints flowers on the back. Papa adds a little step at the bottom.
+P: When it is done, they each try it. Mama sinks into the soft cushion. Clair climbs up the step. Papa leans back. No more poking! "It is just right," they all say. "The best chairs," says Papa, "are made with everyone's ideas."
+V: cabin=오두막; cub=새끼 곰; repair=고치다; break=부서지다; saw=톱질하다; hammer=망치질하다; square=정사각형; sturdy=튼튼한; poke=쿡 찌르다; admit=인정하다; comfortable=편안한; cushion=쿠션
+Q: c | What shape was the first chair? | round | *square | a triangle
+Q: c | Why didn't the chair work for Clair? | It was too small. | *Her feet did not reach the floor. | It was too soft.
+Q: c | What poked Papa Bear's back? | a nail | *the sharp corners | a stick
+Q: c | What did Clair paint on the back of the chair? | stars | *flowers | bears
+Q: v | 'repair'의 뜻은? | 부수다 | *고치다 | 팔다
+Q: v | 'comfortable'의 뜻은? | *편안한 | 딱딱한 | 무거운
+Q: v | 'admit'의 뜻은? | 거절하다 | *인정하다 | 잊다
+T: 아빠 곰은 실패했을 때 어떻게 했나요? || 다른 사람의 의견을 듣고 더 좋아진 경험이 있나요?
+
+=== Where Do Polar Bears Live? | bear | nonfiction
+S: 북극곰이 사는 곳, 추위를 견디는 몸의 비밀, 사냥 방법, 그리고 북극곰이 처한 위험에 대해 알려 주는 글이에요.
+F: ar/or/ear/air : Arctic, polar, bear, fur, hair, north
+P: Far up at the top of the world, there is a cold place called the Arctic. It is near the North Pole. In winter, it is dark almost all day and night. The ground is covered in snow and ice. This is where polar bears live.
+P: Polar bears are the biggest bears on land. A grown male can weigh as much as ten people! They are very strong swimmers. They can swim for days without stopping.
+P: How do polar bears stay warm in such a cold place? They have two layers of fur. The fur looks white, but each hair is really clear and hollow, like a tiny straw. Under the fur, their skin is black. Black skin soaks up the heat from the sun.
+P: Polar bears also have a thick layer of fat under their skin. The fat is called blubber. It keeps them warm, like a big, cozy blanket. It also helps them float in the icy water.
+P: Polar bears mostly eat seals. They hunt on the sea ice. A polar bear waits next to a hole in the ice. When a seal comes up to breathe, the bear grabs it. A polar bear can smell a seal from very far away.
+P: Baby polar bears are called cubs. A mother bear digs a den in the snow. Her cubs are born there in winter. They are tiny and have no fur at first. They stay in the den with their mother until spring.
+P: Today, polar bears are in danger. The Earth is getting warmer. The sea ice is melting earlier each spring. Without sea ice, polar bears cannot hunt seals. Many bears are getting thin and hungry.
+P: People all over the world are working to help. Using less energy can help slow down the warming. If we take care of our planet, we can help take care of the polar bears too.
+V: Arctic=북극; North Pole=북극점; weigh=무게가 나가다; layer=층; hollow=속이 빈; soak up=흡수하다; blubber=(고래·곰의) 지방층; float=뜨다; seal=물범; den=굴; danger=위험; planet=행성
+Q: c | Where do polar bears live? | in the jungle | *in the Arctic | in the desert
+Q: c | What color is a polar bear's skin? | white | pink | *black
+Q: c | What do polar bears mostly eat? | fish | berries | *seals
+Q: c | Why are polar bears in danger? | People hunt them. | *The sea ice is melting. | They have no food in the sea.
+Q: v | 'hollow'의 뜻은? | *속이 빈 | 무거운 | 단단한
+Q: v | 'danger'의 뜻은? | 안전 | *위험 | 행운
+Q: v | 'layer'의 뜻은? | *층 | 털 | 구멍
+T: 북극곰은 추위를 어떻게 견디나요? || 북극곰을 돕기 위해 우리가 할 수 있는 일은 무엇인가요?
+
+=== The Little Engine Puzzle | bus | fiction
+S: 장난감 기차를 조립하던 소년이 부품을 잘못 끼워 기차가 움직이지 않아요. 설명서를 차근차근 읽으며 문제를 해결해요.
+F: -le : little, puzzle, simple, handle, middle, jumble
+P: For his birthday, Marcus gets a little toy train set. It comes in a big box. When he opens it, there is a jumble of pieces inside. There are tracks, wheels, tiny screws and a small engine with a handle on top.
+P: "This looks simple," says Marcus. He does not read the instructions. He just starts putting the pieces together. He snaps the tracks into a big circle. He puts the wheels on the engine. He turns the handle.
+P: Nothing happens. The engine does not move. Marcus turns the handle again. Still nothing. He shakes the engine. A tiny screw falls out. "This train is broken!" he shouts.
+P: His big sister Nicole comes in. "Did you read the instructions?" she asks. Marcus shakes his head. "I did not need them. It looked so simple." Nicole picks up the paper from the bottom of the box.
+P: "Let's read it together," she says. They sit on the floor. Step one: Put the battery in the middle of the engine. Marcus looks. He forgot the battery! It is still in a little bag in the box.
+P: Step two: Put the big wheels in the back and the small wheels in the front. Marcus looks again. He put them on backwards! He takes them off and puts them on the right way. Step three: Turn the handle to "on."
+P: Marcus takes a deep breath. He puts the engine on the tracks. He turns the handle. Whirr! The little engine starts to move. It goes around and around the circle. Choo choo! "It works!" Marcus shouts.
+P: Marcus watches the train go around. "I guess the instructions are not so bad," he says. Nicole laughs. "Sometimes the simple way is the slow way," she says. Now, Marcus always reads the instructions first, even when things look simple.
+V: jumble=뒤죽박죽; track=선로; screw=나사; engine=기관차; handle=손잡이; instructions=설명서; snap=딸깍 끼우다; circle=원; battery=건전지; backwards=거꾸로; whirr=윙 소리; guess=추측하다
+Q: c | What did Marcus get for his birthday? | a car | *a toy train set | a puzzle
+Q: c | What did Marcus forget to put in? | the wheels | *the battery | the tracks
+Q: c | What did Marcus do wrong with the wheels? | He lost them. | *He put them on backwards. | He broke them.
+Q: c | What does Marcus do now? | He asks Nicole to build things. | *He reads the instructions first. | He never builds toys.
+Q: v | 'instructions'의 뜻은? | 상자 | *설명서 | 장난감
+Q: v | 'backwards'의 뜻은? | 바르게 | *거꾸로 | 빠르게
+Q: v | 'jumble'의 뜻은? | *뒤죽박죽 | 한 줄 | 큰 상자
+T: 마커스는 무엇을 배웠나요? || 설명서 없이 하다가 실수한 적이 있나요?

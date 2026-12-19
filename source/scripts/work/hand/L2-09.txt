@@ -1,0 +1,94 @@
+=== Bring the Swing Back | tree | fiction
+S: 공원의 그네가 바람에 엉켜 버려요. 아이들이 긴 막대기로 그네를 풀어 다시 탈 수 있게 돼요.
+F: ng : swing, bring, string, long, hang
+P: The kids love the swing at the park. It hangs on a long branch.
+P: Then a big wind swings it up and up. Fling! The swing is stuck on the top of the branch!
+P: The kids can not get it. "We want our swing!" The kids sing a sad song.
+P: Ming has a plan. "Bring a long stick! Bring a string!" 
+P: Hank brings a long stick. Ling brings a ball of string. Ming ties the string to the stick.
+P: Ming flings the string up. It hooks the swing! The kids tug and tug. The swing drops. Swing, swing!
+P: The kids sing a glad song. Ming gets the first swing. Then Hank. Then Ling. Swing, kids, swing!
+V: swing=그네; hang=매달리다; branch=나뭇가지; wind=바람; fling=휙 던지다; stuck=걸린; string=끈; tie=묶다; hook=걸다; tug=잡아당기다
+Q: c | Where did the swing get stuck? | on a roof | *on the top of a branch | in a pond
+Q: c | What did Ling bring? | a stick | *a ball of string | a ladder
+Q: c | Who got the first swing? | Hank | *Ming | Ling
+Q: v | 'fling'의 뜻은? | *휙 던지다 | 잡다 | 묶다
+Q: v | 'hook'의 뜻은? | 자르다 | *걸다 | 떨어뜨리다
+Q: v | 'branch'의 뜻은? | 줄기 | 뿌리 | *나뭇가지
+T: 밍의 계획은 무엇이었나요? || 친구들과 문제를 함께 해결한 적이 있나요?
+
+=== Crisp Snack Stack | cake | fiction
+S: 아이들이 과자로 높은 탑을 쌓아요. 탑이 무너지자 부서진 과자를 모두 나눠 먹어요.
+F: st, sn, cr : stack, snack, crisp, crunch, stand
+P: Fran and Steff have a big box of crisp crackers. "Let's make a snack stack!"
+P: Steff sets a cracker on the desk. Fran sets a cracker on top. Stack, stack, stack!
+P: The stack gets big. It is as big as a cup. It is as big as a jug! 
+P: "One more!" says Fran. She stands on a stool. Steff holds her hand. Fran sets the cracker on top.
+P: The stack wobbles. It tips. CRASH! Crackers on the desk. Crackers on the rug! 
+P: Fran and Steff are stunned. Then they grin. "Snack time!" Crunch, crunch, crunch!
+P: Mom checks the mess. Fran and Steff hand Mom a cracker. Mom grins and crunches, too. Then the three of them sweep it up.
+V: crisp=바삭한; cracker=크래커; snack=간식; stack=더미, 쌓다; stool=의자(등받이 없는); wobble=흔들거리다; tip=기울다; stunned=깜짝 놀란; crunch=와작 씹다; sweep up=쓸어 담다
+Q: c | What did Fran and Steff use to build? | blocks | *crackers | cups
+Q: c | What did Fran stand on? | the desk | *a stool | a box
+Q: c | What did they do after the crash? | cried | *ate the crackers | ran away
+Q: v | 'crisp'의 뜻은? | *바삭한 | 눅눅한 | 달콤한
+Q: v | 'stunned'의 뜻은? | 졸린 | *깜짝 놀란 | 화난
+Q: v | 'stool'의 뜻은? | 탁자 | 침대 | *등받이 없는 의자
+T: 탑이 무너졌을 때 두 아이는 어떻게 반응했나요? || 놀이를 하다가 무언가 망가졌을 때 나는 어떻게 하나요?
+
+=== Chester Can Not Chirp | bird | fiction
+S: 아기 새 체스터는 다른 새처럼 지저귀지 못해요. 대신 휘파람을 불 수 있어서 길 잃은 형제들을 불러 모아요.
+F: ch : Chester, chirp, chick, chest, perch
+P: Chester is a chick. His sisters chirp. Chirp, chirp! But Chester can not chirp.
+P: Chester puffs his chest. He tries. "Ch... ch..." No chirp. Chester is glum.
+P: Then Chester tries a whistle. "Tweet-twee!" It is long and loud.
+P: One day, the chicks hop to the creek. A big wind gusts. The chicks flap off in all ways!
+P: The chicks are lost in the thick bushes. They chirp, but the wind is too loud. Mom can not hear the chirps.
+P: Chester hops on a high perch. "TWEET-TWEE!" His whistle cuts past the wind.
+P: Mom hears it! The chicks hear it! They all flap to Chester. Mom hugs him with her wing. "Your whistle is the best!"
+V: chick=새끼 새; chirp=짹짹 지저귀다; chest=가슴; glum=시무룩한; whistle=휘파람; loud=큰 소리의; creek=시냇물; gust=세차게 불다; perch=횃대, 높은 자리; wing=날개
+Q: c | What can't Chester do? | fly | *chirp | swim
+Q: c | Why couldn't Mom hear the chirps? | She was asleep. | *The wind was too loud. | She was far away at the shop.
+Q: c | How did Chester help? | He flew fast. | *He whistled loudly from a perch. | He chirped.
+Q: v | 'perch'의 뜻은? | *횃대, 높은 자리 | 둥지 | 시냇물
+Q: v | 'loud'의 뜻은? | 조용한 | *큰 소리의 | 작은
+Q: v | 'creek'의 뜻은? | 언덕 | 숲 | *시냇물
+T: 체스터의 다른 점이 어떻게 모두를 도왔나요? || 나만 할 수 있는 특별한 재주가 있나요?
+
+=== Frost on the Glass | snow | fiction
+S: 추운 아침, 창문에 성에가 꼈어요. 형제는 성에 위에 그림을 그리며 놀아요.
+F: fr, gl, st : frost, glass, frosty, frozen, cold
+P: It is a cold, cold morning. Fred gets up. The glass on the window is white with frost!
+P: Fred puts his hand on the glass. Brrr! It is so cold. 
+P: Fred's little sister Gwen jumps up. "Let me see!" 
+P: Fred draws on the frost with his finger. A fish! Gwen draws a star. 
+P: Fred draws a frog. Gwen draws a sled and a snowman. They draw and draw. 
+P: Then the sun gets up. It shines on the glass. Drip, drip! The frost melts. The drawings drip off. 
+P: Gwen is sad. Fred grins. "The frost will be back. It is still winter!" They run to get hot drinks.
+V: cold=추운; morning=아침; glass=유리; window=창문; frost=성에, 서리; hand=손; draw=그리다; finger=손가락; melt=녹다; winter=겨울
+Q: c | What was on the window? | rain | *frost | mud
+Q: c | What did Gwen draw first? | a fish | *a star | a frog
+Q: c | What made the drawings melt? | hot water | *the sun | Mom
+Q: v | 'frost'의 뜻은? | *성에, 서리 | 눈 | 비
+Q: v | 'melt'의 뜻은? | 얼다 | *녹다 | 그리다
+Q: v | 'finger'의 뜻은? | 발가락 | 팔 | *손가락
+T: 프레드는 동생을 어떻게 위로했나요? || 겨울에만 할 수 있는 놀이는 무엇이 있을까요?
+
+=== Plum the Pug | dog | fiction
+S: 퍼그 플럼은 계단을 오르지 못해요. 가족이 블록으로 작은 경사로를 만들어 주자 플럼이 혼자 올라가요.
+F: pl, bl, st : Plum, plump, block, step, stairs
+P: Plum is a pug. Plum is plump. Plum has a flat nose and short legs.
+P: Plum's bed is up the stairs. But Plum can not get up the steps. Her legs are too short.
+P: Plum sits at the last step. She whines. Dad lifts her up. Mom lifts her up. 
+P: Then Blake has a plan. He gets a stack of big blocks and a plank.
+P: Blake sets the blocks on the steps. He sets the plank on the blocks. It is a ramp!
+P: Plum sniffs the ramp. Step, step, step. Plum trots up the ramp! 
+P: Plum gets to the top. She flops on her bed. She licks Blake's hand. Blake grins. "Best ramp for the best pug!"
+V: pug=퍼그 (개의 한 종류); plump=통통한; flat=납작한; nose=코; short=짧은; stairs=계단; whine=낑낑대다; block=블록; plank=널빤지; ramp=경사로
+Q: c | Why can't Plum get up the stairs? | She is sleepy. | *Her legs are too short. | She is scared.
+Q: c | What did Blake make? | a bed | *a ramp | a box
+Q: c | What did Plum do at the top? | barked | *flopped on her bed | ran down
+Q: v | 'ramp'의 뜻은? | *경사로 | 계단 | 침대
+Q: v | 'whine'의 뜻은? | 웃다 | *낑낑대다 | 달리다
+Q: v | 'short'의 뜻은? | 긴 | 큰 | *짧은
+T: 블레이크는 플럼의 문제를 어떻게 해결했나요? || 몸이 불편한 사람이나 동물을 위해 무엇을 할 수 있을까요?

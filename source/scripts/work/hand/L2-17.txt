@@ -1,0 +1,94 @@
+=== Plant Detectives | flower | fiction
+S: 반 친구들이 키우던 콩 화분이 시들어요. 원인을 조사해서 화분이 햇빛이 안 드는 곳에 있었다는 걸 알아내요.
+F: pl, st, nt : plant, sprout, stem, droop, spot
+P: Miss Grant's class has a bean plant. It sits on a shelf. It has a long green stem and lots of leaves.
+P: One day, the plant droops. Its leaves are limp and brown. "Our plant is sick!" the kids gasp.
+P: "Let's be plant detectives," says Brent. "We must find the clue."
+P: Frida checks the dirt. It is damp. "It has water." Glen checks the pot. "It is not too small."
+P: Then Stella spots it. "The shelf is in the shade. The sun can not get to it!"
+P: The kids lift the plant to the sill by the window.
+P: In a week, the stem stands up. Fresh green leaves sprout. "Case closed!" says Brent. The plant detectives cheer.
+V: bean=콩; stem=줄기; leaves=잎들; droop=시들다; limp=축 늘어진; detective=탐정; clue=단서; damp=촉촉한; shade=그늘; sprout=새싹이 나다
+Q: c | What was wrong with the plant? | It had no water. | *It got no sun. | The pot was small.
+Q: c | Who found the clue? | Brent | Glen | *Stella
+Q: c | Where did they put the plant? | in a box | *on the sill by the window | in the shed
+Q: v | 'clue'의 뜻은? | *단서 | 화분 | 잎
+Q: v | 'shade'의 뜻은? | 햇빛 | *그늘 | 물
+Q: v | 'damp'의 뜻은? | 마른 | 뜨거운 | *촉촉한
+T: 아이들은 어떤 순서로 원인을 찾았나요? || 식물이 잘 자라려면 무엇이 필요할까요?
+
+=== The Ring Toss | ball | fiction
+S: 축제에서 링 던지기를 하는데 킹은 계속 실패해요. 동생에게 상품을 주고 싶어 연습한 끝에 마침내 성공해요.
+F: ng, nk : ring, King, string, bank, think
+P: It is the spring fair. King and his little sister Ling stop at the ring toss.
+P: The prize is a pink stuffed skunk. Ling wants it. "Please, King!"
+P: King tosses a ring. Clink! It hits the neck of the bottle and drops. Miss!
+P: King has no more tickets. Ling is sad. King thinks. "I will get that skunk."
+P: At home, King sets three bottles on the step. He tosses rings made of string. He tosses till dusk.
+P: The next day, King takes coins from his piggy bank. He gets three tickets. Toss... Ring! It lands on the bottle!
+P: "We have a winner!" King hands Ling the pink skunk. Ling hugs it. Then she hugs King. "You are the best brother!"
+V: fair=축제; toss=던지기, 던지다; prize=상품; stuffed=속을 채운 (봉제 인형); neck=병목; bottle=병; ticket=표; piggy bank=돼지 저금통; coin=동전; winner=우승자
+Q: c | What prize did Ling want? | a ring | *a pink stuffed skunk | a ticket
+Q: c | How did King practice? | with real bottles at the fair | *with string rings at home | with a ball
+Q: c | Where did King get money for tickets? | from Mom | *from his piggy bank | from Ling
+Q: v | 'toss'의 뜻은? | *던지다 | 잡다 | 깨다
+Q: v | 'coin'의 뜻은? | 표 | *동전 | 반지
+Q: v | 'winner'의 뜻은? | 선수 | 동생 | *우승자
+T: 킹이 성공할 수 있었던 이유는 무엇인가요? || 다른 사람을 위해 열심히 노력한 적이 있나요?
+
+=== Crunch Goes the Snack | rabbit | fiction
+S: 토끼 크런치는 겨울에 먹을 당근을 모아요. 너무 많이 먹어서 굴에 들어가지 못하자 친구들에게 당근을 나눠 줘요.
+F: cr, nch, st : crunch, carrot, stash, stuck, lunch
+P: Crunch is a rabbit. It is fall. He must stash carrots for the winter.
+P: Crunch digs up carrots. He brings them to his den. A stack of carrots! A big stack!
+P: But each time he brings a carrot, Crunch munches a bit. One for lunch.
+P: Crunch gets plump. Then plumper. Then one day, Crunch can not fit in his den. He is stuck!
+P: His pals run up. Mouse, Fox and Mole tug him. Pop!
+P: Crunch thinks. "I have too many carrots. You can have some." He hands carrots to Mouse and Fox and Mole.
+P: That winter, Crunch fits in his den. His pals have snacks. And on cold nights, they all munch carrots in Crunch's den, snug and glad.
+V: rabbit=토끼; fall=가을; stash=저장하다, 비축품; carrot=당근; winter=겨울; den=굴; munch=우적우적 먹다; plump=통통한; stuck=끼인; mole=두더지
+Q: c | Why did Crunch stash carrots? | for a party | *for the winter | for his mom
+Q: c | Why couldn't Crunch get in his den? | It was full of carrots. | *He got too plump. | The door was shut.
+Q: c | What did Crunch do with the carrots? | ate them all | *shared them with his pals | hid them
+Q: v | 'stash'의 뜻은? | *저장하다 | 버리다 | 팔다
+Q: v | 'mole'의 뜻은? | 생쥐 | *두더지 | 여우
+Q: v | 'fall'의 뜻은? | 봄 | 여름 | *가을
+T: 크런치가 친구들과 나눈 것은 왜 좋은 선택이었나요? || 내가 가진 것을 친구와 나눈 적이 있나요?
+
+=== The Grumpy Cloud | rain | fiction
+S: 심술 난 구름이 마을에 비를 쏟아부어요. 아이들이 비 오는 날을 즐기는 모습을 보고 구름도 기분이 좋아져 무지개를 만들어요.
+F: gr, cl, mp : grumpy, cloud, clump, splash, dump
+P: Grump is a cloud. He is a gray, grumpy cloud. He drifts over the town. "Hmph!"
+P: Grump is so grumpy that he dumps rain on the town. Splish! "Now they will be grumpy, too!"
+P: But the kids run out with boots and umbrellas. They stomp in the puddles. They grin and spin.
+P: Grump dumps more rain. The kids float boats made of paper.
+P: A girl looks up. "Thank you, cloud! Rain days are the best!"
+P: Grump blinks. No one has ever thanked him. He feels a warm glow in his fluffy middle.
+P: The sun peeks out. Grump is not grumpy now. A rainbow stretches from him to the hill. The kids clap and point. Grump grins a big, gray grin.
+V: cloud=구름; gray=회색의; grumpy=심술 난; dump=쏟아붓다; boots=장화; umbrella=우산; puddle=웅덩이; float=띄우다; glow=따뜻한 기운, 빛; rainbow=무지개
+Q: c | Why did Grump dump rain? | He was sad. | *He wanted the town to be grumpy. | He was hot.
+Q: c | What did the kids float? | rafts | *paper boats | leaves
+Q: c | What appeared at the end? | snow | *a rainbow | a storm
+Q: v | 'grumpy'의 뜻은? | *심술 난 | 기쁜 | 졸린
+Q: v | 'umbrella'의 뜻은? | 장화 | *우산 | 모자
+Q: v | 'rainbow'의 뜻은? | 번개 | 구름 | *무지개
+T: 구름의 기분은 왜 바뀌었나요? || 비 오는 날 나는 무엇을 하면 즐거운가요?
+
+=== Shelby's Shells | fish | nonfiction
+S: 셸비는 바닷가에서 여러 종류의 조개껍데기를 모아요. 껍데기마다 어떤 동물이 살았는지 알아보아요.
+F: sh, cl, sn : shell, clam, snail, shore, spot
+P: Shelby lives by the shore. She has a big box of shells. Each shell was once the home of an animal.
+P: This shell is flat and round. It has two halves. It is from a clam.
+P: This shell spins and spins to a point. It is from a sea snail. Sea snails creep on rocks.
+P: This shell is like a fan with ridges. Scallops can swim by snapping their shells!
+P: This shell is long and thin and black. Mussels cling to rocks in clumps.
+P: Shelby never picks up a shell with an animal still in it.
+P: Shelby sets her shells on a shelf. Next to each shell is a card. It tells which animal had that shell.
+V: shore=바닷가; shell=조개껍데기, 껍데기; animal=동물; clam=조개; halves=반쪽들; snail=달팽이; ridge=골, 줄무늬; scallop=가리비; mussel=홍합; cling=달라붙다
+Q: c | Which animal digs in the sand? | the scallop | *the clam | the mussel
+Q: c | How can a scallop swim? | with its legs | *by snapping its shells | with a tail
+Q: c | What does Shelby do if an animal is still in the shell? | She keeps it. | *She puts it back. | She sells it.
+Q: v | 'shore'의 뜻은? | *바닷가 | 산 | 숲
+Q: v | 'cling'의 뜻은? | 헤엄치다 | *달라붙다 | 파다
+Q: v | 'mussel'의 뜻은? | 게 | 가리비 | *홍합
+T: 셸비는 왜 껍데기를 먼저 확인했을까요? || 바닷가에서 본 생물 중 기억에 남는 것이 있나요?

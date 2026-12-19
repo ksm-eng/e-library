@@ -1,0 +1,87 @@
+=== The Best Worst Camping Trip | moon | fiction
+S: 가족 캠핑에서 비, 모기, 고장 난 텐트 등 온갖 일이 꼬여요. 하지만 그 덕분에 가족이 가장 크게 웃고 추억에 남는 여행이 돼요.
+F: 가족, 유머 : 어려움 속에서 즐거움 찾기
+P: Dad had been planning the camping trip for months. "Three days in the mountains," he said. "No phones. No TV. Just us and nature. It will be perfect." My sister Zoe and I were excited. We had never been camping before.
+P: The first problem happened before we even got there. We got lost. Dad said he did not need a map. After two hours of driving in circles, Mom took out her phone, even though it was supposed to be a "no phone" trip. We finally reached the campsite just as the sun went down.
+P: Then we had to put up the tent in the dark. Dad read the instructions with a flashlight in his mouth. Zoe held the poles. I held the stakes. Mom held her head and laughed. When we finished, the tent looked like a giant crumpled sock. One side sagged all the way to the ground.
+P: That night, it rained. Not a little bit. It poured. The rain found every hole in the tent. Drip, drip, drip. By midnight, my sleeping bag was soaked. Zoe's pillow was floating in a puddle. We all had to squeeze into the car to sleep.
+P: In the morning, the sun came out. "Today will be better," said Dad. We went on a hike to see a waterfall. But we forgot the bug spray. Within ten minutes, we were covered in mosquito bites. Zoe had seventeen bites on one leg. She counted them twice to be sure.
+P: When we got to the waterfall, it was beautiful. Dad wanted to take a picture. He stepped back to get everyone in the photo. He stepped back a little too far. Splash! He fell right into the pool under the waterfall. He came up sputtering, with a leaf on his head.
+P: We could not stop laughing. Mom laughed so hard she had to sit down on a rock. Zoe laughed until she got the hiccups. Dad tried to look angry, but then he started laughing too. He sat in the water and laughed with the leaf still on his head.
+P: That night, we built a campfire. We roasted marshmallows. Most of them caught fire and turned black. We ate them anyway. Then we lay on our backs and looked up. Without any city lights, the sky was full of stars. Thousands and thousands of them. Nobody said a word for a long time.
+P: On the drive home, Dad sighed. "I'm sorry," he said. "That was the worst camping trip ever." Zoe and I looked at each other. "Are you kidding?" I said. "That was the best trip ever!" Zoe scratched her seventeen bites and nodded. "When can we go again?" Mom laughed. "Next time," she said, "we bring a map."
+V: nature=자연; campsite=야영지; instructions=설명서; pole=막대기; stake=말뚝; crumpled=구겨진; sag=축 처지다; soaked=흠뻑 젖은; hike=하이킹; mosquito=모기; sputter=푸푸거리다; hiccups=딸꾹질
+Q: c | Why did they get to the campsite late? | The car broke down. | *They got lost because Dad did not use a map. | They left late.
+Q: c | Where did they sleep the first night? | in the tent | *in the car | under the stars
+Q: c | How many bites did Zoe have on one leg? | seven | *seventeen | seventy
+Q: c | What happened to Dad at the waterfall? | He took a great photo. | *He fell into the pool. | He got stung by a bee.
+Q: v | 'soaked'의 뜻은? | *흠뻑 젖은 | 바싹 마른 | 따뜻한
+Q: v | 'sag'의 뜻은? | 높이 솟다 | *축 처지다 | 찢어지다
+Q: v | 'hike'의 뜻은? | 수영 | *하이킹 | 요리
+T: 아이들은 왜 '최악의 여행'을 '최고의 여행'이라고 했을까요? || 계획대로 되지 않았지만 기억에 남는 여행이 있나요?
+
+=== Why the Moon Changes Shape | moon | nonfiction
+S: 달이 왜 매일 다른 모양으로 보이는지, 달의 위상 변화와 그 이름을 쉽게 설명하는 글이에요.
+F: 설명문 : 달의 위상
+P: Look up at the night sky on different nights, and you will see something strange. Sometimes the moon is a big, round circle. Sometimes it is a thin slice, like a fingernail. Sometimes you cannot see it at all. Does the moon really change shape? No! It only looks that way. Let's find out why.
+P: First, you need to know something important. The moon does not make its own light. It is just a big ball of rock. What we see is sunlight bouncing off the moon's surface, the same way light bounces off a mirror. The sun always lights up half of the moon, the half that faces the sun.
+P: The moon travels around the Earth. This trip is called an orbit. It takes about twenty-nine and a half days for the moon to go all the way around once. As the moon moves, we see different amounts of its sunny side. These different shapes are called the phases of the moon.
+P: When the moon is between the Earth and the sun, the sunny side faces away from us. We see only the dark side, so the moon seems to disappear. This is called a new moon. Over the next few days, a thin sliver of light appears on one side. This is a crescent moon.
+P: About a week after the new moon, we see half of the moon lit up. This is called the first quarter. It may seem odd to call it a "quarter" when we see half, but that is because the moon has traveled one quarter of the way around the Earth.
+P: As the days go on, we see more and more of the sunny side. When the lit part is bigger than half but not full, it is called a gibbous moon. When the moon is growing like this, we say it is waxing. Waxing means getting bigger.
+P: About two weeks after the new moon, the Earth is between the moon and the sun. Now we can see the whole sunny side. This is the full moon! It is big, round and bright. On a full moon night, it can be light enough outside to see your shadow.
+P: After the full moon, the lit part starts to get smaller. This is called waning. The moon goes from gibbous to the last quarter to a thin crescent again. Then it disappears into another new moon, and the whole cycle starts over.
+P: You can watch the moon phases yourself. Every night for a month, go outside and draw the shape of the moon in a notebook. Write the date next to each picture. By the end of the month, you will have a complete record of the moon's amazing journey around our planet.
+V: slice=조각; fingernail=손톱; surface=표면; orbit=궤도; amount=양; phase=위상, 단계; sliver=가느다란 조각; crescent=초승달 모양; quarter=4분의 1; waxing=차오르는; waning=이지러지는; record=기록
+Q: c | Where does moonlight come from? | The moon makes it. | *Sunlight bounces off the moon. | Stars shine on it.
+Q: c | How long does it take the moon to go around the Earth? | one week | *about twenty-nine and a half days | one year
+Q: c | What is it called when we cannot see the moon at all? | full moon | *new moon | crescent moon
+Q: c | What does "waxing" mean? | getting smaller | *getting bigger | staying the same
+Q: v | 'orbit'의 뜻은? | *궤도 | 그림자 | 바위
+Q: v | 'surface'의 뜻은? | 중심 | *표면 | 그림자
+Q: v | 'record'의 뜻은? | 추측 | *기록 | 질문
+T: 보름달일 때 지구, 달, 태양은 어떻게 놓여 있나요? || 한 달 동안 달 모양을 관찰해 보면 어떨까요?
+
+=== The Robot Who Wanted to Paint | robot | fiction
+S: 공장에서 일하는 로봇 B-12는 그림을 그리고 싶어해요. 정확한 것만 그리던 로봇이 감정을 담아 그리는 법을 배워요.
+F: 꿈, 창의성 : 나만의 방식으로 표현하기
+P: In a big factory at the edge of the city, there was a robot named B-12. B-12's job was to paint cars. Every day, cars rolled down the line, and B-12 sprayed them with paint. Red, blue, black, silver. B-12 never made a mistake. Every car was perfect.
+P: Across the street from the factory, there was an art school. Every day at lunch, B-12 looked out the window and watched the students paint. They painted sunsets and flowers and faces. Their paintings were messy and colorful. Some were strange. But B-12 thought they were the most beautiful things it had ever seen.
+P: One night, when the factory was closed, B-12 found an old canvas in the storage room. It used its car paint to make a picture. It painted a perfect circle. Then a perfect square. Then a perfect straight line. When it was done, it looked at the canvas. It felt... nothing.
+P: The next day, B-12 took the canvas to the art school. It knocked on the door. An old teacher named Ms. Ortiz answered. She looked surprised to see a robot. "I want to learn to paint," said B-12. "Like your students." Ms. Ortiz looked at the canvas. "Hmm," she said. "Come in."
+P: Ms. Ortiz gave B-12 a brush instead of a spray gun. "Paint what you feel," she said. B-12 did not understand. "I do not feel things," it said. "I measure things. I calculate things." Ms. Ortiz smiled. "Then paint what you see when you look out your window at lunch."
+P: B-12 thought about the students it watched every day. It thought about the girl with paint on her nose who always laughed. It thought about the boy who painted with his eyes closed. It picked up the brush. Its hand moved slowly at first. Then faster. The lines were not straight. The colors mixed together.
+P: When it was done, there was a painting of a window. Through the window, there were blurry, happy shapes in every color. They were not perfect at all. Ms. Ortiz looked at it for a long time. "This," she said softly, "is art. You painted what you love."
+P: B-12 looked at the painting. Something new flickered inside its circuits. It was warm and bright, like a light turning on. It was not a measurement. It was not a calculation. "Is this what feeling is?" B-12 asked. Ms. Ortiz nodded. "I think it is."
+P: From then on, B-12 painted cars during the day and took art classes at night. Its paintings hung in the school hallway next to the students' work. Some people said a robot could not make real art. But anyone who looked at B-12's paintings could see that it had put its heart into every messy, imperfect brushstroke.
+V: factory=공장; spray=뿌리다; mistake=실수; messy=엉망인; canvas=캔버스; storage room=창고; measure=측정하다; calculate=계산하다; blurry=흐릿한; flicker=깜박이다; circuit=회로; imperfect=불완전한
+Q: c | What was B-12's job at the factory? | building cars | *painting cars | fixing robots
+Q: c | How did B-12 feel after painting perfect shapes? | proud | *nothing | sad
+Q: c | What did Ms. Ortiz tell B-12 to paint? | a car | *what it sees when it looks out its window at lunch | a perfect circle
+Q: c | Where did B-12's paintings hang? | in the factory | *in the school hallway | in a museum
+Q: v | 'imperfect'의 뜻은? | 완벽한 | *불완전한 | 깨끗한
+Q: v | 'blurry'의 뜻은? | *흐릿한 | 선명한 | 어두운
+Q: v | 'calculate'의 뜻은? | 그리다 | *계산하다 | 느끼다
+T: 완벽한 그림과 B-12의 마지막 그림은 어떻게 달랐나요? || '진짜 예술'이란 무엇이라고 생각하나요?
+
+=== The Two Gardens | flower | fiction
+S: 이웃인 두 할아버지는 누가 더 멋진 정원을 가꾸는지 경쟁해요. 폭풍으로 정원이 망가지자 함께 정원을 다시 가꾸며 친구가 돼요.
+F: 이웃, 협력 : 경쟁보다 협력
+P: On Maple Street, there were two houses side by side. In one lived Mr. Barnes. In the other lived Mr. Kim. Both men were retired, and both men loved gardening. But they did not love each other. In fact, they had not spoken a friendly word in ten years.
+P: It all started with a contest. Every summer, the town had a Best Garden prize. Ten years ago, Mr. Barnes won with his giant sunflowers. Mr. Kim was sure his roses were better. The next year, Mr. Kim won. Mr. Barnes said the judges had made a mistake. From then on, it was war.
+P: Every spring, each man tried to outdo the other. Mr. Barnes planted taller sunflowers. Mr. Kim planted more colorful roses. Mr. Barnes built a fountain. Mr. Kim built a fancy stone path. They peeked at each other's gardens over the fence and frowned.
+P: This year, both gardens were more beautiful than ever. The contest was only one week away. Then, three nights before the judging, a terrible storm hit the town. The wind howled. Hail fell like little rocks. Branches crashed to the ground.
+P: In the morning, Mr. Barnes went outside. His sunflowers were flattened. His fountain was cracked. He looked over the fence. Mr. Kim was standing in his garden too. His roses were torn to pieces. Petals covered the ground like pink snow. Both men just stood there, staring.
+P: Then Mr. Barnes noticed something. Mr. Kim's old apple tree had fallen right across his own garden shed. Mr. Kim was trying to lift a heavy branch, but he could not do it alone. Without thinking, Mr. Barnes climbed over the fence. "Let me help," he said.
+P: Together, they moved the branch. It took all morning. Then Mr. Kim helped Mr. Barnes fix his fountain. They worked side by side all afternoon. They talked about soil and seeds and bugs. They found out they had a lot in common. At sunset, Mr. Kim made tea, and they sat on his porch.
+P: "There's not enough time to fix our gardens before the contest," said Mr. Kim. Mr. Barnes thought for a moment. "What if we made one garden together?" he said. "Your roses and my sunflowers. We could take down the fence." Mr. Kim smiled for the first time in ten years. "I'd like that," he said.
+P: For three days, they worked together. They saved the flowers that could be saved. They planted new ones. They took down the fence between their yards. When the judges came, they found one big garden with sunflowers standing tall over red and pink roses. It did not win first place. But both men agreed it was the best garden they had ever made.
+V: retired=은퇴한; gardening=정원 가꾸기; contest=대회; judge=심사위원; outdo=능가하다; fountain=분수; frown=얼굴을 찌푸리다; hail=우박; flatten=납작하게 만들다; petal=꽃잎; shed=창고; in common=공통으로
+Q: c | How long had the two men not spoken a friendly word? | one year | *ten years | twenty years
+Q: c | What did Mr. Kim grow? | sunflowers | *roses | apples
+Q: c | What fell on Mr. Kim's garden shed? | a fence | *an old apple tree | a sunflower
+Q: c | What did they take down at the end? | the fountain | *the fence between their yards | the shed
+Q: v | 'retired'의 뜻은? | *은퇴한 | 젊은 | 바쁜
+Q: v | 'petal'의 뜻은? | 줄기 | *꽃잎 | 뿌리
+Q: v | 'in common'의 뜻은? | 다르게 | *공통으로 | 혼자서
+T: 폭풍은 두 할아버지의 관계를 어떻게 바꾸었나요? || 경쟁하던 사람과 함께 무언가를 해 본 적이 있나요?

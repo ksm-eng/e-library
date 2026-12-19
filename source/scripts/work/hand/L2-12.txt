@@ -1,0 +1,94 @@
+=== The Shy Shrimp | fish | fiction
+S: 수줍은 새우 슈림은 늘 조개껍데기 속에 숨어요. 친구 문어가 길을 잃자 용기를 내어 집으로 데려다줘요.
+F: sh, shr : shrimp, shy, shell, shrink, rush
+P: Shrim is a small pink shrimp. Shrim is shy. She hides in a big shell all day.
+P: The fish swim past. "Come and play, Shrim!" Shrim shrinks back in her shell.
+P: One day, Shrim hears a sob. It is Ash, a little octopus. "I am lost! I can not find my rock."
+P: Shrim peeks out. Her legs shake.
+P: Shrim swims out. "I think I can help. Your rock has a red sponge on it, yes?"
+P: Shrim rushes past the kelp, past the clams, past the shipwreck.
+P: Ash hugs Shrim with all his arms. "Thank you!" Now Shrim swims out of her shell to play with Ash. She is still a bit shy. But she has a pal.
+V: shrimp=새우; shy=수줍은; shell=껍데기; shrink back=움츠러들다; sob=흐느낌; octopus=문어; peek=살짝 내다보다; sponge=해면; shipwreck=난파선; arm=팔
+Q: c | Where does Shrim hide? | in kelp | *in a big shell | in a ship
+Q: c | Who was lost? | a fish | *Ash the octopus | a clam
+Q: c | What was on Ash's rock? | a shell | *a red sponge | a ship
+Q: v | 'shy'의 뜻은? | *수줍은 | 용감한 | 시끄러운
+Q: v | 'octopus'의 뜻은? | 게 | *문어 | 상어
+Q: v | 'shipwreck'의 뜻은? | 조개 | 바위 | *난파선
+T: 슈림이 용기를 낼 수 있었던 이유는 무엇인가요? || 수줍지만 용기를 냈던 적이 있나요?
+
+=== Three Thank-You Notes | book | fiction
+S: 세스는 생일 선물에 감사 편지를 써요. 처음엔 귀찮았지만 편지를 받은 사람들이 기뻐하는 걸 보고 뿌듯해해요.
+F: th : three, thank, thing, think, with
+P: Seth had a big day. He got three gifts. A truck from Gramps.
+P: "Thank them with a note," says Mom. Seth groans. "Three notes? That is a lot of things to think!"
+P: Seth sits at the desk with a pen. "Thank you, Gramps, for the truck. It has big wheels!"
+P: He thinks. "Thank you, Beth, for the hat. I will put it on when it rains."
+P: He thinks. "Thank you, Mom and Dad, for the book. I will read it in bed."
+P: Seth puts the notes in the box. Then Gramps calls.
+P: Then Beth runs up. "I got your note! I put it on my shelf!" Seth grins. Writing thank-you notes is not so bad.
+V: gift=선물; thank=감사하다; note=짧은 편지; groan=끙 소리 내다; think=생각하다; wheel=바퀴; hat=모자; read=읽다; call=전화하다; shelf=선반
+Q: c | How many gifts did Seth get? | two | *three | six
+Q: c | What did Gramps give Seth? | a hat | *a truck | a book
+Q: c | How did Seth feel at the end? | cross | *glad | sleepy
+Q: v | 'note'의 뜻은? | *짧은 편지 | 선물 | 상자
+Q: v | 'groan'의 뜻은? | 웃다 | *끙 소리 내다 | 노래하다
+Q: v | 'call'의 뜻은? | 걷다 | 보내다 | *전화하다
+T: 세스의 마음은 어떻게 바뀌었나요? || 감사 편지를 쓴다면 누구에게 쓰고 싶나요?
+
+=== The Glint in the Grass | map | fiction
+S: 아이들이 잔디밭에서 반짝이는 것을 발견해요. 파 보니 오래된 열쇠가 나오고, 그 열쇠로 할머니의 오래된 상자를 열어요.
+F: gl, gr, nt : glint, grass, grand, hint, print
+P: Glen and Gwen are in Grandma's yard. Then Gwen spots a glint in the grass.
+P: "What is that?" Glen digs at the spot with a stick. Clink! It is a small brass key.
+P: The key has a print of a star on it. "It is a hint!" says Gwen. "What will this key fit?"
+P: They check the shed. No lock with a star. They check the gate.
+P: They run to Grandma. Grandma's eyes get big. "My chest! I lost that key long, long ago."
+P: Grandma brings a small chest. Click! The lid lifts.
+P: In the chest are snaps of Grandma when she was a kid, and a gold ring. Grandma grins. "This is a grand day!"
+V: glint=반짝임; grass=풀밭; yard=마당; dig=파다; brass=놋쇠; key=열쇠; print=무늬, 찍힌 자국; hint=단서; lock=자물쇠; chest=상자, 궤
+Q: c | What did Gwen spot? | a frog | *a glint in the grass | a box
+Q: c | What was on the key? | a fish | *a star | a cat
+Q: c | What was in the chest? | toys | *snaps and a gold ring | candy
+Q: v | 'key'의 뜻은? | *열쇠 | 자물쇠 | 반지
+Q: v | 'hint'의 뜻은? | 보물 | *단서 | 상자
+Q: v | 'lock'의 뜻은? | 문 | 열쇠 | *자물쇠
+T: 할머니는 상자를 다시 열었을 때 어떤 기분이었을까요? || 우리 가족의 오래된 물건 중 궁금한 것이 있나요?
+
+=== Spot the Difference | star | fiction
+S: 스텔라와 스펜서는 같은 그림 두 장에서 다른 점 찾기 놀이를 해요. 마지막 다른 점을 찾느라 애쓰다가 자기들이 다른 옷을 입은 걸 깨달아요.
+F: sp, st : spot, Stella, Spencer, stripe, spin
+P: Stella and Spencer have a game. It has two snaps that are almost the same. "Spot six things!"
+P: Stella spots a thing. "The cat has a stripe in this snap, but not in that snap!" One.
+P: Spencer spots a thing. "This flag is red. That flag is pink!"
+P: They spot a spoon, a star and a sock. But they can not spot the last thing.
+P: They stare and stare. They spin the snaps. They squint. No luck!
+P: Mom steps in. "Spot the last thing on the two of you!" Stella has a stripy top. Spencer has spots!
+P: "We are not the same!" Then Spencer spots it. The sun in one snap has a grin. The sun in the other snap does not. Six!
+V: game=놀이; almost=거의; same=같은; spot=찾아내다, 점; stripe=줄무늬; spoon=숟가락; stare=빤히 보다; spin=돌리다; squint=눈을 찡그리다; luck=운
+Q: c | How many things must they spot? | five | *six | ten
+Q: c | What was different about the cat? | its color | *a stripe | its tail
+Q: c | What was the last thing they found? | a spoon | *the sun's grin | a sock
+Q: v | 'stare'의 뜻은? | *빤히 보다 | 눈을 감다 | 웃다
+Q: v | 'stripe'의 뜻은? | 점 | *줄무늬 | 별
+Q: v | 'almost'의 뜻은? | 전혀 | 항상 | *거의
+T: 엄마의 힌트는 무엇을 말하려 했을까요? || 나와 친구의 다른 점과 같은 점을 말해 보세요.
+
+=== The Thunder Storm | rain | fiction
+S: 천둥번개가 치는 밤, 벳은 무서워 잠을 못 자요. 아빠가 번개와 천둥 사이를 세는 법을 알려 주자 무서움이 줄어들어요.
+F: th, st, sh : thunder, storm, flash, shut, think
+P: It is a dark night. Rain splats on the glass. Then, FLASH! Then, CRASH! It is a thunder storm!
+P: Beth jumps in bed. She shuts her eyes. She can not sleep.
+P: Dad steps in. Beth nods. "It is so loud!"
+P: Dad sits on her bed. "Let's play a game. When you spot a flash, count. Stop when you hear the thunder."
+P: FLASH! "One, two, three, four, five..." "The storm is a bit off," says Dad. "The bigger the count, the farther the storm."
+P: FLASH! "One, two, three, four, five, six, seven, eight..." crash. "It is going off!" says Beth.
+P: FLASH! Beth counts and counts. Then a soft rumble. Beth yawns. The storm drifts off, and Beth drifts off to sleep.
+V: dark=어두운; thunder=천둥; storm=폭풍; flash=번쩍임; crash=쾅; loud=시끄러운; count=세다; farther=더 멀리; rumble=우르릉; yawn=하품하다
+Q: c | Why can't Beth sleep? | She is hungry. | *The thunder is loud. | She is hot.
+Q: c | What game did Dad teach? | a song | *counting from flash to thunder | a card game
+Q: c | What does a bigger count mean? | The storm is closer. | *The storm is farther. | The storm is over.
+Q: v | 'thunder'의 뜻은? | *천둥 | 번개 | 비
+Q: v | 'yawn'의 뜻은? | 웃다 | *하품하다 | 울다
+Q: v | 'count'의 뜻은? | 듣다 | 자다 | *세다
+T: 아빠의 놀이가 벳에게 어떻게 도움이 되었나요? || 무서울 때 마음을 진정시키는 나만의 방법이 있나요?

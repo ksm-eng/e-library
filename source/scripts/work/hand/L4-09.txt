@@ -1,0 +1,104 @@
+=== Sparky the Fire Dog | dog | fiction
+S: 소방서 강아지 스파키는 처음엔 실수투성이지만 훈련을 통해 화재 현장에서 큰 역할을 해요.
+F: ar/or/ir : Sparky, fire, alarm, firefighter, smart, short
+P: Sparky is a puppy with black and white spots. He lives at the firehouse with the firefighters. Captain Jordan says Sparky will be a fire dog one day. But right now, Sparky is just a silly puppy.
+P: When the alarm rings, the firefighters jump into their boots and slide down the pole. Sparky tries to slide too, but he tumbles down and lands on his nose. When they wash the truck, Sparky drinks from the hose and gets soaked.
+P: "Sparky needs training," says Captain Jordan. Every day, Firefighter Shirley works with him. She teaches him to sit, to stay and to come. She teaches him to bark when he smells smoke.
+P: It is hard work. Sparky wants to chase birds and chew boots. But Shirley is patient. "Good boy, Sparky," she says each time he gets it right. Little by little, Sparky starts to learn.
+P: Shirley also takes Sparky to schools. Sparky shows the kids what to do in a fire. He drops to the floor and crawls. "Stay low under the smoke," says Shirley. "Then get out and stay out!" The kids cheer.
+P: One night, the alarm rings. There is a fire at an old farm house. The firefighters race to the truck. This time, Sparky jumps in too. He is ready.
+P: At the farm, smoke pours out of the windows. The family is safe outside. But the little girl is crying. "My kitten is still inside!" Sparky sniffs the air. He runs to the side of the house and barks at a small window.
+P: A firefighter looks inside. The kitten is hiding in the corner! He reaches in and pulls it out. The little girl hugs her kitten. "You are a hero, Sparky," she says. Back at the firehouse, Captain Jordan gives Sparky a red collar. Now he is a real fire dog.
+V: firehouse=소방서; firefighter=소방관; captain=대장; alarm=경보; pole=기둥; hose=호스; soaked=흠뻑 젖은; training=훈련; smoke=연기; patient=참을성 있는; crawl=기어가다; hero=영웅
+Q: c | What did Sparky do when they washed the truck? | He helped. | *He drank from the hose and got soaked. | He slept.
+Q: c | Who trained Sparky? | Captain Jordan | *Firefighter Shirley | the kids
+Q: c | What should you do under smoke? | stand up tall | *stay low and crawl | open windows
+Q: c | What did Captain Jordan give Sparky? | a bone | *a red collar | a medal
+Q: v | 'patient'의 뜻은? | *참을성 있는 | 화난 | 빠른
+Q: v | 'smoke'의 뜻은? | 불 | *연기 | 물
+Q: v | 'hero'의 뜻은? | *영웅 | 강아지 | 소방관
+T: 스파키는 어떻게 진짜 소방견이 되었나요? || 불이 났을 때 해야 할 일을 말해 보세요.
+
+=== Gertie's Turn to Shine | star | fiction
+S: 수줍은 거티는 학교 장기자랑에서 차례를 기다리며 떨어요. 용기를 내어 휘파람 공연을 해서 박수를 받아요.
+F: er/ir/ur : Gertie, turn, nervous, first, perform, curtain
+P: Every year, Hillside School has a talent show. Kids sing, dance and do magic tricks. This year, Gertie wants to be in it. But Gertie is the shyest girl in the third grade.
+P: Gertie has a special talent. She can whistle like birds. She can sound like a robin, a cardinal and even an owl. She practices in her room every night. But she has never whistled for anyone except her cat.
+P: On the night of the show, Gertie waits behind the curtain. She can hear the crowd. Her hands are cold and sweaty. Her heart is beating fast. "I cannot do this," she whispers.
+P: The first kid sings a song. The second kid does a dance. The third kid juggles. Everyone claps. Then Mr. Burke, the teacher, calls out, "Next up, Gertie!" It is her turn.
+P: Gertie walks onto the stage. The lights are bright. She looks at the crowd. There are so many faces. Her mouth feels dry. For a long moment, she cannot make any sound at all.
+P: Then she sees her grandpa in the third row. He is holding up a picture she drew of a bird. He nods and smiles. Gertie takes a deep breath. She closes her eyes. And she whistles.
+P: First, she whistles like a robin. Then a cardinal. Then a sweet, sad song like a mourning dove. The room is silent. Everyone is listening. When she finishes with a loud hoot like an owl, the crowd bursts into cheers.
+P: Gertie opens her eyes. People are standing up and clapping! She takes a bow. After the show, kids come up to her. "How did you do that? Can you teach me?" Gertie smiles. She is still shy, but tonight, it was her turn to shine.
+V: talent show=장기자랑; shyest=가장 수줍은; grade=학년; whistle=휘파람을 불다; cardinal=홍관조; except=~을 제외하고; curtain=커튼, 막; sweaty=땀이 나는; stage=무대; row=줄; silent=조용한; burst into=갑자기 ~하다
+Q: c | What is Gertie's special talent? | singing | dancing | *whistling like birds
+Q: c | Who did Gertie whistle for before the show? | her friends | *her cat | her teacher
+Q: c | What did Grandpa hold up? | a sign | *a picture Gertie drew of a bird | a flower
+Q: c | What was the last bird sound Gertie made? | a robin | a dove | *an owl
+Q: v | 'silent'의 뜻은? | 시끄러운 | *조용한 | 밝은
+Q: v | 'except'의 뜻은? | *~을 제외하고 | ~와 함께 | ~ 때문에
+Q: v | 'stage'의 뜻은? | 관객석 | *무대 | 커튼
+T: 거티에게 용기를 준 것은 무엇이었나요? || 많은 사람 앞에서 무언가를 해 본 적이 있나요?
+
+=== The Sound of the Snow Plow | snow | fiction
+S: 눈이 많이 온 아침, 소년은 제설차 운전사를 응원해요. 운전사와 친구가 되어 눈 치우는 일의 중요성을 배워요.
+F: ou/ow/oo : snow plow, sound, down, out, town, school
+P: Snow fell all night long. In the morning, the town of Brownsville is buried in white. Cars are stuck. Doors cannot open. The roads have disappeared under the snow.
+P: Lou looks out his window. "There will be no school today!" he shouts. Then he hears a loud sound. Rumble, rumble, scrape! A big orange truck comes down the street. It has a huge blade on the front.
+P: "That is a snow plow," says Mom. The plow pushes the snow to the side of the road. It leaves a clean path behind it. Lou presses his nose against the glass to watch.
+P: The driver looks up and sees Lou. She waves. Lou waves back. Every hour, the plow comes around again. Every time, Lou and the driver wave to each other.
+P: In the afternoon, Lou makes a sign. It says, "Thank You, Snow Plow Hero!" He holds it up in the window. When the plow comes by, the driver honks the horn three times. Toot, toot, toot!
+P: That evening, the snow plow stops in front of Lou's house. The driver climbs down. Her name is Maude. "I saw your sign," she says. "Nobody has ever made me a sign before. Would you like to see inside the plow?"
+P: Lou climbs into the cab. It has lots of buttons and levers. Maude shows him how the blade goes up and down. "We work all night when it snows," she says. "We clear the roads so that doctors, nurses and fire trucks can get where they need to go."
+P: Lou had never thought about that. "So you help everyone in town," he says. Maude smiles. "That is right." The next morning, the roads are clear, and Lou goes to school. On the way, he sees the orange plow. He waves, and Maude honks back.
+V: buried=파묻힌; stuck=갇힌; disappear=사라지다; blade=날; snow plow=제설차; path=길; press=누르다; honk=경적을 울리다; cab=운전석; lever=레버; clear=치우다; nurse=간호사
+Q: c | What color is the snow plow? | yellow | *orange | red
+Q: c | What did Lou's sign say? | No School Today | *Thank You, Snow Plow Hero! | Let It Snow
+Q: c | How many times did Maude honk? | once | *three times | five times
+Q: c | Why do snow plows clear roads at night? | for fun | *so doctors, nurses and fire trucks can get through | to get paid
+Q: v | 'buried'의 뜻은? | *파묻힌 | 녹은 | 깨끗한
+Q: v | 'blade'의 뜻은? | 바퀴 | *날 | 창문
+Q: v | 'clear'의 뜻은? | 쌓다 | *치우다 | 녹이다
+T: 제설차는 왜 중요한 일을 하나요? || 우리를 위해 일하는 사람들에게 감사를 표현해 본 적이 있나요?
+
+=== Boris and the Noisy Oysters | fish | fiction
+S: 바닷속 굴들이 너무 시끄럽게 떠들어서 물고기 보리스가 잠을 못 자요. 굴들의 사정을 듣고 함께 해결책을 찾아요.
+F: oi/oy/or : oyster, noisy, Boris, voice, point, enjoy
+P: Boris is a blue fish. He lives in a quiet corner of the sea, next to a coral reef. Boris enjoys his peace and quiet. He likes to float and nap in the warm water.
+P: One day, a family of oysters moves in next door. They are very noisy! They open and close their shells with a loud clack, clack. They talk in high, squeaky voices all day and all night.
+P: Boris cannot sleep. He covers his ears with his fins. It does not help. "Clack, clack, chatter, chatter!" Boris gets grumpier and grumpier. "That is it!" he says. "I am going over there!"
+P: Boris swims to the oysters. "You are too noisy!" he says. "I cannot sleep!" The oysters stop talking. The biggest oyster, Joyce, looks sad. "We are sorry," she says. "We do not mean to be loud."
+P: "Then why are you making so much noise?" asks Boris. Joyce points to the smallest oyster. "Little Roy is lost," she says. "We are calling for him. When oysters are scared, we clack our shells so others can find us."
+P: Boris feels bad for being grumpy. "I am good at finding things," he says. "Let me help." He swims through the reef. He looks under rocks and in the sea grass. At last, he finds Little Roy stuck in the sand.
+P: Boris digs Little Roy out with his fins. He carries him home. The oyster family is so happy. "Thank you, Boris!" they say. And then, for the first time all week, they are very, very quiet.
+P: That night, Boris sleeps better than ever. In the morning, Joyce gives him a gift. It is a small, shiny pearl. "For our friend and neighbor," she says. Boris smiles. Maybe noisy neighbors are not so bad after all.
+V: coral reef=산호초; peace=평화; float=떠다니다; oyster=굴; shell=껍데기; squeaky=끽끽거리는; chatter=수다 떨다; grumpy=심술이 난; mean=의도하다; reef=암초; neighbor=이웃; pearl=진주
+Q: c | Where does Boris live? | in a river | *next to a coral reef | in a tank
+Q: c | Why were the oysters noisy? | They were having a party. | *They were calling for a lost baby. | They were singing.
+Q: c | Where was Little Roy? | in a cave | *stuck in the sand | inside a fish
+Q: c | What did Joyce give Boris? | a shell | *a small pearl | a rock
+Q: v | 'grumpy'의 뜻은? | 즐거운 | *심술이 난 | 졸린
+Q: v | 'pearl'의 뜻은? | 조개 | *진주 | 모래
+Q: v | 'neighbor'의 뜻은? | *이웃 | 가족 | 손님
+T: 보리스는 왜 화를 냈다가 미안해졌나요? || 이웃과 서로 이해하려면 어떻게 해야 할까요?
+
+=== The Proud Rooster | bird | fiction
+S: 수탉 오스카는 자기가 울어야 해가 뜬다고 믿어요. 늦잠을 잔 날 해가 그대로 뜨는 것을 보고 겸손을 배워요.
+F: oo/ou/ow : rooster, proud, crow, morning, sound, loud
+P: On Brook Farm, there is a rooster named Oscar. He has red and gold feathers and a tall red comb. Every morning, before the sun comes up, Oscar flies to the top of the barn and crows. "Cock-a-doodle-doo!"
+P: Oscar is very proud. "I am the most important animal on the farm," he tells the others. "Without my crow, the sun would never come up. The whole world would stay dark forever!"
+P: The cows roll their eyes. The pigs snort. "That is not true, Oscar," says the old horse. "The sun comes up by itself." But Oscar does not listen. He puffs out his chest. "You will see," he says.
+P: Oscar becomes bossy. He tells the hens to bow to him. He takes the best corn. He wakes everyone up even earlier, just to show off. The other animals are tired of his proud ways.
+P: One night, Oscar stays up very late. He is busy admiring his own feathers in the pond. When he finally goes to sleep, he sleeps very deeply. He does not wake up before dawn.
+P: When Oscar opens his eyes, it is bright outside. The sun is already high in the sky! Oscar is shocked. "The sun came up without me?" he gasps. The animals are eating breakfast like it is any normal day.
+P: Oscar walks slowly to the barn. His head hangs low. "I was wrong," he says to the others. "The sun does not need me. I am not so important after all." The animals look at each other.
+P: The old horse comes over. "Oscar, you are wrong about one thing," he says. "We like your crow. It is a happy way to start the day. You do not have to be the most important to be a good friend." The next morning, Oscar crows again, a little softer this time. And the hens crow with him.
+V: rooster=수탉; comb=볏; crow=울다; proud=거만한, 자랑스러운; important=중요한; snort=코웃음 치다; puff out=부풀리다; bossy=으스대는; show off=뽐내다; admire=감탄하며 보다; dawn=새벽; normal=평범한
+Q: c | What did Oscar believe? | The moon follows him. | *The sun comes up because he crows. | He is the fastest animal.
+Q: c | Why did Oscar sleep late? | He was sick. | *He stayed up late admiring his feathers. | It was raining.
+Q: c | What did Oscar see when he woke up? | It was still dark. | *The sun was already high in the sky. | The animals were waiting.
+Q: c | Who talked to Oscar at the end? | the hens | *the old horse | the farmer
+Q: v | 'bossy'의 뜻은? | 친절한 | *으스대는 | 조용한
+Q: v | 'dawn'의 뜻은? | 저녁 | *새벽 | 한밤중
+Q: v | 'admire'의 뜻은? | *감탄하며 보다 | 싫어하다 | 숨기다
+T: 오스카는 무엇을 배웠나요? || 내가 꼭 필요하다고 생각했는데 아니었던 경험이 있나요?

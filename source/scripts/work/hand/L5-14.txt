@@ -1,0 +1,87 @@
+=== The Frog Who Wanted to Fly | frog | fiction
+S: 하늘을 날고 싶은 개구리 프레디는 새들에게 비웃음을 받아요. 여러 방법을 시도하다 실패하지만, 자신만의 멋진 '날기' 방법을 찾아요.
+F: 우화, 꿈 : 나답게 꿈을 이루기
+P: In a lily pond at the edge of the woods lived a little green frog named Freddie. Every day, Freddie sat on his lily pad and watched the birds. He watched swallows dart over the water. He watched geese fly in a V across the sky. "Someday," Freddie said, "I'm going to fly too."
+P: The other frogs laughed. "Frogs don't fly," said his cousin Fern. "Frogs hop and swim. That's what frogs do." But Freddie didn't listen. He asked a robin how to fly. The robin laughed so hard she almost fell off her branch. "You need wings, silly!" she said. "And feathers!"
+P: So Freddie made wings. He collected big leaves and tied them to his arms with grass. He climbed to the top of a rock and flapped as hard as he could. Then he jumped. For one second, he felt like he was flying. Then he fell straight down into the mud. Splat! All the frogs laughed.
+P: Freddie tried again. This time, he tied a bunch of dandelion puffs to his back. He hoped the wind would carry him away. A breeze came, and the puffs blew off and floated away without him. He tried climbing a tall tree and jumping off. He landed in a bush full of thorns. Ouch!
+P: That night, Freddie sat on his lily pad, covered in mud and scratches. He felt very foolish. A wise old toad named Grandpa Wart hopped over. "Why do you want to fly so badly?" he asked. Freddie thought about it. "I want to see the world from high up," he said. "I want to feel the wind. I want to feel free."
+P: Grandpa Wart nodded. "Those are good reasons," he said. "But maybe there's more than one way to get what you want. What are frogs good at?" Freddie thought. "Hopping," he said slowly. "Frogs are great at hopping." Grandpa Wart smiled. "Then start there."
+P: Freddie began to practice jumping. Every day, he jumped a little higher and a little farther. He strengthened his legs by hopping up the big hill. He practiced jumping from lily pad to lily pad. Soon, he could jump farther than any frog in the pond. He could jump over the whole pond in three leaps.
+P: One day, Freddie climbed to the top of the hill. The wind was blowing. He crouched down, counted to three and jumped with all his might. He soared high into the air, over the treetops. For a few wonderful seconds, he could see the whole pond, the forest and the river shining in the sun. The wind rushed past him. He felt free.
+P: He landed with a splash in the middle of the pond. All the frogs cheered. Even the robin was impressed. "That was almost like flying!" she said. Freddie grinned. He never got wings. But he learned that you don't have to be someone else to reach your dreams. Sometimes, you just have to be the very best version of yourself.
+V: lily pad=수련 잎; swallow=제비; dart=쏜살같이 날다; geese=거위들; robin=울새; dandelion=민들레; thorn=가시; toad=두꺼비; strengthen=강하게 하다; leap=도약; crouch=웅크리다; might=힘
+Q: c | What did Freddie use to make his first wings? | feathers | *big leaves tied with grass | paper
+Q: c | Why did Freddie want to fly? | to escape a snake | *to see the world from high up and feel free | to be faster than the birds
+Q: c | What advice did Grandpa Wart give? | Give up your dream. | *Start with what frogs are good at. | Ask the birds for wings.
+Q: c | How did Freddie "fly" at the end? | He rode on a bird. | *He jumped from the top of the hill. | He used a kite.
+Q: v | 'leap'의 뜻은? | 걸음 | *도약 | 수영
+Q: v | 'crouch'의 뜻은? | 서다 | *웅크리다 | 눕다
+Q: v | 'thorn'의 뜻은? | *가시 | 꽃 | 잎
+T: 프레디는 어떻게 꿈을 이루었나요? || 내가 잘하는 것으로 이룰 수 있는 꿈은 무엇일까요?
+
+=== Recycling: Where Does Our Trash Go? | house | nonfiction
+S: 우리가 버린 쓰레기는 어디로 갈까요? 재활용 과정과 재활용이 중요한 이유, 그리고 우리가 할 수 있는 일을 알려 주는 글이에요.
+F: 설명문 : 재활용과 환경
+P: Every day, the average person throws away about two kilograms of trash. That might not sound like much. But if you add it up, it's more than 700 kilograms a year for just one person! Where does all of that trash go? And what can we do to make less of it?
+P: Most trash is taken by garbage trucks to a place called a landfill. A landfill is a giant hole in the ground where trash is buried. Some landfills are as big as mountains. Trash in landfills can take a very long time to break down. A plastic bottle can take 450 years. A glass bottle might take a million years!
+P: Landfills can cause problems. As trash rots, it makes a gas called methane, which helps warm up the planet. Rain can wash harmful chemicals out of the trash and into the soil and water. And we are running out of space for new landfills. That's why recycling is so important.
+P: Recycling means turning old things into new things. Instead of burying a plastic bottle, we can melt it down and make it into something else. Paper, plastic, glass and metal cans can all be recycled. Many towns give families special bins to put their recycling in.
+P: After you put your recycling out, a truck takes it to a recycling center. There, machines and workers sort everything. Magnets pull out steel cans. Fans blow light paper away from heavier things. Special cameras can even tell different kinds of plastic apart. Each kind of material goes into its own big pile.
+P: Next, the materials are sent to factories. Paper is mixed with water and turned into a mushy pulp. Then it is pressed and dried into new paper. Plastic bottles are chopped into tiny flakes, melted and made into new bottles, toys or even clothes. It takes about 25 plastic bottles to make one fleece jacket!
+P: Aluminum cans are one of the best things to recycle. An aluminum can can be recycled and back on a store shelf in just 60 days. It can be recycled over and over again forever. Recycling one can saves enough energy to run a TV for three hours.
+P: Recycling is good, but there is something even better: making less trash in the first place. People call this the "three Rs": Reduce, Reuse and Recycle. Reduce means using less. Reuse means using things again, like carrying a cloth bag to the store instead of using plastic bags.
+P: You can make a big difference. Bring a reusable water bottle to school. Use both sides of your paper. Give old toys and clothes to people who need them. Rinse out your containers before you recycle them. If everyone makes small changes, together we can make a much cleaner world.
+V: average=평균의; garbage=쓰레기; landfill=쓰레기 매립지; rot=썩다; harmful=해로운; chemical=화학 물질; recycling=재활용; bin=통; sort=분류하다; material=재료; pulp=펄프; reduce=줄이다
+Q: c | How long can a plastic bottle take to break down in a landfill? | 4 years | 45 years | *450 years
+Q: c | What pulls steel cans out at the recycling center? | fans | *magnets | cameras
+Q: c | About how many plastic bottles does it take to make a fleece jacket? | 5 | *25 | 250
+Q: c | What are the "three Rs"? | Read, Write, Run | *Reduce, Reuse, Recycle | Rain, River, Rock
+Q: v | 'harmful'의 뜻은? | 유익한 | *해로운 | 깨끗한
+Q: v | 'sort'의 뜻은? | 섞다 | *분류하다 | 버리다
+Q: v | 'reduce'의 뜻은? | 늘리다 | *줄이다 | 버리다
+T: 재활용보다 더 좋은 방법은 무엇인가요? || 오늘부터 우리 집에서 실천할 수 있는 일은?
+
+=== The Secret Garden Club | flower | fiction
+S: 학교 뒤 버려진 공터를 발견한 아이들이 몰래 정원을 가꾸기 시작해요. 처음엔 혼나지만 결국 학교 전체가 함께하는 정원이 돼요.
+F: 학교, 협동 : 작은 행동이 큰 변화를 만들어요
+P: Behind Elm Street School, there was an empty lot. It was full of weeds, broken bottles and old tires. A rusty fence ran around it, and there was a sign that said "No Entry." Nobody ever went there. Nobody, that is, except four friends named Rosa, Ali, Ben and Mai.
+P: One day, Rosa found a gap in the fence. She squeezed through and looked around. Under all the weeds and trash, she saw something surprising. There were stone paths. There was an old birdbath. There was a little wooden bench, faded and cracked. "It used to be a garden," she whispered. "A long time ago."
+P: Rosa told her friends. They decided to bring the garden back to life, and to keep it a secret. They called themselves the Secret Garden Club. Every day after school, they sneaked through the gap in the fence. They pulled weeds. They picked up trash and put it in bags. They hauled away the old tires.
+P: It was hard work. Their hands got blisters. Their backs got sore. But little by little, the garden began to appear. Ali brought seeds from his grandmother's garden. Mai brought a shovel from home. Ben fixed the bench with some nails and a hammer. Rosa scrubbed the birdbath until it shone.
+P: By early summer, the garden was blooming. There were sunflowers, tomatoes, beans and marigolds. Birds splashed in the birdbath. Butterflies floated from flower to flower. The four friends sat on the bench and admired their work. It was the most beautiful place they had ever seen.
+P: Then one afternoon, a voice behind them said, "What's going on here?" It was Mr. Hardy, the principal. The kids froze. "This area is off limits," he said sternly. "You could have been hurt." Rosa's heart sank. "We're sorry," she said. "We just wanted to make something beautiful."
+P: Mr. Hardy looked around slowly. He looked at the sunflowers and the clean paths and the shining birdbath. His face changed. "This was the school garden when I was a student here," he said softly. "My teacher planted that apple tree in the corner. I thought it was gone forever."
+P: Mr. Hardy was quiet for a long time. Then he smiled. "You shouldn't have sneaked in," he said. "But you did something wonderful. What if we made this an official school garden? Every class could have its own plot." The four friends looked at each other and cheered.
+P: That fall, the rusty fence came down. A new gate went up with a sign that said "Elm Street Community Garden." Every class planted something. The cafeteria used the vegetables in school lunches. And on a plaque by the bench, it said: "Brought back to life by the Secret Garden Club." It wasn't a secret anymore, but nobody minded at all.
+V: empty lot=빈 땅; weed=잡초; tire=타이어; birdbath=새 물통; faded=빛바랜; sneak=몰래 들어가다; haul=끌어 나르다; blister=물집; scrub=문질러 닦다; admire=감탄하며 바라보다; off limits=출입 금지의; plot=작은 땅
+Q: c | What did Rosa find under the weeds and trash? | buried treasure | *stone paths, a birdbath and a bench from an old garden | an old house
+Q: c | What did Ali bring? | a shovel | *seeds from his grandmother's garden | nails
+Q: c | Why did Mr. Hardy's face change? | He was angry. | *It had been the school garden when he was a student. | He saw a snake.
+Q: c | What happened to the garden at the end? | It was closed. | *It became an official school garden for every class. | It was sold.
+Q: v | 'weed'의 뜻은? | 꽃 | *잡초 | 나무
+Q: v | 'admire'의 뜻은? | 무시하다 | *감탄하며 바라보다 | 싫어하다
+Q: v | 'scrub'의 뜻은? | *문질러 닦다 | 칠하다 | 부수다
+T: 교장 선생님은 왜 아이들을 혼내지 않았을까요? || 우리 학교나 동네에서 바꾸고 싶은 곳이 있나요?
+
+=== The Clockmaker's Apprentice | map | fiction
+S: 시계 장인의 견습생 엘리는 서두르다 늘 실수를 해요. 마을 큰 시계탑이 멈춘 날, 천천히 꼼꼼하게 일하는 법을 배우며 시계를 고쳐요.
+F: 성장 : 인내와 꼼꼼함의 가치
+P: In a little mountain town, there lived an old clockmaker named Master Gruber. His shop was full of clocks of every kind: cuckoo clocks, pocket watches, tall grandfather clocks and tiny clocks no bigger than a button. All day long, his shop was filled with the sound of ticking.
+P: Master Gruber had an apprentice named Eli. Eli was twelve years old, and he wanted to be the best clockmaker in the world. But Eli had a problem. He was always in a hurry. He wanted to learn everything right now. "Patience, Eli," Master Gruber said again and again. "A good clock cannot be rushed."
+P: Eli didn't listen. When he fixed a pocket watch, he screwed the back on before checking all the gears. It ran fast. When he cleaned a cuckoo clock, he forgot to put back a tiny spring. The cuckoo popped out every five minutes instead of every hour. Customers came back to complain.
+P: Then one winter morning, the great clock in the town tower stopped. It had kept perfect time for three hundred years. The whole town depended on it. The farmers used it to know when to go to market. The school used it to ring the bell. Without it, the town was confused.
+P: Master Gruber had a terrible cold and couldn't climb the tower. "Eli," he said, coughing, "you must fix it." Eli's heart pounded. The tower clock was huge and very old. "What if I make a mistake?" he said. Master Gruber handed him a notebook. "Write down everything you do. Go slowly. Check twice."
+P: Eli climbed the tower's 200 steps. The clock's insides were like a giant machine. There were gears as big as wagon wheels and chains as thick as his arm. Eli wanted to start fixing things right away. But he remembered Master Gruber's words. He took a deep breath and opened the notebook.
+P: First, he just looked. He drew pictures of every part. He wrote down where each gear went. He cleaned each piece carefully and checked it for damage. It took him all day. On the second day, he found the problem: one tooth on a large gear was broken. It was so small that he almost missed it.
+P: Eli carried the gear down to the shop. Master Gruber showed him how to make a new tooth from brass, filing it slowly until it was perfect. It took three days. Then Eli climbed back up the tower. Following his notes, he put every piece back exactly where it belonged. He checked everything twice.
+P: At noon on the sixth day, Eli started the pendulum. The great gears began to turn. Then the bell rang out over the town, loud and clear. Bong! Bong! People in the streets cheered. When Eli came down, Master Gruber was waiting, wrapped in a blanket and smiling. "Now," he said, "you are a clockmaker."
+V: clockmaker=시계 장인; cuckoo clock=뻐꾸기시계; pocket watch=회중시계; apprentice=견습생; patience=인내심; rush=서두르다; spring=용수철; customer=손님; complain=불평하다; depend on=~에 의존하다; damage=손상; file=줄로 갈다
+Q: c | What was Eli's problem? | He was lazy. | *He was always in a hurry. | He did not like clocks.
+Q: c | Why couldn't Master Gruber fix the tower clock? | He was too old to climb. | *He had a terrible cold. | He was away on a trip.
+Q: c | What was wrong with the tower clock? | It needed oil. | *One tooth on a large gear was broken. | The bell was cracked.
+Q: c | What helped Eli fix the clock? | a new machine | *going slowly, taking notes and checking twice | his friends
+Q: v | 'patience'의 뜻은? | 서두름 | *인내심 | 분노
+Q: v | 'complain'의 뜻은? | 칭찬하다 | *불평하다 | 감사하다
+Q: v | 'apprentice'의 뜻은? | *견습생 | 손님 | 선생님
+T: 엘리는 시계탑을 고치며 무엇을 배웠나요? || 서두르다 실수한 경험이 있나요?

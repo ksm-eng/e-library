@@ -1,0 +1,119 @@
+=== The Lane to Gran's Place | map | fiction
+S: 케이트는 혼자 할머니 댁까지 지도를 보고 찾아가요. 길을 잘못 들지만 표지판을 보고 다시 길을 찾아요.
+F: 매직 e (a_e) : lane, Kate, place, gate, same, take
+P: Today Kate will walk to Gran's place by herself. Mom draws her a map. "Take Maple Lane, then turn at the big gate," says Mom.
+P: Kate holds the map. She walks down Maple Lane. She sees the bakery and the shoe shop. So far, so good!
+P: Then she sees a big gate. She turns. But this street looks strange. The houses do not look the same.
+P: Kate looks at the map. On the map, the big gate is green. This gate is black! "I took the wrong turn," she says.
+P: Kate does not panic. She walks back to Maple Lane. She looks for a green gate. She walks a little more.
+P: There it is! A big green gate with a cat on top. Kate turns. Now the street looks right.
+P: She sees Gran's house. It is the one with red roses. Gran waves from the porch. "You made it!"
+P: Kate gives Gran a hug. "I made one mistake," she says. "But I fixed it myself." Gran gives her a slice of cake to celebrate.
+V: by herself=혼자서; map=지도; lane=골목길; bakery=빵집; strange=낯선; wrong=틀린; panic=허둥대다; porch=현관; mistake=실수; celebrate=축하하다
+Q: c | What color gate should Kate turn at? | black | *green | red
+Q: c | What was on top of the right gate? | a bird | *a cat | a flag
+Q: c | What did Gran give Kate? | a map | *a slice of cake | a rose
+Q: v | 'mistake'의 뜻은? | *실수 | 지도 | 선물
+Q: v | 'panic'의 뜻은? | 웃다 | *허둥대다 | 기다리다
+Q: v | 'wrong'의 뜻은? | 맞는 | *틀린 | 긴
+T: 케이트는 길을 잘못 들었을 때 어떻게 했나요? || 길을 잃었을 때는 어떻게 해야 할까요?
+
+=== The Tiger Who Could Not Hide | cat | fiction
+S: 줄무늬가 너무 밝은 호랑이 아이크는 숨바꼭질을 못해요. 하지만 키 큰 풀밭에서는 줄무늬가 최고의 위장이 돼요.
+F: 매직 e (i_e) : Ike, hide, stripe, bright, wide, fine
+P: Ike is a young tiger. He has bright orange fur with black stripes. He loves to play hide and seek.
+P: But Ike is not good at hiding. When he hides behind a white rock, his bright fur shines. "I see you, Ike!" say his friends.
+P: When he hides in the snow, he sticks out. When he hides by the blue lake, he sticks out. Ike sighs.
+P: "My stripes are no good for hiding," he tells his mom. "Why do I have them?"
+P: Mom takes Ike to a wide field of tall, dry grass. The grass is gold and brown. "Hide here," she says.
+P: Ike lies down in the grass. His friends look and look. They walk right past him! They cannot see him at all.
+P: "Where is Ike?" they ask. Ike jumps up. "Here I am!" His friends gasp. "You were invisible!"
+P: Ike smiles. "My stripes look like the grass and shadows. In the right place, they are just fine for hiding!"
+V: tiger=호랑이; stripe=줄무늬; bright=밝은; fur=털; stick out=눈에 띄다; sigh=한숨 쉬다; wide=넓은; dry=마른; invisible=보이지 않는; shadow=그림자
+Q: c | Where could Ike hide best? | in the snow | by the lake | *in tall, dry grass
+Q: c | Who took Ike to the field? | his friends | *his mom | his dad
+Q: c | What did his friends say when Ike jumped up? | You are slow. | *You were invisible! | You are too big.
+Q: v | 'invisible'의 뜻은? | *보이지 않는 | 밝은 | 거대한
+Q: v | 'stripe'의 뜻은? | 점 | *줄무늬 | 꼬리
+Q: v | 'stick out'의 뜻은? | 숨다 | *눈에 띄다 | 사라지다
+T: 호랑이의 줄무늬는 어떤 장소에서 도움이 되나요? || 내 단점이 다른 곳에서는 장점이 될 수 있을까요?
+
+=== Mole's Hole Home | rabbit | fiction
+S: 두더지 몰은 집이 어둡다고 친구들에게 놀림을 받아요. 폭우가 오자 친구들이 몰의 안전한 굴로 대피해요.
+F: 매직 e (o_e) : Mole, hole, home, those, stone, close
+P: Mole lives in a hole under the ground. His home is dark and cozy. He likes it a lot.
+P: Rabbit and Fox laugh at him. "Your home is so dark," says Rabbit. "There are no windows. Those tunnels are dull."
+P: Mole feels sad. He thinks about making a home in a tree. But he cannot climb.
+P: One day, a big storm comes. Wind howls. Rain pours down. Trees crash to the ground.
+P: Rabbit's home floods. Fox's den caves in. They run and run. "Where can we go?" they cry.
+P: Mole pokes his head out of a hole. "Come into my home!" he calls. "It is safe down here."
+P: Rabbit and Fox go down the hole. They sit close to Mole. The tunnels are dry. The stones keep out the wind.
+P: When the storm ends, Rabbit says, "Your home is the best home, Mole." Fox nods. "We are sorry we laughed."
+V: mole=두더지; cozy=아늑한; tunnel=굴, 터널; dull=지루한; storm=폭풍; howl=울부짖다; crash=쓰러지다; flood=물에 잠기다; den=굴; cave in=무너지다
+Q: c | Why did Rabbit and Fox laugh at Mole? | He was slow. | *His home was dark. | He was small.
+Q: c | What happened to Rabbit's home? | It burned. | *It flooded. | It blew away.
+Q: c | Where did Rabbit and Fox go in the storm? | to a tree | *to Mole's home | to a cave
+Q: v | 'cozy'의 뜻은? | *아늑한 | 추운 | 넓은
+Q: v | 'flood'의 뜻은? | 마르다 | *물에 잠기다 | 무너지다
+Q: v | 'tunnel'의 뜻은? | 다리 | *굴 | 지붕
+T: 토끼와 여우는 왜 사과했나요? || 다른 사람의 집이나 물건을 놀린 적이 있나요?
+
+=== Cute Cube Pets | robot | fiction
+S: 미래 도시에서 아이들은 큐브 모양 로봇 펫을 키워요. 하지만 류는 진짜 강아지와 노는 게 더 좋다는 걸 알아요.
+F: 매직 e (u_e) : cube, cute, use, huge, tune, rule
+P: In the year 3000, kids have cube pets. A cube pet is a cute robot in the shape of a box.
+P: Cube pets do not need food. They do not need walks. You just use a button to turn them on. They sing a tune and roll around.
+P: Hugo has a cube pet. It is blue and beeps. But Hugo is bored with it. It does the same thing every day.
+P: One day, Hugo sees a real dog at the park. It is huge and fluffy. It runs to him and licks his face!
+P: Hugo laughs. The dog's owner, Ruth, smiles. "His name is Mutt. He likes you," she says.
+P: Hugo throws a stick. Mutt fetches it. Hugo runs. Mutt runs with him. They roll in the grass. Mutt does something new every time.
+P: Hugo goes to the park every day after that. Ruth lets him walk Mutt. He learns to feed him and brush him.
+P: "A cube pet is fun," says Hugo. "But a real friend is the best." His blue cube beeps from the shelf.
+V: cube=정육면체; pet=애완동물; cute=귀여운; shape=모양; button=버튼; tune=곡조; bored=지루한; owner=주인; lick=핥다; shelf=선반
+Q: c | What shape are cube pets? | round | *a box | a star
+Q: c | What is the real dog's name? | Ruth | Hugo | *Mutt
+Q: c | Why was Hugo bored with his cube pet? | It was broken. | *It did the same thing every day. | It was too loud.
+Q: v | 'owner'의 뜻은? | 친구 | *주인 | 선생님
+Q: v | 'lick'의 뜻은? | 물다 | *핥다 | 짖다
+Q: v | 'shelf'의 뜻은? | *선반 | 상자 | 침대
+T: 휴고는 왜 진짜 강아지를 더 좋아했나요? || 로봇 펫과 진짜 동물의 다른 점은 무엇일까요?
+
+=== The Train Brain Game | bus | fiction
+S: 기차 여행 중 남매가 끝말잇기와 수수께끼 놀이를 해요. 지루한 기차 여행이 금세 지나가요.
+F: ai/ay : train, brain, game, way, play, rain
+P: Jay and his sister Raina are on a long train ride. It will take six hours. "This is so long," says Jay.
+P: "Let's play a brain game," says Raina. "I will say a word. You say a word that starts with the last letter."
+P: "Rain," says Raina. Jay thinks. "Nail!" "Lake," says Raina. "Egg!" says Jay. They play and play.
+P: Then they play a riddle game. "What has keys but cannot open a lock?" asks Raina. "A piano!" says Jay.
+P: "What has hands but cannot clap?" asks Jay. Raina thinks hard. "A clock!" she says.
+P: They make up stories, too. Each one says one line. Their story is about a snail who drives a train. They laugh so hard.
+P: Then the train stops. "Are we there?" asks Jay. Mom nods. "Six hours went by in no time!" Jay says.
+P: On the way home, Jay says, "Can we play the brain game again?" Raina smiles. "All the way!"
+V: train=기차; ride=타기, 여행; brain=두뇌; letter=글자; riddle=수수께끼; lock=자물쇠; clock=시계; make up=지어내다; line=한 줄; in no time=눈 깜짝할 사이에
+Q: c | How long is the train ride? | two hours | four hours | *six hours
+Q: c | What has keys but cannot open a lock? | a door | *a piano | a car
+Q: c | What was their story about? | a dog on a bus | *a snail who drives a train | a cat in a boat
+Q: v | 'riddle'의 뜻은? | *수수께끼 | 노래 | 그림
+Q: v | 'clock'의 뜻은? | 열쇠 | *시계 | 피아노
+Q: v | 'brain'의 뜻은? | 마음 | *두뇌 | 기차
+T: 긴 기차 여행이 왜 빨리 지나갔나요? || 이동하는 동안 할 수 있는 재미있는 놀이는?
+
+=== Bean's Big Dream | farm | fiction
+S: 작은 콩 빈은 높이 자라고 싶어요. 바람에 흔들려도 꾸준히 자라 결국 울타리를 넘는 덩굴이 돼요.
+F: ee/ea : Bean, dream, need, reach, green, seed
+P: Bean is a little seed in a garden. She has a big dream. "I want to reach the sky," she says.
+P: The rain comes. Bean drinks it. The sun comes. Bean soaks it up. A green sprout pokes out of the dirt.
+P: Bean grows a little each day. But the other plants laugh. "You are too small," says Beet. "You will never reach the sky."
+P: Then a strong wind blows. Bean bends and shakes. She almost falls. "I need help," she says.
+P: The girl who owns the garden sees Bean. She puts a tall pole next to her. "Hold on to this," she says.
+P: Bean wraps her stem around the pole. She climbs, inch by inch. She climbs past Beet. She climbs past the fence.
+P: Soon Bean is taller than the girl! She grows pods full of beans. Birds sit on her leaves.
+P: Bean does not reach the sky. But she is very tall and very green. "A dream helps you grow," says Bean, "and so do friends."
+V: dream=꿈; reach=닿다; sprout=새싹; bend=구부러지다; pole=막대기; wrap=감다; stem=줄기; inch=인치(약 2.5cm); fence=울타리; pod=꼬투리
+Q: c | What is Bean's dream? | to be a flower | *to reach the sky | to fly
+Q: c | What did the girl give Bean? | water | *a tall pole | a pot
+Q: c | Who laughed at Bean? | the girl | *Beet | the birds
+Q: v | 'sprout'의 뜻은? | *새싹 | 뿌리 | 열매
+Q: v | 'wrap'의 뜻은? | 자르다 | *감다 | 뽑다
+Q: v | 'bend'의 뜻은? | 곧게 서다 | *구부러지다 | 자라다
+T: 빈이 높이 자랄 수 있었던 이유는 무엇인가요? || 내 꿈을 이루려면 어떤 도움이 필요할까요?

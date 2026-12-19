@@ -1,0 +1,104 @@
+=== The Boot on the Roof | house | fiction
+S: 아침에 부츠 한 짝이 사라지고 지붕 위에서 발견돼요. 남매는 범인을 찾기 위해 덫을 놓고 뜻밖의 동물을 만나요.
+F: oo (긴 소리) : boot, roof, moon, soon, room, choose
+P: One morning, Ruth goes to put on her boots. One boot is by the door. But the other boot is gone! She looks in her room. She looks under the bed. She looks in the bathroom. It is nowhere.
+P: Her brother Hugo runs in from the yard. "Ruth! Come look!" He points up. There, on the roof, is her red boot! It is sitting right next to the chimney. "How did it get up there?" asks Ruth.
+P: Dad gets a ladder and climbs up to get the boot. It is wet and has little scratch marks on it. "Something took this," says Dad. "Something with sharp claws." Ruth and Hugo look at each other.
+P: "Let's find out who did it," says Hugo. That night, they set a trap. Not a mean trap, just a sneaky one. They put Hugo's old boot by the back door. They tie a little bell to it with a string. Then they go to bed.
+P: Late at night, under the full moon, the bell rings. Jingle, jingle! Ruth and Hugo jump out of bed. They run to the window. They see a dark shape on the lawn. It is dragging Hugo's boot!
+P: Hugo turns on his flashlight. Two shiny eyes look back at them. It is a raccoon! It has a black mask on its face and a striped tail. It has the boot in its mouth. When the light hits it, it drops the boot and climbs up the drainpipe to the roof.
+P: In the morning, Mom calls the animal control office. "Raccoons like to take shiny or smelly things," the man says. "Your boots must smell interesting. Do not leave them outside, and the raccoon will choose another house."
+P: From then on, Ruth and Hugo keep their boots inside. The raccoon does not come back. But sometimes, on nights with a bright moon, Ruth looks out at the roof. She almost misses their sneaky little visitor.
+V: chimney=굴뚝; ladder=사다리; scratch=긁힌 자국; claw=발톱; trap=덫; sneaky=몰래 하는; string=끈; lawn=잔디밭; drag=끌다; raccoon=너구리; drainpipe=배수관; visitor=방문객
+Q: c | Where was Ruth's boot? | in the yard | *on the roof | in the car
+Q: c | What did they tie to Hugo's old boot? | *a string with a bell | a light | a note
+Q: c | What animal took the boot? | a cat | a fox | *a raccoon
+Q: c | Why did the raccoon take the boots? | It was cold. | *Raccoons like shiny or smelly things. | It wanted shoes.
+Q: v | 'sneaky'의 뜻은? | *몰래 하는 | 시끄러운 | 무서운
+Q: v | 'chimney'의 뜻은? | 창문 | *굴뚝 | 문
+Q: v | 'drag'의 뜻은? | 던지다 | *끌다 | 숨기다
+T: 남매는 어떻게 범인을 찾아냈나요? || 동네에서 본 야생동물이 있나요?
+
+=== Mr. Brooks and the Wooden Spoon | book | fiction
+S: 나무 숟가락을 깎는 브룩스 할아버지가 소년에게 목공을 가르쳐요. 소년은 첫 숟가락을 엄마에게 선물해요.
+F: oo (짧은 소리) : wooden, Brooks, look, good, stood, wood
+P: Next door to Woody lives an old man named Mr. Brooks. Every afternoon, Mr. Brooks sits on his porch and carves wood. He makes bowls, cups and spoons. Woody likes to watch him through the fence.
+P: One day, Mr. Brooks looks up and sees Woody. "Would you like to come and look closer?" he asks. Woody nods and runs over. He sits on the step. Wood shavings curl up around Mr. Brooks's feet like little ribbons.
+P: "What are you making?" asks Woody. "A wooden spoon," says Mr. Brooks. He holds up a piece of wood. It is already shaped like a spoon. "First, I choose a good piece of wood. Then I find the spoon that is hiding inside."
+P: Woody laughs. "A spoon is hiding in the wood?" Mr. Brooks smiles. "Every piece of wood has something inside it. You just have to look carefully and take away everything that is not the spoon."
+P: Mr. Brooks gives Woody a small knife and a block of soft wood. He shows him how to hold the knife safely. "Always cut away from your body," he says. "Take small cuts. Slow is safe."
+P: Woody works every afternoon for two weeks. At first, he cuts too deep. He has to start over. Then he cuts too little, and the spoon is too thick. But slowly, his spoon starts to take shape. He sands it until it is smooth.
+P: At last, Woody holds up his spoon. It is not perfect. The handle is a little crooked. But it is his. Mr. Brooks rubs oil on it, and the wood shines. "That is a good spoon," says Mr. Brooks. "Be proud of it."
+P: Woody gives the spoon to his mom. She stood in the kitchen and looked at it for a long time. "You made this?" she asks. She uses it to stir the soup that night. "It is the best spoon in the house," she says. Woody beams. Tomorrow, he will start on a bowl.
+V: porch=현관; carve=깎다, 조각하다; shavings=대팻밥, 부스러기; curl=말리다; choose=고르다; carefully=주의 깊게; safely=안전하게; deep=깊이; thick=두꺼운; crooked=삐뚤어진; oil=기름; stir=젓다
+Q: c | What does Mr. Brooks make? | toys | *bowls, cups and spoons | chairs
+Q: c | What is the safety rule? | Use a big knife. | *Always cut away from your body. | Cut fast.
+Q: c | What was wrong with Woody's spoon? | It was broken. | *The handle was a little crooked. | It was too small.
+Q: c | What will Woody make next? | a cup | *a bowl | a fork
+Q: v | 'carve'의 뜻은? | 칠하다 | *깎다 | 붙이다
+Q: v | 'choose'의 뜻은? | *고르다 | 버리다 | 자르다
+Q: v | 'thick'의 뜻은? | 얇은 | *두꺼운 | 매끄러운
+T: '나무 속에 숟가락이 숨어 있다'는 말은 무슨 뜻일까요? || 직접 만들어서 선물한 물건이 있나요?
+
+=== Snow Owl Saves the Day | bird | fiction
+S: 눈부엉이는 하얀 깃털 때문에 다른 새들에게 무시당해요. 눈보라 속에서 길 잃은 새들을 이끌며 존중받게 돼요.
+F: ow/ou/oo : owl, snow, down, found, loud, cool
+P: High in the north, where the snow never melts, there lives a snowy owl named Powder. She is all white, from her head to her toes. When she sits in the snow, she is almost invisible.
+P: The other birds do not pay much attention to Powder. The bright red cardinals and the blue jays think she is boring. "You are just white," they say. "You are as plain as a pile of snow."
+P: Powder does not argue. She is a quiet bird. She knows the land very well. She knows every hill, every tree and every frozen pond. She can see far, even in the dark.
+P: One afternoon, the sky turns gray. A loud wind howls down from the mountains. A blizzard is coming! Snow swirls everywhere. The cardinals and blue jays are caught far from home. They cannot see anything.
+P: "Help!" cry the birds. "We are lost! We cannot find the forest!" They flap around in circles. Their bright feathers are covered with snow. Some of them are getting too cold to fly.
+P: Powder hears their cries. She flies straight into the storm. Her big yellow eyes cut through the snow. She can see the dark shapes of the trees far below. "Follow me!" she calls in a strong voice.
+P: The birds follow Powder through the blizzard. She leads them down, around the hill and into the thick pine forest. There, the trees block the wind. The birds huddle together on the branches, safe and warm.
+P: When the storm is over, the cardinals and blue jays fly to Powder. "We are sorry we called you plain," they say. "You saved us all." Powder fluffs her white feathers. "Every color has its own job," she says. "Even plain white."
+V: melt=녹다; invisible=보이지 않는; attention=관심; boring=지루한; plain=수수한; argue=말다툼하다; frozen=얼어붙은; howl=울부짖다; blizzard=눈보라; swirl=소용돌이치다; huddle=옹기종기 모이다; fluff=부풀리다
+Q: c | What is the snowy owl's name? | Snowy | *Powder | Pearl
+Q: c | What did the other birds call Powder? | scary | *plain | lazy
+Q: c | What came down from the mountains? | rain | *a blizzard | a fire
+Q: c | Where did Powder lead the birds? | to a cave | *into the thick pine forest | to a barn
+Q: v | 'blizzard'의 뜻은? | 소나기 | *눈보라 | 안개
+Q: v | 'plain'의 뜻은? | 화려한 | *수수한 | 무서운
+Q: v | 'huddle'의 뜻은? | *옹기종기 모이다 | 흩어지다 | 날아가다
+T: 파우더의 하얀색이 어떻게 장점이 되었나요? || 평범해 보이지만 특별한 능력이 있는 사람을 알고 있나요?
+
+=== The Fair at the Square | ball | fiction
+S: 동네 광장에서 열리는 축제에서 남매는 각자 하고 싶은 것이 달라 다퉈요. 서로 양보하며 둘 다 즐거운 하루를 보내요.
+F: air/are/ear : fair, square, pair, share, near, dare
+P: Every year, a big fair comes to the town square. There are rides, games and lots of food. This year, Mom gives Clare and her brother Blair five tickets each. "Stay near each other," Mom says.
+P: Clare wants to go on the Ferris wheel. It is the tallest ride at the fair. Blair wants to play the ring toss game. He wants to win the giant stuffed bear. "Ferris wheel first!" says Clare. "No, ring toss first!" says Blair.
+P: They argue in the middle of the square. People walk around them. Then Clare sees a little girl crying. The girl's ice cream fell on the ground. Her mom says, "Sorry, we only had money for one."
+P: Clare looks at her tickets. She looks at Blair. Blair looks at his tickets too. They are both thinking the same thing. "Let's share," says Clare. They each give the girl one ticket. The girl gets a new ice cream. She smiles a huge smile.
+P: Now Clare and Blair have only four tickets each. "OK," says Blair. "You can choose the first ride." Clare thinks. "No, let's do the ring toss first," she says. "I want to see you win that bear."
+P: Blair throws the rings. The first one misses. The second one misses. The third ring lands on the bottle! "We have a winner!" shouts the man. He gives Blair a big brown bear. Blair hands it to Clare. "It is for you," he says.
+P: Then they go on the Ferris wheel together. At the top, they can see the whole town. They see the square, the school and their house. "I dare you to look down," says Blair. Clare looks down and squeals.
+P: At the end of the day, the twins walk home with Mom. Clare holds her bear. Blair holds a bag of popcorn. "This was a fair day," says Clare. "And a fair way to share it," says Mom with a smile.
+V: fair=축제, 공평한; square=광장; ticket=표; Ferris wheel=대관람차; toss=던지기; stuffed=속을 채운; argue=다투다; share=나누다; choose=고르다; miss=빗나가다; dare=~해 보라고 하다; squeal=꺅 소리 지르다
+Q: c | How many tickets did each child get? | three | *five | ten
+Q: c | Why was the little girl crying? | She was lost. | *Her ice cream fell on the ground. | She lost her mom.
+Q: c | What did Blair win? | a ball | *a big brown bear | a ticket
+Q: c | What could they see from the top of the Ferris wheel? | the sea | *the whole town | the mountains
+Q: v | 'share'의 뜻은? | *나누다 | 빼앗다 | 사다
+Q: v | 'miss'의 뜻은? | 맞히다 | *빗나가다 | 던지다
+Q: v | 'dare'의 뜻은? | 부탁하다 | *~해 보라고 하다 | 거절하다
+T: 남매는 어떻게 다툼을 멈추었나요? || 친구에게 양보해서 기분이 좋았던 적이 있나요?
+
+=== Why Do We Need Sleep? | moon | nonfiction
+S: 잠이 왜 필요한지, 자는 동안 몸과 뇌에서 어떤 일이 일어나는지, 잘 자는 방법을 알려 주는 글이에요.
+F: 복습 (ee, ar, or, ow) : sleep, dream, body, brain, morning, hours
+P: Every night, you go to sleep. You close your eyes and lie still for many hours. It may seem like nothing is happening. But while you sleep, your body and brain are very busy!
+P: When you sleep, your body grows and repairs itself. Kids grow the most while they are sleeping. If you have a cut or a bruise, sleep helps it heal faster. Your muscles rest after a long day of running and playing.
+P: Your brain is busy too. During the day, you learn many new things. At night, your brain sorts them out. It is like cleaning up a messy room. It puts the important things on shelves so you can remember them later.
+P: Sleep also helps you stay healthy. It makes your body strong enough to fight germs. When you do not get enough sleep, you are more likely to catch a cold.
+P: Have you ever had a dream? Most dreams happen during a part of sleep called REM sleep. During REM sleep, your eyes move quickly under your eyelids. Scientists are still learning why we dream.
+P: What happens when we do not sleep enough? We feel tired and grumpy. It is hard to pay attention at school. We might make more mistakes. We might even feel sad or angry more easily.
+P: How much sleep do you need? Kids your age need about nine to twelve hours of sleep every night. Grown-ups need about seven to nine hours. Babies need even more, up to sixteen hours a day!
+P: Here are some tips for a good night's sleep. Go to bed at the same time every night. Turn off screens an hour before bed. Keep your room dark and quiet. Then close your eyes, and let your body and brain do their important work!
+V: brain=뇌; repair=회복하다, 고치다; bruise=멍; heal=낫다; muscle=근육; sort out=정리하다; shelves=선반들; healthy=건강한; germ=세균; eyelid=눈꺼풀; grumpy=심술 난; screen=화면
+Q: c | When do kids grow the most? | while eating | *while sleeping | while running
+Q: c | What does the brain do at night? | It turns off. | *It sorts out what you learned. | It makes you hungry.
+Q: c | How much sleep do kids need? | five to six hours | *nine to twelve hours | sixteen hours
+Q: c | Which is a tip for good sleep? | Watch TV in bed. | *Go to bed at the same time every night. | Eat a big snack.
+Q: v | 'heal'의 뜻은? | *낫다 | 다치다 | 자라다
+Q: v | 'germ'의 뜻은? | 근육 | *세균 | 꿈
+Q: v | 'healthy'의 뜻은? | 아픈 | *건강한 | 졸린
+T: 잠을 잘 자지 못하면 어떤 일이 생기나요? || 나는 잠을 잘 자기 위해 어떤 습관을 지키고 있나요?

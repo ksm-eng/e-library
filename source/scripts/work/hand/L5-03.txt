@@ -1,0 +1,87 @@
+=== My Brother the Superhero | star | fiction
+S: 레오는 휠체어를 타는 형 제이크를 부끄러워했어요. 하지만 형이 다른 아이를 도와주는 모습을 보고 형이 진짜 영웅이라는 걸 깨달아요.
+F: 가족, 다양성 : 다름을 이해하기
+P: My name is Leo, and my big brother Jake uses a wheelchair. He was born with a condition that makes his legs weak. He has never walked. To me, that was always just a normal thing. Jake was Jake. He liked comic books, video games and terrible jokes.
+P: But when I started third grade, things changed. Some kids saw Jake pick me up from school. "Why is your brother in that chair?" one boy asked. "Is something wrong with him?" Another kid laughed. I felt my face get hot. I did not know what to say.
+P: After that, I asked Jake not to come to school anymore. "Mom can pick me up," I said. Jake looked at me for a long time. "OK, Leo," he said quietly. He did not make a joke. That night, I felt a heavy feeling in my stomach.
+P: A few weeks later, our school had a fun fair. Mom and Dad were working, so Jake had to take me. I was nervous the whole way there. I walked a little bit ahead of him so people would not know we were together.
+P: At the fair, there was a big climbing wall. A kid named Danny got stuck halfway up. He was crying and shaking. He was too scared to go up or down. The teachers called to him, but he could not hear them over his crying. Everyone just stood there.
+P: Then Jake rolled up to the bottom of the wall. "Hey, Danny!" he called in a calm, loud voice. "I'm Jake. Look at me, not at the ground. You're doing great." Danny looked down at him. "Take a deep breath with me," Jake said. "In... and out. Now move your right foot to the yellow rock."
+P: Step by step, Jake talked Danny down the wall. When Danny reached the bottom, he ran and hugged Jake. Everyone clapped. Danny's mom had tears in her eyes. "Thank you," she said to Jake. "How did you know what to do?"
+P: Jake smiled. "I get scared sometimes too," he said. "When I'm scared, it helps to have someone calm talking to me. So I just did that." The boy who had laughed at Jake before was standing right there. He looked at the ground. Then he said, "That was really cool."
+P: On the way home, I walked right next to Jake's chair. "I'm sorry," I said. "I was embarrassed before. But I shouldn't have been. You're kind of a superhero." Jake laughed. "Kind of?" he said. "I'm totally a superhero." The next Monday, I asked him to pick me up from school. And I made sure everyone knew he was my brother.
+V: wheelchair=휠체어; condition=(건강) 상태; weak=약한; normal=평범한; comic book=만화책; stomach=배, 위; nervous=불안한; ahead=앞에; halfway=중간쯤; calm=차분한; embarrassed=부끄러운; totally=완전히
+Q: c | Why does Jake use a wheelchair? | He hurt his leg playing soccer. | *He was born with a condition that makes his legs weak. | He is very old.
+Q: c | Why did Leo ask Jake not to come to school? | Jake was busy. | *Kids asked questions and laughed, and Leo felt embarrassed. | Mom said so.
+Q: c | How did Jake help Danny? | He climbed the wall. | *He talked to him calmly, step by step. | He called the teacher.
+Q: c | What did Leo do the next Monday? | He walked home alone. | *He asked Jake to pick him up from school. | He told Jake to stay home.
+Q: v | 'embarrassed'의 뜻은? | 자랑스러운 | *부끄러운 | 신난
+Q: v | 'calm'의 뜻은? | *차분한 | 시끄러운 | 무서운
+Q: v | 'weak'의 뜻은? | 강한 | *약한 | 긴
+T: 레오의 생각은 어떻게 바뀌었나요? 왜 바뀌었을까요? || 나와 다른 점이 있는 사람을 어떻게 대해야 할까요?
+
+=== The Lighthouse Puzzle | lighthouse | fiction
+S: 남매가 할머니 댁 근처 오래된 등대에서 숨겨진 쪽지를 발견해요. 쪽지에 담긴 수수께끼를 풀며 할머니의 어린 시절 비밀을 알게 돼요.
+F: 미스터리, 가족 : 수수께끼 풀기
+P: Every summer, Ava and her brother Ben stayed with Grandma Rose in a little town by the sea. Next to Grandma's house stood an old white lighthouse. It had not been used for years. The door was always locked. "Nobody goes in there anymore," Grandma said.
+P: One rainy afternoon, Ava and Ben were exploring the attic. In an old trunk, under some quilts, they found a rusty key. It was tied to a faded red ribbon. A small tag hung from it. In old, curly handwriting, it said: "L.H."
+P: "L.H.," said Ben. "Lighthouse!" They looked at each other. They grabbed their raincoats and ran outside. The key was stiff, but it fit the lighthouse door. With a loud creak, the door opened. Inside, a spiral staircase went up and up into the dark.
+P: They climbed the stairs. At the top was a small round room with big windows all around. Dust covered everything. On the wall, someone had painted a message: "To find the treasure, count the steps and look beneath the number."
+P: Ben groaned. "We have to go all the way down and count?" They went down slowly, counting every step. "Ninety-seven, ninety-eight, ninety-nine." There were ninety-nine steps. Ava looked carefully. On the bottom step, someone had carved a tiny "99." Under it, one board was loose.
+P: Ava pulled up the board. Underneath was a small tin box. Inside, there was a stack of letters tied with string, a black-and-white photo and a silver necklace shaped like a star. The photo showed two girls standing in front of the lighthouse, laughing.
+P: They ran back to the house with the box. When Grandma saw it, she sat down very slowly. She picked up the photo. "Oh my," she whispered. "That is me. And that is my best friend, Lucy. Her father was the lighthouse keeper. We made up that puzzle when we were your age."
+P: Grandma told them the story. She and Lucy had been best friends. They hid their secret letters and treasures in the lighthouse. But when they were twelve, Lucy's family moved far away. Grandma never saw her again. "I forgot all about this box," she said. "I can't believe you found it."
+P: That night, Ava had an idea. She searched online for Lucy's name and the town where she moved. After a lot of searching, she found her! Lucy was eighty years old and lived in another state. Two weeks later, Grandma got a phone call. When she heard the voice on the other end, she started to laugh and cry at the same time. Some puzzles, Ava thought, take seventy years to solve.
+V: explore=탐험하다; attic=다락방; trunk=큰 상자; rusty=녹슨; faded=바랜; stiff=뻑뻑한; spiral staircase=나선형 계단; dust=먼지; beneath=~의 아래에; carve=새기다; loose=헐거운; necklace=목걸이
+Q: c | What was written on the tag? | Grandma | *L.H. | Treasure
+Q: c | How many steps were in the lighthouse? | seventy | ninety | *ninety-nine
+Q: c | What was in the tin box? | gold coins | *letters, a photo and a star necklace | a map
+Q: c | Who was Lucy? | Grandma's sister | *Grandma's best friend from childhood | the lighthouse keeper
+Q: v | 'rusty'의 뜻은? | 반짝이는 | *녹슨 | 새로운
+Q: v | 'beneath'의 뜻은? | 위에 | *아래에 | 옆에
+Q: v | 'carve'의 뜻은? | 칠하다 | *새기다 | 지우다
+T: 에이바가 할머니를 위해 한 일은 무엇인가요? || 오래된 물건 속에 숨겨진 가족의 이야기를 들어 본 적이 있나요?
+
+=== Rainforests: The Lungs of the Earth | tree | nonfiction
+S: 열대 우림의 층별 구조와 그곳에 사는 다양한 생물, 그리고 열대 우림이 지구에 중요한 이유를 알려 주는 글이에요.
+F: 설명문 : 생태계와 환경 보호
+P: Imagine a forest so thick that sunlight can barely reach the ground. The air is hot and wet. Rain falls almost every day. Trees grow taller than a twenty-story building. Monkeys howl, parrots squawk and frogs sing. This is a tropical rainforest.
+P: Rainforests grow near the equator, the imaginary line around the middle of the Earth. They are found in South America, Africa, Asia and Australia. The biggest rainforest in the world is the Amazon, in South America. It is almost as big as the whole United States!
+P: A rainforest has layers, like a giant cake. The top layer is called the emergent layer. Only the very tallest trees reach this high. Eagles and butterflies live here. Below it is the canopy, a thick roof of leaves and branches. Most rainforest animals live in the canopy, like monkeys, sloths, toucans and snakes.
+P: Under the canopy is the understory. It is dark and shady. Plants here have huge leaves to catch the little bit of sunlight that gets through. Jaguars and leopards rest on the branches. At the very bottom is the forest floor. It is covered with fallen leaves, fungi and insects. Giant anteaters and gorillas walk here.
+P: Rainforests cover only a small part of the Earth. But more than half of all the kinds of plants and animals in the world live in them! Scientists think there are millions of species in rainforests that no one has discovered yet.
+P: Rainforests are sometimes called "the lungs of the Earth." Like all plants, rainforest trees take in carbon dioxide, a gas that we breathe out. They give back oxygen, the gas that we need to breathe in. Because there are so many trees, rainforests make a lot of the world's oxygen.
+P: Rainforests also give us many useful things. Chocolate, bananas, coffee and rubber all come from rainforest plants. About one-quarter of our medicines come from rainforest plants too. Some of them help fight serious diseases.
+P: Sadly, rainforests are disappearing. People cut down trees for wood, for farms and to raise cattle. Every minute, an area of rainforest the size of many soccer fields is lost. When the trees are gone, the animals that live there lose their homes.
+P: Many people are working to protect the rainforests. Some countries have made national parks where cutting trees is not allowed. You can help too. Use less paper and recycle what you use. Look for products that are labeled "rainforest-friendly." Learn more and tell others. Every small action helps protect these amazing forests for the future.
+V: barely=거의 ~않게; tropical=열대의; equator=적도; imaginary=상상의; layer=층; canopy=(숲의) 덮개층; sloth=나무늘보; species=종(種); carbon dioxide=이산화탄소; oxygen=산소; medicine=약; recycle=재활용하다
+Q: c | Where do rainforests grow? | near the North Pole | *near the equator | on mountains only
+Q: c | Which layer do most rainforest animals live in? | the forest floor | the understory | *the canopy
+Q: c | Why are rainforests called "the lungs of the Earth"? | They are shaped like lungs. | *They make a lot of the world's oxygen. | They are very wet.
+Q: c | Which comes from rainforest plants? | apples | *chocolate and bananas | wheat
+Q: v | 'layer'의 뜻은? | *층 | 나무 | 비
+Q: v | 'species'의 뜻은? | 나라 | *종 | 잎
+Q: v | 'recycle'의 뜻은? | 버리다 | *재활용하다 | 태우다
+T: 열대 우림이 사라지면 어떤 일이 생길까요? || 열대 우림을 지키기 위해 내가 오늘 할 수 있는 일은?
+
+=== Pepper the Bossy Parrot | bird | fiction
+S: 말하는 앵무새 페퍼는 가족에게 명령만 내려 미움을 받아요. '부탁해요'와 '고마워요'를 배우면서 사랑받는 가족이 돼요.
+F: 유머, 예절 : 공손한 말의 힘
+P: The Garcia family had a parrot named Pepper. Pepper was green and yellow, with a bright red spot on her head. She was very smart. She could say more than fifty words. The problem was that she only used them to boss people around.
+P: "Give me a cracker!" Pepper squawked every morning. "Open the cage! Turn on the TV! Be quiet!" When Mr. Garcia sang in the shower, Pepper yelled, "Stop! Stop that noise!" When the kids did homework, she screamed, "Hurry up! Hurry up!"
+P: The family got very tired of Pepper. "She's so rude," said Sofia, who was ten. "She never says please or thank you," said her little brother, Mateo. Even the cat stayed away from Pepper's cage. The family stopped talking to her. They stopped giving her treats.
+P: Pepper got lonely. She sat in her cage and squawked, "Talk to me! Talk to me!" But nobody came. One day, Sofia heard a tiny voice from the cage. It was not a squawk. It was a sad, small sound. "Pepper sad," said the parrot.
+P: Sofia felt sorry for her. She sat down next to the cage. "Pepper," she said, "people don't like it when you boss them around. Nobody wants to help someone who is rude. You need to use nice words." Pepper tilted her head. She looked like she was listening.
+P: Sofia decided to teach her. She held up a cracker. "Say 'please,'" she said. Pepper said, "Give me cracker!" Sofia shook her head and put the cracker down. She tried again. "Please." After many tries, Pepper squawked, "Please!" Sofia gave her the cracker. "Thank you," Sofia said. "Now you say it."
+P: It took two whole weeks. But Pepper was a fast learner. Soon, she said, "Please open the cage." She said, "Thank you!" when someone gave her a treat. She even learned to say, "Good morning! I love you!" when the family came downstairs.
+P: The family was amazed. They started talking to Pepper again. Mr. Garcia gave her extra sunflower seeds. Mateo taught her a new song. One night, Mr. Garcia was singing in the shower again. Everyone waited for Pepper to yell, "Stop!" Instead, she said, "Beautiful! Please sing more!"
+P: Everyone laughed so hard. Mr. Garcia came out with shampoo still in his hair, looking very proud. From then on, Pepper was the most polite bird in town. Visitors were always surprised when a parrot said, "Welcome! Please come in!" And Sofia learned something too. A few kind words can change everything.
+V: boss around=이래라저래라 하다; squawk=꽥꽥거리다; cage=새장; shower=샤워; rude=무례한; treat=간식; lonely=외로운; tilt=기울이다; learner=배우는 사람; amazed=놀란; extra=추가의; polite=예의 바른
+Q: c | How many words could Pepper say? | ten | *more than fifty | five hundred
+Q: c | Why did the family stop talking to Pepper? | She bit them. | *She was rude and bossy. | She was sick.
+Q: c | Who taught Pepper to say please? | Mateo | Mr. Garcia | *Sofia
+Q: c | What did Pepper say when Mr. Garcia sang at the end? | Stop that noise! | *Beautiful! Please sing more! | Be quiet!
+Q: v | 'rude'의 뜻은? | *무례한 | 똑똑한 | 귀여운
+Q: v | 'polite'의 뜻은? | 시끄러운 | *예의 바른 | 게으른
+Q: v | 'amazed'의 뜻은? | 지루한 | *놀란 | 화난
+T: 페퍼가 바뀐 뒤 가족들은 어떻게 달라졌나요? || '부탁해요', '고마워요'라는 말은 왜 중요할까요?

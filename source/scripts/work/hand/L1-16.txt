@@ -1,0 +1,71 @@
+=== The Pup and the Pumpkin | farm | fiction
+S: 강아지가 커다란 호박을 굴려요. 호박이 언덕 아래로 굴러가 농부의 수레에 딱 들어가요.
+F: 단모음 u : pup, pumpkin, bump, run, up
+P: A pup is at the farm. The pup can see a big pumpkin.
+P: The pup bumps the pumpkin. It rolls! Bump, bump!
+P: The pumpkin runs down the hill.
+P: The pumpkin bumps a rock. It hops up!
+P: Thud! It lands in a cart. Gus has the cart.
+P: Gus is glad. "Pumpkin soup! Thanks, pup!" The pup gets a bun.
+V: pup=강아지; pumpkin=호박; bump=쿵 부딪치다; roll=굴러가다; hill=언덕; rock=바위; land=떨어지다, 착지하다; cart=수레
+Q: c | What did the pup find? | a ball | *a pumpkin | a bun
+Q: c | Where did the pumpkin land? | in a pond | *in a cart | on a hut
+Q: c | What will Gus make? | pumpkin jam | *pumpkin soup | pumpkin bun
+Q: v | 'cart'의 뜻은? | *수레 | 트럭 | 바구니
+Q: v | 'roll'의 뜻은? | 날다 | *굴러가다 | 멈추다
+Q: v | 'pumpkin'의 뜻은? | 감자 | 사과 | *호박
+T: 호박이 수레에 들어간 것은 행운이었을까요? || 우연히 좋은 일이 생긴 적이 있나요?
+
+=== Fat Cat on a Hat | cat | fiction
+S: 뚱뚱한 고양이가 모자 위에 앉아 납작하게 만들어요. 고양이는 납작한 모자를 침대로 써요.
+F: 단모음 a : fat, cat, hat, flat, mat
+P: A fat cat sits on a hat. It is Dad's hat.
+P: The hat is flat.
+P: Dad is mad. "My hat! My hat is flat!"
+P: Dad gets a cap. Dad sets the flat hat on the step.
+P: The fat cat naps on the flat hat.
+P: Dad grins. "It is a fab mat for a fat cat."
+V: fat=뚱뚱한; cat=고양이; hat=모자; flat=납작한; mat=매트, 깔개; mad=화난; cap=야구 모자; step=계단
+Q: c | Whose hat is it? | Mom's | *Dad's | the cat's
+Q: c | How did Dad feel at first? | glad | *mad | sad
+Q: c | What did the hat become? | a cap | *a cat mat | a bag
+Q: v | 'flat'의 뜻은? | *납작한 | 큰 | 둥근
+Q: v | 'mad'의 뜻은? | 기쁜 | *화난 | 슬픈
+Q: v | 'mat'의 뜻은? | 모자 | 가방 | *깔개
+T: 아빠의 기분은 어떻게 바뀌었나요? || 망가진 물건을 다른 용도로 써 본 적이 있나요?
+
+=== Glen's Sled | snow | fiction
+S: 글렌은 썰매를 만들려고 해요. 상자와 막대기로 만든 썰매로 언덕을 내려와요.
+F: 단모음 e : Glen, sled, best, help, went
+P: Glen wants a sled. Glen has no sled.
+P: Glen gets a big box. Glen cuts it flat.
+P: Glen ties a string on the box.
+P: Glen and Meg go up the hill. Glen sits on the box sled.
+P: Swish! Glen went fast! Plop! Glen went in a drift.
+P: Meg helps Glen up. Glen and Meg sit on the best sled.
+V: sled=썰매; box=상자; cut=자르다; string=끈; tie=묶다; hill=언덕; fast=빠르게; drift=눈더미
+Q: c | What did Glen make the sled from? | a log | *a box | a mat
+Q: c | Where did Glen land? | in a pond | *in a drift | on a rock
+Q: c | Who rode with Glen at the end? | Dad | *Meg | the dog
+Q: v | 'string'의 뜻은? | *끈 | 상자 | 막대기
+Q: v | 'drift'의 뜻은? | 바위 | *눈더미 | 연못
+Q: v | 'tie'의 뜻은? | 자르다 | 던지다 | *묶다
+T: 글렌은 썰매가 없을 때 어떻게 했나요? || 갖고 싶은 것을 직접 만들어 본 적이 있나요?
+
+=== Six Fish | fish | fiction
+S: 아이들이 어항 속 물고기 여섯 마리를 세어요. 하나가 안 보여 걱정하지만 수초 뒤에 숨어 있었어요.
+F: 단모음 i : six, fish, tank, swim, hid
+P: Liz has a fish tank. It has six fish.
+P: A red fish swims.
+P: Liz tags the fish. One, two, ... five! Is a fish lost?
+P: Liz is upset. Liz checks the lid. Liz checks the rocks.
+P: A fish swims up from the weeds. It hid in the weeds!
+P: Six fish! Liz drips fish flakes in the tank. Six fish munch.
+V: fish=물고기; tank=수조, 어항; swim=헤엄치다; lost=잃어버린; upset=속상한; weed=수초, 풀; hid=숨었다 (hide의 과거); flake=조각 (먹이)
+Q: c | How many fish are in the tank? | five | *six | ten
+Q: c | Where did the lost fish hide? | under a rock | *in the weeds | in the lid
+Q: c | What did Liz do at the end? | cleaned the tank | *fed the fish | got a new fish
+Q: v | 'tank'의 뜻은? | *수조, 어항 | 상자 | 컵
+Q: v | 'hid'의 뜻은? | 먹었다 | *숨었다 | 헤엄쳤다
+Q: v | 'upset'의 뜻은? | 신난 | 졸린 | *속상한
+T: 리즈는 물고기를 찾으려고 무엇을 했나요? || 동물을 돌볼 때 어떤 일을 해야 할까요?

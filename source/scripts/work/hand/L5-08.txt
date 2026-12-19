@@ -1,0 +1,87 @@
+=== The Kite That Flew Away | kite | fiction
+S: 아빠와 함께 만든 연이 바람에 날아가 버려요. 연을 찾아 마을을 헤매던 소년은 연을 주운 외로운 소녀를 만나 새 친구가 돼요.
+F: 우정, 가족 : 잃어버린 것에서 얻은 새로운 것
+P: Danny and his dad had spent the whole weekend building a kite. They used thin sticks of bamboo, bright red paper and a long tail made of ribbons. On the front, Danny painted a big yellow dragon. It was the best kite he had ever seen.
+P: On Sunday afternoon, they took it to the hill behind their house. The wind was strong. Dad held the kite up, and Danny ran as fast as he could. The kite caught the wind and rose up, up, up into the blue sky. The dragon seemed to dance among the clouds.
+P: Then a huge gust of wind came. The string pulled so hard that it burned Danny's hands. He held on as long as he could, but the string snapped. The kite flew away over the trees, getting smaller and smaller. Then it was gone. Danny stood on the hill and stared at the empty sky.
+P: Danny felt like crying. "We can build another one," said Dad. But Danny shook his head. "It won't be the same," he said. "That one had my dragon." Dad put an arm around him. "The wind was blowing toward town," he said. "Maybe we can find it."
+P: They walked through the town, looking up at every tree and every roof. They asked people if they had seen a red kite. A man at the gas station said he saw something red fly over the river. A lady walking her dog said she saw it near the apartment buildings.
+P: At the apartment buildings, Danny looked up. On a small balcony on the fifth floor, a girl was holding his kite. She was sitting in a wheelchair. She was looking at the yellow dragon and smiling. Danny waved and shouted, "Hey! That's my kite!" The girl looked down, surprised.
+P: Danny and his dad went upstairs. The girl's name was Lily. She had been sick for a long time and could not go outside to play. "It landed right on my balcony," she said. "I thought it was a present from the sky." She held the kite out to Danny, but she looked sad to let it go.
+P: Danny looked at the kite. Then he looked at Lily. He thought about how she watched the sky from her balcony every day. "You keep it," he said. "And next week, my dad and I will come back. We can fly it together from the park across the street. You can hold the string."
+P: The next Saturday, Danny's dad pushed Lily's wheelchair to the park. Danny helped her hold the string. The red kite soared over the trees, and the yellow dragon danced again. Lily laughed so loudly that people in the park turned to look. Danny had lost a kite. But he had found a friend, and that was much better.
+V: bamboo=대나무; ribbon=리본; tail=꼬리; gust=돌풍; string=줄; snap=뚝 끊어지다; empty=텅 빈; gas station=주유소; apartment=아파트; balcony=발코니; wheelchair=휠체어; soar=높이 날아오르다
+Q: c | What did Danny paint on the kite? | a red bird | *a big yellow dragon | a smiling sun
+Q: c | Why did the kite fly away? | Danny let go of it. | *A gust of wind snapped the string. | A bird hit it.
+Q: c | Where did Danny find the kite? | in a tree | *on Lily's balcony | in the river
+Q: c | What did Danny decide to do? | take the kite home | *let Lily keep it and fly it with her | build a new kite alone
+Q: v | 'gust'의 뜻은? | 비 | *돌풍 | 구름
+Q: v | 'soar'의 뜻은? | 떨어지다 | *높이 날아오르다 | 멈추다
+Q: v | 'empty'의 뜻은? | *텅 빈 | 가득 찬 | 시끄러운
+T: 대니는 왜 연을 릴리에게 주었을까요? || 무언가를 잃어버렸지만 더 좋은 것을 얻은 경험이 있나요?
+
+=== The Water Cycle | rain | nonfiction
+S: 물이 증발, 응결, 강수, 모으기 과정을 거쳐 지구를 끝없이 순환하는 '물의 순환'을 설명하는 글이에요.
+F: 설명문 : 물의 순환 단계
+P: The water you drank today might once have been part of a cloud over the ocean. It might have been snow on a mountain or a raindrop that fell on a dinosaur. That is because the water on Earth moves in a never-ending circle called the water cycle. The same water has been going around and around for billions of years.
+P: The water cycle has four main stages: evaporation, condensation, precipitation and collection. These stages happen over and over again all around the world. The energy that powers the whole cycle comes from the sun.
+P: The first stage is evaporation. When the sun heats water in oceans, lakes and rivers, some of the water turns into an invisible gas called water vapor. The vapor rises up into the air. Water also evaporates from wet ground and from the leaves of plants. You can see evaporation when a puddle dries up on a sunny day.
+P: The second stage is condensation. As water vapor rises higher, the air gets colder. The cold air makes the vapor turn back into tiny drops of liquid water. Millions of these tiny drops gather together to form clouds. You can see condensation when drops of water form on the outside of a cold glass of juice.
+P: The third stage is precipitation. Inside a cloud, the tiny water drops bump into each other and join together. They get bigger and heavier. When they are too heavy to float, they fall to the ground. If it is warm, they fall as rain. If it is very cold, they fall as snow, sleet or hail.
+P: The fourth stage is collection. When precipitation reaches the ground, it collects in many places. Some flows into streams and rivers, which carry it back to the ocean. Some soaks into the ground and becomes groundwater. Some is frozen in glaciers for thousands of years before it melts.
+P: Then the cycle starts all over again. The sun heats the water, and it evaporates. It is a journey with no beginning and no end. A single drop of water might spend nine days in the air, a few weeks in a river, or thousands of years in the deep ocean.
+P: The water cycle is very important for life on Earth. It brings fresh water to plants, animals and people. Without it, the land would dry up, and nothing could grow. It also helps move heat around the planet and shapes our weather.
+P: You can make a mini water cycle at home. Put a little warm water in a big bowl. Cover it tightly with plastic wrap, and place an ice cube on top. Set the bowl in the sun. Soon, you will see water drops forming on the plastic and dripping back down, just like rain!
+V: cycle=순환; stage=단계; evaporation=증발; invisible=눈에 보이지 않는; vapor=수증기; condensation=응결; precipitation=강수; collection=모이기; sleet=진눈깨비; groundwater=지하수; glacier=빙하; plastic wrap=비닐 랩
+Q: c | Where does the energy for the water cycle come from? | the wind | *the sun | the moon
+Q: c | What is condensation? | water falling from clouds | *water vapor turning back into tiny drops of liquid | water soaking into the ground
+Q: c | When do water drops fall from a cloud? | when the cloud is cold | *when they get too heavy to float | when the sun comes out
+Q: c | Which is NOT a kind of precipitation? | snow | hail | *vapor
+Q: v | 'invisible'의 뜻은? | 밝은 | *눈에 보이지 않는 | 차가운
+Q: v | 'glacier'의 뜻은? | 사막 | *빙하 | 화산
+Q: v | 'stage'의 뜻은? | *단계 | 물방울 | 날씨
+T: 물의 순환 네 단계를 순서대로 말해 볼까요? || 생활 속에서 증발이나 응결을 본 적이 있나요?
+
+=== Who Ate the Pie? | cake | fiction
+S: 대회에 나갈 블루베리 파이가 사라졌어요. 꼬마 탐정 루시는 단서를 하나씩 모아 범인을 찾는데, 그 범인은 뜻밖의 손님이었어요.
+F: 미스터리 : 단서를 모아 추리하기
+P: Aunt Rosa's blueberry pie was famous. Every year, she won first prize at the county fair. This year, she had baked her best pie ever. She set it on the kitchen windowsill to cool. "Don't touch it," she told everyone. "It's for the contest tomorrow."
+P: An hour later, Aunt Rosa screamed. The pie was gone! The pie plate was sitting on the ground outside the window. It was completely empty. There were only a few crumbs left. "Who ate my pie?" she cried. Everyone in the house came running.
+P: Ten-year-old Lucy loved mystery books. She took out a notebook and a pencil. "Don't worry, Aunt Rosa," she said. "I'll solve this case." First, she looked at the people in the house. There was her big brother, Marco. There was Uncle Joe. And there was her cousin, Bella.
+P: Lucy questioned each suspect. Marco said he had been playing video games in the basement all afternoon. Uncle Joe said he had been fixing the fence in the backyard. Bella said she had been reading in her room. Lucy wrote everything down. Then she went to look for clues.
+P: The first clue was on the windowsill. There were scratches in the paint. They were small, thin scratches, in groups of four or five. "Hmm," said Lucy. The second clue was in the dirt under the window. There were tracks. They did not look like shoe prints. They were small, with five little fingers, almost like tiny hands.
+P: Lucy checked everyone's hands. Marco's hands were clean. Uncle Joe's hands were dirty from working on the fence, but there was no blue on them. Bella's hands were clean too. Then Lucy checked everyone's teeth. Nobody had blue teeth. "None of you did it," Lucy announced. Everyone looked relieved.
+P: The third clue was a trail of purple drips leading across the yard. Lucy followed it. It went past the garden and the shed, all the way to the big tree at the back of the yard. At the bottom of the tree, there was a hole. Lucy knelt down and peeked inside.
+P: Two shining eyes looked back at her. It was a raccoon! It had a black mask around its eyes and a striped tail. Its little hands and face were covered in purple blueberry juice. Behind it, three baby raccoons were licking their paws. "Case closed," Lucy whispered. "The thief has a mask."
+P: Aunt Rosa laughed when she saw the raccoon family. "Well," she said, "at least someone enjoyed it." That night, Lucy helped her bake a new pie. This time, they cooled it inside, with the window closed. The next day, Aunt Rosa won first prize again. And she gave Lucy a ribbon that said, "Best Detective in the County."
+V: county fair=지역 축제; windowsill=창턱; crumb=부스러기; solve=해결하다; case=사건; suspect=용의자; basement=지하실; clue=단서; scratch=긁힌 자국; relieved=안심한; trail=자국, 흔적; raccoon=너구리
+Q: c | Where did Aunt Rosa put the pie to cool? | on the table | *on the kitchen windowsill | in the fridge
+Q: c | What did the tracks under the window look like? | big shoe prints | *small tracks like tiny hands | dog paws
+Q: c | Where did the purple drips lead? | to the basement | *to a hole at the bottom of the big tree | to the shed
+Q: c | Who ate the pie? | Marco | Uncle Joe | *a raccoon
+Q: v | 'suspect'의 뜻은? | 피해자 | *용의자 | 경찰
+Q: v | 'clue'의 뜻은? | *단서 | 상 | 실수
+Q: v | 'relieved'의 뜻은? | 화난 | *안심한 | 슬픈
+T: 루시는 어떤 단서로 범인이 사람이 아니라는 것을 알았나요? || 탐정이 되려면 어떤 능력이 필요할까요?
+
+=== The Littlest Firefighter | house | fiction
+S: 소방관이 꿈인 키 작은 소녀 조이는 다들 너무 작다고 말해요. 하지만 화재 훈련 날, 작은 몸 덕분에 좁은 곳에 갇힌 강아지를 구해요.
+F: 꿈, 자신감 : 나만의 강점 찾기
+P: Joy wanted to be a firefighter more than anything. She had a red helmet, a toy fire truck and a book about fire safety that she had read fifty times. Every time a fire truck went by with its siren wailing, she ran to the window to watch.
+P: But Joy was the smallest kid in her class. She was even smaller than the kids in the grade below her. When she told people her dream, some of them laughed. "Firefighters have to be big and strong," said a boy named Kyle. "You're too little. You couldn't even carry a hose."
+P: Joy tried not to listen, but the words hurt. At home, she asked her mom, "Am I too small to be a firefighter?" Her mom thought for a moment. "Being a firefighter is not only about being big," she said. "It's about being brave, being smart and helping people. You can be all of those things."
+P: One week, the fire department came to Joy's school for Fire Safety Day. There was a real fire truck in the parking lot. A firefighter named Captain Reyes showed the kids how to stop, drop and roll. She showed them the heavy gear firefighters wear. Joy listened to every word.
+P: Then something unexpected happened. A little dog belonging to the school janitor had gotten loose. It had crawled under the old portable classroom at the back of the school. The space underneath was very low and narrow. The dog was stuck. It was whimpering and could not get out.
+P: The firefighters tried to reach it, but they were too big to fit under the building. Captain Reyes lay flat on the ground and reached in, but her arm was not long enough. "We might have to lift the whole building," she said. "That will take hours."
+P: Joy stepped forward. "I could fit," she said. Everyone turned to look at her. Captain Reyes looked at the narrow gap, then at Joy. "Are you sure?" she asked. Joy nodded. Captain Reyes gave her a flashlight and a helmet. "Go slowly. If you get scared, come right back."
+P: Joy crawled under the building. It was dark and dusty. She could hear the dog crying. She crawled farther and farther. Finally, her flashlight found two frightened eyes. "It's okay," Joy said softly. She held out her hand. The dog sniffed it, then licked it. Gently, Joy picked it up and crawled backward.
+P: When Joy came out holding the dog, everyone cheered. The janitor hugged his dog and thanked Joy over and over. Captain Reyes took off her own badge and pinned it on Joy's shirt. "Firefighters come in all sizes," she said. "Today, the smallest one was the bravest." Even Kyle clapped. And Joy knew for sure that she would be a firefighter one day.
+V: firefighter=소방관; helmet=헬멧; siren=사이렌; wail=울부짖다; hose=호스; fire department=소방서; gear=장비; unexpected=예상치 못한; janitor=학교 관리인; whimper=낑낑거리다; gap=틈; badge=배지
+Q: c | Why did Kyle say Joy could not be a firefighter? | She was scared of fire. | *She was too little. | She was a girl.
+Q: c | Where was the dog stuck? | in a tree | *under the old portable classroom | in the fire truck
+Q: c | Why couldn't the firefighters reach the dog? | They were too busy. | *They were too big to fit under the building. | They did not have a flashlight.
+Q: c | What did Captain Reyes give Joy at the end? | a toy truck | *her own badge | a new helmet
+Q: v | 'unexpected'의 뜻은? | 계획된 | *예상치 못한 | 지루한
+Q: v | 'gap'의 뜻은? | *틈 | 벽 | 지붕
+Q: v | 'whimper'의 뜻은? | 짖다 | *낑낑거리다 | 웃다
+T: 조이의 작은 키는 어떻게 강점이 되었나요? || 남들이 단점이라고 하는 것이 장점이 될 수 있을까요?

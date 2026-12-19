@@ -1,0 +1,119 @@
+=== Bow Wow Show | dog | fiction
+S: 강아지 보우는 재주를 못 부려 쇼에 못 나갈까 걱정해요. 하지만 낮게 엎드리는 특기로 관객을 웃겨요.
+F: oa/ow : bow, show, low, slow, know, throw
+P: There is a dog show in town. Owen wants his dog, Bow, to be in it. "Bow, do a trick!" says Owen.
+P: Owen throws a ball. Bow does not fetch it. He just lies down. "Bow, sit up!" Bow lies down again.
+P: Owen sighs. "You do not know any tricks," he says. "What can you do?"
+P: Bow rolls on his back. He puts his nose down low, between his paws. He looks like he is taking a bow.
+P: Owen laughs. "That is a trick! You are taking a bow, Bow!" He gives Bow a treat.
+P: At the show, the other dogs jump through hoops. They fetch and spin. Then it is Bow's turn.
+P: Owen says, "Bow, take a bow!" Slow and low, Bow puts his nose to the ground. The crowd claps and laughs.
+P: Bow does not win first place. But he gets the biggest cheer of all. "You are the star of the show," says Owen.
+V: trick=재주; throw=던지다; fetch=가져오다; sigh=한숨 쉬다; roll=구르다; low=낮게; bow=절, 인사; treat=간식; hoop=고리; turn=차례
+Q: c | What is the dog's name? | Owen | *Bow | Star
+Q: c | What trick can Bow do? | fetch | spin | *take a bow
+Q: c | What did Bow get at the show? | first place | *the biggest cheer | a ribbon
+Q: v | 'treat'의 뜻은? | *간식 | 상 | 목줄
+Q: v | 'turn'의 뜻은? | *차례 | 무대 | 상
+Q: v | 'fetch'의 뜻은? | 던지다 | *가져오다 | 숨기다
+T: 오웬은 보우의 어떤 점을 발견했나요? || 남들과 다르지만 나만의 재능은 무엇인가요?
+
+=== Kite Flight Night | kite | fiction
+S: 마을 축제에서 밤에 빛나는 연을 날려요. 마일스는 직접 만든 연에 불빛을 달아 하늘을 밝혀요.
+F: igh/y : flight, night, light, bright, high, sky
+P: Every year, our town has Kite Flight Night. People fly kites with lights on them. The sky glows!
+P: Myles wants to make his own kite. He uses sticks, bright paper and string. He makes it look like a big fish.
+P: Then he adds tiny lights on the tail. When he turns them on, the fish tail shines blue and green.
+P: On Kite Flight Night, the whole town comes to the hill. It is dark. The moon is low in the sky.
+P: Myles runs with his kite. It goes up! But then it dips and falls. "Try running into the wind," says his sister Lily.
+P: Myles tries again. He runs into the wind. The kite climbs high, higher, higher! The fish swims in the night sky.
+P: Other kites fly too. There is a dragon kite, a star kite and a moon kite. All the lights twinkle like a dream.
+P: "Your fish is the best," says Lily. Myles grins. "Next year, I will make a whale!"
+V: flight=비행; glow=빛나다; stick=막대기; string=끈; add=더하다; tail=꼬리; dip=살짝 내려가다; climb=올라가다; twinkle=반짝이다; dream=꿈
+Q: c | What did Myles's kite look like? | a bird | *a fish | a dragon
+Q: c | What helped the kite fly? | a long string | *running into the wind | a light
+Q: c | What will Myles make next year? | a star | a moon | *a whale
+Q: v | 'twinkle'의 뜻은? | *반짝이다 | 흔들리다 | 사라지다
+Q: v | 'add'의 뜻은? | 빼다 | *더하다 | 자르다
+Q: v | 'flight'의 뜻은? | 불빛 | *비행 | 밤
+T: 연을 높이 날리려면 어떻게 해야 하나요? || 직접 만들어 보고 싶은 연은 어떤 모양인가요?
+
+=== Sue's Clues | book | fiction
+S: 수는 사라진 학교 햄스터를 찾기 위해 단서를 모아요. 탐정처럼 추리해서 햄스터를 찾아내요.
+F: ue/ew : Sue, clue, blue, new, few, chew
+P: The class hamster, Stew, is missing! His cage is open. "Who can find Stew?" asks Mr. Drew.
+P: Sue puts on her blue hat. "I will find him," she says. "I just need some clues."
+P: Clue one: There are a few seeds on the floor. They make a line to the door.
+P: Clue two: There is a chewed paper in the hall. Hamsters like to chew paper.
+P: Clue three: There is a tiny noise in the music room. Squeak, squeak!
+P: Sue tiptoes into the music room. She looks under the piano. She looks in the drum. Nothing.
+P: Then she looks in a tuba. There is Stew! He is sleeping on a nest of chewed paper.
+P: Sue carries Stew back to class. Everyone cheers. "You are a real detective, Sue!" says Mr. Drew. Then he puts a new lock on the cage.
+V: hamster=햄스터; missing=사라진; cage=우리; clue=단서; seed=씨앗; chew=씹다; noise=소리; tiptoe=발끝으로 걷다; nest=둥지; detective=탐정
+Q: c | What is the hamster's name? | Sue | Drew | *Stew
+Q: c | Where was Stew? | in the drum | *in a tuba | under the piano
+Q: c | What did Mr. Drew put on the cage? | a bell | *a new lock | a sign
+Q: v | 'clue'의 뜻은? | *단서 | 문제 | 상자
+Q: v | 'chew'의 뜻은? | 삼키다 | *씹다 | 던지다
+Q: v | 'tiptoe'의 뜻은? | 뛰다 | *발끝으로 걷다 | 기어가다
+T: 수는 어떤 단서로 햄스터를 찾았나요? || 탐정이 된다면 어떤 사건을 풀고 싶나요?
+
+=== The Gentle Giant Panda | bear | nonfiction
+S: 대왕판다가 사는 곳, 먹는 것, 하루 생활과 판다를 지키는 노력에 대해 알려 주는 글이에요.
+F: soft g/c : giant, gentle, huge, page, rice, place
+P: The giant panda is a big black and white bear. It looks soft and gentle. It lives in the mountains of China.
+P: Pandas live in cool, wet forests. These places have lots of bamboo. Bamboo is a tall, green plant.
+P: Pandas eat bamboo almost all day. A panda can eat for about twelve hours a day! It munches leaves and stems.
+P: Pandas have a special bump on their paws. It works like a thumb. It helps them hold the bamboo.
+P: When pandas are not eating, they sleep. They nap in trees or on the ground. They like to be alone.
+P: A baby panda is tiny when it is born. It is about the size of a stick of butter! It is pink and has no fur.
+P: Long ago, there were not many pandas left. People cut down the bamboo forests. The pandas had no place to live.
+P: Now, people protect the forests. They plant new bamboo. The number of pandas is going up. That is good news!
+V: giant=거대한; gentle=온순한; forest=숲; bamboo=대나무; stem=줄기; special=특별한; bump=혹, 튀어나온 부분; alone=혼자; butter=버터; protect=보호하다
+Q: c | What do pandas eat most? | rice | *bamboo | fish
+Q: c | How big is a baby panda? | as big as a cat | *about the size of a stick of butter | as big as a dog
+Q: c | What are people doing to help pandas? | moving them | *protecting forests and planting bamboo | feeding them meat
+Q: v | 'protect'의 뜻은? | *보호하다 | 자르다 | 팔다
+Q: v | 'forest'의 뜻은? | 사막 | *숲 | 바다
+Q: v | 'special'의 뜻은? | 평범한 | *특별한 | 작은
+T: 판다의 수가 줄어든 이유는 무엇이었나요? || 멸종 위기 동물을 위해 우리가 할 수 있는 일은?
+
+=== The Lake Cake Sale | cake | fiction
+S: 아이들이 호수 청소를 위한 돈을 모으려고 케이크를 팔아요. 비가 와서 걱정했지만 모두 힘을 모아 성공해요.
+F: 장모음 복습 : lake, cake, sale, rain, need, made
+P: The lake in our town is dirty. There is trash in the water. The ducks look sad. "We need to clean it," says Jade.
+P: But the town needs money for nets and boats. "Let's have a cake sale," says Jade's friend Theo.
+P: The kids bake all week. Jade makes lemon cakes. Theo makes chocolate cakes. Mia makes cupcakes with blue icing like the lake.
+P: On Saturday, they set up a table by the lake. They make a sign. "Cake Sale! Help Save Our Lake!"
+P: Then the sky turns gray. Drops of rain fall. "Oh no," says Theo. "No one will come in the rain."
+P: But people do come! They come with umbrellas. They buy cake after cake. A man buys ten cupcakes for his office.
+P: By noon, every cake is gone. The kids count the money. They have enough for two nets and a boat!
+P: The next month, the lake is clean. The ducks swim in clear water. Jade waves at them. "Thank you, cake!" she says.
+V: dirty=더러운; trash=쓰레기; money=돈; net=그물; sale=판매; lemon=레몬; chocolate=초콜릿; umbrella=우산; enough=충분한; clear=맑은
+Q: c | Why did the kids have a cake sale? | to buy toys | *to clean the lake | to get a pet
+Q: c | What color was the icing on Mia's cupcakes? | pink | *blue | white
+Q: c | What did the money buy? | ducks | *two nets and a boat | a new table
+Q: v | 'enough'의 뜻은? | *충분한 | 부족한 | 많은
+Q: v | 'dirty'의 뜻은? | 깨끗한 | *더러운 | 깊은
+Q: v | 'clear'의 뜻은? | *맑은 | 흐린 | 추운
+T: 아이들은 어떻게 호수를 깨끗하게 만들었나요? || 우리 동네를 돕기 위해 할 수 있는 일은 무엇일까요?
+
+=== Pete and the Sheep | farm | fiction
+S: 피트는 할아버지 농장에서 양을 우리에 넣는 일을 해요. 서두르면 흩어지지만 천천히 하니 양들이 따라와요.
+F: ee/ea : Pete, sheep, three, field, keep, reach
+P: Pete is staying at Grandpa's farm. Grandpa has three fields and a lot of sheep.
+P: "Can you help me bring the sheep in?" asks Grandpa. "Yes!" says Pete. He runs into the field.
+P: Pete runs at the sheep. He yells and waves his arms. "Go in! Go in!" But the sheep run every way.
+P: Some sheep run to the hill. Some sheep run to the stream. One sheep hides behind a tree.
+P: Pete is out of breath. "They will not listen," he says. Grandpa smiles. "Sheep do not like to be rushed. Watch."
+P: Grandpa walks slowly. He hums a soft song. He holds out a bucket of feed. "Come, sheep," he says.
+P: One by one, the sheep follow him. They keep close together. They walk into the barn.
+P: "Slow is fast with sheep," says Grandpa. The next day, Pete tries it. He hums and walks slowly. The sheep follow him too!
+V: field=들판; sheep=양; yell=소리치다; wave=흔들다; stream=개울; breath=숨; rush=재촉하다; hum=흥얼거리다; bucket=양동이; feed=사료
+Q: c | What happened when Pete ran at the sheep? | They went in. | *They ran every way. | They lay down.
+Q: c | What did Grandpa hold out? | a stick | *a bucket of feed | a bell
+Q: c | What did Grandpa do while walking? | yelled | *hummed a soft song | clapped
+Q: v | 'rush'의 뜻은? | 쉬다 | *재촉하다 | 숨다
+Q: v | 'hum'의 뜻은? | *흥얼거리다 | 소리치다 | 휘파람 불다
+Q: v | 'stream'의 뜻은? | 언덕 | *개울 | 나무
+T: '천천히 하는 것이 빠르다'는 말은 무슨 뜻일까요? || 서두르다가 더 오래 걸린 적이 있나요?

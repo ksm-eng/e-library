@@ -1,0 +1,119 @@
+=== The Blue Glue | robot | fiction
+S: 수는 발명 대회에 낼 로봇을 만들다 부서지자 파란 풀로 고쳐요. 끈적한 풀 때문에 웃긴 일이 벌어져요.
+F: ue/ew/oo : blue, glue, Sue, new, few, true
+P: Sue is making a new robot for the science fair. It has a box body and tin can legs.
+P: But the night before the fair, a leg falls off. Clunk! "Oh no," says Sue. "I need glue!"
+P: Sue finds a tube of blue glue. She squeezes a lot on the leg. She sticks it on. It holds!
+P: The next day, Sue carries the robot to school. She sets it on the table. "Ta-da!" she says.
+P: But wait. Sue cannot let go of the robot. Her hand is stuck to it with blue glue!
+P: Her friends laugh. The teacher laughs. Sue laughs too. "Now I am part of my robot," she says.
+P: The teacher helps Sue wash her hand with warm water. In a few minutes, she is free.
+P: Sue does not win first prize. But she wins a prize for "Most Fun Robot." It is true!
+V: science fair=과학 전시회; tin can=깡통; glue=풀, 접착제; tube=튜브; squeeze=짜다; stick=붙이다; hold=버티다, 고정되다; stuck=붙어 버린; few=몇몇의; true=사실인
+Q: c | What fell off the robot? | an arm | *a leg | the head
+Q: c | What color was the glue? | white | *blue | green
+Q: c | What prize did Sue win? | first prize | *Most Fun Robot | Best Idea
+Q: v | 'few'의 뜻은? | 많은 | *몇몇의 | 없는
+Q: v | 'true'의 뜻은? | *사실인 | 가짜인 | 이상한
+Q: v | 'squeeze'의 뜻은? | 자르다 | *짜다 | 던지다
+T: 수는 손이 붙었을 때 어떻게 반응했나요? || 실수했을 때 웃어 넘긴 적이 있나요?
+
+=== The Moon Balloon | moon | fiction
+S: 루크는 커다란 달 모양 풍선을 놓쳐요. 풍선이 날아가 아픈 친구의 창문에 닿아 친구를 웃게 해요.
+F: oo : moon, balloon, soon, room, zoom, too
+P: Luke has a big balloon. It is round and white like the moon. He calls it his moon balloon.
+P: Luke walks to the park. The wind blows. Zoom! The string slips out of his hand.
+P: The balloon floats up and away. "Come back!" Luke yells. But it is too late.
+P: Luke runs after it. The balloon floats over the school, over the pool and down the street.
+P: Then it gets caught on a window. Luke looks up. A girl is in the room. She is in bed with a cast on her leg.
+P: The girl opens the window. She takes the string. She smiles a huge smile. "A moon balloon!" she says.
+P: Luke waves. "You can keep it," he says. "I hope your leg feels better soon."
+P: The next day, Luke visits the girl. Her name is June. They play cards and look at the moon balloon. Now they are friends.
+V: balloon=풍선; round=둥근; string=끈; slip=미끄러지다; float=떠다니다; pool=수영장; caught=걸린; cast=깁스; hope=바라다; visit=방문하다
+Q: c | What does the balloon look like? | the sun | *the moon | a star
+Q: c | Why was June in bed? | She had a cold. | *She had a cast on her leg. | She was sleepy.
+Q: c | What did Luke and June play? | tag | *cards | ball
+Q: v | 'cast'의 뜻은? | 침대 | *깁스 | 붕대
+Q: v | 'visit'의 뜻은? | *방문하다 | 떠나다 | 기다리다
+Q: v | 'round'의 뜻은? | 네모난 | *둥근 | 뾰족한
+T: 루크는 왜 풍선을 준에게 주었나요? || 아픈 친구를 위로해 본 적이 있나요?
+
+=== The Zoo Crew | bear | fiction
+S: 동물원 사육사 팀이 하루 동안 하는 일을 보여 줘요. 아이들은 동물을 돌보는 일이 얼마나 바쁜지 알게 돼요.
+F: oo/ew : zoo, crew, food, new, few, too
+P: Hugh works at the zoo. He is part of the zoo crew. Today, a class comes to help for one day.
+P: At six in the morning, the crew gets up. "The animals need food first," says Hugh.
+P: The kids cut fruit for the monkeys. They scoop fish for the seals. They carry hay for the zebras.
+P: Then they clean. They sweep the bear cave. They scrub the pool for the hippos. Phew, it is hard work!
+P: At noon, a new baby goat is born. The crew checks on her. She stands up on wobbly legs.
+P: In the afternoon, the crew gives the lion a ball to play with. He bats it with his huge paw.
+P: At last, the sun goes down. The kids are tired. "Do you do this every day?" they ask. "Yes," says Hugh. "The animals need us every day."
+P: The kids go home with a new idea. "When I grow up, I want to be on the zoo crew too!"
+V: crew=작업반, 팀; food=먹이; scoop=퍼내다; hay=건초; sweep=쓸다; scrub=문질러 닦다; hippo=하마; born=태어난; wobbly=흔들거리는; paw=동물 발
+Q: c | What did the kids give the seals? | fruit | *fish | hay
+Q: c | What was born at noon? | a lion cub | *a baby goat | a baby seal
+Q: c | What did the lion play with? | a stick | *a ball | a rope
+Q: v | 'scrub'의 뜻은? | *문질러 닦다 | 칠하다 | 던지다
+Q: v | 'born'의 뜻은? | 죽은 | *태어난 | 잠든
+Q: v | 'paw'의 뜻은? | 꼬리 | *동물 발 | 귀
+T: 사육사들은 왜 매일 일해야 하나요? || 동물을 돌보는 일 중 해 보고 싶은 것은 무엇인가요?
+
+=== Drew's New Boots | snow | fiction
+S: 드루는 새 장화가 너무 커서 불평해요. 하지만 깊은 눈 속에서 큰 장화 덕분에 친구를 도와요.
+F: ew/oo : Drew, new, boots, threw, too, snow
+P: Drew gets new boots for winter. They are blue and big. Too big! His feet slip around inside.
+P: "These boots are too big," Drew says. "I look like a clown." He threw them in the closet.
+P: "You will grow into them," says Mom. "Your old boots are too small now."
+P: That night, it snows a lot. In the morning, the snow is very deep. Drew has to wear the new boots.
+P: Drew walks to school. The big boots stomp through the snow. His feet stay warm and dry.
+P: Then he sees his friend Lou. Lou is stuck in a snow pile. Snow is in his small shoes. His feet are cold and wet.
+P: Drew stomps over in his big boots. He pulls Lou out. He makes a path for Lou to walk in.
+P: "Your boots are the best," says Lou. Drew smiles. "Yes, I think I like big boots now."
+V: boots=장화; slip=미끄러지다; clown=광대; threw=던졌다; closet=옷장; grow into=자라서 맞게 되다; deep=깊은; stomp=쿵쿵 걷다; pile=더미; path=길
+Q: c | What color are Drew's new boots? | red | *blue | black
+Q: c | Who was stuck in the snow? | Mom | *Lou | Drew's dog
+Q: c | What did Drew make for Lou? | a snowman | *a path | a fire
+Q: v | 'deep'의 뜻은? | 얕은 | *깊은 | 넓은
+Q: v | 'stomp'의 뜻은? | *쿵쿵 걷다 | 기어가다 | 날다
+Q: v | 'closet'의 뜻은? | 부엌 | *옷장 | 신발
+T: 드루가 큰 장화를 좋아하게 된 이유는 무엇인가요? || 처음엔 싫었지만 나중에 좋아진 것이 있나요?
+
+=== The Cool Pool Rule | fish | fiction
+S: 수영장에서 뛰지 말라는 규칙을 무시한 아이가 미끄러져 다쳐요. 규칙이 왜 필요한지 배워요.
+F: oo/ue : pool, cool, rule, true, too, soon
+P: It is a hot day. Brooke and her brother Hugo go to the pool. The water looks cool and blue.
+P: There is a big sign by the pool. It says, "Rule 1: No running!" Hugo reads it, but he does not stop.
+P: "I want to get in the pool soon!" Hugo says. He runs to the edge. "Hugo, walk!" calls Brooke.
+P: Hugo runs too fast. His feet slip on the wet floor. Splat! He falls and scrapes his knee.
+P: The lifeguard comes to help. She cleans his knee and puts on a bandage. "Is the rule true now?" she asks.
+P: Hugo nods. "The floor is too wet to run on. That is why there is a rule."
+P: "Rules keep us safe," says the lifeguard. "Now walk, and have fun in the pool!"
+P: Hugo walks slowly to the steps. He gets into the cool water. "Ahh," he says. "This is worth the walk."
+V: pool=수영장; sign=표지판; rule=규칙; edge=가장자리; slip=미끄러지다; scrape=긁히다; lifeguard=안전요원; bandage=붕대, 반창고; safe=안전한; worth=~할 가치가 있는
+Q: c | What is Rule 1? | No diving | *No running | No food
+Q: c | What happened to Hugo? | He lost his towel. | *He fell and scraped his knee. | He got lost.
+Q: c | Who helped Hugo? | Brooke | Mom | *the lifeguard
+Q: v | 'rule'의 뜻은? | *규칙 | 경기 | 수영
+Q: v | 'edge'의 뜻은? | 바닥 | *가장자리 | 가운데
+Q: v | 'safe'의 뜻은? | 위험한 | *안전한 | 빠른
+T: 수영장에서 왜 뛰면 안 될까요? || 우리 학교에서 꼭 지켜야 할 규칙은 무엇인가요?
+
+=== A Tooth for a Spoon | house | fiction
+S: 이가 빠진 루비는 이빨 요정을 기다려요. 그런데 아침에 베개 밑에서 숟가락이 나와 가족이 깜짝 놀라요.
+F: oo : tooth, spoon, soon, room, moon, food
+P: Ruby has a loose tooth. It wiggles when she eats her food. "It will come out soon," says Mom.
+P: At lunch, Ruby bites into an apple. Pop! Her tooth falls out. "My tooth!" she shouts.
+P: That night, Ruby puts the tooth under her pillow. She looks at the moon. "Come, Tooth Fairy," she whispers.
+P: But her little brother Theo is up too. He sneaks into her room. He wants to see the tooth.
+P: Theo takes the tooth to look at it. Then he hears a sound. He drops something under the pillow and runs.
+P: In the morning, Ruby looks under her pillow. There is no coin. There is a spoon!
+P: "The Tooth Fairy gave me a spoon?" Ruby asks. Theo starts to giggle. He opens his hand. He has her tooth!
+P: Theo says sorry. That night, Ruby puts the tooth back. In the morning, she finds a shiny coin. And the spoon goes back to the kitchen.
+V: loose=흔들리는, 헐거운; wiggle=꼼지락거리다; bite=깨물다; pillow=베개; fairy=요정; whisper=속삭이다; sneak=살금살금 가다; coin=동전; giggle=킥킥 웃다; shiny=반짝이는
+Q: c | How did Ruby's tooth come out? | She pulled it. | *She bit an apple. | She fell.
+Q: c | What did Ruby find under her pillow first? | a coin | *a spoon | a note
+Q: c | Who took the tooth? | the Tooth Fairy | Mom | *Theo
+Q: v | 'pillow'의 뜻은? | 담요 | *베개 | 침대
+Q: v | 'whisper'의 뜻은? | 소리치다 | *속삭이다 | 노래하다
+Q: v | 'loose'의 뜻은? | *흔들리는 | 단단한 | 새로운
+T: 숟가락은 어떻게 베개 밑에 있게 되었나요? || 이가 빠졌을 때 어떤 일이 있었나요?

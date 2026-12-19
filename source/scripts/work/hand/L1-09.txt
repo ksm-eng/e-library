@@ -1,0 +1,107 @@
+=== Mud Bath | dog | fiction
+S: 개 벤지는 목욕을 싫어해서 도망쳐요. 진흙탕에 빠지는 바람에 결국 목욕을 하게 돼요.
+F: 단모음 u, a : mud, bath, tub, run, sud
+P: It is bath day. Mom has a tub and a lot of suds.
+P: Bud the dog is not glad.
+P: Bud runs past the hens.
+P: Bud slips. Bud is in the mud.
+P: Bud runs back to Mom. Bud hops in the tub!
+P: Rub, rub, scrub. The mud is off. Bud is not glad, but Bud is not a mud dog!
+V: bath=목욕; tub=욕조; suds=비누 거품; glad=기쁜; past=~을 지나; slip=미끄러지다; mud=진흙; scrub=문질러 닦다
+Q: c | Why did Bud run? | He was hungry. | *He did not want a bath. | He saw a cat.
+Q: c | Where did Bud slip? | in the pond | *in the mud | in the tub
+Q: c | Where did Bud go at the end? | to bed | *in the tub | to the hens
+Q: v | 'suds'의 뜻은? | *비누 거품 | 진흙 | 물
+Q: v | 'scrub'의 뜻은? | 말리다 | *문질러 닦다 | 뛰다
+Q: v | 'tub'의 뜻은? | 침대 | 연못 | *욕조
+T: 버드가 스스로 욕조에 들어간 까닭은 무엇일까요? || 하기 싫었지만 결국 하게 된 일이 있나요?
+
+=== Kip Can Not Sit | robot | fiction
+S: 로봇 킵은 가만히 앉아 있지 못해요. 춤추는 대회에서 킵의 쉬지 않는 움직임이 상을 받아요.
+F: 단모음 i : Kip, sit, spin, kick, win
+P: Kip is a tin bot. Kip can not sit.
+P: Kip sits. Kip spins. Kip sits. Kip kicks. "Sit, Kip!"
+P: Kip can not sit still. Kip is sad.
+P: Kim has a pink sign. It is a jig contest!
+P: Kip jigs and spins and kicks. Kip did not stop.
+P: Kip wins! Kim pins a big pin on Kip. Kip is a hit!
+V: tin=양철; bot=로봇; spin=빙글 돌다; kick=발로 차다; still=가만히; contest=대회; win=이기다; pin=배지
+Q: c | What can't Kip do? | spin | *sit still | kick
+Q: c | What kind of contest is it? | a run | *a jig | a swim
+Q: c | What did Kip get? | a hat | a cup | *a big pin
+Q: v | 'still'의 뜻은? | *가만히 | 빨리 | 크게
+Q: v | 'win'의 뜻은? | 지다 | *이기다 | 멈추다
+Q: v | 'contest'의 뜻은? | 노래 | 학교 | *대회
+T: 킵의 단점이 장점이 된 순간은 언제인가요? || 나의 특별한 점은 무엇인가요?
+
+=== Rod and the Fog | boat | fiction
+S: 로드는 안개 속에서 배를 타고 길을 잃어요. 등대 대신 엄마의 북소리를 따라 무사히 돌아와요.
+F: 단모음 o : Rod, fog, dock, top, lost
+P: Rod is in a raft. The pond is big.
+P: Fog! Rod can not see the dock.
+P: Rod is lost.
+P: Bong! It is Mom on the dock. Mom has a big pot and a stick.
+P: Bong! Rod rows to the bong.
+P: Rod is at the dock. Mom hugs Rod. "Not in the fog, Rod!"
+V: raft=뗏목; pond=연못; fog=안개; dock=부두; lost=길을 잃은; pot=냄비; stick=막대기; row=노를 젓다
+Q: c | What made Rod lost? | rain | *fog | wind
+Q: c | How did Mom help Rod? | She swam to him. | *She banged a pot. | She sent a dog.
+Q: c | What does Mom tell Rod? | Go in the fog. | *Do not go in the fog. | Get a big boat.
+Q: v | 'fog'의 뜻은? | *안개 | 바람 | 눈
+Q: v | 'lost'의 뜻은? | 신난 | *길을 잃은 | 배고픈
+Q: v | 'row'의 뜻은? | 걷다 | 날다 | *노를 젓다
+T: 엄마는 왜 냄비를 두드렸을까요? || 길을 잃었을 때는 어떻게 해야 할까요?
+
+=== Tess Gets a Pet | rabbit | fiction
+S: 테스는 토끼를 애완동물로 키우게 돼요. 토끼가 우리에서 도망치지만 당근으로 다시 데려와요.
+F: 단모음 e : Tess, pet, pen, get, left
+P: Tess gets a pet. It is a rabbit. The rabbit is Bess.
+P: Bess is in a pen. Tess sets a mat in the pen.
+P: Tess did not shut the pen. Bess hops off!
+P: Tess runs. "Bess! Bess!" Bess is in the desk.
+P: Tess gets a carrot. Bess sniffs.
+P: Tess sets Bess in the pen. Tess shuts it. "Rest, Bess."
+V: pet=애완동물; rabbit=토끼; pen=우리; mat=매트; desk=책상; sniff=킁킁 냄새 맡다; shut=닫다
+Q: c | What pet does Tess get? | a cat | *a rabbit | a hen
+Q: c | How did Bess get out? | *Tess left the pen open. | Bess dug. | Bess jumped.
+Q: c | What did Tess use to get Bess back? | a ball | *a carrot | a bell
+Q: v | 'sniff'의 뜻은? | *킁킁 냄새 맡다 | 뛰다 | 자다
+Q: v | 'shut'의 뜻은? | 열다 | *닫다 | 찾다
+Q: v | 'rabbit'의 뜻은? | 고양이 | 강아지 | *토끼
+T: 테스는 실수를 어떻게 해결했나요? || 애완동물을 키울 때 조심해야 할 일은 무엇일까요?
+
+=== The Sun and the Snowman | snow | fiction
+S: 아이들이 눈사람을 만들어요. 해가 뜨자 눈사람이 녹지만, 아이들은 모자와 목도리로 다음을 기약해요.
+F: 단모음 u, a : sun, hat, plump, slump, glad
+P: Pam and Gus pat and pat. It is a plump snowman!
+P: Pam sets a hat on it. Gus sets a scarf on it.
+P: The sun is hot.
+P: Drip, drip! The snowman slumps. The hat is in a puddle.
+P: Pam and Gus are sad. It is a lump.
+P: Gus gets the hat. "It can snow next week!" Pam and Gus are glad.
+V: pat=토닥이다; plump=통통한; scarf=목도리; drip=똑똑 떨어지다; slump=푹 주저앉다; puddle=물웅덩이; lump=덩어리; next=다음의
+Q: c | What did Pam put on the snowman? | a scarf | *a hat | a stick
+Q: c | What made the snowman melt? | rain | *the hot sun | the wind
+Q: c | Why are Pam and Gus glad at the end? | The snowman is big. | *It can snow again. | They got a new hat.
+Q: v | 'puddle'의 뜻은? | *물웅덩이 | 모자 | 눈
+Q: v | 'plump'의 뜻은? | 마른 | *통통한 | 작은
+Q: v | 'scarf'의 뜻은? | 모자 | 장갑 | *목도리
+T: 눈사람이 녹을 때 팸과 거스는 어떤 기분이었을까요? || 겨울에 하고 싶은 놀이는 무엇인가요?
+
+=== Bill Has a Drum | star | fiction
+S: 빌은 북 치는 것을 좋아해요. 너무 시끄럽다는 말을 듣지만 마을 축제에서 북을 쳐 칭찬을 받아요.
+F: 단모음 u, i : drum, Bill, thump, still, fun
+P: Bill has a drum. It is fun!
+P: Bill drums in bed. "Hush, Bill!" said Mom.
+P: Bill drums in the den. "Bill, sit still!" said Dad.
+P: Bill is sad. Bill sits on the steps with his drum.
+P: Ken runs up. "The band can not drum! Can you, Bill?"
+P: Bill drums in the band. Thump, thump! The kids clap. Mom and Dad clap!
+V: drum=북, 북을 치다; thump=쿵쿵; hush=쉿, 조용히; still=가만히; step=계단; band=악단; clap=손뼉 치다; fun=재미있는
+Q: c | What does Bill have? | a bell | *a drum | a ball
+Q: c | Why is Bill sad? | He lost his drum. | *Mom and Dad told him to stop. | He was sick.
+Q: c | Where does Bill drum at the end? | in bed | *in the band | in the den
+Q: v | 'band'의 뜻은? | *악단 | 북 | 계단
+Q: v | 'hush'의 뜻은? | 크게 | *쉿, 조용히 | 빨리
+Q: v | 'clap'의 뜻은? | 울다 | 차다 | *손뼉 치다
+T: 빌의 북소리가 언제는 문제가 되고 언제는 칭찬을 받았나요? || 내가 좋아하는 것을 마음껏 할 수 있는 곳은 어디인가요?

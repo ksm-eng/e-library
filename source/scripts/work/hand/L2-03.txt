@@ -1,0 +1,75 @@
+=== The Best Tent Camp | tree | fiction
+S: 가족이 캠핑을 가서 텐트를 쳐요. 바람에 텐트가 날아갈 뻔하지만 함께 힘을 모아 단단히 고정해요.
+F: 끝소리 자음 묶음 : tent, camp, best, wind, stump
+P: Mom, Dad, Kent and Wendy went to camp. It is the best spot.
+P: Dad gets the tent. Kent gets the stakes. Mom gets the lamp.
+P: Kent and Dad set up the tent. It is big and it is tan. 
+P: Then the wind gets strong. The tent flaps and lifts! "Grab it!" Mom yells.
+P: Kent grabs a rope. Wendy grabs a rope. Kent ties his rope to a stump. Wendy ties hers to a post.
+P: Dad hammers the stakes in. Thump, thump! The tent stands still in the wind.
+P: At dusk, Mom lights the lamp. The wind huffs, but the tent is snug. It is the best camp!
+V: camp=야영지; tent=텐트; stake=말뚝; lamp=등불; wind=바람; strong=강한; rope=밧줄; stump=그루터기; hammer=망치질하다; snug=아늑한
+Q: c | What did Kent get? | the tent | *the stakes | the lamp
+Q: c | What happened when the wind got strong? | It rained. | *The tent lifted. | Dad fell.
+Q: c | What did Kent tie his rope to? | a post | *a stump | the van
+Q: v | 'stake'의 뜻은? | *말뚝 | 등불 | 밧줄
+Q: v | 'strong'의 뜻은? | 약한 | *강한 | 따뜻한
+Q: v | 'rope'의 뜻은? | 망치 | 텐트 | *밧줄
+T: 가족은 텐트를 지키려고 어떻게 힘을 모았나요? || 가족과 함께 해 본 야외 활동이 있나요?
+
+=== Chuck Gets a Shell | fish | fiction
+S: 척은 바닷가에서 특별한 조개껍데기를 찾아요. 껍데기 속에 작은 소라게가 살고 있어 다시 바다에 돌려보내요.
+F: 이중글자 복습 : Chuck, shell, check, which, thing
+P: Chuck is at the beach with his mom. Chuck wants a shell.
+P: Chuck checks the sand. Chuck checks the rocks. Which shell is the best?
+P: Then Chuck spots a big pink shell. "This shell is the best thing!"
+P: Chuck picks up the shell. The shell twitches! Chuck jumps.
+P: A small crab peeks out. The shell is the crab's home!
+P: Chuck thinks. "I can not take a crab's home." 
+P: Chuck sets the shell back in the splashing sea. The crab dashes off. Chuck is glad. Chuck gets a stick and sketches a shell in the sand.
+V: beach=해변; shell=조개껍데기; check=살펴보다; which=어느; thing=것; twitch=씰룩거리다; peek=살짝 내다보다; crab=게; home=집; dash=쏜살같이 달려가다
+Q: c | What color was the big shell? | white | *pink | black
+Q: c | What was in the shell? | a fish | *a small crab | sand
+Q: c | What did Chuck do with the shell? | took it home | *put it back in the sea | gave it to Mom
+Q: v | 'peek'의 뜻은? | *살짝 내다보다 | 숨다 | 먹다
+Q: v | 'twitch'의 뜻은? | 깨지다 | *씰룩거리다 | 떨어지다
+Q: v | 'dash'의 뜻은? | 천천히 걷다 | 잠자다 | *쏜살같이 달려가다
+T: 척은 왜 조개껍데기를 바다에 돌려보냈을까요? || 자연에서 가져가면 안 되는 것은 무엇일까요?
+
+=== The Sheep in the Shed | farm | fiction
+S: 양이 헛간에서 털을 깎기 싫어 숨어요. 털을 깎고 나서 시원해진 양이 기뻐해요.
+F: sh : sheep, shed, shave, shiver, shake
+P: Shelly is a sheep. Shelly has a lot of wool. It is a hot, hot day.
+P: Josh gets his shears. "Shelly, it is time for a trim!"
+P: Shelly runs to the shed. She hides in a box of hay. Shh!
+P: Josh checks the shed. He spots a fluffy bump in the hay. "Shelly!"
+P: Josh trims and trims. Snip, snip! The wool drops off in a big pile.
+P: Shelly shakes. She is thin and pink! She is not hot. "Baa!" 
+P: Shelly runs in the grass. Josh makes a soft wool rug. Shelly naps on it. 
+V: sheep=양; wool=양털; shears=큰 가위; trim=다듬기; shed=헛간; hay=건초; fluffy=복슬복슬한; pile=더미; shake=몸을 흔들다; soft=부드러운
+Q: c | Why does Shelly need a trim? | She is cold. | *It is hot and she has a lot of wool. | She is sick.
+Q: c | Where did Shelly hide? | in the grass | *in a box of hay | under a rug
+Q: c | What did Josh make from the wool? | a hat | *a rug | a bed
+Q: v | 'wool'의 뜻은? | *양털 | 건초 | 풀
+Q: v | 'shed'의 뜻은? | 들판 | *헛간 | 연못
+Q: v | 'soft'의 뜻은? | 딱딱한 | 뜨거운 | *부드러운
+T: 셸리는 처음에 왜 숨었을까요? || 하기 싫었지만 하고 나니 좋았던 일이 있나요?
+
+=== Chess with Gramps | house | fiction
+S: 미치는 할아버지와 체스를 배워요. 계속 지다가 할아버지의 조언을 듣고 처음으로 이겨요.
+F: ch : chess, Mitch, much, check, catch
+P: Mitch has a gramps. Gramps has a chess set. 
+P: "Can I play chess?" asks Mitch. "Yes," Gramps grins. "Sit on this bench."
+P: Mitch moves fast. Gramps moves his king. "Check!" Gramps wins.
+P: Mitch is sad. "Chess is too much!"
+P: "Watch the board," Gramps tells him. "Do not rush. Think."
+P: Mitch sits still. He thinks and thinks. He moves a pawn. Gramps can not catch it. "Check!" yells Mitch.
+P: Mitch wins! Gramps claps. "Much better!" Mitch and Gramps munch chips and get set for a next match.
+V: chess=체스; bench=긴 의자; move=움직이다; check=체크(왕이 공격받는 상태); watch=지켜보다; board=판; rush=서두르다; think=생각하다; catch=잡다; match=경기
+Q: c | Who won the first game? | Mitch | *Gramps | no one
+Q: c | What did Gramps tell Mitch? | Move fast. | *Do not rush. Think. | Give up.
+Q: c | Who won at the end? | Gramps | *Mitch | the dog
+Q: v | 'rush'의 뜻은? | *서두르다 | 생각하다 | 이기다
+Q: v | 'board'의 뜻은? | 의자 | *판 | 왕
+Q: v | 'match'의 뜻은? | 간식 | 의자 | *경기
+T: 미치가 이길 수 있었던 비결은 무엇이었나요? || 어른에게 배운 놀이나 기술이 있나요?

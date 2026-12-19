@@ -1,0 +1,87 @@
+=== The New Kid Who Didn't Talk | book | fiction
+S: 전학 온 친구 하나는 영어를 거의 하지 못해 말을 하지 않아요. 레오는 그림과 몸짓으로 대화하는 법을 찾아 하나와 친구가 돼요.
+F: 학교, 우정 : 말이 통하지 않아도 친구가 될 수 있어요
+P: On the first day of spring, a new girl joined Leo's class. Her name was Hana, and she had just moved from Korea. Ms. Grant introduced her to the class. Hana bowed a little and looked at the floor. She did not say a single word.
+P: At recess, Hana sat on a bench by herself. Some kids tried to talk to her. "Do you want to play tag?" they asked. Hana just looked at them and shook her head. After a few days, people stopped asking. "She's stuck-up," said a boy named Max. "She thinks she's too good for us."
+P: Leo was not so sure. He sat behind Hana in class. He saw how she listened very carefully when Ms. Grant talked. He saw her look up words in a small dictionary. And he saw her draw in the corners of her notebook. Her drawings were amazing. There were tiny dragons, cats and flowers.
+P: One day, Leo had an idea. He tore a page out of his notebook and drew a picture. It was a stick figure kicking a ball. It was not a very good drawing. Under it, he drew a question mark. Then he passed it to Hana. She looked at it for a long moment.
+P: Then Hana picked up her pencil. She drew a girl kicking a ball into a goal. The girl had a big smile. Next to it, she drew a heart. She passed it back to Leo. Leo grinned. "You like soccer?" he whispered. Hana nodded and smiled for the first time.
+P: At recess, Leo brought a ball to the bench. He pointed at the field. Hana jumped up. It turned out that she was an excellent soccer player. She dribbled around Max and scored a goal in less than a minute. Max stared with his mouth open. Everyone cheered.
+P: After that, Leo and Hana passed drawings back and forth every day. Leo drew things, and Hana wrote the English words under them. Then Hana drew things and wrote the Korean words, and Leo tried to say them. He was terrible at it, and Hana laughed every time. But he got a little better.
+P: Hana's English got better too. One day in May, Ms. Grant asked a question about the solar system. Hana raised her hand. The whole class went quiet. "Jupiter is the biggest planet," she said slowly and clearly. Ms. Grant smiled. "That's exactly right, Hana."
+P: At the end of the year, Max came up to Hana. "I'm sorry I said you were stuck-up," he said. "I didn't understand." Hana smiled. "It's okay," she said. "I didn't understand you either." Then she held up the ball. "Soccer?" she asked. And all three of them ran out to the field together.
+V: introduce=소개하다; bow=고개 숙여 인사하다; recess=쉬는 시간; stuck-up=거만한; dictionary=사전; corner=구석; stick figure=막대 인간 그림; grin=활짝 웃다; excellent=뛰어난; dribble=드리블하다; solar system=태양계; planet=행성
+Q: c | Why didn't Hana talk at first? | She was angry. | *She had just moved from Korea and did not speak much English. | She was sick.
+Q: c | What did Leo notice about Hana? | She was sleeping. | *She drew amazing pictures. | She was reading comics.
+Q: c | How did Leo and Hana first "talk"? | by phone | *by passing drawings | by writing long letters
+Q: c | What did Hana say in class in May? | She liked soccer. | *Jupiter is the biggest planet. | She missed Korea.
+Q: v | 'recess'의 뜻은? | 수업 | *쉬는 시간 | 방학
+Q: v | 'excellent'의 뜻은? | 서투른 | *뛰어난 | 느린
+Q: v | 'introduce'의 뜻은? | *소개하다 | 숨기다 | 따라가다
+T: 맥스는 왜 하나를 오해했나요? || 말이 잘 통하지 않는 친구와 어떻게 친해질 수 있을까요?
+
+=== How Bees Make Honey | flower | nonfiction
+S: 꿀벌이 꽃에서 꿀을 모아 벌집에서 꿀로 만드는 과정과, 꿀벌이 자연에 얼마나 중요한지 알려 주는 글이에요.
+F: 설명문 : 꿀벌의 생활과 꿀 만들기
+P: Have you ever eaten honey on toast or in a cup of tea? Honey is sweet, sticky and delicious. But did you know that honey is made by tiny insects? Honeybees work very hard to make it. Let's learn how they do it.
+P: Honeybees live together in a home called a hive. A single hive can have up to 60,000 bees! Every hive has one queen bee. Her job is to lay eggs, up to 2,000 a day. Most of the other bees are female worker bees. They do almost all the work in the hive.
+P: Honey begins with flowers. Many flowers make a sweet liquid called nectar. Worker bees fly from flower to flower to collect it. A bee sucks up nectar with its long, tube-shaped tongue. It stores the nectar in a special stomach called a honey stomach. This is separate from the stomach it uses for its own food.
+P: A bee may visit more than 100 flowers on one trip. When its honey stomach is full, it flies back to the hive. There, it passes the nectar to another worker bee, mouth to mouth. This bee chews the nectar for about half an hour. Special chemicals in the bee's mouth start to change the nectar into honey.
+P: Next, the bees put the nectar into the cells of the honeycomb. Honeycomb is made of wax that the bees make from their own bodies. Each cell has six sides. This shape is called a hexagon. Hexagons fit together perfectly with no wasted space.
+P: Fresh nectar is very watery. To turn it into thick honey, the bees must dry it out. They fan their wings very fast over the honeycomb. This makes a breeze that helps the water evaporate. When the honey is thick enough, the bees cover each cell with a lid of wax.
+P: Making honey takes a huge amount of work. One worker bee makes only about one twelfth of a teaspoon of honey in her whole life. To make one jar of honey, bees must visit about two million flowers and fly a distance equal to three times around the Earth!
+P: Bees do more than make honey. As they fly from flower to flower, they carry pollen on their fuzzy bodies. This helps flowers make seeds and fruit. This is called pollination. About one out of every three bites of food we eat depends on bees and other pollinators.
+P: Sadly, bee populations are shrinking in many places. You can help bees by planting flowers in your yard or on a balcony. Try not to use bug spray on flowers. The next time you see a bee buzzing around a flower, remember how hard it is working, for its hive and for us.
+V: insect=곤충; hive=벌집; queen=여왕; female=암컷의; nectar=꿀물, 화밀; liquid=액체; separate=분리된; honeycomb=벌집(밀랍 판); hexagon=육각형; evaporate=증발하다; pollen=꽃가루; pollination=꽃가루받이
+Q: c | What is the queen bee's job? | collecting nectar | *laying eggs | guarding the hive
+Q: c | Where does a bee store nectar? | in its legs | *in its honey stomach | in its wings
+Q: c | How do bees dry out the nectar? | They put it in the sun. | *They fan their wings to make a breeze. | They boil it.
+Q: c | Besides making honey, how do bees help? | They eat pests. | *They carry pollen and help flowers make seeds and fruit. | They make wax candles for people.
+Q: v | 'evaporate'의 뜻은? | 얼다 | *증발하다 | 녹다
+Q: v | 'insect'의 뜻은? | *곤충 | 새 | 물고기
+Q: v | 'hexagon'의 뜻은? | 오각형 | *육각형 | 원
+T: 꿀 한 병을 만들기 위해 벌들은 얼마나 노력하나요? || 꿀벌을 돕기 위해 우리가 할 수 있는 일은 무엇일까요?
+
+=== The Lighthouse Keeper's Cat | lighthouse | fiction
+S: 등대지기 할아버지가 아파서 불을 켤 수 없는 폭풍의 밤, 고양이 머핀이 마을로 달려가 도움을 청해 배를 구해요.
+F: 동물, 용기 : 작은 존재의 큰 용기
+P: On a rocky island far out at sea, there was a tall white lighthouse. An old man named Mr. Fisher was the lighthouse keeper. Every night, he climbed the 120 steps to the top and lit the great lamp. The light warned ships to stay away from the dangerous rocks.
+P: Mr. Fisher did not live alone. He had a fluffy orange cat named Muffin. Muffin followed him everywhere. She sat on the windowsill and watched the waves. She slept at the foot of his bed. And every night, she climbed the 120 steps with him to watch him light the lamp.
+P: Once a week, a small boat came from the village on the mainland. It brought food and mail. Muffin always rode back to the village with the boatman, Tom, and spent the afternoon with the fishermen at the dock. They fed her fish scraps. Then she rode back to the lighthouse. She knew the way very well.
+P: One stormy evening, Mr. Fisher started up the stairs. Halfway up, he slipped. He fell and hurt his ankle badly. He could not stand up. "Oh no, Muffin," he groaned. "The lamp! There's a big cargo ship coming tonight. If the lamp isn't lit, it will crash on the rocks!"
+P: Muffin looked at Mr. Fisher. Then she looked out the window at the dark, stormy sea. She meowed once. Then she raced down the stairs and out the door. The tide was low. A narrow path of rocks was showing between the island and the shore. Muffin had never crossed it before.
+P: The wind howled. Waves splashed over the rocks. Muffin's fur was soaked. Twice, she almost slipped into the sea. But she kept going, jumping from rock to rock. At last, she reached the shore. She ran straight to the dock and into the fishermen's hut.
+P: Tom was sitting by the fire. When he saw Muffin, wet and shaking, he jumped up. "Muffin! What are you doing here?" Muffin meowed loudly. She ran to the door and back to Tom. She did it again and again. Tom's face went pale. "Something's wrong at the lighthouse," he said.
+P: Tom and two other fishermen jumped into their boat. They fought through the waves to the island. They found Mr. Fisher at the bottom of the stairs. While one man took care of him, Tom raced to the top and lit the great lamp. Just in time, its bright beam swept across the sea.
+P: Out in the dark, the cargo ship saw the light and turned away from the rocks. Everyone on board was safe. The next day, the story was in every newspaper. The village gave Muffin a medal, which she wore on her collar. And from then on, every fisherman in town saved the best fish for the bravest cat on the sea.
+V: keeper=지키는 사람; warn=경고하다; windowsill=창턱; mainland=본토; dock=부두; scraps=찌꺼기; ankle=발목; groan=신음하다; cargo=화물; tide=조수; shore=해안; beam=빛줄기
+Q: c | How many steps were in the lighthouse? | 100 | *120 | 200
+Q: c | What happened to Mr. Fisher? | He got lost at sea. | *He slipped and hurt his ankle. | He fell asleep.
+Q: c | How did Muffin get to the village? | She swam the whole way. | *She crossed a narrow path of rocks at low tide. | She rode in a boat.
+Q: c | What did the village give Muffin? | a new home | *a medal | a big fish
+Q: v | 'warn'의 뜻은? | 환영하다 | *경고하다 | 숨기다
+Q: v | 'shore'의 뜻은? | 바다 한가운데 | *해안 | 산꼭대기
+Q: v | 'cargo'의 뜻은? | 승객 | *화물 | 선장
+T: 머핀은 어떻게 마을 사람들에게 위험을 알렸나요? || 머핀처럼 용감하게 누군가를 도운 적이 있나요?
+
+=== Grandma's Recipe Box | cake | fiction
+S: 돌아가신 할머니의 레시피 상자를 발견한 마야는 엄마와 함께 할머니의 케이크를 만들어요. 실패를 거듭하다 할머니의 비밀 재료를 찾아요.
+F: 가족, 추억 : 음식으로 이어지는 가족의 사랑
+P: Maya's grandmother had passed away in the winter. In the spring, Maya and her mom went to Grandma's house to pack up her things. It was very quiet. Everything still smelled like Grandma, like cinnamon and lavender soap. Maya felt a lump in her throat.
+P: In the kitchen, Maya found an old wooden box on a high shelf. Inside were dozens of cards covered in Grandma's curly handwriting. They were recipes. There was one for chicken soup, one for apple pie and one for peach jam. At the very back was a card with a big star on it: "Sunday Lemon Cake."
+P: "Mom, look!" said Maya. Her mom's eyes filled with tears. "Grandma made that cake every Sunday when I was a girl," she said. "It was the best cake in the world. I always wanted to learn how to make it, but I never did." Maya held the card tightly. "Let's make it," she said.
+P: The next Sunday, Maya and her mom followed the recipe exactly. They mixed flour, sugar, eggs and butter. They grated lemon peel and squeezed lemon juice. They baked the cake for forty minutes. It looked perfect. But when they tasted it, Mom frowned. "It's good," she said, "but it's not Grandma's cake."
+P: They tried again the next Sunday. This time, they used fresher lemons. They tried again the Sunday after that, with a different kind of butter. Every cake was good. But none of them tasted like Grandma's. "Something is missing," said Mom. "I just don't know what."
+P: One evening, Maya was looking through the recipe box again. She noticed that the Sunday Lemon Cake card felt thick. She looked closely. There were two cards stuck together! Carefully, she peeled them apart. On the back of the second card, in tiny letters, Grandma had written a note.
+P: "Secret: Add one spoonful of honey and a pinch of cardamom. And always bake it with someone you love." Maya ran to show her mom. Her mom read it twice. Then she laughed and cried at the same time. "Cardamom! Of course! I remember the smell now!"
+P: That Sunday, they made the cake again. They added the honey and the cardamom. Maya stirred, and Mom poured. They sang Grandma's favorite song while it baked. When they took it out of the oven, the whole kitchen smelled like Sunday afternoons from long ago.
+P: Mom took one bite and closed her eyes. "That's it," she whispered. "That's Grandma's cake." Maya took a bite too. It was sweet and bright and warm. It tasted like hugs. From then on, Maya and her mom baked Sunday Lemon Cake together every week. And every time, they set out an extra plate for Grandma.
+V: pass away=돌아가시다; cinnamon=계피; lump=덩어리, 목이 메는 느낌; recipe=요리법; handwriting=손글씨; grate=강판에 갈다; peel=껍질, 벗기다; squeeze=짜다; frown=얼굴을 찌푸리다; pinch=한 꼬집; cardamom=카다멈(향신료); stirred=저었다
+Q: c | What did Maya find on a high shelf? | an old photo album | *a wooden recipe box | a music box
+Q: c | Why did Mom frown after tasting the first cake? | It was burned. | *It was good but not like Grandma's cake. | It was too salty.
+Q: c | Where was the secret written? | inside the oven | *on the back of a second card stuck to the first | in a letter in the mail
+Q: c | What did they add to make it taste like Grandma's? | chocolate and milk | *honey and cardamom | salt and pepper
+Q: v | 'recipe'의 뜻은? | *요리법 | 식당 | 영수증
+Q: v | 'squeeze'의 뜻은? | 자르다 | *짜다 | 굽다
+Q: v | 'stirred'의 뜻은? | 썰었다 | *저었다 | 부었다
+T: 할머니가 적은 '사랑하는 사람과 함께 구워라'는 말은 어떤 뜻일까요? || 우리 가족에게 특별한 음식이 있나요?

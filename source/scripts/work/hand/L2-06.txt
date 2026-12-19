@@ -1,0 +1,94 @@
+=== The Blimp | rocket | fiction
+S: 아이들이 하늘에 떠 있는 커다란 비행선을 봐요. 비행선이 학교 운동장에 내려앉고 아이들이 타 보게 돼요.
+F: 끝소리 묶음 mp, nd, st : blimp, land, past, jump, bump
+P: Jen and Brent are on the swings. Then Brent spots a big thing in the sky.
+P: "It is a blimp!" yells Jen. The blimp is long and plump. It drifts past the pond.
+P: The blimp drifts past the shops. It drifts past the bank. It drifts to the school!
+P: The blimp lands on the grass with a soft bump. The kids rush to it.
+P: A man jumps from the blimp. "Who wants a lift?" 
+P: Jen and Brent get in. The blimp lifts up. The kids can see the pond, the shops and the school. It is all so small!
+P: The blimp lands. Jen and Brent jump and clap. "It is the best day!"
+V: swing=그네; sky=하늘; blimp=비행선; plump=통통한; drift=떠다니다; bank=은행; land=내려앉다; bump=쿵; lift=태워 줌, 들어 올리다; small=작은
+Q: c | Where were Jen and Brent first? | in class | *on the swings | at the bank
+Q: c | Where did the blimp land? | on the pond | *on the school grass | on the shops
+Q: c | What did things look like from the blimp? | big | *small | wet
+Q: v | 'drift'의 뜻은? | *떠다니다 | 떨어지다 | 달리다
+Q: v | 'sky'의 뜻은? | 땅 | *하늘 | 바다
+Q: v | 'land'의 뜻은? | 날아가다 | 사라지다 | *내려앉다
+T: 하늘에서 내려다본 마을은 어땠을까요? || 하늘을 날 수 있다면 어디를 보고 싶나요?
+
+=== Slippers for a Giant | house | fiction
+S: 글렌다는 신발 가게에서 일해요. 발이 아주 큰 거인 손님에게 맞는 신발을 만들어 줘요.
+F: gl, sl, fl : Glenda, glass, slip, flat, flop
+P: Glenda has a shop. It has slippers and flip-flops. 
+P: Thud! Thud! A big man steps in. He is a giant! His feet are as long as a bench.
+P: "I want slippers," he tells Glenda. Glenda checks her shelf. Flip-flops? Too small! 
+P: Slippers? Too small! The giant is glum. "I can not get slippers."
+P: Glenda thinks. She gets a big blanket and a long string. Snip, snip! Stitch, stitch!
+P: She makes two big, soft slippers. The giant slips them on. They fit!
+P: The giant is glad. "Thank you!" He claps. Clap! The glass in the shop shakes. Glenda grins.
+V: slipper=슬리퍼; flip-flop=조리 슬리퍼; giant=거인; feet=발 (foot의 복수); shelf=선반; glum=시무룩한; blanket=담요; string=실, 끈; stitch=바느질하다; glass=유리
+Q: c | Who came into the shop? | a king | *a giant | a kid
+Q: c | Why couldn't the giant get slippers? | They were too big. | *They were too small. | They were red.
+Q: c | What did Glenda use to make slippers? | glass | *a blanket and string | flip-flops
+Q: v | 'glum'의 뜻은? | *시무룩한 | 기쁜 | 화난
+Q: v | 'stitch'의 뜻은? | 자르다 | *바느질하다 | 그리다
+Q: v | 'giant'의 뜻은? | 왕 | 요정 | *거인
+T: 글렌다는 문제를 어떻게 해결했나요? || 친구에게 꼭 맞는 선물을 만들어 준 적이 있나요?
+
+=== Brush, Brush, Brush | house | fiction
+S: 브래드는 이 닦기를 귀찮아해요. 치과에 다녀온 뒤로 매일 열심히 이를 닦아요.
+F: br, sh : brush, Brad, teeth, fresh, shine
+P: Brad has a brush. It is a red brush. But Brad will not brush his teeth.
+P: "Brush, Brad!" says Mom. Brad grumbles. "I will brush them next week."
+P: Brad munches lots of candy. Crunch! Ow! Brad has a bad tooth.
+P: Mom takes Brad to the dentist. Dr. Trent checks his teeth. "You must brush, Brad," she says.
+P: Dr. Trent fixes the tooth. Then she hands Brad a fresh brush and a plan.
+P: Brad brushes at dawn. Brad brushes at dusk. Brush, brush, brush!
+P: Brad's teeth shine. Brad grins a big grin. "Brushing is not a bad thing!"
+V: brush=칫솔, 닦다; teeth=이 (tooth의 복수); grumble=투덜거리다; candy=사탕; tooth=이; dentist=치과 의사; fix=고치다; fresh=새, 깨끗한; dawn=새벽; shine=빛나다
+Q: c | Why did Brad get a bad tooth? | He fell. | *He ate lots of candy and did not brush. | He bit a rock.
+Q: c | Who is Dr. Trent? | a vet | *a dentist | a chef
+Q: c | When does Brad brush at the end? | once a week | *at dawn and at dusk | never
+Q: v | 'dentist'의 뜻은? | *치과 의사 | 요리사 | 선생님
+Q: v | 'grumble'의 뜻은? | 노래하다 | *투덜거리다 | 웃다
+Q: v | 'shine'의 뜻은? | 아프다 | 부러지다 | *빛나다
+T: 브래드의 생각은 왜 바뀌었나요? || 내가 매일 지키는 건강한 습관은 무엇인가요?
+
+=== Whisper and Shout | bird | fiction
+S: 휘트니는 목소리가 너무 작고 친구 체트는 너무 커요. 학교 연극에서 둘이 함께 역할을 맡아 멋지게 해내요.
+F: wh, sh, ch : whisper, shout, Whitney, Chet, which
+P: Whitney is shy. She can only whisper. Chet is not shy. He can only shout!
+P: The class has a play. It is about a ship and a whale. 
+P: "Which kid will be the whale?" asks Miss Finch. Chet shouts, "Me!" 
+P: Whitney whispers, "Can I be the ship?" Miss Finch grins. "Yes!"
+P: At the play, Chet the whale shouts, "SPLASH!" The kids jump. 
+P: Whitney the ship whispers, "Shh, whale. Rest." The whale stops and naps. The kids giggle.
+P: The moms and dads clap and clap. Whitney and Chet bow. A whisper and a shout make the best play!
+V: shy=수줍은; whisper=속삭이다; shout=소리치다; class=반; play=연극; whale=고래; which=어느; giggle=킥킥 웃다; clap=손뼉 치다; bow=인사하다
+Q: c | What can Whitney do? | only shout | *only whisper | sing
+Q: c | Which part did Chet play? | the ship | *the whale | the fish
+Q: c | What did the moms and dads do? | left | *clapped | slept
+Q: v | 'whisper'의 뜻은? | *속삭이다 | 소리치다 | 노래하다
+Q: v | 'shy'의 뜻은? | 시끄러운 | *수줍은 | 화난
+Q: v | 'bow'의 뜻은? | 달리다 | 앉다 | *인사하다
+T: 휘트니와 체트는 서로 다른데 어떻게 잘 어울렸나요? || 나와 성격이 다른 친구와 함께한 일이 있나요?
+
+=== Plant a Plum Tree | tree | nonfiction
+S: 자두나무를 심는 방법을 차례대로 알려 줘요. 구덩이를 파고 묘목을 심고 물을 주며 기다려요.
+F: pl, gr, st : plant, plum, grow, step, stem
+P: Do you want plums? You can plant a plum tree! 
+P: Step 1. Get a plum tree. It is small. It has a thin stem and six green leaves.
+P: Step 2. Dig a pit. It must be as deep as your hand is long.
+P: Step 3. Set the tree in the pit. Fill the pit back up. Press the dirt flat with your hands.
+P: Step 4. Drip lots of water on it. Plants must drink!
+P: Step 5. Wait. The sun shines. The rain drips. The tree grows and grows.
+P: In spring, pink blossoms pop up. Then green plums grow. Then the plums get plump and red. Pick and munch!
+V: plant=심다, 식물; plum=자두; step=단계; stem=줄기; leaves=잎들; deep=깊은; press=누르다; dirt=흙; grow=자라다; blossom=꽃
+Q: c | What do you do in Step 2? | Get a tree. | *Dig a pit. | Wait.
+Q: c | Why must you drip water on the tree? | to wash it | *Plants must drink. | to cool the sun
+Q: c | What comes before the plums? | leaves fall | *pink blossoms | snow
+Q: v | 'dirt'의 뜻은? | *흙 | 물 | 돌
+Q: v | 'grow'의 뜻은? | 줄어들다 | *자라다 | 쉬다
+Q: v | 'blossom'의 뜻은? | 열매 | 뿌리 | *꽃
+T: 나무를 심는 순서를 다시 말해 보세요. || 내가 심고 싶은 나무는 무엇인가요?

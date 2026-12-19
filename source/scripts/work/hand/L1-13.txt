@@ -1,0 +1,89 @@
+=== Mags the Cat Can Nap | cat | fiction
+S: 고양이 맥스는 어디에서나 잠을 자요. 가방, 모자, 냄비 속에서 자다가 가족을 놀라게 해요.
+F: 단모음 a : Mags, nap, bag, hat, pan
+P: Mags is a cat. Mags can nap and nap.
+P: Mags naps in a bag. Dad grabs the bag.
+P: Mags naps in a hat. Pam sets the hat on.
+P: Mags naps in a pan. Mom gets the pan. "Mags!"
+P: Mom, Dad and Pam get a mat. "Nap on the mat, Mags."
+P: Mags sniffs the mat. Mags naps in Dad's lap. Ha!
+V: nap=낮잠 자다; bag=가방; grab=집다; hat=모자; pan=냄비; mat=매트; sniff=킁킁 냄새 맡다; lap=무릎
+Q: c | Where did Mags nap first? | in a hat | *in a bag | in a pan
+Q: c | What did the family get for Mags? | a box | *a mat | a bed
+Q: c | Where did Mags nap at the end? | on the mat | in the pan | *in Dad's lap
+Q: v | 'lap'의 뜻은? | *무릎 | 모자 | 매트
+Q: v | 'grab'의 뜻은? | 버리다 | *집다 | 자르다
+Q: v | 'pan'의 뜻은? | 가방 | 모자 | *냄비
+T: 맥스가 매트에서 자지 않은 이유는 무엇일까요? || 우리 집 동물이나 나는 어디에서 잠자는 것을 좋아하나요?
+
+=== Ted Can Not Get Wet | rain | fiction
+S: 테드는 새 신발이 젖을까 봐 걱정해요. 웅덩이를 피하다 결국 첨벙 빠지지만 그래도 즐거워해요.
+F: 단모음 e : Ted, wet, step, red, best
+P: Ted has red boots. The boots are new. Ted can not get wet!
+P: Drip, drop. Ted steps on a rock.
+P: Ted steps on a log. Ted steps on a plank.
+P: Ted sees a big puddle. Ted can not step on it.
+P: Ted jumps. Splash!
+P: Ted is not upset. Ted stomps and stomps. "Wet is the best!"
+V: boots=장화; wet=젖은; drip=똑똑; step=밟다; log=통나무; plank=널빤지; puddle=물웅덩이; stomp=쿵쿵 밟다
+Q: c | What color are Ted's boots? | black | *red | tan
+Q: c | What did Ted step on first? | a log | *a rock | a plank
+Q: c | How does Ted feel at the end? | upset | sad | *happy
+Q: v | 'puddle'의 뜻은? | *물웅덩이 | 바위 | 장화
+Q: v | 'plank'의 뜻은? | 통나무 | *널빤지 | 돌
+Q: v | 'stomp'의 뜻은? | 날다 | 앉다 | *쿵쿵 밟다
+T: 테드의 마음은 어떻게 바뀌었나요? || 비 오는 날 나는 무엇을 하고 싶나요?
+
+=== The Big Dig | farm | fiction
+S: 짐과 킴은 정원에 씨를 심으려고 땅을 파요. 몇 주 뒤에 싹이 트고 열매가 열려요.
+F: 단모음 i : dig, big, pit, Jim, Kim
+P: Jim and Kim dig.
+P: Jim digs six pits. Kim sets a pip in a pit.
+P: Jim and Kim fill the pits. Pat, pat, pat.
+P: Kim gets a can. Kim drips and drips on the pits.
+P: The sun is up and up. Six stems!
+P: The stems have lots of red plums! Jim and Kim pick and pick.
+V: dig=파다; pit=구덩이; pip=씨; fill=채우다; pat=토닥이다; drip=물을 똑똑 주다; stem=줄기; pick=따다
+Q: c | How many pits did Jim dig? | ten | *six | two
+Q: c | What did Kim put in the pits? | bugs | *pips | rocks
+Q: c | What grew at the end? | buns | *plums | eggs
+Q: v | 'pip'의 뜻은? | *씨 | 줄기 | 열매
+Q: v | 'pick'의 뜻은? | 심다 | *따다 | 파다
+Q: v | 'stem'의 뜻은? | 뿌리 | 씨 | *줄기
+T: 씨앗이 자라려면 무엇이 필요할까요? || 식물을 키워 본 적이 있나요?
+
+=== The Fox Has a Plan | fox | fiction
+S: 여우는 높은 나무의 자두를 먹고 싶어요. 친구들과 차례로 올라서서 자두를 따 함께 나눠 먹어요.
+F: 단모음 o, a : fox, plan, top, hop, plum
+P: Fox wants a plum. The plums are on top of a big stem.
+P: Fox hops. Fox can not get a plum. Fox has a plan!
+P: Hog sits. Fox gets on Hog.
+P: Dog sits on Hog. Not yet!
+P: Cat sits on Dog. Fox gets lots of plums!
+P: Wobble! Flop! Fox, Cat, Dog and Hog flop. Plums for all!
+V: plum=자두; top=꼭대기; hop=깡충 뛰다; plan=계획; hog=돼지; yet=아직; wobble=흔들흔들; flop=털썩 넘어지다
+Q: c | What does Fox want? | a bun | *a plum | an egg
+Q: c | Who was at the bottom? | Cat | Dog | *Hog
+Q: c | What happened at the end? | Fox fell alone. | *They all fell and shared plums. | Hog ate all the plums.
+Q: v | 'plan'의 뜻은? | *계획 | 자두 | 나무
+Q: v | 'wobble'의 뜻은? | 뛰다 | *흔들흔들 | 쉬다
+Q: v | 'yet'의 뜻은? | 벌써 | 다시 | *아직
+T: 여우의 계획은 왜 성공했나요? || 친구들과 힘을 합쳐 해낸 일을 말해 보세요.
+
+=== Russ Has a Cut | ball | fiction
+S: 러스는 넘어져서 무릎이 까져요. 엄마가 상처를 씻고 반창고를 붙여 주고 러스는 다시 놀아요.
+F: 단모음 u : Russ, cut, bump, tub, hug
+P: Russ runs. Bump! Russ has a cut.
+P: Russ sobs. The cut is on his leg.
+P: Mom runs. Mom gets Russ up. "Let us fix it."
+P: Mom sets the leg in the tub. Mom dabs the cut. It stings a bit.
+P: Mom gets a pad and a strip.
+P: Russ is not sad. Mom hugs Russ. "Run, Russ. Not fast!"
+V: cut=베인 상처; bump=쿵; sob=흐느끼다; leg=다리; dab=톡톡 두드리다; sting=따갑다; strip=반창고, 띠; hug=안아 주다
+Q: c | Where is the cut? | on his hand | *on his leg | on his lip
+Q: c | What did Mom put on the cut? | a hat | *a pad and a strip | jam
+Q: c | What does Mom tell Russ at the end? | Do not run. | *Run, but not fast. | Run fast.
+Q: v | 'sob'의 뜻은? | *흐느끼다 | 웃다 | 뛰다
+Q: v | 'sting'의 뜻은? | 시원하다 | *따갑다 | 간지럽다
+Q: v | 'cut'의 뜻은? | 혹 | 멍 | *베인 상처
+T: 다쳤을 때 엄마는 어떤 순서로 도와주었나요? || 다쳤을 때 나를 도와준 사람이 있나요?

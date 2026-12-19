@@ -1,0 +1,75 @@
+=== The Fish Shop | fish | fiction
+S: 샤드는 생선 가게를 열어요. 손님이 없어 실망하지만 조개껍데기를 나눠 주자 아이들이 몰려와요.
+F: sh : shop, fish, shell, ship, wish
+P: Shad has a shop. It is a fish shop on a ship dock.
+P: Shad has fish in a dish. Shad has fresh fish in a box. 
+P: Shad waits and waits. No kids stop at the shop. Shad is sad.
+P: Shad has a wish. "I wish kids will stop at my shop."
+P: Shad gets a bag of shells. Shad sets the shells on a shelf. "Shells for kids!"
+P: Kids rush to the shop. Shush! Lots of kids! Shad has a fish dish for them, too.
+P: The kids get shells. The moms and dads get fish. Shad is glad. His wish is a hit!
+V: shop=가게; fish=생선, 물고기; dish=접시; fresh=신선한; wish=소원, 바라다; shell=조개껍데기; shelf=선반; rush=서둘러 가다; ship=배; dock=부두
+Q: c | What does Shad sell? | hats | *fish | shells
+Q: c | Why was Shad sad? | The fish was bad. | *No kids stopped at the shop. | He lost his ship.
+Q: c | What brought the kids to the shop? | a big ship | *shells | a song
+Q: v | 'shelf'의 뜻은? | *선반 | 접시 | 가게
+Q: v | 'fresh'의 뜻은? | 오래된 | *신선한 | 큰
+Q: v | 'rush'의 뜻은? | 천천히 걷다 | 멈추다 | *서둘러 가다
+T: 샤드의 아이디어는 왜 효과가 있었을까요? || 내가 가게를 연다면 손님을 어떻게 모을까요?
+
+=== Chip and the Chick | farm | fiction
+S: 강아지 칩은 작은 병아리를 쫓아다녀요. 병아리가 울타리 밖으로 나가자 칩이 다시 데려와 친구가 돼요.
+F: ch : Chip, chick, chase, much, lunch
+P: Chip is a pup. Chip has a lot of pep. Chip likes to chase.
+P: Chip spots a chick. The chick is not big. Chip runs to the chick. Chip wants to chat.
+P: The chick is in a rush. The chick runs past the bench. The chick runs past the chest of junk.
+P: The chick runs to the ditch. It is a big ditch. The chick can not get up.
+P: Chip runs to the ditch. Chip lets the chick sit on his back. Chip lifts the chick up.
+P: The chick pecks Chip on the chin. It is a thank-you peck.
+P: Chip and the chick sit on the bench and have lunch. Munch, munch. It is a fun match.
+V: chase=쫓다; chick=병아리; chat=수다 떨다; bench=벤치; ditch=도랑; chin=턱; lunch=점심; munch=우적우적 먹다; match=짝, 잘 어울리는 사이; pep=활기
+Q: c | Who is Chip? | a chick | *a pup | a cat
+Q: c | Where did the chick get stuck? | in a bench | *in a ditch | in a chimney
+Q: c | What did the chick do to say thank you? | sang | *pecked Chip's chin | ran off
+Q: v | 'ditch'의 뜻은? | *도랑 | 벤치 | 굴뚝
+Q: v | 'chase'의 뜻은? | 먹다 | *쫓다 | 숨다
+Q: v | 'chin'의 뜻은? | 코 | 손 | *턱
+T: 병아리는 처음에 칩을 왜 피했을까요? || 처음엔 어색했지만 친해진 친구가 있나요?
+
+=== Thad and the Thick Fog | boat | fiction
+S: 새드와 아빠가 배를 타는데 짙은 안개가 껴요. 아빠의 생각대로 종을 울려 안전하게 돌아와요.
+F: th : Thad, thick, think, path, bath
+P: Thad and his dad sit in a raft on the pond. It is fun. 
+P: Then the fog gets thick. Thad can not see the dock. Thad can not see the path.
+P: "I think we are lost," said Thad. Thad is not glad.
+P: Dad thinks. "Thad, get the bell. Ring it!" 
+P: Thad rings the bell. Ding, ding! Then a bell rings back. Ding, ding! It is Mom on the dock!
+P: Thad and Dad row to the bell. Thump! The raft hits the dock.
+P: Mom hugs Thad. "Thank you, Mom!" Thad gets a hot bath and a big thick quilt.
+V: thick=짙은, 두꺼운; fog=안개; dock=부두; path=길; think=생각하다; bell=종; ring=울리다; row=노를 젓다; thank=고마워하다; bath=목욕
+Q: c | Where were Thad and Dad? | in a van | *in a raft on the pond | on a hill
+Q: c | What did Dad tell Thad to do? | swim | *ring the bell | yell
+Q: c | Who rang a bell back? | a man | *Mom | a dog
+Q: v | 'thick'의 뜻은? | *짙은 | 맑은 | 차가운
+Q: v | 'path'의 뜻은? | 배 | *길 | 종
+Q: v | 'row'의 뜻은? | 날다 | 걷다 | *노를 젓다
+T: 아빠는 왜 종을 울리자고 했을까요? || 길을 잃었을 때 도움을 청하는 방법에는 무엇이 있을까요?
+
+=== When, Whale? | fish | fiction
+S: 휘트는 고래를 보러 배를 타요. 오래 기다려도 고래가 안 보이다가, 포기하려는 순간 고래가 물을 뿜어요.
+F: wh : whale, when, which, whip, white
+P: Whit is on a big ship. Whit wants to spot a whale.
+P: "When will I see a whale?" Whit asks. "Which way is it?"
+P: The wind whips. The ship rocks. Whit sees fish. Whit sees gulls. No whale.
+P: Whit sits on a step. Whit is sad. "I will not see a whale."
+P: Then, whoosh! A big gush of mist shoots up. 
+P: A big black and white whale swims past the ship! It flaps its tail. Splash!
+P: Whit jumps up. "A whale! A whale!" Whit will tell his pals when he gets back.
+V: whale=고래; when=언제; which=어느; whip=세차게 불다; gull=갈매기; whoosh=휙, 쉭; gush=분출; mist=물보라; white=흰; tail=꼬리
+Q: c | What does Whit want to see? | a fish | *a whale | a gull
+Q: c | What did Whit see first? | a whale | *fish and gulls | a ship
+Q: c | What color is the whale? | blue | gray | *black and white
+Q: v | 'whale'의 뜻은? | *고래 | 상어 | 배
+Q: v | 'which'의 뜻은? | 언제 | *어느 | 왜
+Q: v | 'mist'의 뜻은? | 바위 | 꼬리 | *물보라
+T: 휘트가 포기하려 했을 때 어떤 일이 생겼나요? || 오래 기다려서 본 것이 있나요?

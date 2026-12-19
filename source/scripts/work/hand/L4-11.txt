@@ -1,0 +1,104 @@
+=== The Pickle Contest | cake | fiction
+S: 할아버지의 피클 대회 우승을 위해 손녀가 함께 피클을 만들어요. 상은 못 받지만 할아버지와의 시간이 소중했어요.
+F: -le : pickle, purple, little, table, sample, tickle
+P: Every summer, the county fair has a pickle contest. Grandpa Earl has entered it for thirty years. He has never won. "This is my year," he says to his granddaughter, Ella. "And you will be my helper."
+P: Grandpa and Ella pick cucumbers from the garden. They are long, green and bumpy. They wash them in a big tub. Ella gets water all over her shirt. Grandpa laughs. "That is the first step," he says.
+P: Next, they make the brine. That is the salty, sour water that turns cucumbers into pickles. Grandpa adds vinegar, salt, garlic and dill. Then he adds a secret ingredient. "A little beet juice," he whispers. "It makes them purple!"
+P: They pack the cucumbers into glass jars. They pour the purple brine over them. Then they put the jars in the cool, dark cellar. "Now we wait," says Grandpa. "Good pickles take time."
+P: Ella waits for two whole weeks. Every day, she checks the jars. Slowly, the cucumbers turn purple. At last, Grandpa opens one jar. He takes out a pickle and gives Ella a sample. Crunch! It is sour and salty and a little sweet. "It tickles my tongue!" says Ella.
+P: On the day of the fair, they put their jar on the long table with the other pickles. There are green ones, yellow ones and spicy red ones. Theirs is the only purple jar. The judges taste each pickle carefully.
+P: When the judges call the winners, Grandpa Earl's name is not called. He gets a little ribbon that says "Most Creative." He sighs. "Maybe next year," he says. But Ella is not sad at all. She hugs him tight.
+P: "Grandpa, I had the best summer," Ella says. "Can we make pickles again next year?" Grandpa's face lights up. "That is better than any prize," he says. On the way home, they eat purple pickles and plan next year's secret ingredient.
+V: county fair=지역 축제; contest=대회; enter=참가하다; cucumber=오이; bumpy=울퉁불퉁한; brine=소금물; vinegar=식초; ingredient=재료; cellar=지하 저장고; sample=맛보기; tickle=간지럽히다; creative=창의적인
+Q: c | How long has Grandpa entered the contest? | ten years | twenty years | *thirty years
+Q: c | What made the pickles purple? | grape juice | *beet juice | purple paint
+Q: c | How long did they wait for the pickles? | two days | *two weeks | two months
+Q: c | What ribbon did Grandpa get? | First Place | *Most Creative | Best Taste
+Q: v | 'ingredient'의 뜻은? | *재료 | 병 | 상
+Q: v | 'sample'의 뜻은? | 큰 그릇 | *맛보기 | 대회
+Q: v | 'creative'의 뜻은? | 평범한 | *창의적인 | 맛있는
+T: 엘라는 왜 상을 못 받았는데도 슬프지 않았나요? || 가족과 함께 무언가를 만들어 본 기억이 있나요?
+
+=== Carter's Smart Cart | robot | fiction
+S: 카터는 할머니의 무거운 장바구니를 위해 스스로 따라오는 카트를 발명해요. 여러 번 실패 끝에 성공해요.
+F: 복습 (ar, er, or) : Carter, cart, smart, market, never, store
+P: Carter's grandma goes to the market every Monday. She is strong, but her bags are heavy. When she walks home, she has to stop and rest many times. Carter wants to help her.
+P: Carter loves to invent things. His room is full of wires, wheels and old toys. "I will make Grandma a smart cart," he says. "A cart that follows her all by itself!" He starts to draw a plan.
+P: Carter uses an old wagon for the body. He adds four wheels and a small motor. He puts a sensor on the front. The sensor will see Grandma and follow her. He tests it in the yard. The cart rolls forward... and crashes into the fence!
+P: Carter does not give up. He moves the sensor higher. He tries again. This time, the cart follows the dog instead of Carter! The dog runs in circles, and the cart chases it. Carter laughs. "Back to work!"
+P: Carter gives Grandma a special red scarf. He changes the sensor so it only follows the color red. He tests it one more time. He wears the scarf and walks around the yard. The cart follows him perfectly. It stops when he stops. It turns when he turns.
+P: On Monday, Carter shows Grandma the smart cart. "Wear this scarf," he says, "and the cart will carry your bags." Grandma ties on the scarf. She walks toward the store. The cart rolls along behind her like a puppy.
+P: At the market, people stare. "What is that?" they ask. "It is my grandson's invention," Grandma says proudly. She fills the cart with apples, bread, milk and flowers. Then she walks home without stopping once.
+P: "Carter, this is wonderful," Grandma says. "I have never had such an easy walk home." Carter smiles. "Next, I will make it carry you, too!" Grandma laughs. "Let's not go that far," she says. But she wears her red scarf every Monday.
+V: market=시장; heavy=무거운; invent=발명하다; wire=전선; wagon=수레; motor=모터; sensor=감지기; test=시험하다; crash=충돌하다; perfectly=완벽하게; stare=빤히 보다; invention=발명품
+Q: c | What day does Grandma go to the market? | Sunday | *Monday | Friday
+Q: c | What did the cart follow by mistake? | a car | *the dog | a cat
+Q: c | What color does the sensor follow? | blue | *red | green
+Q: c | What did Grandma buy at the market? | shoes and hats | *apples, bread, milk and flowers | only milk
+Q: v | 'invent'의 뜻은? | 고치다 | *발명하다 | 사다
+Q: v | 'sensor'의 뜻은? | 바퀴 | *감지기 | 모터
+Q: v | 'crash'의 뜻은? | *충돌하다 | 멈추다 | 돌다
+T: 카터는 실패할 때마다 어떻게 했나요? || 가족을 위해 발명하고 싶은 것이 있나요?
+
+=== The Thirsty Bird | bird | fiction
+S: 목마른 까마귀는 물병 바닥에 남은 물을 마시고 싶어요. 돌을 넣어 물 높이를 올리는 지혜로 문제를 해결해요.
+F: er/ir/ur : thirsty, bird, first, turn, water, further
+P: It is the hottest day of summer. There has been no rain for weeks. The ponds are dry. The puddles are gone. A black bird named Birdie has been flying all morning. She is very, very thirsty.
+P: At last, Birdie sees a tall glass jar in a garden. She flies down. There is water inside! But the jar is tall and thin. The water is only at the very bottom. Birdie pushes her beak in. She cannot reach it.
+P: Birdie tries to tip the jar over. She pushes with all her might. But the jar is too heavy. It does not move. Birdie sits on the edge and sighs. "I am so thirsty," she says. "What can I do?"
+P: Birdie looks around the garden. She sees flowers, a bench and a path made of small pebbles. She looks at the pebbles. She looks at the jar. She tilts her head. An idea is forming.
+P: Birdie picks up a pebble in her beak. She drops it into the jar. Plunk! The water moves up just a tiny bit. Birdie drops in another pebble. Plunk! The water moves up a bit further.
+P: Birdie flies back and forth, back and forth. Plunk! Plunk! Plunk! It is hard work in the hot sun. Her wings ache. But each time she drops a pebble, the water rises a little higher.
+P: After dropping fifty pebbles, the water is almost at the top! Birdie dips her beak in. She drinks and drinks. The water is cool and fresh. "Ahh," she says. "That was worth all the work."
+P: A girl watching from the window saw everything. She tells her teacher the next day. "That bird was so smart!" she says. Her teacher smiles. "There is an old story about a bird just like that," she says. "It teaches us that little by little, we can solve big problems."
+V: thirsty=목마른; puddle=웅덩이; jar=병, 단지; beak=부리; tip over=넘어뜨리다; might=힘; edge=가장자리; pebble=조약돌; tilt=기울이다; further=더 멀리; ache=아프다; solve=해결하다
+Q: c | Why was Birdie thirsty? | She ate salty food. | *There had been no rain for weeks. | She was sick.
+Q: c | Why couldn't Birdie reach the water? | It was frozen. | *The jar was tall and the water was at the bottom. | The jar had a lid.
+Q: c | What did Birdie drop into the jar? | leaves | *pebbles | seeds
+Q: c | How many pebbles did Birdie drop? | ten | twenty | *fifty
+Q: v | 'thirsty'의 뜻은? | 배고픈 | *목마른 | 졸린
+Q: v | 'pebble'의 뜻은? | *조약돌 | 나뭇잎 | 씨앗
+Q: v | 'solve'의 뜻은? | 만들다 | *해결하다 | 잊다
+T: 새의 방법은 왜 효과가 있었을까요? || '조금씩 하면 큰 문제도 해결할 수 있다'는 말에 대해 어떻게 생각하나요?
+
+=== The Clown Fish House | fish | nonfiction
+S: 흰동가리와 말미잘이 서로 도우며 사는 공생 관계를 알려 주는 글이에요.
+F: ou/ow : clownfish, house, around, out, how, found
+P: Have you ever seen a little orange fish with white stripes? That is a clownfish. Clownfish are found in warm oceans, near coral reefs. They are famous for their very special house.
+P: A clownfish lives inside a sea anemone. A sea anemone looks like a plant or a flower. But it is really an animal! It has lots of long, wavy arms called tentacles. It sticks to a rock and does not move around much.
+P: The tentacles of a sea anemone can sting. Each one has tiny poison darts. If a small fish swims into the tentacles, the anemone stings it and eats it. Most fish stay far away.
+P: So how can a clownfish live there? A clownfish is covered in a special slime, or mucus. This slime protects it. The anemone cannot sting the clownfish. So the clownfish can hide safely among the tentacles.
+P: The anemone keeps the clownfish safe from bigger fish. When a hungry fish comes close, the clownfish swims down into its anemone house. The big fish does not want to get stung, so it goes away.
+P: But the clownfish helps the anemone too! It cleans the anemone by eating little bits of food and dirt on its tentacles. It chases away fish that want to eat the anemone. And when it swims around, it moves the water and brings fresh water to the anemone.
+P: When two animals help each other like this, it is called a partnership. The clownfish gets a safe house. The anemone gets cleaned and protected. They both win!
+P: A clownfish almost never leaves its anemone. It stays close to home its whole life. So if you see a clownfish on a dive one day, look closely. You will probably find its anemone house right nearby.
+V: stripe=줄무늬; ocean=바다; coral reef=산호초; famous=유명한; sea anemone=말미잘; tentacle=촉수; sting=쏘다; poison=독; slime=점액; protect=보호하다; partnership=협력 관계; nearby=근처에
+Q: c | What color is a clownfish? | blue with yellow stripes | *orange with white stripes | all black
+Q: c | What is a sea anemone? | a plant | *an animal | a rock
+Q: c | Why can't the anemone sting the clownfish? | The clownfish is too fast. | *The clownfish has special slime. | The anemone likes it.
+Q: c | How does the clownfish help the anemone? | It gives it a home. | *It cleans it and chases away fish. | It brings it shells.
+Q: v | 'sting'의 뜻은? | 먹다 | *쏘다 | 숨다
+Q: v | 'protect'의 뜻은? | *보호하다 | 공격하다 | 버리다
+Q: v | 'nearby'의 뜻은? | 멀리 | *근처에 | 위에
+T: 흰동가리와 말미잘은 서로 무엇을 주고받나요? || 서로 돕는 관계를 주변에서 찾아보세요.
+
+=== Coil the Toy Snake | robot | fiction
+S: 장난감 뱀 코일은 장난감 상자에서 무섭다고 따돌림을 당해요. 주인이 잃어버린 반지를 찾아 주며 인기를 얻어요.
+F: oi/oy : Coil, toy, boy, voice, point, join
+P: In Joy's toy box, there are many toys. There is a doll, a teddy bear, a robot and a set of blocks. And at the very bottom, there is a long, green toy snake named Coil.
+P: Coil wants to join the other toys. But they are scared of him. "Snakes are creepy," says the doll in a squeaky voice. "Your eyes are too shiny," says the teddy bear. So Coil stays at the bottom of the box, all alone.
+P: One day, Joy comes home crying. "I lost my ring!" she says. "Grandma gave it to me. It is gold with a little red stone. I think it fell behind the bookcase." She tries to reach behind it. But the gap is too narrow.
+P: That night, the toys wake up. "We must help Joy find her ring," says the robot. The teddy bear tries to squeeze behind the bookcase. He is too fat. The doll tries. Her dress gets stuck. The blocks cannot move at all.
+P: Coil slides out of the box. "Let me try," he says. The other toys look at each other. Coil is long and thin and bendy. He slips easily into the narrow gap behind the bookcase.
+P: It is dark and dusty back there. Coil wiggles further and further. He finds a button, a pencil and an old coin. Then he sees something shiny. It is the gold ring with the red stone! Coil wraps his tail around it.
+P: Coil pulls the ring out and leaves it on Joy's pillow. In the morning, Joy wakes up and finds it. "My ring!" she cries with joy. She looks around. She sees Coil lying next to her pillow. She picks him up and hugs him.
+P: From that day on, Joy takes Coil everywhere. The other toys are sorry. "We judged you by how you look," says the doll. "You were the only one who could help." Coil smiles. Now he never sits at the bottom of the box alone.
+V: toy box=장난감 상자; creepy=오싹한; squeaky=끽끽거리는; alone=혼자; bookcase=책장; gap=틈; narrow=좁은; squeeze=비집고 들어가다; bendy=잘 구부러지는; dusty=먼지투성이의; wiggle=꿈틀거리다; judge=판단하다
+Q: c | Why didn't the other toys like Coil? | He was noisy. | *They thought snakes were creepy. | He was new.
+Q: c | Where did the ring fall? | under the bed | *behind the bookcase | in the toy box
+Q: c | Why could Coil reach the ring? | He was strong. | *He was long, thin and bendy. | He could fly.
+Q: c | Where did Coil leave the ring? | in the box | *on Joy's pillow | on the table
+Q: v | 'narrow'의 뜻은? | 넓은 | *좁은 | 높은
+Q: v | 'judge'의 뜻은? | *판단하다 | 돕다 | 찾다
+Q: v | 'dusty'의 뜻은? | 깨끗한 | *먼지투성이의 | 축축한
+T: 장난감들은 무엇을 깨달았나요? || 겉모습만 보고 판단했다가 생각이 바뀐 적이 있나요?

@@ -1,0 +1,71 @@
+=== Bud Has a Bad Day | sun | fiction
+S: 버드는 일이 잘 안 풀리는 날을 보내요. 할머니의 포옹으로 기분이 나아져요.
+F: 단모음 a, u : bad, Bud, bump, mud, hug
+P: Bud has a bad day. Bud bumps his leg on the bed.
+P: Bud spills his milk. Bud gets mud on his pants.
+P: The bus is not at the stop.
+P: Bud has a test.
+P: Bud gets in. Gran is in the den. Gran hugs Bud.
+P: Bud sits with Gran. It is not a bad day. It is a fab day.
+V: bad=나쁜; bump=부딪치다; leg=다리; spill=쏟다; mud=진흙; pants=바지; test=시험; hug=안아 주다
+Q: c | What did Bud spill? | jam | *milk | mud
+Q: c | Who hugs Bud? | Mom | *Gran | Dad
+Q: c | How does Bud feel at the end? | sad | mad | *good
+Q: v | 'spill'의 뜻은? | *쏟다 | 마시다 | 사다
+Q: v | 'test'의 뜻은? | 버스 | *시험 | 숙제
+Q: v | 'pants'의 뜻은? | 모자 | 양말 | *바지
+T: 버드의 기분이 좋아진 이유는 무엇인가요? || 기분이 나쁠 때 나를 기분 좋게 해 주는 것은 무엇인가요?
+
+=== Pop Pop Pop | cake | fiction
+S: 아빠와 아이들이 팝콘을 만들어요. 뚜껑을 닫지 않아서 팝콘이 부엌 여기저기로 튀어요.
+F: 단모음 o : pop, pot, hot, top, lots
+P: Dad has a pot. Dad sets it on the hob. The pot is hot.
+P: Dot and Tom get corn. Plink!
+P: Pop! The corn pops and pops.
+P: Dad did not set the lid on top!
+P: Pop! It is on the cot. It is on the dog.
+P: Dot and Tom get lots and lots. Munch, munch! "It is a pop-pop snack!"
+V: pot=냄비; hob=가스레인지 위판; hot=뜨거운; corn=옥수수; pop=펑 튀다; lid=뚜껑; top=위; snack=간식
+Q: c | What did Dot and Tom put in the pot? | eggs | *corn | jam
+Q: c | Why did the corn pop out? | The pot fell. | *There was no lid. | The dog ran.
+Q: c | Where did the popcorn land? | only in the pot | *on the cot, the dog and Dad | in the sink
+Q: v | 'corn'의 뜻은? | *옥수수 | 콩 | 쌀
+Q: v | 'lid'의 뜻은? | 냄비 | *뚜껑 | 접시
+Q: v | 'hob'의 뜻은? | 침대 | 상자 | *가스레인지 위판
+T: 뚜껑을 덮지 않아서 어떤 일이 생겼나요? || 집에서 간식을 만들어 본 적이 있나요?
+
+=== Tad the Tadpole | frog | nonfiction
+S: 올챙이 태드가 자라서 개구리가 되는 과정을 따라가요. 알에서 올챙이, 다리가 생기고 꼬리가 사라져요.
+F: 단모음 a, e : Tad, egg, legs, swim, hop
+P: Tad is in an egg. The egg is in a pond.
+P: Pop! Tad is a tadpole. Tad has a tail. Tad can swim.
+P: Tad gets big. Tad gets two back legs. Kick, kick!
+P: Tad gets two front legs.
+P: The tail gets small. Tad can hop!
+P: Tad is a frog! Tad sits on a log in the sun. Hop, Tad, hop!
+V: egg=알; pond=연못; tadpole=올챙이; tail=꼬리; swim=헤엄치다; back=뒤의; front=앞의; frog=개구리
+Q: c | Where is the egg? | in a nest | *in a pond | on a log
+Q: c | Which legs come first? | *the back legs | the front legs | all at the same time
+Q: c | What is Tad at the end? | a fish | *a frog | a tadpole
+Q: v | 'tadpole'의 뜻은? | *올챙이 | 물고기 | 개구리
+Q: v | 'tail'의 뜻은? | 다리 | *꼬리 | 눈
+Q: v | 'front'의 뜻은? | 뒤의 | 작은 | *앞의
+T: 올챙이는 어떤 순서로 개구리가 되나요? || 자라면서 모습이 바뀌는 동물을 더 알고 있나요?
+
+=== The End of the Day | moon | fiction
+S: 하루가 끝나 가요. 메그는 가족과 함께 저녁을 먹고 목욕을 하고 달을 보며 잠들어요.
+F: 단모음 e, u, a : end, bed, sun, bath, hush
+P: The sun is red.
+P: Meg and Mom and Dad sit. Meg has a hot bun and an egg.
+P: Meg has a bath. Meg is snug in a big wrap.
+P: Meg gets in bed. Dad tells a tale.
+P: Meg can see the moon.
+P: Meg tells the moon, "Bye, moon!" Mom hugs Meg. "Hush, Meg." The end.
+V: end=끝; sun=해; bun=빵; egg=달걀; bath=목욕; snug=포근한; tale=이야기; moon=달
+Q: c | What did Meg eat? | a plum | *a bun and an egg | jam
+Q: c | Who tells a tale? | Mom | *Dad | Gran
+Q: c | What can Meg see from her bed? | the sun | *the moon | a cat
+Q: v | 'bath'의 뜻은? | 침대 | *목욕 | 이야기
+Q: v | 'moon'의 뜻은? | 해 | 별 | *달
+Q: v | 'end'의 뜻은? | *끝 | 시작 | 가운데
+T: 메그의 저녁 시간은 어떤 순서로 지나갔나요? || 잠들기 전에 나는 무엇을 하나요?

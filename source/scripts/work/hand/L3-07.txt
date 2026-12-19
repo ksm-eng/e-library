@@ -1,0 +1,119 @@
+=== The Night Light | moon | fiction
+S: 마일리는 어둠이 무서워 잠을 못 자요. 아빠와 별 모양 야간등을 만들며 두려움을 이겨요.
+F: igh/y : night, light, bright, fright, my, cry
+P: Every night, Miley is scared of the dark. "My room is too dark," she says. "I might see a monster."
+P: Dad sits by her bed. "There are no monsters," he says. But Miley still wants to cry.
+P: "Let's make a night light," says Dad. "A light that is just for you."
+P: They get a jar, some paper stars and a tiny lamp. Miley cuts out the stars. Dad helps her glue them on the jar.
+P: Dad puts the tiny lamp inside the jar. He turns it on. Stars glow on the walls and the ceiling!
+P: "Wow!" says Miley. "It looks like the night sky." The light is soft, not too bright.
+P: Miley lies down. She looks at the stars on the ceiling. She does not feel any fright now.
+P: "Good night, Dad," she says with a sigh. "Good night, my star girl," says Dad. Soon Miley is asleep.
+V: scared=무서워하는; dark=어두운; monster=괴물; cry=울다; jar=유리병; glue=풀로 붙이다; glow=빛나다; ceiling=천장; fright=두려움; sigh=한숨
+Q: c | What is Miley scared of? | dogs | *the dark | storms
+Q: c | What did they glue on the jar? | hearts | *paper stars | moons
+Q: c | What did the room look like with the light on? | the sea | *the night sky | a forest
+Q: v | 'ceiling'의 뜻은? | 바닥 | *천장 | 벽
+Q: v | 'glow'의 뜻은? | *빛나다 | 사라지다 | 떨어지다
+Q: v | 'fright'의 뜻은? | 기쁨 | *두려움 | 졸음
+T: 야간등은 어떻게 마일리를 도왔나요? || 무서울 때 무엇이 나를 편하게 해 주나요?
+
+=== Why Can't I Fly? | bird | fiction
+S: 아기 펭귄 타이는 하늘을 날고 싶어해요. 날 수는 없지만 바닷속을 날듯이 헤엄친다는 걸 알게 돼요.
+F: igh/y : fly, sky, high, try, why, might
+P: Ty is a little penguin. He looks up at the sky. Gulls fly high over his head. "Why can't I fly?" he asks.
+P: Ty flaps his wings. He jumps off a rock. Flop! He lands on his belly in the snow.
+P: He tries again. He runs fast and flaps hard. Flop! He lands in a pile of snow.
+P: Ty sits by the sea. He feels sad. A big penguin waddles over. It is his grandpa.
+P: "You cannot fly in the sky," says Grandpa. "But you might fly in a different place. Come with me."
+P: Grandpa dives into the sea. Ty follows. Under the water, Ty flaps his wings. Zoom! He shoots through the water.
+P: He twists and turns. He goes up and down. He is so fast! "I am flying!" says Ty.
+P: When they climb back on the ice, Ty grins. "Gulls fly in the sky," he says. "Penguins fly in the sea!"
+V: penguin=펭귄; gull=갈매기; flap=퍼덕이다; belly=배; pile=더미; waddle=뒤뚱뒤뚱 걷다; dive=잠수하다; shoot=휙 나아가다; twist=몸을 틀다; different=다른
+Q: c | What birds fly over Ty's head? | crows | *gulls | owls
+Q: c | Who takes Ty into the sea? | his mom | *his grandpa | a gull
+Q: c | Where can penguins "fly"? | in the sky | *in the sea | on the snow
+Q: v | 'dive'의 뜻은? | *잠수하다 | 날다 | 걷다
+Q: v | 'waddle'의 뜻은? | 날다 | *뒤뚱뒤뚱 걷다 | 헤엄치다
+Q: v | 'belly'의 뜻은? | 등 | 날개 | *배
+T: 타이는 자신만의 '나는 방법'을 어떻게 찾았나요? || 다른 사람과 달라도 잘하는 것이 있나요?
+
+=== The Fight Over the Light | house | fiction
+S: 쌍둥이 형제가 밤마다 불을 켤지 끌지로 다퉈요. 엄마의 아이디어로 둘 다 만족하는 방법을 찾아요.
+F: igh/y : light, fight, night, right, bright, tight
+P: Ryan and Kyle share a room. Every night, they have the same fight.
+P: "Turn off the light!" says Ryan. "I cannot sleep when it is bright." He pulls his blanket up tight.
+P: "Leave the light on!" says Kyle. "I want to read my book." He holds his book up high.
+P: Click. Ryan turns the light off. Click. Kyle turns it back on. Click, click, click!
+P: Mom comes in. "What is going on?" she asks. Both boys yell at the same time.
+P: Mom thinks. Then she smiles. She comes back with a small book light and a sleep mask.
+P: Kyle clips the book light onto his book. Ryan puts on the sleep mask. Mom turns off the big light.
+P: "You are right, Mom," says Ryan. "This is just right," says Kyle. And the room is quiet at last.
+V: share=함께 쓰다; fight=다툼; blanket=담요; tight=꽉; leave=그대로 두다; yell=소리치다; same=같은; mask=안대, 가면; clip=끼우다; quiet=조용한
+Q: c | Why does Kyle want the light on? | He is scared. | *He wants to read. | He wants to play.
+Q: c | What did Mom give Ryan? | a book | *a sleep mask | a lamp
+Q: c | What did Mom give Kyle? | *a book light | a blanket | a toy
+Q: v | 'quiet'의 뜻은? | *조용한 | 시끄러운 | 밝은
+Q: v | 'blanket'의 뜻은? | 베개 | *담요 | 침대
+Q: v | 'share'의 뜻은? | 팔다 | *함께 쓰다 | 빌리다
+T: 엄마는 어떻게 둘의 다툼을 해결했나요? || 형제나 친구와 다툼을 어떻게 해결하나요?
+
+=== The Shy Spider | bug | fiction
+S: 수줍음 많은 거미 사이는 친구들 앞에 나서지 못해요. 비 온 뒤 반짝이는 거미줄로 모두를 감동시켜요.
+F: igh/y : shy, spider, why, sigh, sight, bright
+P: Skye is a spider. She is very shy. When other bugs come by, she hides under a leaf.
+P: "Why do you hide?" asks Ladybug. "I am not good at anything," Skye says with a sigh.
+P: That night, Skye spins a web. She works in the moonlight. Her legs go round and round.
+P: In the morning, it rains. Then the sun comes out. The bugs see a bright sight in the tree.
+P: It is Skye's web! Tiny drops of rain hang on every thread. They shine like little lights.
+P: "Who made this?" asks Ladybug. "It is the most beautiful thing I have ever seen!"
+P: Skye peeks out from her leaf. "I did," she says in a tiny voice.
+P: All the bugs cheer for Skye. She is still a little shy. But now she knows she is good at something.
+V: spider=거미; shy=수줍은; hide=숨다; sigh=한숨; spin=(실을) 잣다; web=거미줄; moonlight=달빛; sight=광경; thread=실; beautiful=아름다운
+Q: c | Where does Skye hide? | in a hole | *under a leaf | in a flower
+Q: c | What made the web shine? | sun only | *drops of rain | stars
+Q: c | Who asked Skye why she hides? | Bee | *Ladybug | Ant
+Q: v | 'shy'의 뜻은? | *수줍은 | 용감한 | 화난
+Q: v | 'web'의 뜻은? | 잎 | *거미줄 | 둥지
+Q: v | 'sight'의 뜻은? | 소리 | *광경 | 냄새
+T: 스카이는 무엇을 잘한다는 것을 알게 되었나요? || 내가 잘하는 것을 다른 사람이 알아봐 준 적이 있나요?
+
+=== The Kite and the Lightning | kite | nonfiction
+S: 번개가 무엇인지, 왜 번개 칠 때 연을 날리면 안 되는지, 안전하게 지내는 방법을 알려 주는 글이에요.
+F: igh/y : lightning, light, bright, high, sky, why
+P: Look up at the sky in a storm. You might see a bright flash. That flash is lightning.
+P: Lightning is a big spark of power. It jumps from the clouds to the ground. It is hotter than the sun!
+P: After the flash, you hear a loud sound. Boom! That sound is thunder. Light moves faster than sound, so we see the flash first.
+P: Lightning likes to hit high things. It can hit tall trees, tall buildings and even people on open fields.
+P: That is why you must never fly a kite in a storm. The wet kite string can carry the lightning to you.
+P: If you hear thunder, go inside right away. A house or a car is a safe place to be.
+P: Stay away from tall trees, water and metal. Do not take a bath or use the sink in a storm.
+P: Lightning is amazing to see. Just watch it from a safe place, and wait until the storm goes by.
+V: storm=폭풍우; flash=번쩍임; lightning=번개; spark=불꽃; power=힘, 전기; thunder=천둥; string=줄; inside=안으로; metal=금속; amazing=놀라운
+Q: c | What do we see first, the flash or the thunder? | *the flash | the thunder | both at the same time
+Q: c | Why should you not fly a kite in a storm? | The kite will tear. | *The wet string can carry lightning. | Kites cannot fly in rain.
+Q: c | Which is a safe place in a storm? | under a tall tree | *a house | a lake
+Q: v | 'thunder'의 뜻은? | 번개 | *천둥 | 바람
+Q: v | 'metal'의 뜻은? | 나무 | 종이 | *금속
+Q: v | 'amazing'의 뜻은? | *놀라운 | 무서운 | 지루한
+T: 번개가 칠 때 왜 키 큰 나무 밑에 있으면 안 될까요? || 폭풍우가 칠 때 우리 집에서 지켜야 할 규칙을 정해 보세요.
+
+=== The Pie on the Sly | cake | fiction
+S: 라일리는 식혀 둔 파이를 몰래 먹으려다 들켜요. 솔직하게 말하고 가족과 함께 파이를 나눠 먹어요.
+F: igh/y : pie, sly, Riley, tried, right, might
+P: Grandma bakes an apple pie. She sets it by the window to cool. "Wait until dinner," she says.
+P: Riley smells the pie. It smells so good. "I might just take one tiny bite," she thinks.
+P: Riley looks left. She looks right. No one is there. On the sly, she takes a fork.
+P: She takes one bite. Yum! She takes one more. Then one more. Soon there is a big hole in the pie.
+P: Riley tries to hide the hole. She puts a napkin over it. But the napkin looks very odd.
+P: At dinner, Grandma lifts the napkin. "Who ate my pie?" she asks. Riley's face turns red.
+P: "I did," says Riley. "I am sorry. I tried to wait, but it smelled too good." She looks at her plate.
+P: Grandma laughs. "Thank you for telling the truth. Next time, ask me. I might say yes!" They all share what is left.
+V: bake=굽다; cool=식다; bite=한 입; sly=교활한; on the sly=몰래; fork=포크; hole=구멍; napkin=냅킨; odd=이상한; truth=진실
+Q: c | What kind of pie did Grandma bake? | cherry | *apple | peach
+Q: c | What did Riley use to hide the hole? | a plate | *a napkin | a lid
+Q: c | What did Grandma say at the end? | You are in trouble. | *Thank you for telling the truth. | Go to your room.
+Q: v | 'truth'의 뜻은? | 거짓말 | *진실 | 비밀
+Q: v | 'odd'의 뜻은? | *이상한 | 깨끗한 | 맛있는
+Q: v | 'bite'의 뜻은? | 한 잔 | *한 입 | 한 개
+T: 라일리는 왜 사실대로 말했을까요? || 잘못을 솔직하게 말한 적이 있나요?

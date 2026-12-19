@@ -1,0 +1,94 @@
+=== Flash the Firefly | moon | fiction
+S: 반딧불이 플래시는 빛이 너무 약해요. 길 잃은 개구리를 위해 친구들과 함께 빛을 모아 길을 밝혀 줘요.
+F: fl, sh, gl : Flash, flicker, glow, flash, path
+P: Flash is a firefly. His pals glow bright. Blink, blink! But Flash can only flicker. Flick... flick.
+P: "My glow is so dim," Flash sighs. He hides in the grass.
+P: One night, Flash hears a croak. A small frog is lost in the dark grass. "I can not find the pond!"
+P: Flash flickers. It is not much. "A light! Can you help?"
+P: Flash zips to his pals. "A frog is lost! Help me glow!" The fireflies flap up.
+P: They make a path of glowing dots in the grass. The frog hops from dot to dot. Hop, hop, hop... Splash!
+P: "Thank you!" croaks the frog. Flash flickers. His pals glow. "A small glow is still a glow," says Flash.
+V: firefly=반딧불이; glow=빛, 빛나다; bright=밝은; flicker=깜박거리다; dim=흐릿한; sigh=한숨 쉬다; croak=개굴개굴 울다; lost=길을 잃은; dark=어두운; path=길
+Q: c | What is wrong with Flash's light? | It is too bright. | *It is dim. | It is red.
+Q: c | Who was lost? | a moth | *a small frog | a duck
+Q: c | How did the fireflies help? | They carried the frog. | *They made a path of glowing dots. | They yelled.
+Q: v | 'dim'의 뜻은? | *흐릿한 | 밝은 | 빨간
+Q: v | 'sigh'의 뜻은? | 웃다 | *한숨 쉬다 | 노래하다
+Q: v | 'croak'의 뜻은? | 짹짹 울다 | 야옹 하다 | *개굴개굴 울다
+T: "작은 빛도 빛이다"라는 말은 무슨 뜻일까요? || 작은 힘이라도 도움이 된 경험이 있나요?
+
+=== Brock the Builder | robot | fiction
+S: 로봇 브록은 무엇이든 만들어요. 친구를 위해 다리를 만들어 주다가 자기도 친구들의 도움을 받아요.
+F: br, bl, ck : Brock, brick, block, bridge, crack
+P: Brock is a robot. He can build with bricks and blocks. Clank, clank! He builds a tower. He builds a shed.
+P: One day, Brock spots Blink the bunny by a creek. She can not get to the grass on the other bank.
+P: "I will build you a bridge!" He sets planks on top.
+P: Blink hops on the bridge. Hop, hop, hop! She gets to the other bank.
+P: Brock steps on the bridge. CRACK! A plank snaps. Splash! His legs are stuck in the mud!
+P: Blink thumps the ground. Her pals rush up. Six bunnies tug Brock's arms. Pull, pull! Pop!
+P: Brock grins. "I build bridges. But pals build me back up!" Then he builds a better, stronger bridge for all.
+V: robot=로봇; build=짓다, 만들다; brick=벽돌; tower=탑; bunny=토끼; creek=개울; bank=둑; bridge=다리; snap=부러지다; stronger=더 튼튼한
+Q: c | Why did Brock build a bridge? | for fun | *so Blink could get to the grass | for his house
+Q: c | What happened when Brock stepped on the bridge? | It stood. | *A plank snapped and he fell. | He ran.
+Q: c | Who helped Brock out of the mud? | a fox | *six bunnies | a robot
+Q: v | 'bridge'의 뜻은? | *다리 | 탑 | 벽
+Q: v | 'creek'의 뜻은? | 언덕 | *개울 | 들판
+Q: v | 'tower'의 뜻은? | 다리 | 헛간 | *탑
+T: 브록은 어떤 교훈을 얻었나요? || 친구를 도왔다가 내가 도움을 받은 적이 있나요?
+
+=== The Twig Fort | tree | fiction
+S: 형제가 나뭇가지로 요새를 지어요. 비가 오자 요새가 새지만 큰 잎을 덮어 고치고 그 안에서 비를 피해요.
+F: tw, sp, st : twig, fort, stick, spot, stack
+P: Twig and Stan want a fort. They spot a good spot by the big oak tree.
+P: They drag long sticks. They stack them on the trunk.
+P: They fill the gaps with twigs and moss. Twig sets a flat stone in it for a step. "The best fort!"
+P: Then black clouds drift up. Drip, drop! It rains. The kids rush in the fort. But drips splash on them!
+P: "The fort has leaks!" He spots big flat leaves on a plant. "Let's use them!"
+P: They stack the big leaves on top of the sticks. Plop, plop, plop.
+P: The rain drums on the leaves. Twig and Stan sit, snug and dry. They munch crackers and grin. "Best fort in the land!"
+V: fort=요새; oak=참나무; drag=끌다; stack=쌓다; trunk=나무 몸통; gap=틈; moss=이끼; leak=새는 곳; leaves=잎들; dry=마른, 젖지 않은
+Q: c | Where did they build the fort? | by the pond | *by the big oak tree | in the shed
+Q: c | What did they fill the gaps with? | mud | *twigs and moss | leaves
+Q: c | How did they fix the leaks? | with a sheet | *with big flat leaves | with mud
+Q: v | 'fort'의 뜻은? | *요새 | 집 | 텐트
+Q: v | 'drag'의 뜻은? | 던지다 | *끌다 | 쌓다
+Q: v | 'moss'의 뜻은? | 잎 | 돌 | *이끼
+T: 아이들은 비가 샐 때 어떻게 해결했나요? || 나만의 요새를 짓는다면 어디에 무엇으로 짓고 싶나요?
+
+=== When the Whistle Blows | bus | fiction
+S: 학교 버스 기사 휘트 아저씨는 호루라기를 불어 아이들을 불러요. 어느 날 호루라기를 잃어버리자 아이들이 휘파람으로 대신 도와줘요.
+F: wh, sh, ch : whistle, when, which, chat, shout
+P: Mr. Whit drives the school bus. When it is time to go, he blows his whistle. TWEET! The kids rush to the bus.
+P: One day, Mr. Whit checks his neck. He checks the seats. He checks the steps.
+P: The kids are on the swings and slides. They chat and shout. They can not hear Mr. Whit call. The bus will be late!
+P: Then Whitney has a plan. She puts two fingers on her lips. She whistles. TWEEEET!
+P: The kids stop. They run to the bus.
+P: Mr. Whit grins. "Which kid did that?" Whitney blushes. "Me."
+P: Mr. Whit hands her a badge that says Whistle Helper. Then he finds his whistle... in his own shirt pocket! Everyone laughs.
+V: drive=운전하다; whistle=호루라기, 휘파람을 불다; neck=목; seat=좌석; swing=그네; slide=미끄럼틀; chat=수다 떨다; late=늦은; blush=얼굴이 빨개지다; pocket=주머니
+Q: c | What did Mr. Whit lose? | his cap | *his whistle | the bus key
+Q: c | How did Whitney call the kids? | She shouted. | *She whistled with her fingers. | She rang a bell.
+Q: c | Where was the whistle? | on the bus | *in his shirt pocket | on the swings
+Q: v | 'pocket'의 뜻은? | *주머니 | 모자 | 가방
+Q: v | 'blush'의 뜻은? | 하품하다 | *얼굴이 빨개지다 | 소리치다
+Q: v | 'late'의 뜻은? | 이른 | 빠른 | *늦은
+T: 휘트니는 어떻게 문제를 해결했나요? || 잃어버린 물건이 사실 가까이 있었던 적이 있나요?
+
+=== Snap the Turtle | frog | fiction
+S: 거북이 스냅은 너무 느려서 친구들이 기다려 주지 않아요. 비가 오자 등딱지 덕분에 친구들을 비에서 지켜 줘요.
+F: sn, sl, st : Snap, slow, shell, step, still
+P: Snap is a turtle. Snap is slow. His pals the frog and the duck can not wait.
+P: "We will meet you at the pond, Snap!" They dash off. Snap plods on.
+P: Snap gets to the pond at last.
+P: Then the sky gets black. A storm! Hail drops from the sky. Plink, plink, plink!
+P: The frog and the duck yelp. "Ow! Ow!" The hail stings. They have no place to hide.
+P: Snap stands still. "Get under my shell!" The frog and the duck squish under the edge of his big, strong shell.
+P: Plink, plink! The hail bounces off Snap's shell. The storm stops. "Snap, you are the best," says the duck. "And we will wait for you next time."
+V: turtle=거북; slow=느린; wait=기다리다; plod=터벅터벅 걷다; storm=폭풍; hail=우박; sting=따끔하게 하다; hide=숨다; edge=가장자리; bounce=튕기다
+Q: c | Why didn't the frog and duck wait for Snap? | They were mad. | *Snap was too slow. | Snap was asleep.
+Q: c | What dropped from the sky? | snow | *hail | leaves
+Q: c | What did the duck say at the end? | Go faster. | *We will wait for you next time. | Bye.
+Q: v | 'hail'의 뜻은? | *우박 | 눈 | 천둥
+Q: v | 'plod'의 뜻은? | 날다 | *터벅터벅 걷다 | 뛰다
+Q: v | 'bounce'의 뜻은? | 녹다 | 깨지다 | *튕기다
+T: 친구들의 생각은 어떻게 바뀌었나요? || 느리거나 작은 친구가 큰 도움을 준 이야기를 알고 있나요?
