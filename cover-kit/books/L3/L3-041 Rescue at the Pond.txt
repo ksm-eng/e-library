@@ -1,0 +1,49 @@
+Rescue at the Pond (L3-041) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-041.png
+Story: "Rescue at the Pond". Main characters: Theo, Mom, a park ranger, the ducks. Setting: at a pond in the park. Show this moment from the beginning of the story: A duckling was stuck in the grate. Match these details from the first page: "Theo and his mom went to the park to feed the ducks." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-041-p01.png   (쪽 글: Theo and his mom went to the park to feed the ducks.)
+Picture-book page illustration for "Rescue at the Pond", page 1. Characters in this book: Theo, Mom, a park ranger, the ducks. Setting: at a pond in the park. Illustrate exactly what this page says: "Theo and his mom went to the park to feed the ducks." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-041-p02.png   (쪽 글: A mother duck swam by with five little ducklings.)
+Picture-book page illustration for "Rescue at the Pond", page 2. Characters in this book: Theo, Mom, a park ranger, the ducks. Setting: at a pond in the park. Illustrate exactly what this page says: "A mother duck swam by with five little ducklings." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-041-p03.png   (쪽 글: Then Theo heard loud quacks.)
+Picture-book page illustration for "Rescue at the Pond", page 3. Characters in this book: Theo, Mom, a park ranger, the ducks. Setting: at a pond in the park. Illustrate exactly what this page says: "Then Theo heard loud quacks." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-041-p04.png   (쪽 글: The mother duck was flapping her wings by the drain.)
+Picture-book page illustration for "Rescue at the Pond", page 4. Characters in this book: Theo, Mom, a park ranger, the ducks. Setting: at a pond in the park. Illustrate exactly what this page says: "The mother duck was flapping her wings by the drain." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-041-p05.png   (쪽 글: One duckling was stuck in the grate!)
+Picture-book page illustration for "Rescue at the Pond", page 5. Characters in this book: Theo, Mom, a park ranger, the ducks. Setting: at a pond in the park. Illustrate exactly what this page says: "One duckling was stuck in the grate!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-041-p06.png   (쪽 글: "I will get it," said Theo, and he ran to the edge.)
+Picture-book page illustration for "Rescue at the Pond", page 6. Characters in this book: Theo, Mom, a park ranger, the ducks. Setting: at a pond in the park. Illustrate exactly what this page says: ""I will get it," said Theo, and he ran to the edge." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-041-p07.png   (쪽 글: "Wait," said Mom. "The water is deep there.")
+Picture-book page illustration for "Rescue at the Pond", page 7. Characters in this book: Theo, Mom, a park ranger, the ducks. Setting: at a pond in the park. Illustrate exactly what this page says: ""Wait," said Mom. "The water is deep there."" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-041-p08.png   (쪽 글: "Let's get help from someone who knows what to do.")
+Picture-book page illustration for "Rescue at the Pond", page 8. Characters in this book: Theo, Mom, a park ranger, the ducks. Setting: at a pond in the park. Illustrate exactly what this page says: ""Let's get help from someone who knows what to do."" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-041-p09.png   (쪽 글: Theo ran to find the park ranger.)
+Picture-book page illustration for "Rescue at the Pond", page 9. Characters in this book: Theo, Mom, a park ranger, the ducks. Setting: at a pond in the park. Illustrate exactly what this page says: "Theo ran to find the park ranger." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-041-p10.png   (쪽 글: The ranger came with a long net.)
+Picture-book page illustration for "Rescue at the Pond", page 10. Characters in this book: Theo, Mom, a park ranger, the ducks. Setting: at a pond in the park. Illustrate exactly what this page says: "The ranger came with a long net." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-041-p11.png   (쪽 글: He scooped up the duckling and set it free.)
+Picture-book page illustration for "Rescue at the Pond", page 11. Characters in this book: Theo, Mom, a park ranger, the ducks. Setting: at a pond in the park. Illustrate exactly what this page says: "He scooped up the duckling and set it free." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-041-p12.png   (쪽 글: It paddled back to its mother.)
+Picture-book page illustration for "Rescue at the Pond", page 12. Characters in this book: Theo, Mom, a park ranger, the ducks. Setting: at a pond in the park. Illustrate exactly what this page says: "It paddled back to its mother." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-041-p13.png   (쪽 글: "Thank you for getting help," the ranger said to Theo.)
+Picture-book page illustration for "Rescue at the Pond", page 13. Characters in this book: Theo, Mom, a park ranger, the ducks. Setting: at a pond in the park. Illustrate exactly what this page says: ""Thank you for getting help," the ranger said to Theo." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

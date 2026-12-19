@@ -1,0 +1,49 @@
+The Treasure Map (L3-047) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-047.png
+Story: "The Treasure Map". Main characters: Dave, Rose, Grandpa. Setting: in the attic and the yard. Show this moment from the beginning of the story: Dave and Rose wanted to find the treasure on the map. Match these details from the first page: "Dave and his cousin Rose found an old map in the attic." Do not show the ending. Book cover image in this style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-047-p01.png   (쪽 글: Dave and his cousin Rose found an old map in the attic.)
+Picture-book page illustration for "The Treasure Map", page 1. Characters in this book: Dave, Rose, Grandpa. Setting: in the attic and the yard. Illustrate exactly what this page says: "Dave and his cousin Rose found an old map in the attic." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-047-p02.png   (쪽 글: It had a big X and some arrows.)
+Picture-book page illustration for "The Treasure Map", page 2. Characters in this book: Dave, Rose, Grandpa. Setting: in the attic and the yard. Illustrate exactly what this page says: "It had a big X and some arrows." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-047-p03.png   (쪽 글: "It's a treasure map!" said Rose.)
+Picture-book page illustration for "The Treasure Map", page 3. Characters in this book: Dave, Rose, Grandpa. Setting: in the attic and the yard. Illustrate exactly what this page says: ""It's a treasure map!" said Rose." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-047-p04.png   (쪽 글: They followed the first arrow to the big pine tree.)
+Picture-book page illustration for "The Treasure Map", page 4. Characters in this book: Dave, Rose, Grandpa. Setting: in the attic and the yard. Illustrate exactly what this page says: "They followed the first arrow to the big pine tree." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-047-p05.png   (쪽 글: Then they took ten steps to the stone wall.)
+Picture-book page illustration for "The Treasure Map", page 5. Characters in this book: Dave, Rose, Grandpa. Setting: in the attic and the yard. Illustrate exactly what this page says: "Then they took ten steps to the stone wall." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-047-p06.png   (쪽 글: "Now go to the rose bush," read Dave.)
+Picture-book page illustration for "The Treasure Map", page 6. Characters in this book: Dave, Rose, Grandpa. Setting: in the attic and the yard. Illustrate exactly what this page says: ""Now go to the rose bush," read Dave." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-047-p07.png   (쪽 글: Next to the bush, there was a flat gray stone.)
+Picture-book page illustration for "The Treasure Map", page 7. Characters in this book: Dave, Rose, Grandpa. Setting: in the attic and the yard. Illustrate exactly what this page says: "Next to the bush, there was a flat gray stone." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-047-p08.png   (쪽 글: They dug under it with a shovel.)
+Picture-book page illustration for "The Treasure Map", page 8. Characters in this book: Dave, Rose, Grandpa. Setting: in the attic and the yard. Illustrate exactly what this page says: "They dug under it with a shovel." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-047-p09.png   (쪽 글: Clunk! The shovel hit a tin box.)
+Picture-book page illustration for "The Treasure Map", page 9. Characters in this book: Dave, Rose, Grandpa. Setting: in the attic and the yard. Illustrate exactly what this page says: "Clunk! The shovel hit a tin box." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-047-p10.png   (쪽 글: Inside were marbles, a toy car and a note.)
+Picture-book page illustration for "The Treasure Map", page 10. Characters in this book: Dave, Rose, Grandpa. Setting: in the attic and the yard. Illustrate exactly what this page says: "Inside were marbles, a toy car and a note." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-047-p11.png   (쪽 글: The note said, "I hid this when I was eight. Love, Grandpa.")
+Picture-book page illustration for "The Treasure Map", page 11. Characters in this book: Dave, Rose, Grandpa. Setting: in the attic and the yard. Illustrate exactly what this page says: "The note said, "I hid this when I was eight. Love, Grandpa."" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-047-p12.png   (쪽 글: They ran to show Grandpa. He smiled a big smile.)
+Picture-book page illustration for "The Treasure Map", page 12. Characters in this book: Dave, Rose, Grandpa. Setting: in the attic and the yard. Illustrate exactly what this page says: "They ran to show Grandpa. He smiled a big smile." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-047-p13.png   (쪽 글: "I forgot all about it!" he said.)
+Picture-book page illustration for "The Treasure Map", page 13. Characters in this book: Dave, Rose, Grandpa. Setting: in the attic and the yard. Illustrate exactly what this page says: ""I forgot all about it!" he said." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

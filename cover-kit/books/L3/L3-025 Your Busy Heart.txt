@@ -1,0 +1,46 @@
+Your Busy Heart (L3-025) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-025.png
+Nonfiction book: "Your Busy Heart". Topic: the heart. Show an inviting scene that explains: Your heart is a strong muscle about the size of your fist. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-025-p01.png   (쪽 글: Make a fist. Your heart is about that size!)
+Picture-book page illustration for "Your Busy Heart", page 1. Topic: the heart. Illustrate exactly what this page says: "Make a fist. Your heart is about that size!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-025-p02.png   (쪽 글: It sits inside your chest, a little to the left.)
+Picture-book page illustration for "Your Busy Heart", page 2. Topic: the heart. Illustrate exactly what this page says: "It sits inside your chest, a little to the left." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-025-p03.png   (쪽 글: Your heart is a strong muscle.)
+Picture-book page illustration for "Your Busy Heart", page 3. Topic: the heart. Illustrate exactly what this page says: "Your heart is a strong muscle." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-025-p04.png   (쪽 글: It pumps blood all over your body.)
+Picture-book page illustration for "Your Busy Heart", page 4. Topic: the heart. Illustrate exactly what this page says: "It pumps blood all over your body." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-025-p05.png   (쪽 글: Blood carries air and food to every part of you.)
+Picture-book page illustration for "Your Busy Heart", page 5. Topic: the heart. Illustrate exactly what this page says: "Blood carries air and food to every part of you." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-025-p06.png   (쪽 글: Your heart beats all day and all night.)
+Picture-book page illustration for "Your Busy Heart", page 6. Topic: the heart. Illustrate exactly what this page says: "Your heart beats all day and all night." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-025-p07.png   (쪽 글: It never takes a break, even when you sleep!)
+Picture-book page illustration for "Your Busy Heart", page 7. Topic: the heart. Illustrate exactly what this page says: "It never takes a break, even when you sleep!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-025-p08.png   (쪽 글: Put your hand on your chest. Can you feel it beat?)
+Picture-book page illustration for "Your Busy Heart", page 8. Topic: the heart. Illustrate exactly what this page says: "Put your hand on your chest. Can you feel it beat?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-025-p09.png   (쪽 글: When you run, your heart beats faster.)
+Picture-book page illustration for "Your Busy Heart", page 9. Topic: the heart. Illustrate exactly what this page says: "When you run, your heart beats faster." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-025-p10.png   (쪽 글: Exercise makes your heart stronger.)
+Picture-book page illustration for "Your Busy Heart", page 10. Topic: the heart. Illustrate exactly what this page says: "Exercise makes your heart stronger." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-025-p11.png   (쪽 글: Healthy food helps keep it strong, too.)
+Picture-book page illustration for "Your Busy Heart", page 11. Topic: the heart. Illustrate exactly what this page says: "Healthy food helps keep it strong, too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-025-p12.png   (쪽 글: Take good care of your busy heart!)
+Picture-book page illustration for "Your Busy Heart", page 12. Topic: the heart. Illustrate exactly what this page says: "Take good care of your busy heart!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

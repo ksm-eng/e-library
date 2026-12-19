@@ -1,0 +1,55 @@
+Dolphins (L3-059) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-059.png
+Nonfiction book: "Dolphins". Topic: dolphins. Show an inviting scene that explains: Dolphins are mammals that breathe air through a blowhole. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-059-p01.png   (쪽 글: Dolphins live in the sea, but they are not fish.)
+Picture-book page illustration for "Dolphins", page 1. Topic: dolphins. Illustrate exactly what this page says: "Dolphins live in the sea, but they are not fish." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-059-p02.png   (쪽 글: They are mammals, like dogs, cats and people.)
+Picture-book page illustration for "Dolphins", page 2. Topic: dolphins. Illustrate exactly what this page says: "They are mammals, like dogs, cats and people." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-059-p03.png   (쪽 글: Dolphins breathe air through a blowhole on top of their heads.)
+Picture-book page illustration for "Dolphins", page 3. Topic: dolphins. Illustrate exactly what this page says: "Dolphins breathe air through a blowhole on top of their heads." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-059-p04.png   (쪽 글: They swim up to the top of the water to take a breath.)
+Picture-book page illustration for "Dolphins", page 4. Topic: dolphins. Illustrate exactly what this page says: "They swim up to the top of the water to take a breath." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-059-p05.png   (쪽 글: Baby dolphins drink milk from their moms.)
+Picture-book page illustration for "Dolphins", page 5. Topic: dolphins. Illustrate exactly what this page says: "Baby dolphins drink milk from their moms." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-059-p06.png   (쪽 글: Dolphins are very smart and like to play.)
+Picture-book page illustration for "Dolphins", page 6. Topic: dolphins. Illustrate exactly what this page says: "Dolphins are very smart and like to play." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-059-p07.png   (쪽 글: They leap out of the water and ride on the waves.)
+Picture-book page illustration for "Dolphins", page 7. Topic: dolphins. Illustrate exactly what this page says: "They leap out of the water and ride on the waves." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-059-p08.png   (쪽 글: Dolphins talk to each other with clicks and whistles.)
+Picture-book page illustration for "Dolphins", page 8. Topic: dolphins. Illustrate exactly what this page says: "Dolphins talk to each other with clicks and whistles." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-059-p09.png   (쪽 글: Each dolphin even has its own special whistle, like a name!)
+Picture-book page illustration for "Dolphins", page 9. Topic: dolphins. Illustrate exactly what this page says: "Each dolphin even has its own special whistle, like a name!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-059-p10.png   (쪽 글: Dolphins use sound to find food, too.)
+Picture-book page illustration for "Dolphins", page 10. Topic: dolphins. Illustrate exactly what this page says: "Dolphins use sound to find food, too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-059-p11.png   (쪽 글: They make clicks, and the sound bounces off fish.)
+Picture-book page illustration for "Dolphins", page 11. Topic: dolphins. Illustrate exactly what this page says: "They make clicks, and the sound bounces off fish." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-059-p12.png   (쪽 글: The echo tells them where the fish are.)
+Picture-book page illustration for "Dolphins", page 12. Topic: dolphins. Illustrate exactly what this page says: "The echo tells them where the fish are." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-059-p13.png   (쪽 글: Dolphins live and hunt in groups called pods.)
+Picture-book page illustration for "Dolphins", page 13. Topic: dolphins. Illustrate exactly what this page says: "Dolphins live and hunt in groups called pods." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-059-p14.png   (쪽 글: If one dolphin is sick or hurt, the others help it swim up for air.)
+Picture-book page illustration for "Dolphins", page 14. Topic: dolphins. Illustrate exactly what this page says: "If one dolphin is sick or hurt, the others help it swim up for air." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-059-p15.png   (쪽 글: Dolphins are some of the friendliest animals in the sea.)
+Picture-book page illustration for "Dolphins", page 15. Topic: dolphins. Illustrate exactly what this page says: "Dolphins are some of the friendliest animals in the sea." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

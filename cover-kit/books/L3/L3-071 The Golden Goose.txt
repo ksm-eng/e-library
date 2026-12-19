@@ -1,0 +1,58 @@
+The Golden Goose (L3-071) 그림 요청문 · 표지 1장 + 내지 16장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-071.png
+Story: "The Golden Goose". Main characters: Dale, an old man, the people of the town, the princess, the king. Setting: in the woods and in a town. Show this moment from the beginning of the story: Dale was poor, and the princess never smiled. Match these details from the first page: "Once there were three brothers." Do not show the ending. Book cover image in this style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-071-p01.png   (쪽 글: Once there were three brothers.)
+Picture-book page illustration for "The Golden Goose", page 1. Characters in this book: Dale, an old man, the people of the town, the princess, the king. Setting: in the woods and in a town. Illustrate exactly what this page says: "Once there were three brothers." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-071-p02.png   (쪽 글: The youngest, named Dale, was kind but very poor.)
+Picture-book page illustration for "The Golden Goose", page 2. Characters in this book: Dale, an old man, the people of the town, the princess, the king. Setting: in the woods and in a town. Illustrate exactly what this page says: "The youngest, named Dale, was kind but very poor." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-071-p03.png   (쪽 글: One day, Dale went into the woods to chop wood.)
+Picture-book page illustration for "The Golden Goose", page 3. Characters in this book: Dale, an old man, the people of the town, the princess, the king. Setting: in the woods and in a town. Illustrate exactly what this page says: "One day, Dale went into the woods to chop wood." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-071-p04.png   (쪽 글: He met a little old man who said, "I am so hungry.")
+Picture-book page illustration for "The Golden Goose", page 4. Characters in this book: Dale, an old man, the people of the town, the princess, the king. Setting: in the woods and in a town. Illustrate exactly what this page says: "He met a little old man who said, "I am so hungry."" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-071-p05.png   (쪽 글: Dale had only dry bread and water, but he shared it.)
+Picture-book page illustration for "The Golden Goose", page 5. Characters in this book: Dale, an old man, the people of the town, the princess, the king. Setting: in the woods and in a town. Illustrate exactly what this page says: "Dale had only dry bread and water, but he shared it." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-071-p06.png   (쪽 글: "You have a kind heart," said the old man.)
+Picture-book page illustration for "The Golden Goose", page 6. Characters in this book: Dale, an old man, the people of the town, the princess, the king. Setting: in the woods and in a town. Illustrate exactly what this page says: ""You have a kind heart," said the old man." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-071-p07.png   (쪽 글: "Cut down that tree, and you will find a gift.")
+Picture-book page illustration for "The Golden Goose", page 7. Characters in this book: Dale, an old man, the people of the town, the princess, the king. Setting: in the woods and in a town. Illustrate exactly what this page says: ""Cut down that tree, and you will find a gift."" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-071-p08.png   (쪽 글: Inside the tree was a goose with golden feathers!)
+Picture-book page illustration for "The Golden Goose", page 8. Characters in this book: Dale, an old man, the people of the town, the princess, the king. Setting: in the woods and in a town. Illustrate exactly what this page says: "Inside the tree was a goose with golden feathers!" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-071-p09.png   (쪽 글: Dale took the goose to town. A girl tried to pull out a golden feather.)
+Picture-book page illustration for "The Golden Goose", page 9. Characters in this book: Dale, an old man, the people of the town, the princess, the king. Setting: in the woods and in a town. Illustrate exactly what this page says: "Dale took the goose to town. A girl tried to pull out a golden feather." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-071-p10.png   (쪽 글: But her hand stuck to the goose!)
+Picture-book page illustration for "The Golden Goose", page 10. Characters in this book: Dale, an old man, the people of the town, the princess, the king. Setting: in the woods and in a town. Illustrate exactly what this page says: "But her hand stuck to the goose!" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-071-p11.png   (쪽 글: Her sister grabbed her arm and got stuck, too.)
+Picture-book page illustration for "The Golden Goose", page 11. Characters in this book: Dale, an old man, the people of the town, the princess, the king. Setting: in the woods and in a town. Illustrate exactly what this page says: "Her sister grabbed her arm and got stuck, too." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-071-p12.png   (쪽 글: Then a baker and a farmer got stuck in the line.)
+Picture-book page illustration for "The Golden Goose", page 12. Characters in this book: Dale, an old man, the people of the town, the princess, the king. Setting: in the woods and in a town. Illustrate exactly what this page says: "Then a baker and a farmer got stuck in the line." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-071-p13.png   (쪽 글: In that town lived a princess who never smiled.)
+Picture-book page illustration for "The Golden Goose", page 13. Characters in this book: Dale, an old man, the people of the town, the princess, the king. Setting: in the woods and in a town. Illustrate exactly what this page says: "In that town lived a princess who never smiled." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-071-p14.png   (쪽 글: When she saw the silly line of people, she laughed and laughed.)
+Picture-book page illustration for "The Golden Goose", page 14. Characters in this book: Dale, an old man, the people of the town, the princess, the king. Setting: in the woods and in a town. Illustrate exactly what this page says: "When she saw the silly line of people, she laughed and laughed." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-071-p15.png   (쪽 글: The king was so happy that he gave Dale a fine home.)
+Picture-book page illustration for "The Golden Goose", page 15. Characters in this book: Dale, an old man, the people of the town, the princess, the king. Setting: in the woods and in a town. Illustrate exactly what this page says: "The king was so happy that he gave Dale a fine home." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-071-p16.png   (쪽 글: Dale and his golden goose lived there happily ever after.)
+Picture-book page illustration for "The Golden Goose", page 16. Characters in this book: Dale, an old man, the people of the town, the princess, the king. Setting: in the woods and in a town. Illustrate exactly what this page says: "Dale and his golden goose lived there happily ever after." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

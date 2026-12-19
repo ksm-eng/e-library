@@ -1,0 +1,73 @@
+The Snowstorm (L3-081) 그림 요청문 · 표지 1장 + 내지 21장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-081.png
+Story: "The Snowstorm". Main characters: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Show this moment from the beginning of the story: Snow was piled against Mrs. Gray's door, and she could not get out. Match these details from the first page: "Jake woke up and looked out the window." Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-081-p01.png   (쪽 글: Jake woke up and looked out the window.)
+Picture-book page illustration for "The Snowstorm", page 1. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "Jake woke up and looked out the window." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-081-p02.png   (쪽 글: Snow was falling so hard that he could not see the street!)
+Picture-book page illustration for "The Snowstorm", page 2. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "Snow was falling so hard that he could not see the street!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-081-p03.png   (쪽 글: The radio said, "All schools are closed today because of the snowstorm.")
+Picture-book page illustration for "The Snowstorm", page 3. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "The radio said, "All schools are closed today because of the snowstorm."" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-081-p04.png   (쪽 글: "Yes!" Jake shouted. "A snow day!")
+Picture-book page illustration for "The Snowstorm", page 4. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: ""Yes!" Jake shouted. "A snow day!"" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-081-p05.png   (쪽 글: He pulled on his snow pants, boots, coat and hat.)
+Picture-book page illustration for "The Snowstorm", page 5. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "He pulled on his snow pants, boots, coat and hat." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-081-p06.png   (쪽 글: Outside, the snow came up past his knees.)
+Picture-book page illustration for "The Snowstorm", page 6. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "Outside, the snow came up past his knees." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-081-p07.png   (쪽 글: His friends Gabe and Mae were already making a snowman.)
+Picture-book page illustration for "The Snowstorm", page 7. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "His friends Gabe and Mae were already making a snowman." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-081-p08.png   (쪽 글: They rolled three big balls and stacked them up.)
+Picture-book page illustration for "The Snowstorm", page 8. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "They rolled three big balls and stacked them up." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-081-p09.png   (쪽 글: Mae gave the snowman a carrot nose and two stone eyes.)
+Picture-book page illustration for "The Snowstorm", page 9. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "Mae gave the snowman a carrot nose and two stone eyes." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-081-p10.png   (쪽 글: Then Jake looked across the street at Mrs. Gray's house.)
+Picture-book page illustration for "The Snowstorm", page 10. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "Then Jake looked across the street at Mrs. Gray's house." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-081-p11.png   (쪽 글: Mrs. Gray was old and lived alone.)
+Picture-book page illustration for "The Snowstorm", page 11. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "Mrs. Gray was old and lived alone." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-081-p12.png   (쪽 글: Snow was piled high against her front door.)
+Picture-book page illustration for "The Snowstorm", page 12. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "Snow was piled high against her front door." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-081-p13.png   (쪽 글: Jake saw her face in the window. She looked worried.)
+Picture-book page illustration for "The Snowstorm", page 13. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "Jake saw her face in the window. She looked worried." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-081-p14.png   (쪽 글: "Mrs. Gray can't get out!" Jake said.)
+Picture-book page illustration for "The Snowstorm", page 14. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: ""Mrs. Gray can't get out!" Jake said." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-081-p15.png   (쪽 글: The three friends grabbed shovels from Jake's garage.)
+Picture-book page illustration for "The Snowstorm", page 15. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "The three friends grabbed shovels from Jake's garage." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-081-p16.png   (쪽 글: They dug a path from her door all the way to the street.)
+Picture-book page illustration for "The Snowstorm", page 16. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "They dug a path from her door all the way to the street." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-081-p17.png   (쪽 글: It took a long time, and their arms got tired.)
+Picture-book page illustration for "The Snowstorm", page 17. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "It took a long time, and their arms got tired." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-081-p18.png   (쪽 글: At last, Mrs. Gray opened her door with a big smile.)
+Picture-book page illustration for "The Snowstorm", page 18. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "At last, Mrs. Gray opened her door with a big smile." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-081-p19.png   (쪽 글: "Thank you so much," she said. "I made hot cocoa for my helpers.")
+Picture-book page illustration for "The Snowstorm", page 19. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: ""Thank you so much," she said. "I made hot cocoa for my helpers."" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L3-081-p20.png   (쪽 글: They sat by her warm fire and drank cocoa with tiny marshmallows.)
+Picture-book page illustration for "The Snowstorm", page 20. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "They sat by her warm fire and drank cocoa with tiny marshmallows." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L3-081-p21.png   (쪽 글: It was the best snow day ever.)
+Picture-book page illustration for "The Snowstorm", page 21. Characters in this book: Jake, Gabe, Mae, Mrs. Gray. Setting: on a snowy street. Illustrate exactly what this page says: "It was the best snow day ever." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

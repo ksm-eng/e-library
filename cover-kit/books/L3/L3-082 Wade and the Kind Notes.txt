@@ -1,0 +1,73 @@
+Wade and the Kind Notes (L3-082) 그림 요청문 · 표지 1장 + 내지 21장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-082.png
+Story: "Wade and the Kind Notes". Main characters: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Show this moment from the beginning of the story: Lee was new and always alone, and Wade was too shy to say hi. Match these details from the first page: "There was a new boy in Wade's class named Lee." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-082-p01.png   (쪽 글: There was a new boy in Wade's class named Lee.)
+Picture-book page illustration for "Wade and the Kind Notes", page 1. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "There was a new boy in Wade's class named Lee." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-082-p02.png   (쪽 글: Lee was very quiet. He sat alone at lunch and at recess.)
+Picture-book page illustration for "Wade and the Kind Notes", page 2. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "Lee was very quiet. He sat alone at lunch and at recess." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-082-p03.png   (쪽 글: Wade wanted to say hi, but he felt shy.)
+Picture-book page illustration for "Wade and the Kind Notes", page 3. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "Wade wanted to say hi, but he felt shy." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-082-p04.png   (쪽 글: One night, Wade had an idea.)
+Picture-book page illustration for "Wade and the Kind Notes", page 4. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "One night, Wade had an idea." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-082-p05.png   (쪽 글: He wrote a note on a yellow card: "I like your drawings. You are a great artist!")
+Picture-book page illustration for "Wade and the Kind Notes", page 5. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "He wrote a note on a yellow card: "I like your drawings. You are a great artist!"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-082-p06.png   (쪽 글: The next morning, he slipped it into Lee's desk before class.)
+Picture-book page illustration for "Wade and the Kind Notes", page 6. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "The next morning, he slipped it into Lee's desk before class." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-082-p07.png   (쪽 글: When Lee found the note, he looked around the room.)
+Picture-book page illustration for "Wade and the Kind Notes", page 7. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "When Lee found the note, he looked around the room." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-082-p08.png   (쪽 글: Then a tiny smile showed on his face.)
+Picture-book page illustration for "Wade and the Kind Notes", page 8. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "Then a tiny smile showed on his face." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-082-p09.png   (쪽 글: The next day, Wade left another note: "Your dragon drawing is so cool.")
+Picture-book page illustration for "Wade and the Kind Notes", page 9. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "The next day, Wade left another note: "Your dragon drawing is so cool."" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-082-p10.png   (쪽 글: Lee smiled a bit bigger.)
+Picture-book page illustration for "Wade and the Kind Notes", page 10. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "Lee smiled a bit bigger." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-082-p11.png   (쪽 글: Soon, other kids saw what Wade was doing.)
+Picture-book page illustration for "Wade and the Kind Notes", page 11. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "Soon, other kids saw what Wade was doing." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-082-p12.png   (쪽 글: Rose wrote a note to Lee. So did Gabe and Mae.)
+Picture-book page illustration for "Wade and the Kind Notes", page 12. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "Rose wrote a note to Lee. So did Gabe and Mae." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-082-p13.png   (쪽 글: Then they began to write kind notes to everyone in the class!)
+Picture-book page illustration for "Wade and the Kind Notes", page 13. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "Then they began to write kind notes to everyone in the class!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-082-p14.png   (쪽 글: Mrs. Price put a box by the door called the Kind Note Box.)
+Picture-book page illustration for "Wade and the Kind Notes", page 14. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "Mrs. Price put a box by the door called the Kind Note Box." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-082-p15.png   (쪽 글: Every Friday, she read some of the notes out loud.)
+Picture-book page illustration for "Wade and the Kind Notes", page 15. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "Every Friday, she read some of the notes out loud." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-082-p16.png   (쪽 글: The whole class felt happier and closer.)
+Picture-book page illustration for "Wade and the Kind Notes", page 16. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "The whole class felt happier and closer." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-082-p17.png   (쪽 글: One day, Lee found Wade at recess.)
+Picture-book page illustration for "Wade and the Kind Notes", page 17. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "One day, Lee found Wade at recess." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-082-p18.png   (쪽 글: "Was it you who wrote the first note?" Lee asked.)
+Picture-book page illustration for "Wade and the Kind Notes", page 18. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: ""Was it you who wrote the first note?" Lee asked." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-082-p19.png   (쪽 글: Wade nodded, his face turning pink.)
+Picture-book page illustration for "Wade and the Kind Notes", page 19. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "Wade nodded, his face turning pink." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L3-082-p20.png   (쪽 글: "Thanks," said Lee. "Want to draw dragons with me?")
+Picture-book page illustration for "Wade and the Kind Notes", page 20. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: ""Thanks," said Lee. "Want to draw dragons with me?"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L3-082-p21.png   (쪽 글: From then on, Wade and Lee were best friends.)
+Picture-book page illustration for "Wade and the Kind Notes", page 21. Characters in this book: Wade, Lee, Rose, Gabe, Mae, Mrs. Price. Setting: at school. Illustrate exactly what this page says: "From then on, Wade and Lee were best friends." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,46 @@
+The Goat Who Ate Everything (L3-033) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-033.png
+Story: "The Goat Who Ate Everything". Main characters: Gabe the goat, Farmer Ray. Setting: on a farm. Show this moment from the beginning of the story: Gabe ate everything, even hats and letters. Match these details from the first page: "Gabe the goat lived on a farm." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-033-p01.png   (쪽 글: Gabe the goat lived on a farm.)
+Picture-book page illustration for "The Goat Who Ate Everything", page 1. Characters in this book: Gabe the goat, Farmer Ray. Setting: on a farm. Illustrate exactly what this page says: "Gabe the goat lived on a farm." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-033-p02.png   (쪽 글: Gabe liked to eat. He ate and ate all day.)
+Picture-book page illustration for "The Goat Who Ate Everything", page 2. Characters in this book: Gabe the goat, Farmer Ray. Setting: on a farm. Illustrate exactly what this page says: "Gabe liked to eat. He ate and ate all day." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-033-p03.png   (쪽 글: He ate the grass. He ate the hay.)
+Picture-book page illustration for "The Goat Who Ate Everything", page 3. Characters in this book: Gabe the goat, Farmer Ray. Setting: on a farm. Illustrate exactly what this page says: "He ate the grass. He ate the hay." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-033-p04.png   (쪽 글: Then he ate the shirts hanging on the line!)
+Picture-book page illustration for "The Goat Who Ate Everything", page 4. Characters in this book: Gabe the goat, Farmer Ray. Setting: on a farm. Illustrate exactly what this page says: "Then he ate the shirts hanging on the line!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-033-p05.png   (쪽 글: He ate Farmer Ray's straw hat.)
+Picture-book page illustration for "The Goat Who Ate Everything", page 5. Characters in this book: Gabe the goat, Farmer Ray. Setting: on a farm. Illustrate exactly what this page says: "He ate Farmer Ray's straw hat." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-033-p06.png   (쪽 글: He even ate a letter from the mailbox.)
+Picture-book page illustration for "The Goat Who Ate Everything", page 6. Characters in this book: Gabe the goat, Farmer Ray. Setting: on a farm. Illustrate exactly what this page says: "He even ate a letter from the mailbox." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-033-p07.png   (쪽 글: "Gabe, you must stop!" yelled Farmer Ray.)
+Picture-book page illustration for "The Goat Who Ate Everything", page 7. Characters in this book: Gabe the goat, Farmer Ray. Setting: on a farm. Illustrate exactly what this page says: ""Gabe, you must stop!" yelled Farmer Ray." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-033-p08.png   (쪽 글: The next day, the farm was full of tall weeds.)
+Picture-book page illustration for "The Goat Who Ate Everything", page 8. Characters in this book: Gabe the goat, Farmer Ray. Setting: on a farm. Illustrate exactly what this page says: "The next day, the farm was full of tall weeds." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-033-p09.png   (쪽 글: "I have an idea," said Farmer Ray with a smile.)
+Picture-book page illustration for "The Goat Who Ate Everything", page 9. Characters in this book: Gabe the goat, Farmer Ray. Setting: on a farm. Illustrate exactly what this page says: ""I have an idea," said Farmer Ray with a smile." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-033-p10.png   (쪽 글: He led Gabe to the weedy field.)
+Picture-book page illustration for "The Goat Who Ate Everything", page 10. Characters in this book: Gabe the goat, Farmer Ray. Setting: on a farm. Illustrate exactly what this page says: "He led Gabe to the weedy field." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-033-p11.png   (쪽 글: Gabe munched and munched until the field was clean.)
+Picture-book page illustration for "The Goat Who Ate Everything", page 11. Characters in this book: Gabe the goat, Farmer Ray. Setting: on a farm. Illustrate exactly what this page says: "Gabe munched and munched until the field was clean." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-033-p12.png   (쪽 글: Now Gabe has a job. He is the best weed eater on the farm!)
+Picture-book page illustration for "The Goat Who Ate Everything", page 12. Characters in this book: Gabe the goat, Farmer Ray. Setting: on a farm. Illustrate exactly what this page says: "Now Gabe has a job. He is the best weed eater on the farm!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,49 @@
+Homes Around the World (L3-044) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-044.png
+Nonfiction book: "Homes Around the World". Topic: homes around the world. Show an inviting scene that explains: People build homes to fit the weather and land. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-044-p01.png   (쪽 글: People all over the world need a home.)
+Picture-book page illustration for "Homes Around the World", page 1. Topic: homes around the world. Illustrate exactly what this page says: "People all over the world need a home." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-044-p02.png   (쪽 글: But homes are not all the same.)
+Picture-book page illustration for "Homes Around the World", page 2. Topic: homes around the world. Illustrate exactly what this page says: "But homes are not all the same." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-044-p03.png   (쪽 글: People build homes to fit the weather and the land.)
+Picture-book page illustration for "Homes Around the World", page 3. Topic: homes around the world. Illustrate exactly what this page says: "People build homes to fit the weather and the land." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-044-p04.png   (쪽 글: Long ago in the far north, people made igloos.)
+Picture-book page illustration for "Homes Around the World", page 4. Topic: homes around the world. Illustrate exactly what this page says: "Long ago in the far north, people made igloos." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-044-p05.png   (쪽 글: An igloo is made of blocks of snow and ice.)
+Picture-book page illustration for "Homes Around the World", page 5. Topic: homes around the world. Illustrate exactly what this page says: "An igloo is made of blocks of snow and ice." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-044-p06.png   (쪽 글: In some wet places, homes stand on tall poles.)
+Picture-book page illustration for "Homes Around the World", page 6. Topic: homes around the world. Illustrate exactly what this page says: "In some wet places, homes stand on tall poles." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-044-p07.png   (쪽 글: The poles keep them safe from floods.)
+Picture-book page illustration for "Homes Around the World", page 7. Topic: homes around the world. Illustrate exactly what this page says: "The poles keep them safe from floods." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-044-p08.png   (쪽 글: In Mongolia, some people live in gers.)
+Picture-book page illustration for "Homes Around the World", page 8. Topic: homes around the world. Illustrate exactly what this page says: "In Mongolia, some people live in gers." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-044-p09.png   (쪽 글: A ger is a round tent that can be packed up and moved.)
+Picture-book page illustration for "Homes Around the World", page 9. Topic: homes around the world. Illustrate exactly what this page says: "A ger is a round tent that can be packed up and moved." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-044-p10.png   (쪽 글: In hot, dry places, homes are made of mud bricks.)
+Picture-book page illustration for "Homes Around the World", page 10. Topic: homes around the world. Illustrate exactly what this page says: "In hot, dry places, homes are made of mud bricks." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-044-p11.png   (쪽 글: Thick mud walls keep the inside cool.)
+Picture-book page illustration for "Homes Around the World", page 11. Topic: homes around the world. Illustrate exactly what this page says: "Thick mud walls keep the inside cool." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-044-p12.png   (쪽 글: In big cities, many people live in tall apartments.)
+Picture-book page illustration for "Homes Around the World", page 12. Topic: homes around the world. Illustrate exactly what this page says: "In big cities, many people live in tall apartments." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-044-p13.png   (쪽 글: What kind of home do you live in?)
+Picture-book page illustration for "Homes Around the World", page 13. Topic: homes around the world. Illustrate exactly what this page says: "What kind of home do you live in?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

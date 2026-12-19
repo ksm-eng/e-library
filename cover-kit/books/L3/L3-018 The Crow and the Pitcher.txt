@@ -1,0 +1,40 @@
+The Crow and the Pitcher (L3-018) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-018.png
+Story: "The Crow and the Pitcher". Main characters: a crow. Setting: by a pitcher on a hot day. Show this moment from the beginning of the story: The thirsty crow could not reach the water in the pitcher. Match these details from the first page: "It was a hot day, and a crow was very thirsty." Do not show the ending. Book cover image in this style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-018-p01.png   (쪽 글: It was a hot day, and a crow was very thirsty.)
+Picture-book page illustration for "The Crow and the Pitcher", page 1. Characters in this book: a crow. Setting: by a pitcher on a hot day. Illustrate exactly what this page says: "It was a hot day, and a crow was very thirsty." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-018-p02.png   (쪽 글: She saw a pitcher with a little water inside.)
+Picture-book page illustration for "The Crow and the Pitcher", page 2. Characters in this book: a crow. Setting: by a pitcher on a hot day. Illustrate exactly what this page says: "She saw a pitcher with a little water inside." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-018-p03.png   (쪽 글: But her beak could not reach the water.)
+Picture-book page illustration for "The Crow and the Pitcher", page 3. Characters in this book: a crow. Setting: by a pitcher on a hot day. Illustrate exactly what this page says: "But her beak could not reach the water." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-018-p04.png   (쪽 글: She tried to tip the pitcher over. It was too heavy.)
+Picture-book page illustration for "The Crow and the Pitcher", page 4. Characters in this book: a crow. Setting: by a pitcher on a hot day. Illustrate exactly what this page says: "She tried to tip the pitcher over. It was too heavy." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-018-p05.png   (쪽 글: Then the crow had an idea.)
+Picture-book page illustration for "The Crow and the Pitcher", page 5. Characters in this book: a crow. Setting: by a pitcher on a hot day. Illustrate exactly what this page says: "Then the crow had an idea." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-018-p06.png   (쪽 글: She picked up a pebble and dropped it in.)
+Picture-book page illustration for "The Crow and the Pitcher", page 6. Characters in this book: a crow. Setting: by a pitcher on a hot day. Illustrate exactly what this page says: "She picked up a pebble and dropped it in." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-018-p07.png   (쪽 글: Plop! The water rose a little.)
+Picture-book page illustration for "The Crow and the Pitcher", page 7. Characters in this book: a crow. Setting: by a pitcher on a hot day. Illustrate exactly what this page says: "Plop! The water rose a little." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-018-p08.png   (쪽 글: She dropped in more pebbles, one by one.)
+Picture-book page illustration for "The Crow and the Pitcher", page 8. Characters in this book: a crow. Setting: by a pitcher on a hot day. Illustrate exactly what this page says: "She dropped in more pebbles, one by one." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-018-p09.png   (쪽 글: The water rose higher and higher.)
+Picture-book page illustration for "The Crow and the Pitcher", page 9. Characters in this book: a crow. Setting: by a pitcher on a hot day. Illustrate exactly what this page says: "The water rose higher and higher." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-018-p10.png   (쪽 글: At last, the crow could drink. Slowly but surely, she solved the problem.)
+Picture-book page illustration for "The Crow and the Pitcher", page 10. Characters in this book: a crow. Setting: by a pitcher on a hot day. Illustrate exactly what this page says: "At last, the crow could drink. Slowly but surely, she solved the problem." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,70 @@
+The Lighthouse Keeper (L3-084) 그림 요청문 · 표지 1장 + 내지 20장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-084.png
+Story: "The Lighthouse Keeper". Main characters: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Show this moment from the beginning of the story: The lighthouse lamp went out during a storm while boats were at sea. Match these details from the first page: "On a rocky island, there stood a tall white lighthouse." Do not show the ending. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-084-p01.png   (쪽 글: On a rocky island, there stood a tall white lighthouse.)
+Picture-book page illustration for "The Lighthouse Keeper", page 1. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "On a rocky island, there stood a tall white lighthouse." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-084-p02.png   (쪽 글: Old Ray was the lighthouse keeper.)
+Picture-book page illustration for "The Lighthouse Keeper", page 2. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "Old Ray was the lighthouse keeper." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-084-p03.png   (쪽 글: Every night, he climbed one hundred steps to the top.)
+Picture-book page illustration for "The Lighthouse Keeper", page 3. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "Every night, he climbed one hundred steps to the top." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-084-p04.png   (쪽 글: There, he turned on a bright lamp inside a ring of glass.)
+Picture-book page illustration for "The Lighthouse Keeper", page 4. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "There, he turned on a bright lamp inside a ring of glass." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-084-p05.png   (쪽 글: The glass made the light strong enough to shine far out to sea.)
+Picture-book page illustration for "The Lighthouse Keeper", page 5. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "The glass made the light strong enough to shine far out to sea." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-084-p06.png   (쪽 글: The beam told ships, "Watch out! There are rocks here.")
+Picture-book page illustration for "The Lighthouse Keeper", page 6. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "The beam told ships, "Watch out! There are rocks here."" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-084-p07.png   (쪽 글: One summer, Ray's granddaughter, Jade, came to stay with him.)
+Picture-book page illustration for "The Lighthouse Keeper", page 7. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "One summer, Ray's granddaughter, Jade, came to stay with him." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-084-p08.png   (쪽 글: She helped him polish the glass and oil the gears.)
+Picture-book page illustration for "The Lighthouse Keeper", page 8. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "She helped him polish the glass and oil the gears." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-084-p09.png   (쪽 글: One night, a wild storm blew in.)
+Picture-book page illustration for "The Lighthouse Keeper", page 9. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "One night, a wild storm blew in." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-084-p10.png   (쪽 글: Waves crashed against the rocks, and rain beat on the windows.)
+Picture-book page illustration for "The Lighthouse Keeper", page 10. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "Waves crashed against the rocks, and rain beat on the windows." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-084-p11.png   (쪽 글: Then, suddenly, the big lamp flickered and went out!)
+Picture-book page illustration for "The Lighthouse Keeper", page 11. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "Then, suddenly, the big lamp flickered and went out!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-084-p12.png   (쪽 글: "Oh no!" said Ray. "The fishing boats are still out at sea.")
+Picture-book page illustration for "The Lighthouse Keeper", page 12. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: ""Oh no!" said Ray. "The fishing boats are still out at sea."" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-084-p13.png   (쪽 글: Jade grabbed a flashlight, and they raced up the stairs.)
+Picture-book page illustration for "The Lighthouse Keeper", page 13. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "Jade grabbed a flashlight, and they raced up the stairs." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-084-p14.png   (쪽 글: Ray found the old backup lamp in a wooden chest.)
+Picture-book page illustration for "The Lighthouse Keeper", page 14. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "Ray found the old backup lamp in a wooden chest." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-084-p15.png   (쪽 글: Jade held the flashlight while Ray filled it with oil.)
+Picture-book page illustration for "The Lighthouse Keeper", page 15. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "Jade held the flashlight while Ray filled it with oil." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-084-p16.png   (쪽 글: With shaking hands, he lit the wick.)
+Picture-book page illustration for "The Lighthouse Keeper", page 16. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "With shaking hands, he lit the wick." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-084-p17.png   (쪽 글: Then they set it in front of the big glass.)
+Picture-book page illustration for "The Lighthouse Keeper", page 17. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "Then they set it in front of the big glass." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-084-p18.png   (쪽 글: The light grew bright and swept across the dark waves.)
+Picture-book page illustration for "The Lighthouse Keeper", page 18. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "The light grew bright and swept across the dark waves." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-084-p19.png   (쪽 글: An hour later, they saw the little boats sail safely into the harbor.)
+Picture-book page illustration for "The Lighthouse Keeper", page 19. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "An hour later, they saw the little boats sail safely into the harbor." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L3-084-p20.png   (쪽 글: The next morning, the fishermen came with a basket of fresh fish for Ray and Jade.)
+Picture-book page illustration for "The Lighthouse Keeper", page 20. Characters in this book: Ray, Jade, the fishermen. Setting: in a lighthouse on a rocky island. Illustrate exactly what this page says: "The next morning, the fishermen came with a basket of fresh fish for Ray and Jade." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

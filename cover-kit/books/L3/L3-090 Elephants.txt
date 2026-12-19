@@ -1,0 +1,70 @@
+Elephants (L3-090) 그림 요청문 · 표지 1장 + 내지 20장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-090.png
+Nonfiction book: "Elephants". Topic: elephants. Show an inviting scene that explains: Elephants use their trunks to smell, eat and drink. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-090-p01.png   (쪽 글: Elephants are the biggest animals that live on land.)
+Picture-book page illustration for "Elephants", page 1. Topic: elephants. Illustrate exactly what this page says: "Elephants are the biggest animals that live on land." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-090-p02.png   (쪽 글: A grown elephant can weigh as much as five cars!)
+Picture-book page illustration for "Elephants", page 2. Topic: elephants. Illustrate exactly what this page says: "A grown elephant can weigh as much as five cars!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-090-p03.png   (쪽 글: There are two main kinds: African elephants and Asian elephants.)
+Picture-book page illustration for "Elephants", page 3. Topic: elephants. Illustrate exactly what this page says: "There are two main kinds: African elephants and Asian elephants." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-090-p04.png   (쪽 글: African elephants have bigger ears that are shaped a bit like the map of Africa.)
+Picture-book page illustration for "Elephants", page 4. Topic: elephants. Illustrate exactly what this page says: "African elephants have bigger ears that are shaped a bit like the map of Africa." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-090-p05.png   (쪽 글: An elephant's long nose is called a trunk.)
+Picture-book page illustration for "Elephants", page 5. Topic: elephants. Illustrate exactly what this page says: "An elephant's long nose is called a trunk." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-090-p06.png   (쪽 글: The trunk is very strong, but it can also pick up a single peanut.)
+Picture-book page illustration for "Elephants", page 6. Topic: elephants. Illustrate exactly what this page says: "The trunk is very strong, but it can also pick up a single peanut." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-090-p07.png   (쪽 글: Elephants use their trunks to smell, eat, and drink.)
+Picture-book page illustration for "Elephants", page 7. Topic: elephants. Illustrate exactly what this page says: "Elephants use their trunks to smell, eat, and drink." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-090-p08.png   (쪽 글: They suck up water and then spray it into their mouths.)
+Picture-book page illustration for "Elephants", page 8. Topic: elephants. Illustrate exactly what this page says: "They suck up water and then spray it into their mouths." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-090-p09.png   (쪽 글: On a hot day, they spray water or dust on their backs to stay cool.)
+Picture-book page illustration for "Elephants", page 9. Topic: elephants. Illustrate exactly what this page says: "On a hot day, they spray water or dust on their backs to stay cool." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-090-p10.png   (쪽 글: They also flap their huge ears like fans.)
+Picture-book page illustration for "Elephants", page 10. Topic: elephants. Illustrate exactly what this page says: "They also flap their huge ears like fans." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-090-p11.png   (쪽 글: Most elephants have two long teeth called tusks.)
+Picture-book page illustration for "Elephants", page 11. Topic: elephants. Illustrate exactly what this page says: "Most elephants have two long teeth called tusks." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-090-p12.png   (쪽 글: They use their tusks to dig for water and peel bark off trees.)
+Picture-book page illustration for "Elephants", page 12. Topic: elephants. Illustrate exactly what this page says: "They use their tusks to dig for water and peel bark off trees." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-090-p13.png   (쪽 글: Elephants eat grass, leaves, fruit and roots all day long.)
+Picture-book page illustration for "Elephants", page 13. Topic: elephants. Illustrate exactly what this page says: "Elephants eat grass, leaves, fruit and roots all day long." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-090-p14.png   (쪽 글: A big elephant can eat more than one hundred kilograms of food in a day!)
+Picture-book page illustration for "Elephants", page 14. Topic: elephants. Illustrate exactly what this page says: "A big elephant can eat more than one hundred kilograms of food in a day!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-090-p15.png   (쪽 글: Elephants live in family groups called herds.)
+Picture-book page illustration for "Elephants", page 15. Topic: elephants. Illustrate exactly what this page says: "Elephants live in family groups called herds." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-090-p16.png   (쪽 글: The oldest female, often a grandma, leads the herd.)
+Picture-book page illustration for "Elephants", page 16. Topic: elephants. Illustrate exactly what this page says: "The oldest female, often a grandma, leads the herd." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-090-p17.png   (쪽 글: She remembers where to find food and water.)
+Picture-book page illustration for "Elephants", page 17. Topic: elephants. Illustrate exactly what this page says: "She remembers where to find food and water." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-090-p18.png   (쪽 글: All the elephants in the herd help take care of the babies.)
+Picture-book page illustration for "Elephants", page 18. Topic: elephants. Illustrate exactly what this page says: "All the elephants in the herd help take care of the babies." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-090-p19.png   (쪽 글: Sadly, some people hunt elephants for their tusks.)
+Picture-book page illustration for "Elephants", page 19. Topic: elephants. Illustrate exactly what this page says: "Sadly, some people hunt elephants for their tusks." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L3-090-p20.png   (쪽 글: We must protect these gentle giants so they can live safely.)
+Picture-book page illustration for "Elephants", page 20. Topic: elephants. Illustrate exactly what this page says: "We must protect these gentle giants so they can live safely." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

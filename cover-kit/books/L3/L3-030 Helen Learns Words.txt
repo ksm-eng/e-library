@@ -1,0 +1,49 @@
+Helen Learns Words (L3-030) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-030.png
+Nonfiction book: "Helen Learns Words". Topic: Helen Keller. Show an inviting scene that explains: Helen could not see or hear after she got sick. Show the person respectfully as an illustration, not a photo. Book cover image in this style: painterly realistic illustration with warm historical tones. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-030-p01.png   (쪽 글: Helen Keller was born in 1880.)
+Picture-book page illustration for "Helen Learns Words", page 1. Topic: Helen Keller. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Helen Keller was born in 1880." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-030-p02.png   (쪽 글: When she was a baby, she got very sick.)
+Picture-book page illustration for "Helen Learns Words", page 2. Topic: Helen Keller. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "When she was a baby, she got very sick." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-030-p03.png   (쪽 글: After that, she could not see or hear.)
+Picture-book page illustration for "Helen Learns Words", page 3. Topic: Helen Keller. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "After that, she could not see or hear." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-030-p04.png   (쪽 글: Helen felt alone. She got mad and kicked and cried.)
+Picture-book page illustration for "Helen Learns Words", page 4. Topic: Helen Keller. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Helen felt alone. She got mad and kicked and cried." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-030-p05.png   (쪽 글: Then a teacher named Anne Sullivan came to help.)
+Picture-book page illustration for "Helen Learns Words", page 5. Topic: Helen Keller. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Then a teacher named Anne Sullivan came to help." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-030-p06.png   (쪽 글: Anne spelled words into Helen's hand with her fingers.)
+Picture-book page illustration for "Helen Learns Words", page 6. Topic: Helen Keller. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Anne spelled words into Helen's hand with her fingers." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-030-p07.png   (쪽 글: At first, Helen did not understand.)
+Picture-book page illustration for "Helen Learns Words", page 7. Topic: Helen Keller. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "At first, Helen did not understand." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-030-p08.png   (쪽 글: One day, Anne held Helen's hand under a water pump.)
+Picture-book page illustration for "Helen Learns Words", page 8. Topic: Helen Keller. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "One day, Anne held Helen's hand under a water pump." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-030-p09.png   (쪽 글: Cool water ran over one hand.)
+Picture-book page illustration for "Helen Learns Words", page 9. Topic: Helen Keller. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Cool water ran over one hand." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-030-p10.png   (쪽 글: Anne spelled W-A-T-E-R into the other hand.)
+Picture-book page illustration for "Helen Learns Words", page 10. Topic: Helen Keller. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Anne spelled W-A-T-E-R into the other hand." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-030-p11.png   (쪽 글: Helen's face lit up. Things had names!)
+Picture-book page illustration for "Helen Learns Words", page 11. Topic: Helen Keller. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Helen's face lit up. Things had names!" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-030-p12.png   (쪽 글: That day, she learned many new words.)
+Picture-book page illustration for "Helen Learns Words", page 12. Topic: Helen Keller. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "That day, she learned many new words." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-030-p13.png   (쪽 글: Helen grew up to write books and help many people.)
+Picture-book page illustration for "Helen Learns Words", page 13. Topic: Helen Keller. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Helen grew up to write books and help many people." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

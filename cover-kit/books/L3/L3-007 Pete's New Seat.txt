@@ -1,0 +1,40 @@
+Pete's New Seat (L3-007) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-007.png
+Story: "Pete's New Seat". Main characters: Pete, Gabe, Miss Lane. Setting: at school. Show this moment from the beginning of the story: Pete was new and did not know anyone. Match these details from the first page: "Pete was new at school." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-007-p01.png   (쪽 글: Pete was new at school.)
+Picture-book page illustration for "Pete's New Seat", page 1. Characters in this book: Pete, Gabe, Miss Lane. Setting: at school. Illustrate exactly what this page says: "Pete was new at school." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-007-p02.png   (쪽 글: He did not know anyone.)
+Picture-book page illustration for "Pete's New Seat", page 2. Characters in this book: Pete, Gabe, Miss Lane. Setting: at school. Illustrate exactly what this page says: "He did not know anyone." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-007-p03.png   (쪽 글: Miss Lane gave him a seat next to Gabe.)
+Picture-book page illustration for "Pete's New Seat", page 3. Characters in this book: Pete, Gabe, Miss Lane. Setting: at school. Illustrate exactly what this page says: "Miss Lane gave him a seat next to Gabe." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-007-p04.png   (쪽 글: Gabe did not say hi. He kept his eyes on his book.)
+Picture-book page illustration for "Pete's New Seat", page 4. Characters in this book: Pete, Gabe, Miss Lane. Setting: at school. Illustrate exactly what this page says: "Gabe did not say hi. He kept his eyes on his book." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-007-p05.png   (쪽 글: At lunch, Pete sat alone.)
+Picture-book page illustration for "Pete's New Seat", page 5. Characters in this book: Pete, Gabe, Miss Lane. Setting: at school. Illustrate exactly what this page says: "At lunch, Pete sat alone." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-007-p06.png   (쪽 글: Then he saw Gabe's book. It was about space!)
+Picture-book page illustration for "Pete's New Seat", page 6. Characters in this book: Pete, Gabe, Miss Lane. Setting: at school. Illustrate exactly what this page says: "Then he saw Gabe's book. It was about space!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-007-p07.png   (쪽 글: "I like space, too," said Pete.)
+Picture-book page illustration for "Pete's New Seat", page 7. Characters in this book: Pete, Gabe, Miss Lane. Setting: at school. Illustrate exactly what this page says: ""I like space, too," said Pete." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-007-p08.png   (쪽 글: Gabe smiled. "Do you know the names of the planets?")
+Picture-book page illustration for "Pete's New Seat", page 8. Characters in this book: Pete, Gabe, Miss Lane. Setting: at school. Illustrate exactly what this page says: "Gabe smiled. "Do you know the names of the planets?"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-007-p09.png   (쪽 글: They said the names together.)
+Picture-book page illustration for "Pete's New Seat", page 9. Characters in this book: Pete, Gabe, Miss Lane. Setting: at school. Illustrate exactly what this page says: "They said the names together." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-007-p10.png   (쪽 글: By the end of the day, Pete had a new friend.)
+Picture-book page illustration for "Pete's New Seat", page 10. Characters in this book: Pete, Gabe, Miss Lane. Setting: at school. Illustrate exactly what this page says: "By the end of the day, Pete had a new friend." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

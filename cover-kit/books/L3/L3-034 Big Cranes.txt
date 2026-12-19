@@ -1,0 +1,46 @@
+Big Cranes (L3-034) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-034.png
+Nonfiction book: "Big Cranes". Topic: cranes. Show an inviting scene that explains: A crane is a machine that lifts heavy things. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-034-p01.png   (쪽 글: Look up at a building site. Do you see a tall crane?)
+Picture-book page illustration for "Big Cranes", page 1. Topic: cranes. Illustrate exactly what this page says: "Look up at a building site. Do you see a tall crane?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-034-p02.png   (쪽 글: A crane is a machine that lifts heavy things.)
+Picture-book page illustration for "Big Cranes", page 2. Topic: cranes. Illustrate exactly what this page says: "A crane is a machine that lifts heavy things." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-034-p03.png   (쪽 글: It can lift steel beams that no person could move.)
+Picture-book page illustration for "Big Cranes", page 3. Topic: cranes. Illustrate exactly what this page says: "It can lift steel beams that no person could move." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-034-p04.png   (쪽 글: A crane has a long arm called a jib.)
+Picture-book page illustration for "Big Cranes", page 4. Topic: cranes. Illustrate exactly what this page says: "A crane has a long arm called a jib." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-034-p05.png   (쪽 글: A strong cable hangs from the jib.)
+Picture-book page illustration for "Big Cranes", page 5. Topic: cranes. Illustrate exactly what this page says: "A strong cable hangs from the jib." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-034-p06.png   (쪽 글: At the end of the cable is a big hook.)
+Picture-book page illustration for "Big Cranes", page 6. Topic: cranes. Illustrate exactly what this page says: "At the end of the cable is a big hook." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-034-p07.png   (쪽 글: The driver sits in a little cab high above the ground.)
+Picture-book page illustration for "Big Cranes", page 7. Topic: cranes. Illustrate exactly what this page says: "The driver sits in a little cab high above the ground." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-034-p08.png   (쪽 글: Some cranes are taller than a twenty-story building!)
+Picture-book page illustration for "Big Cranes", page 8. Topic: cranes. Illustrate exactly what this page says: "Some cranes are taller than a twenty-story building!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-034-p09.png   (쪽 글: Cranes help build homes, schools and bridges.)
+Picture-book page illustration for "Big Cranes", page 9. Topic: cranes. Illustrate exactly what this page says: "Cranes help build homes, schools and bridges." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-034-p10.png   (쪽 글: At the port, cranes lift boxes off huge ships.)
+Picture-book page illustration for "Big Cranes", page 10. Topic: cranes. Illustrate exactly what this page says: "At the port, cranes lift boxes off huge ships." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-034-p11.png   (쪽 글: Some cranes even ride on trucks.)
+Picture-book page illustration for "Big Cranes", page 11. Topic: cranes. Illustrate exactly what this page says: "Some cranes even ride on trucks." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-034-p12.png   (쪽 글: Cranes make big jobs much safer and faster.)
+Picture-book page illustration for "Big Cranes", page 12. Topic: cranes. Illustrate exactly what this page says: "Cranes make big jobs much safer and faster." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

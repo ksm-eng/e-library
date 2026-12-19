@@ -1,0 +1,40 @@
+Jane and the Chimps (L3-024) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-024.png
+Nonfiction book: "Jane and the Chimps". Topic: Jane Goodall. Show an inviting scene that explains: Jane loved animals and dreamed of Africa. Show the person respectfully as an illustration, not a photo. Book cover image in this style: painterly realistic illustration with warm historical tones. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-024-p01.png   (쪽 글: Jane Goodall loved animals when she was a little girl.)
+Picture-book page illustration for "Jane and the Chimps", page 1. Topic: Jane Goodall. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Jane Goodall loved animals when she was a little girl." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-024-p02.png   (쪽 글: She dreamed of going to Africa to see them.)
+Picture-book page illustration for "Jane and the Chimps", page 2. Topic: Jane Goodall. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She dreamed of going to Africa to see them." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-024-p03.png   (쪽 글: When she grew up, her dream came true.)
+Picture-book page illustration for "Jane and the Chimps", page 3. Topic: Jane Goodall. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "When she grew up, her dream came true." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-024-p04.png   (쪽 글: Jane went to live in a green forest by a lake.)
+Picture-book page illustration for "Jane and the Chimps", page 4. Topic: Jane Goodall. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Jane went to live in a green forest by a lake." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-024-p05.png   (쪽 글: Each day, she sat still and watched the chimps.)
+Picture-book page illustration for "Jane and the Chimps", page 5. Topic: Jane Goodall. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Each day, she sat still and watched the chimps." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-024-p06.png   (쪽 글: At first, the chimps ran away from her.)
+Picture-book page illustration for "Jane and the Chimps", page 6. Topic: Jane Goodall. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "At first, the chimps ran away from her." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-024-p07.png   (쪽 글: But Jane was patient. Soon they let her come close.)
+Picture-book page illustration for "Jane and the Chimps", page 7. Topic: Jane Goodall. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "But Jane was patient. Soon they let her come close." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-024-p08.png   (쪽 글: She saw a chimp use a stick to catch bugs to eat.)
+Picture-book page illustration for "Jane and the Chimps", page 8. Topic: Jane Goodall. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She saw a chimp use a stick to catch bugs to eat." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-024-p09.png   (쪽 글: No one knew chimps used tools before!)
+Picture-book page illustration for "Jane and the Chimps", page 9. Topic: Jane Goodall. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "No one knew chimps used tools before!" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-024-p10.png   (쪽 글: Today, Jane tells people to take care of animals and their homes.)
+Picture-book page illustration for "Jane and the Chimps", page 10. Topic: Jane Goodall. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Today, Jane tells people to take care of animals and their homes." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

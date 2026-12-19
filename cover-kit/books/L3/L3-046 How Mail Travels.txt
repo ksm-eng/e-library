@@ -1,0 +1,46 @@
+How Mail Travels (L3-046) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-046.png
+Nonfiction book: "How Mail Travels". Topic: how mail travels. Show an inviting scene that explains: You add an address and a stamp and drop the mail in a mailbox. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-046-p01.png   (쪽 글: You write a note and put it in an envelope.)
+Picture-book page illustration for "How Mail Travels", page 1. Topic: how mail travels. Illustrate exactly what this page says: "You write a note and put it in an envelope." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-046-p02.png   (쪽 글: You write the address on the front and add a stamp.)
+Picture-book page illustration for "How Mail Travels", page 2. Topic: how mail travels. Illustrate exactly what this page says: "You write the address on the front and add a stamp." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-046-p03.png   (쪽 글: Then you drop it in a mailbox.)
+Picture-book page illustration for "How Mail Travels", page 3. Topic: how mail travels. Illustrate exactly what this page says: "Then you drop it in a mailbox." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-046-p04.png   (쪽 글: A mail carrier picks it up and takes it to the post office.)
+Picture-book page illustration for "How Mail Travels", page 4. Topic: how mail travels. Illustrate exactly what this page says: "A mail carrier picks it up and takes it to the post office." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-046-p05.png   (쪽 글: At the post office, machines read the address.)
+Picture-book page illustration for "How Mail Travels", page 5. Topic: how mail travels. Illustrate exactly what this page says: "At the post office, machines read the address." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-046-p06.png   (쪽 글: They sort the mail by where it needs to go.)
+Picture-book page illustration for "How Mail Travels", page 6. Topic: how mail travels. Illustrate exactly what this page says: "They sort the mail by where it needs to go." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-046-p07.png   (쪽 글: Some mail rides in trucks to nearby towns.)
+Picture-book page illustration for "How Mail Travels", page 7. Topic: how mail travels. Illustrate exactly what this page says: "Some mail rides in trucks to nearby towns." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-046-p08.png   (쪽 글: Mail going far away may fly on a plane!)
+Picture-book page illustration for "How Mail Travels", page 8. Topic: how mail travels. Illustrate exactly what this page says: "Mail going far away may fly on a plane!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-046-p09.png   (쪽 글: At the last post office, it is sorted again.)
+Picture-book page illustration for "How Mail Travels", page 9. Topic: how mail travels. Illustrate exactly what this page says: "At the last post office, it is sorted again." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-046-p10.png   (쪽 글: Then a mail carrier puts it in a bag.)
+Picture-book page illustration for "How Mail Travels", page 10. Topic: how mail travels. Illustrate exactly what this page says: "Then a mail carrier puts it in a bag." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-046-p11.png   (쪽 글: The carrier walks or drives it to the right home.)
+Picture-book page illustration for "How Mail Travels", page 11. Topic: how mail travels. Illustrate exactly what this page says: "The carrier walks or drives it to the right home." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-046-p12.png   (쪽 글: In just a few days, your note gets to your friend.)
+Picture-book page illustration for "How Mail Travels", page 12. Topic: how mail travels. Illustrate exactly what this page says: "In just a few days, your note gets to your friend." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

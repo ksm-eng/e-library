@@ -1,0 +1,73 @@
+The Raft on the River (L3-093) 그림 요청문 · 표지 1장 + 내지 21장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-093.png
+Story: "The Raft on the River". Main characters: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Show this moment from the beginning of the story: The raft was too heavy and began to sink. Match these details from the first page: "It was the first week of summer, and Luke had a big plan." Do not show the ending. Book cover image in this style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-093-p01.png   (쪽 글: It was the first week of summer, and Luke had a big plan.)
+Picture-book page illustration for "The Raft on the River", page 1. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: "It was the first week of summer, and Luke had a big plan." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-093-p02.png   (쪽 글: "Let's build a raft and float down the river," he told his friends, Mae and Gabe.)
+Picture-book page illustration for "The Raft on the River", page 2. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: ""Let's build a raft and float down the river," he told his friends, Mae and Gabe." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-093-p03.png   (쪽 글: They found old boards in Luke's garage.)
+Picture-book page illustration for "The Raft on the River", page 3. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: "They found old boards in Luke's garage." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-093-p04.png   (쪽 글: Gabe brought rope, and Mae brought four empty plastic jugs.)
+Picture-book page illustration for "The Raft on the River", page 4. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: "Gabe brought rope, and Mae brought four empty plastic jugs." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-093-p05.png   (쪽 글: They tied the boards together in a square.)
+Picture-book page illustration for "The Raft on the River", page 5. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: "They tied the boards together in a square." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-093-p06.png   (쪽 글: Then they tied the jugs under the boards to help it float.)
+Picture-book page illustration for "The Raft on the River", page 6. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: "Then they tied the jugs under the boards to help it float." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-093-p07.png   (쪽 글: "It's done!" Luke said proudly.)
+Picture-book page illustration for "The Raft on the River", page 7. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: ""It's done!" Luke said proudly." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-093-p08.png   (쪽 글: They carried the raft to the river and set it in the water.)
+Picture-book page illustration for "The Raft on the River", page 8. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: "They carried the raft to the river and set it in the water." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-093-p09.png   (쪽 글: All three kids climbed on.)
+Picture-book page illustration for "The Raft on the River", page 9. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: "All three kids climbed on." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-093-p10.png   (쪽 글: Then, slowly, the raft began to sink!)
+Picture-book page illustration for "The Raft on the River", page 10. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: "Then, slowly, the raft began to sink!" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-093-p11.png   (쪽 글: Glug, glug! Cold water came up over their feet.)
+Picture-book page illustration for "The Raft on the River", page 11. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: "Glug, glug! Cold water came up over their feet." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-093-p12.png   (쪽 글: They jumped off and pulled the raft back to the shore.)
+Picture-book page illustration for "The Raft on the River", page 12. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: "They jumped off and pulled the raft back to the shore." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-093-p13.png   (쪽 글: "It's too heavy," said Mae. "We need more jugs.")
+Picture-book page illustration for "The Raft on the River", page 13. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: ""It's too heavy," said Mae. "We need more jugs."" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-093-p14.png   (쪽 글: The next day, they tied eight more jugs under the raft.)
+Picture-book page illustration for "The Raft on the River", page 14. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: "The next day, they tied eight more jugs under the raft." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-093-p15.png   (쪽 글: They also made a paddle from a broom handle and a flat piece of wood.)
+Picture-book page illustration for "The Raft on the River", page 15. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: "They also made a paddle from a broom handle and a flat piece of wood." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-093-p16.png   (쪽 글: This time, Luke's dad came along in his canoe to watch them.)
+Picture-book page illustration for "The Raft on the River", page 16. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: "This time, Luke's dad came along in his canoe to watch them." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-093-p17.png   (쪽 글: Everyone put on life jackets.)
+Picture-book page illustration for "The Raft on the River", page 17. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: "Everyone put on life jackets." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-093-p18.png   (쪽 글: They pushed off from the shore. The raft floated!)
+Picture-book page illustration for "The Raft on the River", page 18. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: "They pushed off from the shore. The raft floated!" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-093-p19.png   (쪽 글: They paddled past tall reeds and a family of turtles on a log.)
+Picture-book page illustration for "The Raft on the River", page 19. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: "They paddled past tall reeds and a family of turtles on a log." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L3-093-p20.png   (쪽 글: A blue heron flew low over the water.)
+Picture-book page illustration for "The Raft on the River", page 20. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: "A blue heron flew low over the water." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L3-093-p21.png   (쪽 글: "This is the best summer ever," said Gabe, and they all agreed.)
+Picture-book page illustration for "The Raft on the River", page 21. Characters in this book: Luke, Mae, Gabe, Luke's dad. Setting: in Luke's garage and on the river. Illustrate exactly what this page says: ""This is the best summer ever," said Gabe, and they all agreed." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

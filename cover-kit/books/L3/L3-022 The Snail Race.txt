@@ -1,0 +1,40 @@
+The Snail Race (L3-022) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-022.png
+Story: "The Snail Race". Main characters: Luke, Kate, Gabe, Slow the snail. Setting: by the pond. Show this moment from the beginning of the story: The kids wanted to see which snail would win the race. Match these details from the first page: "Luke and his pals found snails by the pond." Do not show the ending. Book cover image in this style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-022-p01.png   (쪽 글: Luke and his pals found snails by the pond.)
+Picture-book page illustration for "The Snail Race", page 1. Characters in this book: Luke, Kate, Gabe, Slow the snail. Setting: by the pond. Illustrate exactly what this page says: "Luke and his pals found snails by the pond." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-022-p02.png   (쪽 글: "Let's have a snail race!" said Kate.)
+Picture-book page illustration for "The Snail Race", page 2. Characters in this book: Luke, Kate, Gabe, Slow the snail. Setting: by the pond. Illustrate exactly what this page says: ""Let's have a snail race!" said Kate." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-022-p03.png   (쪽 글: They drew a line in the mud with a stick.)
+Picture-book page illustration for "The Snail Race", page 3. Characters in this book: Luke, Kate, Gabe, Slow the snail. Setting: by the pond. Illustrate exactly what this page says: "They drew a line in the mud with a stick." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-022-p04.png   (쪽 글: Each kid picked a snail and gave it a name.)
+Picture-book page illustration for "The Snail Race", page 4. Characters in this book: Luke, Kate, Gabe, Slow the snail. Setting: by the pond. Illustrate exactly what this page says: "Each kid picked a snail and gave it a name." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-022-p05.png   (쪽 글: Luke named his snail Slow.)
+Picture-book page illustration for "The Snail Race", page 5. Characters in this book: Luke, Kate, Gabe, Slow the snail. Setting: by the pond. Illustrate exactly what this page says: "Luke named his snail Slow." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-022-p06.png   (쪽 글: "Go, go, go!" they cheered.)
+Picture-book page illustration for "The Snail Race", page 6. Characters in this book: Luke, Kate, Gabe, Slow the snail. Setting: by the pond. Illustrate exactly what this page says: ""Go, go, go!" they cheered." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-022-p07.png   (쪽 글: Kate's snail went fast, but it turned the wrong way.)
+Picture-book page illustration for "The Snail Race", page 7. Characters in this book: Luke, Kate, Gabe, Slow the snail. Setting: by the pond. Illustrate exactly what this page says: "Kate's snail went fast, but it turned the wrong way." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-022-p08.png   (쪽 글: Gabe's snail went under a leaf and fell asleep.)
+Picture-book page illustration for "The Snail Race", page 8. Characters in this book: Luke, Kate, Gabe, Slow the snail. Setting: by the pond. Illustrate exactly what this page says: "Gabe's snail went under a leaf and fell asleep." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-022-p09.png   (쪽 글: Slow went on and on in a straight line.)
+Picture-book page illustration for "The Snail Race", page 9. Characters in this book: Luke, Kate, Gabe, Slow the snail. Setting: by the pond. Illustrate exactly what this page says: "Slow went on and on in a straight line." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-022-p10.png   (쪽 글: At last, Slow crossed the line first! "Slow and steady wins," Luke said with a grin.)
+Picture-book page illustration for "The Snail Race", page 10. Characters in this book: Luke, Kate, Gabe, Slow the snail. Setting: by the pond. Illustrate exactly what this page says: "At last, Slow crossed the line first! "Slow and steady wins," Luke said with a grin." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,40 @@
+Will It Float? (L3-015) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-015.png
+Story: "Will It Float?". Main characters: Mr. Reed, Nate, our class. Setting: in the classroom. Show this moment from the beginning of the story: We wanted to know which things float and which sink. Match these details from the first page: "Mr. Reed put a big tub of water on the table." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-015-p01.png   (쪽 글: Mr. Reed put a big tub of water on the table.)
+Picture-book page illustration for "Will It Float?", page 1. Characters in this book: Mr. Reed, Nate, our class. Setting: in the classroom. Illustrate exactly what this page says: "Mr. Reed put a big tub of water on the table." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-015-p02.png   (쪽 글: "Will it float or sink?" he asked.)
+Picture-book page illustration for "Will It Float?", page 2. Characters in this book: Mr. Reed, Nate, our class. Setting: in the classroom. Illustrate exactly what this page says: ""Will it float or sink?" he asked." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-015-p03.png   (쪽 글: First, we tried a rock. It sank to the bottom.)
+Picture-book page illustration for "Will It Float?", page 3. Characters in this book: Mr. Reed, Nate, our class. Setting: in the classroom. Illustrate exactly what this page says: "First, we tried a rock. It sank to the bottom." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-015-p04.png   (쪽 글: Next, we tried a leaf. It floated on top.)
+Picture-book page illustration for "Will It Float?", page 4. Characters in this book: Mr. Reed, Nate, our class. Setting: in the classroom. Illustrate exactly what this page says: "Next, we tried a leaf. It floated on top." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-015-p05.png   (쪽 글: A spoon sank. A cork floated.)
+Picture-book page illustration for "Will It Float?", page 5. Characters in this book: Mr. Reed, Nate, our class. Setting: in the classroom. Illustrate exactly what this page says: "A spoon sank. A cork floated." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-015-p06.png   (쪽 글: Then Mr. Reed held up a lump of clay.)
+Picture-book page illustration for "Will It Float?", page 6. Characters in this book: Mr. Reed, Nate, our class. Setting: in the classroom. Illustrate exactly what this page says: "Then Mr. Reed held up a lump of clay." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-015-p07.png   (쪽 글: "It will sink," said Nate. And it did.)
+Picture-book page illustration for "Will It Float?", page 7. Characters in this book: Mr. Reed, Nate, our class. Setting: in the classroom. Illustrate exactly what this page says: ""It will sink," said Nate. And it did." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-015-p08.png   (쪽 글: Then Mr. Reed shaped the clay like a little boat.)
+Picture-book page illustration for "Will It Float?", page 8. Characters in this book: Mr. Reed, Nate, our class. Setting: in the classroom. Illustrate exactly what this page says: "Then Mr. Reed shaped the clay like a little boat." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-015-p09.png   (쪽 글: Now it floated! We all cheered.)
+Picture-book page illustration for "Will It Float?", page 9. Characters in this book: Mr. Reed, Nate, our class. Setting: in the classroom. Illustrate exactly what this page says: "Now it floated! We all cheered." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-015-p10.png   (쪽 글: Shape can change what floats!)
+Picture-book page illustration for "Will It Float?", page 10. Characters in this book: Mr. Reed, Nate, our class. Setting: in the classroom. Illustrate exactly what this page says: "Shape can change what floats!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

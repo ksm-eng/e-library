@@ -1,0 +1,49 @@
+The Museum Trip (L3-036) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-036.png
+Story: "The Museum Trip". Main characters: Jake, Wade, Mrs. Hale, a guard. Setting: at the museum. Show this moment from the beginning of the story: Jake got lost while looking at dinosaur bones. Match these details from the first page: "Jake's class took a bus to the museum." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-036-p01.png   (쪽 글: Jake's class took a bus to the museum.)
+Picture-book page illustration for "The Museum Trip", page 1. Characters in this book: Jake, Wade, Mrs. Hale, a guard. Setting: at the museum. Illustrate exactly what this page says: "Jake's class took a bus to the museum." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-036-p02.png   (쪽 글: "Stay with your buddy," said Mrs. Hale.)
+Picture-book page illustration for "The Museum Trip", page 2. Characters in this book: Jake, Wade, Mrs. Hale, a guard. Setting: at the museum. Illustrate exactly what this page says: ""Stay with your buddy," said Mrs. Hale." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-036-p03.png   (쪽 글: Jake's buddy was Wade.)
+Picture-book page illustration for "The Museum Trip", page 3. Characters in this book: Jake, Wade, Mrs. Hale, a guard. Setting: at the museum. Illustrate exactly what this page says: "Jake's buddy was Wade." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-036-p04.png   (쪽 글: First, they saw the huge bones of a dinosaur.)
+Picture-book page illustration for "The Museum Trip", page 4. Characters in this book: Jake, Wade, Mrs. Hale, a guard. Setting: at the museum. Illustrate exactly what this page says: "First, they saw the huge bones of a dinosaur." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-036-p05.png   (쪽 글: Jake gazed up at its long tail and sharp teeth.)
+Picture-book page illustration for "The Museum Trip", page 5. Characters in this book: Jake, Wade, Mrs. Hale, a guard. Setting: at the museum. Illustrate exactly what this page says: "Jake gazed up at its long tail and sharp teeth." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-036-p06.png   (쪽 글: When he turned around, his class was gone!)
+Picture-book page illustration for "The Museum Trip", page 6. Characters in this book: Jake, Wade, Mrs. Hale, a guard. Setting: at the museum. Illustrate exactly what this page says: "When he turned around, his class was gone!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-036-p07.png   (쪽 글: Jake's heart beat fast. "Wade? Mrs. Hale?")
+Picture-book page illustration for "The Museum Trip", page 7. Characters in this book: Jake, Wade, Mrs. Hale, a guard. Setting: at the museum. Illustrate exactly what this page says: "Jake's heart beat fast. "Wade? Mrs. Hale?"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-036-p08.png   (쪽 글: Then he remembered the rule.)
+Picture-book page illustration for "The Museum Trip", page 8. Characters in this book: Jake, Wade, Mrs. Hale, a guard. Setting: at the museum. Illustrate exactly what this page says: "Then he remembered the rule." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-036-p09.png   (쪽 글: "If you get lost, go to the front desk.")
+Picture-book page illustration for "The Museum Trip", page 9. Characters in this book: Jake, Wade, Mrs. Hale, a guard. Setting: at the museum. Illustrate exactly what this page says: ""If you get lost, go to the front desk."" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-036-p10.png   (쪽 글: Jake went to the desk and told the guard his name.)
+Picture-book page illustration for "The Museum Trip", page 10. Characters in this book: Jake, Wade, Mrs. Hale, a guard. Setting: at the museum. Illustrate exactly what this page says: "Jake went to the desk and told the guard his name." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-036-p11.png   (쪽 글: Soon Mrs. Hale and Wade came running.)
+Picture-book page illustration for "The Museum Trip", page 11. Characters in this book: Jake, Wade, Mrs. Hale, a guard. Setting: at the museum. Illustrate exactly what this page says: "Soon Mrs. Hale and Wade came running." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-036-p12.png   (쪽 글: "Good job, Jake!" said Mrs. Hale. "You did the right thing.")
+Picture-book page illustration for "The Museum Trip", page 12. Characters in this book: Jake, Wade, Mrs. Hale, a guard. Setting: at the museum. Illustrate exactly what this page says: ""Good job, Jake!" said Mrs. Hale. "You did the right thing."" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-036-p13.png   (쪽 글: Jake stayed close to Wade for the rest of the day.)
+Picture-book page illustration for "The Museum Trip", page 13. Characters in this book: Jake, Wade, Mrs. Hale, a guard. Setting: at the museum. Illustrate exactly what this page says: "Jake stayed close to Wade for the rest of the day." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

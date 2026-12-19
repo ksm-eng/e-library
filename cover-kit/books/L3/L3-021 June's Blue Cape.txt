@@ -1,0 +1,40 @@
+June's Blue Cape (L3-021) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-021.png
+Story: "June's Blue Cape". Main characters: June, Dad, a kitten. Setting: in the yard. Show this moment from the beginning of the story: A kitten was stuck in a tall tree. Match these details from the first page: "June had a blue cape. When she wore it, she felt brave." Do not show the ending. Book cover image in this style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-021-p01.png   (쪽 글: June had a blue cape. When she wore it, she felt brave.)
+Picture-book page illustration for "June's Blue Cape", page 1. Characters in this book: June, Dad, a kitten. Setting: in the yard. Illustrate exactly what this page says: "June had a blue cape. When she wore it, she felt brave." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-021-p02.png   (쪽 글: "I am Super June!" she said.)
+Picture-book page illustration for "June's Blue Cape", page 2. Characters in this book: June, Dad, a kitten. Setting: in the yard. Illustrate exactly what this page says: ""I am Super June!" she said." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-021-p03.png   (쪽 글: She flew around the yard with her arms out wide.)
+Picture-book page illustration for "June's Blue Cape", page 3. Characters in this book: June, Dad, a kitten. Setting: in the yard. Illustrate exactly what this page says: "She flew around the yard with her arms out wide." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-021-p04.png   (쪽 글: Then she heard a little meow.)
+Picture-book page illustration for "June's Blue Cape", page 4. Characters in this book: June, Dad, a kitten. Setting: in the yard. Illustrate exactly what this page says: "Then she heard a little meow." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-021-p05.png   (쪽 글: A kitten was stuck up in a tree.)
+Picture-book page illustration for "June's Blue Cape", page 5. Characters in this book: June, Dad, a kitten. Setting: in the yard. Illustrate exactly what this page says: "A kitten was stuck up in a tree." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-021-p06.png   (쪽 글: June tried to climb, but the tree was too tall.)
+Picture-book page illustration for "June's Blue Cape", page 6. Characters in this book: June, Dad, a kitten. Setting: in the yard. Illustrate exactly what this page says: "June tried to climb, but the tree was too tall." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-021-p07.png   (쪽 글: She ran to get Dad and his ladder.)
+Picture-book page illustration for "June's Blue Cape", page 7. Characters in this book: June, Dad, a kitten. Setting: in the yard. Illustrate exactly what this page says: "She ran to get Dad and his ladder." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-021-p08.png   (쪽 글: Dad held the ladder, and June went up slowly.)
+Picture-book page illustration for "June's Blue Cape", page 8. Characters in this book: June, Dad, a kitten. Setting: in the yard. Illustrate exactly what this page says: "Dad held the ladder, and June went up slowly." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-021-p09.png   (쪽 글: She reached the kitten and brought it down.)
+Picture-book page illustration for "June's Blue Cape", page 9. Characters in this book: June, Dad, a kitten. Setting: in the yard. Illustrate exactly what this page says: "She reached the kitten and brought it down." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-021-p10.png   (쪽 글: "You are a real hero," said Dad. June smiled under her cape.)
+Picture-book page illustration for "June's Blue Cape", page 10. Characters in this book: June, Dad, a kitten. Setting: in the yard. Illustrate exactly what this page says: ""You are a real hero," said Dad. June smiled under her cape." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

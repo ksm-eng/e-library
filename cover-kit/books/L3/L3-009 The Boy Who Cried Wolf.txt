@@ -1,0 +1,43 @@
+The Boy Who Cried Wolf (L3-009) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-009.png
+Story: "The Boy Who Cried Wolf". Main characters: a boy, the people, a wolf. Setting: on a hill with sheep. Show this moment from the beginning of the story: The boy lied about a wolf, so no one believed him later. Match these details from the first page: "A boy had a job. He took care of the sheep." Do not show the ending. Book cover image in this style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-009-p01.png   (쪽 글: A boy had a job. He took care of the sheep.)
+Picture-book page illustration for "The Boy Who Cried Wolf", page 1. Characters in this book: a boy, the people, a wolf. Setting: on a hill with sheep. Illustrate exactly what this page says: "A boy had a job. He took care of the sheep." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-009-p02.png   (쪽 글: One day, he was bored.)
+Picture-book page illustration for "The Boy Who Cried Wolf", page 2. Characters in this book: a boy, the people, a wolf. Setting: on a hill with sheep. Illustrate exactly what this page says: "One day, he was bored." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-009-p03.png   (쪽 글: "Wolf! Wolf!" he yelled.)
+Picture-book page illustration for "The Boy Who Cried Wolf", page 3. Characters in this book: a boy, the people, a wolf. Setting: on a hill with sheep. Illustrate exactly what this page says: ""Wolf! Wolf!" he yelled." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-009-p04.png   (쪽 글: The people ran up the hill to help.)
+Picture-book page illustration for "The Boy Who Cried Wolf", page 4. Characters in this book: a boy, the people, a wolf. Setting: on a hill with sheep. Illustrate exactly what this page says: "The people ran up the hill to help." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-009-p05.png   (쪽 글: But there was no wolf. The boy laughed.)
+Picture-book page illustration for "The Boy Who Cried Wolf", page 5. Characters in this book: a boy, the people, a wolf. Setting: on a hill with sheep. Illustrate exactly what this page says: "But there was no wolf. The boy laughed." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-009-p06.png   (쪽 글: The next day, he did it again.)
+Picture-book page illustration for "The Boy Who Cried Wolf", page 6. Characters in this book: a boy, the people, a wolf. Setting: on a hill with sheep. Illustrate exactly what this page says: "The next day, he did it again." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-009-p07.png   (쪽 글: Then a real wolf came!)
+Picture-book page illustration for "The Boy Who Cried Wolf", page 7. Characters in this book: a boy, the people, a wolf. Setting: on a hill with sheep. Illustrate exactly what this page says: "Then a real wolf came!" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-009-p08.png   (쪽 글: "Wolf! Wolf!" the boy cried.)
+Picture-book page illustration for "The Boy Who Cried Wolf", page 8. Characters in this book: a boy, the people, a wolf. Setting: on a hill with sheep. Illustrate exactly what this page says: ""Wolf! Wolf!" the boy cried." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-009-p09.png   (쪽 글: But this time, no one came.)
+Picture-book page illustration for "The Boy Who Cried Wolf", page 9. Characters in this book: a boy, the people, a wolf. Setting: on a hill with sheep. Illustrate exactly what this page says: "But this time, no one came." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-009-p10.png   (쪽 글: Nobody believed him. The wolf chased the sheep away.)
+Picture-book page illustration for "The Boy Who Cried Wolf", page 10. Characters in this book: a boy, the people, a wolf. Setting: on a hill with sheep. Illustrate exactly what this page says: "Nobody believed him. The wolf chased the sheep away." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-009-p11.png   (쪽 글: The boy was sad. He learned to tell the truth.)
+Picture-book page illustration for "The Boy Who Cried Wolf", page 11. Characters in this book: a boy, the people, a wolf. Setting: on a hill with sheep. Illustrate exactly what this page says: "The boy was sad. He learned to tell the truth." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

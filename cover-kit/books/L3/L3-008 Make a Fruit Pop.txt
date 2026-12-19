@@ -1,0 +1,40 @@
+Make a Fruit Pop (L3-008) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-008.png
+Nonfiction book: "Make a Fruit Pop". Topic: how to make a fruit pop. Show an inviting scene that explains: First, wash the fruit and have a grown-up slice it. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-008-p01.png   (쪽 글: Here is how to make a cold fruit pop.)
+Picture-book page illustration for "Make a Fruit Pop", page 1. Topic: how to make a fruit pop. Illustrate exactly what this page says: "Here is how to make a cold fruit pop." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-008-p02.png   (쪽 글: First, wash some ripe peaches and grapes.)
+Picture-book page illustration for "Make a Fruit Pop", page 2. Topic: how to make a fruit pop. Illustrate exactly what this page says: "First, wash some ripe peaches and grapes." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-008-p03.png   (쪽 글: Ask a grown-up to slice the fruit.)
+Picture-book page illustration for "Make a Fruit Pop", page 3. Topic: how to make a fruit pop. Illustrate exactly what this page says: "Ask a grown-up to slice the fruit." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-008-p04.png   (쪽 글: Put the fruit in a blender with yogurt and a little honey.)
+Picture-book page illustration for "Make a Fruit Pop", page 4. Topic: how to make a fruit pop. Illustrate exactly what this page says: "Put the fruit in a blender with yogurt and a little honey." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-008-p05.png   (쪽 글: Blend it until it is smooth.)
+Picture-book page illustration for "Make a Fruit Pop", page 5. Topic: how to make a fruit pop. Illustrate exactly what this page says: "Blend it until it is smooth." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-008-p06.png   (쪽 글: Pour it into small cups.)
+Picture-book page illustration for "Make a Fruit Pop", page 6. Topic: how to make a fruit pop. Illustrate exactly what this page says: "Pour it into small cups." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-008-p07.png   (쪽 글: Place a stick in each cup.)
+Picture-book page illustration for "Make a Fruit Pop", page 7. Topic: how to make a fruit pop. Illustrate exactly what this page says: "Place a stick in each cup." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-008-p08.png   (쪽 글: Freeze the cups for five hours.)
+Picture-book page illustration for "Make a Fruit Pop", page 8. Topic: how to make a fruit pop. Illustrate exactly what this page says: "Freeze the cups for five hours." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-008-p09.png   (쪽 글: Then peel off the cup and take a bite. Yum!)
+Picture-book page illustration for "Make a Fruit Pop", page 9. Topic: how to make a fruit pop. Illustrate exactly what this page says: "Then peel off the cup and take a bite. Yum!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-008-p10.png   (쪽 글: It is a sweet treat on a hot day.)
+Picture-book page illustration for "Make a Fruit Pop", page 10. Topic: how to make a fruit pop. Illustrate exactly what this page says: "It is a sweet treat on a hot day." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

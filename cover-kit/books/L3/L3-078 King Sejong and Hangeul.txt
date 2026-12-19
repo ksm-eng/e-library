@@ -1,0 +1,70 @@
+King Sejong and Hangeul (L3-078) 그림 요청문 · 표지 1장 + 내지 20장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-078.png
+Nonfiction book: "King Sejong and Hangeul". Topic: King Sejong. Show an inviting scene that explains: Most people could not read because Chinese characters were hard. Show the person respectfully as an illustration, not a photo. Book cover image in this style: painterly realistic illustration with warm historical tones. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-078-p01.png   (쪽 글: Long ago, a wise king named Sejong ruled Korea.)
+Picture-book page illustration for "King Sejong and Hangeul", page 1. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Long ago, a wise king named Sejong ruled Korea." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-078-p02.png   (쪽 글: He became king in 1418, when he was just twenty-one years old.)
+Picture-book page illustration for "King Sejong and Hangeul", page 2. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He became king in 1418, when he was just twenty-one years old." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-078-p03.png   (쪽 글: King Sejong loved to read and learn.)
+Picture-book page illustration for "King Sejong and Hangeul", page 3. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "King Sejong loved to read and learn." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-078-p04.png   (쪽 글: He also cared a lot about the people of his land.)
+Picture-book page illustration for "King Sejong and Hangeul", page 4. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He also cared a lot about the people of his land." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-078-p05.png   (쪽 글: At that time, Koreans wrote with Chinese characters.)
+Picture-book page illustration for "King Sejong and Hangeul", page 5. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "At that time, Koreans wrote with Chinese characters." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-078-p06.png   (쪽 글: There were thousands of them, and they took many years to learn.)
+Picture-book page illustration for "King Sejong and Hangeul", page 6. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "There were thousands of them, and they took many years to learn." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-078-p07.png   (쪽 글: Most farmers and workers did not have time to study them.)
+Picture-book page illustration for "King Sejong and Hangeul", page 7. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Most farmers and workers did not have time to study them." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-078-p08.png   (쪽 글: So they could not read or write.)
+Picture-book page illustration for "King Sejong and Hangeul", page 8. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "So they could not read or write." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-078-p09.png   (쪽 글: They could not read the laws or write a letter to someone far away.)
+Picture-book page illustration for "King Sejong and Hangeul", page 9. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "They could not read the laws or write a letter to someone far away." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-078-p10.png   (쪽 글: This made the king sad.)
+Picture-book page illustration for "King Sejong and Hangeul", page 10. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "This made the king sad." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-078-p11.png   (쪽 글: "My people need letters that are easy to learn," he said.)
+Picture-book page illustration for "King Sejong and Hangeul", page 11. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: ""My people need letters that are easy to learn," he said." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-078-p12.png   (쪽 글: He worked with wise scholars to make a new set of letters.)
+Picture-book page illustration for "King Sejong and Hangeul", page 12. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He worked with wise scholars to make a new set of letters." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-078-p13.png   (쪽 글: They studied the sounds of the Korean language.)
+Picture-book page illustration for "King Sejong and Hangeul", page 13. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "They studied the sounds of the Korean language." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-078-p14.png   (쪽 글: Some letters were shaped like the mouth and tongue when they make a sound.)
+Picture-book page illustration for "King Sejong and Hangeul", page 14. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Some letters were shaped like the mouth and tongue when they make a sound." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-078-p15.png   (쪽 글: At last, in 1446, King Sejong shared the new letters with the people.)
+Picture-book page illustration for "King Sejong and Hangeul", page 15. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "At last, in 1446, King Sejong shared the new letters with the people." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-078-p16.png   (쪽 글: Today, we call them Hangeul.)
+Picture-book page illustration for "King Sejong and Hangeul", page 16. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Today, we call them Hangeul." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-078-p17.png   (쪽 글: Hangeul has just twenty-four basic letters.)
+Picture-book page illustration for "King Sejong and Hangeul", page 17. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Hangeul has just twenty-four basic letters." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-078-p18.png   (쪽 글: Some people say a smart person can learn it in one morning!)
+Picture-book page illustration for "King Sejong and Hangeul", page 18. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Some people say a smart person can learn it in one morning!" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-078-p19.png   (쪽 글: Thanks to King Sejong, almost everyone in Korea can read and write.)
+Picture-book page illustration for "King Sejong and Hangeul", page 19. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Thanks to King Sejong, almost everyone in Korea can read and write." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L3-078-p20.png   (쪽 글: Every year on October 9, Koreans celebrate Hangeul Day.)
+Picture-book page illustration for "King Sejong and Hangeul", page 20. Topic: King Sejong. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Every year on October 9, Koreans celebrate Hangeul Day." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

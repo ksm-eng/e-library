@@ -1,0 +1,58 @@
+How Bees Make Honey (L3-067) 그림 요청문 · 표지 1장 + 내지 16장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-067.png
+Nonfiction book: "How Bees Make Honey". Topic: how bees make honey. Show an inviting scene that explains: Worker bees sip nectar from flowers. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-067-p01.png   (쪽 글: Honey is sweet and sticky. Who makes it?)
+Picture-book page illustration for "How Bees Make Honey", page 1. Topic: how bees make honey. Illustrate exactly what this page says: "Honey is sweet and sticky. Who makes it?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-067-p02.png   (쪽 글: Bees do! Let's find out how.)
+Picture-book page illustration for "How Bees Make Honey", page 2. Topic: how bees make honey. Illustrate exactly what this page says: "Bees do! Let's find out how." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-067-p03.png   (쪽 글: Honey bees live together in a hive.)
+Picture-book page illustration for "How Bees Make Honey", page 3. Topic: how bees make honey. Illustrate exactly what this page says: "Honey bees live together in a hive." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-067-p04.png   (쪽 글: One hive can have more than fifty thousand bees.)
+Picture-book page illustration for "How Bees Make Honey", page 4. Topic: how bees make honey. Illustrate exactly what this page says: "One hive can have more than fifty thousand bees." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-067-p05.png   (쪽 글: Worker bees fly from flower to flower.)
+Picture-book page illustration for "How Bees Make Honey", page 5. Topic: how bees make honey. Illustrate exactly what this page says: "Worker bees fly from flower to flower." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-067-p06.png   (쪽 글: They use a long tongue like a straw to sip a sweet juice called nectar.)
+Picture-book page illustration for "How Bees Make Honey", page 6. Topic: how bees make honey. Illustrate exactly what this page says: "They use a long tongue like a straw to sip a sweet juice called nectar." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-067-p07.png   (쪽 글: They store the nectar in a special honey stomach.)
+Picture-book page illustration for "How Bees Make Honey", page 7. Topic: how bees make honey. Illustrate exactly what this page says: "They store the nectar in a special honey stomach." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-067-p08.png   (쪽 글: When it is full, a bee flies back to the hive.)
+Picture-book page illustration for "How Bees Make Honey", page 8. Topic: how bees make honey. Illustrate exactly what this page says: "When it is full, a bee flies back to the hive." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-067-p09.png   (쪽 글: There, it passes the nectar to another bee.)
+Picture-book page illustration for "How Bees Make Honey", page 9. Topic: how bees make honey. Illustrate exactly what this page says: "There, it passes the nectar to another bee." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-067-p10.png   (쪽 글: The bees pass it from bee to bee, and it slowly changes.)
+Picture-book page illustration for "How Bees Make Honey", page 10. Topic: how bees make honey. Illustrate exactly what this page says: "The bees pass it from bee to bee, and it slowly changes." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-067-p11.png   (쪽 글: Then they put it into little six-sided rooms made of wax.)
+Picture-book page illustration for "How Bees Make Honey", page 11. Topic: how bees make honey. Illustrate exactly what this page says: "Then they put it into little six-sided rooms made of wax." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-067-p12.png   (쪽 글: The bees fan their wings over the rooms to dry the nectar.)
+Picture-book page illustration for "How Bees Make Honey", page 12. Topic: how bees make honey. Illustrate exactly what this page says: "The bees fan their wings over the rooms to dry the nectar." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-067-p13.png   (쪽 글: It gets thick and turns into honey.)
+Picture-book page illustration for "How Bees Make Honey", page 13. Topic: how bees make honey. Illustrate exactly what this page says: "It gets thick and turns into honey." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-067-p14.png   (쪽 글: Then they seal each room with a wax lid.)
+Picture-book page illustration for "How Bees Make Honey", page 14. Topic: how bees make honey. Illustrate exactly what this page says: "Then they seal each room with a wax lid." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-067-p15.png   (쪽 글: The bees eat the honey in winter when there are no flowers.)
+Picture-book page illustration for "How Bees Make Honey", page 15. Topic: how bees make honey. Illustrate exactly what this page says: "The bees eat the honey in winter when there are no flowers." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-067-p16.png   (쪽 글: Beekeepers take some of the extra honey for us to eat.)
+Picture-book page illustration for "How Bees Make Honey", page 16. Topic: how bees make honey. Illustrate exactly what this page says: "Beekeepers take some of the extra honey for us to eat." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,73 @@
+Nana's Quilt (L3-080) 그림 요청문 · 표지 1장 + 내지 21장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-080.png
+Story: "Nana's Quilt". Main characters: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Show this moment from the beginning of the story: Faye wanted to help Nana make a quilt but did not know how to sew. Match these details from the first page: "Faye's Nana had a big basket full of old clothes." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-080-p01.png   (쪽 글: Faye's Nana had a big basket full of old clothes.)
+Picture-book page illustration for "Nana's Quilt", page 1. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: "Faye's Nana had a big basket full of old clothes." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-080-p02.png   (쪽 글: "What are you going to do with all those?" Faye asked.)
+Picture-book page illustration for "Nana's Quilt", page 2. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: ""What are you going to do with all those?" Faye asked." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-080-p03.png   (쪽 글: "I am going to make a quilt," said Nana.)
+Picture-book page illustration for "Nana's Quilt", page 3. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: ""I am going to make a quilt," said Nana." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-080-p04.png   (쪽 글: She cut the clothes into small squares.)
+Picture-book page illustration for "Nana's Quilt", page 4. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: "She cut the clothes into small squares." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-080-p05.png   (쪽 글: Faye picked up a blue square with white dots.)
+Picture-book page illustration for "Nana's Quilt", page 5. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: "Faye picked up a blue square with white dots." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-080-p06.png   (쪽 글: "That was from your mom's first dress," said Nana.)
+Picture-book page illustration for "Nana's Quilt", page 6. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: ""That was from your mom's first dress," said Nana." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-080-p07.png   (쪽 글: "She wore it on her first day of school.")
+Picture-book page illustration for "Nana's Quilt", page 7. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: ""She wore it on her first day of school."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-080-p08.png   (쪽 글: Faye picked up a square of soft green plaid.)
+Picture-book page illustration for "Nana's Quilt", page 8. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: "Faye picked up a square of soft green plaid." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-080-p09.png   (쪽 글: "That was Grandpa's favorite shirt. He wore it when we went fishing.")
+Picture-book page illustration for "Nana's Quilt", page 9. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: ""That was Grandpa's favorite shirt. He wore it when we went fishing."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-080-p10.png   (쪽 글: Faye smiled. Every square had a story.)
+Picture-book page illustration for "Nana's Quilt", page 10. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: "Faye smiled. Every square had a story." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-080-p11.png   (쪽 글: "Can I help you make it?" Faye asked.)
+Picture-book page illustration for "Nana's Quilt", page 11. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: ""Can I help you make it?" Faye asked." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-080-p12.png   (쪽 글: "Of course," said Nana. "I will teach you to sew.")
+Picture-book page illustration for "Nana's Quilt", page 12. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: ""Of course," said Nana. "I will teach you to sew."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-080-p13.png   (쪽 글: Nana showed her how to thread a needle and make small, neat stitches.)
+Picture-book page illustration for "Nana's Quilt", page 13. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: "Nana showed her how to thread a needle and make small, neat stitches." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-080-p14.png   (쪽 글: At first, Faye's stitches were big and crooked.)
+Picture-book page illustration for "Nana's Quilt", page 14. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: "At first, Faye's stitches were big and crooked." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-080-p15.png   (쪽 글: But each day, they got a little better.)
+Picture-book page illustration for "Nana's Quilt", page 15. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: "But each day, they got a little better." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-080-p16.png   (쪽 글: They sewed the squares together in rows.)
+Picture-book page illustration for "Nana's Quilt", page 16. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: "They sewed the squares together in rows." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-080-p17.png   (쪽 글: Faye added a yellow square from her own old rain jacket.)
+Picture-book page illustration for "Nana's Quilt", page 17. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: "Faye added a yellow square from her own old rain jacket." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-080-p18.png   (쪽 글: After many weeks, the quilt was done.)
+Picture-book page illustration for "Nana's Quilt", page 18. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: "After many weeks, the quilt was done." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-080-p19.png   (쪽 글: It was bright and soft and full of memories.)
+Picture-book page illustration for "Nana's Quilt", page 19. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: "It was bright and soft and full of memories." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L3-080-p20.png   (쪽 글: They gave it to Faye's new baby cousin, wrapped in a big bow.)
+Picture-book page illustration for "Nana's Quilt", page 20. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: "They gave it to Faye's new baby cousin, wrapped in a big bow." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L3-080-p21.png   (쪽 글: "Now you are part of our story, too," Faye whispered to the baby.)
+Picture-book page illustration for "Nana's Quilt", page 21. Characters in this book: Faye, Nana, Faye's baby cousin. Setting: at Nana's home. Illustrate exactly what this page says: ""Now you are part of our story, too," Faye whispered to the baby." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,49 @@
+Diwali Lights (L3-039) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-039.png
+Story: "Diwali Lights". Main characters: Rani, Mom, Grandma, the neighbors. Setting: at Rani's home in India. Show this moment from the beginning of the story: Rani's family got ready for Diwali. Match these details from the first page: "Rani lives in India." Do not show the ending. Book cover image in this style: layered paper-cut collage with rich patterns and textures from the culture shown. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-039-p01.png   (쪽 글: Rani lives in India.)
+Picture-book page illustration for "Diwali Lights", page 1. Characters in this book: Rani, Mom, Grandma, the neighbors. Setting: at Rani's home in India. Illustrate exactly what this page says: "Rani lives in India." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-039-p02.png   (쪽 글: Today is Diwali, the festival of lights!)
+Picture-book page illustration for "Diwali Lights", page 2. Characters in this book: Rani, Mom, Grandma, the neighbors. Setting: at Rani's home in India. Illustrate exactly what this page says: "Today is Diwali, the festival of lights!" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-039-p03.png   (쪽 글: In the morning, Rani helped clean the whole house.)
+Picture-book page illustration for "Diwali Lights", page 3. Characters in this book: Rani, Mom, Grandma, the neighbors. Setting: at Rani's home in India. Illustrate exactly what this page says: "In the morning, Rani helped clean the whole house." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-039-p04.png   (쪽 글: Then she and Mom made a rangoli by the front door.)
+Picture-book page illustration for "Diwali Lights", page 4. Characters in this book: Rani, Mom, Grandma, the neighbors. Setting: at Rani's home in India. Illustrate exactly what this page says: "Then she and Mom made a rangoli by the front door." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-039-p05.png   (쪽 글: They used colored sand to make a pattern of flowers.)
+Picture-book page illustration for "Diwali Lights", page 5. Characters in this book: Rani, Mom, Grandma, the neighbors. Setting: at Rani's home in India. Illustrate exactly what this page says: "They used colored sand to make a pattern of flowers." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-039-p06.png   (쪽 글: Grandma made sweets with milk, nuts and sugar.)
+Picture-book page illustration for "Diwali Lights", page 6. Characters in this book: Rani, Mom, Grandma, the neighbors. Setting: at Rani's home in India. Illustrate exactly what this page says: "Grandma made sweets with milk, nuts and sugar." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-039-p07.png   (쪽 글: When the sky got dark, Rani lit little clay lamps.)
+Picture-book page illustration for "Diwali Lights", page 7. Characters in this book: Rani, Mom, Grandma, the neighbors. Setting: at Rani's home in India. Illustrate exactly what this page says: "When the sky got dark, Rani lit little clay lamps." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-039-p08.png   (쪽 글: She placed them on the steps and by the windows.)
+Picture-book page illustration for "Diwali Lights", page 8. Characters in this book: Rani, Mom, Grandma, the neighbors. Setting: at Rani's home in India. Illustrate exactly what this page says: "She placed them on the steps and by the windows." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-039-p09.png   (쪽 글: Soon every home on the street was glowing.)
+Picture-book page illustration for "Diwali Lights", page 9. Characters in this book: Rani, Mom, Grandma, the neighbors. Setting: at Rani's home in India. Illustrate exactly what this page says: "Soon every home on the street was glowing." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-039-p10.png   (쪽 글: Rani gave sweets to the neighbors.)
+Picture-book page illustration for "Diwali Lights", page 10. Characters in this book: Rani, Mom, Grandma, the neighbors. Setting: at Rani's home in India. Illustrate exactly what this page says: "Rani gave sweets to the neighbors." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-039-p11.png   (쪽 글: Then fireworks lit up the sky with a boom and a pop!)
+Picture-book page illustration for "Diwali Lights", page 11. Characters in this book: Rani, Mom, Grandma, the neighbors. Setting: at Rani's home in India. Illustrate exactly what this page says: "Then fireworks lit up the sky with a boom and a pop!" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-039-p12.png   (쪽 글: "Happy Diwali!" everyone said.)
+Picture-book page illustration for "Diwali Lights", page 12. Characters in this book: Rani, Mom, Grandma, the neighbors. Setting: at Rani's home in India. Illustrate exactly what this page says: ""Happy Diwali!" everyone said." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-039-p13.png   (쪽 글: Rani felt warm and bright inside, just like the lamps.)
+Picture-book page illustration for "Diwali Lights", page 13. Characters in this book: Rani, Mom, Grandma, the neighbors. Setting: at Rani's home in India. Illustrate exactly what this page says: "Rani felt warm and bright inside, just like the lamps." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

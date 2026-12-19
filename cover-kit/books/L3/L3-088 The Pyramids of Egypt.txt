@@ -1,0 +1,67 @@
+The Pyramids of Egypt (L3-088) 그림 요청문 · 표지 1장 + 내지 19장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-088.png
+Nonfiction book: "The Pyramids of Egypt". Topic: the pyramids of Egypt. Show an inviting scene that explains: The pyramids were built as tombs for pharaohs. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-088-p01.png   (쪽 글: In the hot, sandy desert of Egypt stand some of the oldest buildings in the world.)
+Picture-book page illustration for "The Pyramids of Egypt", page 1. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "In the hot, sandy desert of Egypt stand some of the oldest buildings in the world." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-088-p02.png   (쪽 글: They are called the pyramids.)
+Picture-book page illustration for "The Pyramids of Egypt", page 2. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "They are called the pyramids." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-088-p03.png   (쪽 글: A pyramid has a square base and four sides shaped like triangles.)
+Picture-book page illustration for "The Pyramids of Egypt", page 3. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "A pyramid has a square base and four sides shaped like triangles." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-088-p04.png   (쪽 글: The sides meet at a point at the very top.)
+Picture-book page illustration for "The Pyramids of Egypt", page 4. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "The sides meet at a point at the very top." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-088-p05.png   (쪽 글: The pyramids were built about four thousand five hundred years ago.)
+Picture-book page illustration for "The Pyramids of Egypt", page 5. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "The pyramids were built about four thousand five hundred years ago." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-088-p06.png   (쪽 글: Back then, Egypt was ruled by kings called pharaohs.)
+Picture-book page illustration for "The Pyramids of Egypt", page 6. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "Back then, Egypt was ruled by kings called pharaohs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-088-p07.png   (쪽 글: The Egyptians believed that a pharaoh would have a new life after he died.)
+Picture-book page illustration for "The Pyramids of Egypt", page 7. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "The Egyptians believed that a pharaoh would have a new life after he died." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-088-p08.png   (쪽 글: So they built a pyramid as a huge tomb to keep his body safe.)
+Picture-book page illustration for "The Pyramids of Egypt", page 8. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "So they built a pyramid as a huge tomb to keep his body safe." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-088-p09.png   (쪽 글: Inside, they placed gold, food, and other things he might need.)
+Picture-book page illustration for "The Pyramids of Egypt", page 9. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "Inside, they placed gold, food, and other things he might need." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-088-p10.png   (쪽 글: The biggest pyramid is the Great Pyramid of Giza.)
+Picture-book page illustration for "The Pyramids of Egypt", page 10. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "The biggest pyramid is the Great Pyramid of Giza." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-088-p11.png   (쪽 글: It is made of more than two million blocks of stone.)
+Picture-book page illustration for "The Pyramids of Egypt", page 11. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "It is made of more than two million blocks of stone." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-088-p12.png   (쪽 글: Some of the blocks are as heavy as two elephants!)
+Picture-book page illustration for "The Pyramids of Egypt", page 12. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "Some of the blocks are as heavy as two elephants!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-088-p13.png   (쪽 글: Thousands of workers spent about twenty years building it.)
+Picture-book page illustration for "The Pyramids of Egypt", page 13. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "Thousands of workers spent about twenty years building it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-088-p14.png   (쪽 글: They did not have trucks or cranes.)
+Picture-book page illustration for "The Pyramids of Egypt", page 14. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "They did not have trucks or cranes." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-088-p15.png   (쪽 글: They used ropes, ramps and wooden sleds to move the huge stones.)
+Picture-book page illustration for "The Pyramids of Egypt", page 15. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "They used ropes, ramps and wooden sleds to move the huge stones." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-088-p16.png   (쪽 글: For almost four thousand years, the Great Pyramid was the tallest building on Earth.)
+Picture-book page illustration for "The Pyramids of Egypt", page 16. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "For almost four thousand years, the Great Pyramid was the tallest building on Earth." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-088-p17.png   (쪽 글: Near the pyramids is the Great Sphinx.)
+Picture-book page illustration for "The Pyramids of Egypt", page 17. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "Near the pyramids is the Great Sphinx." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-088-p18.png   (쪽 글: It has the body of a lion and the head of a man.)
+Picture-book page illustration for "The Pyramids of Egypt", page 18. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "It has the body of a lion and the head of a man." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-088-p19.png   (쪽 글: Today, people from all over the world travel to Egypt to see these amazing wonders.)
+Picture-book page illustration for "The Pyramids of Egypt", page 19. Topic: the pyramids of Egypt. Illustrate exactly what this page says: "Today, people from all over the world travel to Egypt to see these amazing wonders." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

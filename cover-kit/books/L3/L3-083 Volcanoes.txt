@@ -1,0 +1,70 @@
+Volcanoes (L3-083) 그림 요청문 · 표지 1장 + 내지 20장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-083.png
+Nonfiction book: "Volcanoes". Topic: volcanoes. Show an inviting scene that explains: Magma rises and erupts out of a volcano as lava. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-083-p01.png   (쪽 글: A volcano is a mountain that can blow its top!)
+Picture-book page illustration for "Volcanoes", page 1. Topic: volcanoes. Illustrate exactly what this page says: "A volcano is a mountain that can blow its top!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-083-p02.png   (쪽 글: Deep under the ground, it is very, very hot.)
+Picture-book page illustration for "Volcanoes", page 2. Topic: volcanoes. Illustrate exactly what this page says: "Deep under the ground, it is very, very hot." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-083-p03.png   (쪽 글: It is so hot that rock melts into a thick, glowing liquid.)
+Picture-book page illustration for "Volcanoes", page 3. Topic: volcanoes. Illustrate exactly what this page says: "It is so hot that rock melts into a thick, glowing liquid." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-083-p04.png   (쪽 글: Melted rock under the ground is called magma.)
+Picture-book page illustration for "Volcanoes", page 4. Topic: volcanoes. Illustrate exactly what this page says: "Melted rock under the ground is called magma." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-083-p05.png   (쪽 글: Magma is lighter than the solid rock around it, so it slowly rises.)
+Picture-book page illustration for "Volcanoes", page 5. Topic: volcanoes. Illustrate exactly what this page says: "Magma is lighter than the solid rock around it, so it slowly rises." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-083-p06.png   (쪽 글: Sometimes it collects in a big space under a mountain.)
+Picture-book page illustration for "Volcanoes", page 6. Topic: volcanoes. Illustrate exactly what this page says: "Sometimes it collects in a big space under a mountain." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-083-p07.png   (쪽 글: When too much pressure builds up, the volcano erupts.)
+Picture-book page illustration for "Volcanoes", page 7. Topic: volcanoes. Illustrate exactly what this page says: "When too much pressure builds up, the volcano erupts." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-083-p08.png   (쪽 글: Ash and steam shoot high into the sky.)
+Picture-book page illustration for "Volcanoes", page 8. Topic: volcanoes. Illustrate exactly what this page says: "Ash and steam shoot high into the sky." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-083-p09.png   (쪽 글: Hot melted rock pours out of the top.)
+Picture-book page illustration for "Volcanoes", page 9. Topic: volcanoes. Illustrate exactly what this page says: "Hot melted rock pours out of the top." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-083-p10.png   (쪽 글: When magma comes out of the ground, it is called lava.)
+Picture-book page illustration for "Volcanoes", page 10. Topic: volcanoes. Illustrate exactly what this page says: "When magma comes out of the ground, it is called lava." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-083-p11.png   (쪽 글: Lava can be hotter than one thousand degrees!)
+Picture-book page illustration for "Volcanoes", page 11. Topic: volcanoes. Illustrate exactly what this page says: "Lava can be hotter than one thousand degrees!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-083-p12.png   (쪽 글: It flows down the sides of the volcano like a red river.)
+Picture-book page illustration for "Volcanoes", page 12. Topic: volcanoes. Illustrate exactly what this page says: "It flows down the sides of the volcano like a red river." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-083-p13.png   (쪽 글: As the lava cools, it turns into hard black rock.)
+Picture-book page illustration for "Volcanoes", page 13. Topic: volcanoes. Illustrate exactly what this page says: "As the lava cools, it turns into hard black rock." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-083-p14.png   (쪽 글: Over time, this new rock can build new land.)
+Picture-book page illustration for "Volcanoes", page 14. Topic: volcanoes. Illustrate exactly what this page says: "Over time, this new rock can build new land." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-083-p15.png   (쪽 글: The islands of Hawaii were made by volcanoes.)
+Picture-book page illustration for "Volcanoes", page 15. Topic: volcanoes. Illustrate exactly what this page says: "The islands of Hawaii were made by volcanoes." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-083-p16.png   (쪽 글: Some volcanoes erupt often, and some have been quiet for a very long time.)
+Picture-book page illustration for "Volcanoes", page 16. Topic: volcanoes. Illustrate exactly what this page says: "Some volcanoes erupt often, and some have been quiet for a very long time." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-083-p17.png   (쪽 글: Scientists watch volcanoes closely with special tools.)
+Picture-book page illustration for "Volcanoes", page 17. Topic: volcanoes. Illustrate exactly what this page says: "Scientists watch volcanoes closely with special tools." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-083-p18.png   (쪽 글: They measure how the ground shakes and how much gas comes out.)
+Picture-book page illustration for "Volcanoes", page 18. Topic: volcanoes. Illustrate exactly what this page says: "They measure how the ground shakes and how much gas comes out." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-083-p19.png   (쪽 글: This helps them warn people to move away before a big eruption.)
+Picture-book page illustration for "Volcanoes", page 19. Topic: volcanoes. Illustrate exactly what this page says: "This helps them warn people to move away before a big eruption." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L3-083-p20.png   (쪽 글: Volcanoes can be scary, but they also help shape the land we live on.)
+Picture-book page illustration for "Volcanoes", page 20. Topic: volcanoes. Illustrate exactly what this page says: "Volcanoes can be scary, but they also help shape the land we live on." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

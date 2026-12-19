@@ -1,0 +1,52 @@
+The Wind and the Sun (L3-048) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-048.png
+Story: "The Wind and the Sun". Main characters: the Wind, the Sun, a man. Setting: on a road. Show this moment from the beginning of the story: The Wind and the Sun argued about who was stronger. Match these details from the first page: "The Wind and the Sun liked to brag." Do not show the ending. Book cover image in this style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-048-p01.png   (쪽 글: The Wind and the Sun liked to brag.)
+Picture-book page illustration for "The Wind and the Sun", page 1. Characters in this book: the Wind, the Sun, a man. Setting: on a road. Illustrate exactly what this page says: "The Wind and the Sun liked to brag." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-048-p02.png   (쪽 글: "I am stronger than you," said the Wind.)
+Picture-book page illustration for "The Wind and the Sun", page 2. Characters in this book: the Wind, the Sun, a man. Setting: on a road. Illustrate exactly what this page says: ""I am stronger than you," said the Wind." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-048-p03.png   (쪽 글: "No, I am stronger," said the Sun.)
+Picture-book page illustration for "The Wind and the Sun", page 3. Characters in this book: the Wind, the Sun, a man. Setting: on a road. Illustrate exactly what this page says: ""No, I am stronger," said the Sun." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-048-p04.png   (쪽 글: Then they saw a man on the road in a long coat.)
+Picture-book page illustration for "The Wind and the Sun", page 4. Characters in this book: the Wind, the Sun, a man. Setting: on a road. Illustrate exactly what this page says: "Then they saw a man on the road in a long coat." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-048-p05.png   (쪽 글: "Let's see who can take off his coat," said the Sun.)
+Picture-book page illustration for "The Wind and the Sun", page 5. Characters in this book: the Wind, the Sun, a man. Setting: on a road. Illustrate exactly what this page says: ""Let's see who can take off his coat," said the Sun." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-048-p06.png   (쪽 글: The Wind went first. He blew and blew.)
+Picture-book page illustration for "The Wind and the Sun", page 6. Characters in this book: the Wind, the Sun, a man. Setting: on a road. Illustrate exactly what this page says: "The Wind went first. He blew and blew." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-048-p07.png   (쪽 글: Leaves flew, and trees shook.)
+Picture-book page illustration for "The Wind and the Sun", page 7. Characters in this book: the Wind, the Sun, a man. Setting: on a road. Illustrate exactly what this page says: "Leaves flew, and trees shook." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-048-p08.png   (쪽 글: But the man held his coat tight around him.)
+Picture-book page illustration for "The Wind and the Sun", page 8. Characters in this book: the Wind, the Sun, a man. Setting: on a road. Illustrate exactly what this page says: "But the man held his coat tight around him." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-048-p09.png   (쪽 글: The harder the Wind blew, the tighter he held it.)
+Picture-book page illustration for "The Wind and the Sun", page 9. Characters in this book: the Wind, the Sun, a man. Setting: on a road. Illustrate exactly what this page says: "The harder the Wind blew, the tighter he held it." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-048-p10.png   (쪽 글: At last, the Wind gave up.)
+Picture-book page illustration for "The Wind and the Sun", page 10. Characters in this book: the Wind, the Sun, a man. Setting: on a road. Illustrate exactly what this page says: "At last, the Wind gave up." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-048-p11.png   (쪽 글: Then the Sun came out and shone warm and bright.)
+Picture-book page illustration for "The Wind and the Sun", page 11. Characters in this book: the Wind, the Sun, a man. Setting: on a road. Illustrate exactly what this page says: "Then the Sun came out and shone warm and bright." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-048-p12.png   (쪽 글: The man began to sweat. "It is so hot!" he said.)
+Picture-book page illustration for "The Wind and the Sun", page 12. Characters in this book: the Wind, the Sun, a man. Setting: on a road. Illustrate exactly what this page says: "The man began to sweat. "It is so hot!" he said." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-048-p13.png   (쪽 글: He took off his coat and sat in the shade.)
+Picture-book page illustration for "The Wind and the Sun", page 13. Characters in this book: the Wind, the Sun, a man. Setting: on a road. Illustrate exactly what this page says: "He took off his coat and sat in the shade." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-048-p14.png   (쪽 글: Being gentle can work better than being rough.)
+Picture-book page illustration for "The Wind and the Sun", page 14. Characters in this book: the Wind, the Sun, a man. Setting: on a road. Illustrate exactly what this page says: "Being gentle can work better than being rough." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

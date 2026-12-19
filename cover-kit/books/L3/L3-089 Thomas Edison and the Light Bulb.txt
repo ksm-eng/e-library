@@ -1,0 +1,70 @@
+Thomas Edison and the Light Bulb (L3-089) 그림 요청문 · 표지 1장 + 내지 20장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-089.png
+Nonfiction book: "Thomas Edison and the Light Bulb". Topic: Thomas Edison. Show an inviting scene that explains: Thomas asked many questions and loved science as a boy. Show the person respectfully as an illustration, not a photo. Book cover image in this style: painterly realistic illustration with warm historical tones. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-089-p01.png   (쪽 글: Thomas Edison was born in Ohio in 1847.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 1. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Thomas Edison was born in Ohio in 1847." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-089-p02.png   (쪽 글: As a boy, he asked so many questions that his teacher got upset.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 2. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "As a boy, he asked so many questions that his teacher got upset." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-089-p03.png   (쪽 글: So his mother taught him at home instead.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 3. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "So his mother taught him at home instead." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-089-p04.png   (쪽 글: Thomas loved to read and do science tests in the basement.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 4. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Thomas loved to read and do science tests in the basement." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-089-p05.png   (쪽 글: At twelve, he sold newspapers and snacks on a train.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 5. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "At twelve, he sold newspapers and snacks on a train." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-089-p06.png   (쪽 글: He even set up a little lab in one of the train cars!)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 6. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He even set up a little lab in one of the train cars!" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-089-p07.png   (쪽 글: When he grew up, Thomas became an inventor.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 7. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "When he grew up, Thomas became an inventor." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-089-p08.png   (쪽 글: An inventor is a person who makes new things that did not exist before.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 8. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "An inventor is a person who makes new things that did not exist before." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-089-p09.png   (쪽 글: Back then, people used candles and gas lamps at night.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 9. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Back then, people used candles and gas lamps at night." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-089-p10.png   (쪽 글: They were smoky, and they could start fires.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 10. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "They were smoky, and they could start fires." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-089-p11.png   (쪽 글: Thomas wanted to make a safe electric light.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 11. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Thomas wanted to make a safe electric light." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-089-p12.png   (쪽 글: He needed a thin thread inside a glass bulb that would glow for a long time.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 12. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He needed a thin thread inside a glass bulb that would glow for a long time." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-089-p13.png   (쪽 글: He and his team tried thousands of different materials.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 13. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He and his team tried thousands of different materials." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-089-p14.png   (쪽 글: Most of them burned out in just a few seconds.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 14. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Most of them burned out in just a few seconds." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-089-p15.png   (쪽 글: "I have not failed," Thomas said. "I have found ways that do not work.")
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 15. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: ""I have not failed," Thomas said. "I have found ways that do not work."" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-089-p16.png   (쪽 글: At last, in 1879, they made a bulb that glowed for many hours.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 16. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "At last, in 1879, they made a bulb that glowed for many hours." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-089-p17.png   (쪽 글: Soon, homes and streets were lit by electric lights.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 17. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Soon, homes and streets were lit by electric lights." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-089-p18.png   (쪽 글: Thomas made more than one thousand inventions in his life.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 18. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Thomas made more than one thousand inventions in his life." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-089-p19.png   (쪽 글: He also helped make movies and record players.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 19. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He also helped make movies and record players." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L3-089-p20.png   (쪽 글: Every time you flip on a light, you can thank Thomas Edison.)
+Picture-book page illustration for "Thomas Edison and the Light Bulb", page 20. Topic: Thomas Edison. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Every time you flip on a light, you can thank Thomas Edison." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
