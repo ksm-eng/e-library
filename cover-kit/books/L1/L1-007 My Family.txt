@@ -1,0 +1,34 @@
+My Family (L1-007) 그림 요청문 · 표지 1장 + 내지 8장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-007.png
+Nonfiction book: "My Family". Topic: the people in my family. Show an inviting scene that explains: My dad and my mom are in my family. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-007-p01.png   (쪽 글: This is my dad.)
+Picture-book page illustration for "My Family", page 1. Topic: the people in my family. Illustrate exactly what this page says: "This is my dad." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-007-p02.png   (쪽 글: This is my mom.)
+Picture-book page illustration for "My Family", page 2. Topic: the people in my family. Illustrate exactly what this page says: "This is my mom." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-007-p03.png   (쪽 글: This is my sister.)
+Picture-book page illustration for "My Family", page 3. Topic: the people in my family. Illustrate exactly what this page says: "This is my sister." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-007-p04.png   (쪽 글: This is my brother.)
+Picture-book page illustration for "My Family", page 4. Topic: the people in my family. Illustrate exactly what this page says: "This is my brother." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-007-p05.png   (쪽 글: This is my grandma.)
+Picture-book page illustration for "My Family", page 5. Topic: the people in my family. Illustrate exactly what this page says: "This is my grandma." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-007-p06.png   (쪽 글: This is my grandpa.)
+Picture-book page illustration for "My Family", page 6. Topic: the people in my family. Illustrate exactly what this page says: "This is my grandpa." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-007-p07.png   (쪽 글: This is my dog.)
+Picture-book page illustration for "My Family", page 7. Topic: the people in my family. Illustrate exactly what this page says: "This is my dog." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-007-p08.png   (쪽 글: This is my family!)
+Picture-book page illustration for "My Family", page 8. Topic: the people in my family. Illustrate exactly what this page says: "This is my family!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

@@ -1,0 +1,37 @@
+Moving Day (L1-058) 그림 요청문 · 표지 1장 + 내지 9장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-058.png
+Story: "Moving Day". Main characters: Sora, Max, a dog. Setting: at Sora's new house. Show this moment from the beginning of the story: Sora moved to a new house and felt sad. Match these details from the first page: "Sora's family moves to a new house." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-058-p01.png   (쪽 글: Sora's family moves to a new house.)
+Picture-book page illustration for "Moving Day", page 1. Characters in this book: Sora, Max, a dog. Setting: at Sora's new house. Illustrate exactly what this page says: "Sora's family moves to a new house." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-058-p02.png   (쪽 글: Sora is sad.)
+Picture-book page illustration for "Moving Day", page 2. Characters in this book: Sora, Max, a dog. Setting: at Sora's new house. Illustrate exactly what this page says: "Sora is sad." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-058-p03.png   (쪽 글: Her new room is empty.)
+Picture-book page illustration for "Moving Day", page 3. Characters in this book: Sora, Max, a dog. Setting: at Sora's new house. Illustrate exactly what this page says: "Her new room is empty." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-058-p04.png   (쪽 글: Then she hears a dog.)
+Picture-book page illustration for "Moving Day", page 4. Characters in this book: Sora, Max, a dog. Setting: at Sora's new house. Illustrate exactly what this page says: "Then she hears a dog." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-058-p05.png   (쪽 글: A boy and a dog are in the yard.)
+Picture-book page illustration for "Moving Day", page 5. Characters in this book: Sora, Max, a dog. Setting: at Sora's new house. Illustrate exactly what this page says: "A boy and a dog are in the yard." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-058-p06.png   (쪽 글: "Hi! I am Max," says the boy.)
+Picture-book page illustration for "Moving Day", page 6. Characters in this book: Sora, Max, a dog. Setting: at Sora's new house. Illustrate exactly what this page says: ""Hi! I am Max," says the boy." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-058-p07.png   (쪽 글: The dog licks Sora's hand.)
+Picture-book page illustration for "Moving Day", page 7. Characters in this book: Sora, Max, a dog. Setting: at Sora's new house. Illustrate exactly what this page says: "The dog licks Sora's hand." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-058-p08.png   (쪽 글: Sora and Max play ball.)
+Picture-book page illustration for "Moving Day", page 8. Characters in this book: Sora, Max, a dog. Setting: at Sora's new house. Illustrate exactly what this page says: "Sora and Max play ball." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-058-p09.png   (쪽 글: Now Sora likes her new house!)
+Picture-book page illustration for "Moving Day", page 9. Characters in this book: Sora, Max, a dog. Setting: at Sora's new house. Illustrate exactly what this page says: "Now Sora likes her new house!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

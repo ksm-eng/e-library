@@ -1,0 +1,34 @@
+Busy Bees (L1-040) 그림 요청문 · 표지 1장 + 내지 8장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-040.png
+Nonfiction book: "Busy Bees". Topic: honeybees. Show an inviting scene that explains: Bees live in a hive. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-040-p01.png   (쪽 글: Bees live in a hive.)
+Picture-book page illustration for "Busy Bees", page 1. Topic: honeybees. Illustrate exactly what this page says: "Bees live in a hive." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-040-p02.png   (쪽 글: The queen bee lays eggs.)
+Picture-book page illustration for "Busy Bees", page 2. Topic: honeybees. Illustrate exactly what this page says: "The queen bee lays eggs." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-040-p03.png   (쪽 글: Worker bees go to flowers.)
+Picture-book page illustration for "Busy Bees", page 3. Topic: honeybees. Illustrate exactly what this page says: "Worker bees go to flowers." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-040-p04.png   (쪽 글: They drink nectar.)
+Picture-book page illustration for "Busy Bees", page 4. Topic: honeybees. Illustrate exactly what this page says: "They drink nectar." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-040-p05.png   (쪽 글: Bees make honey in the hive.)
+Picture-book page illustration for "Busy Bees", page 5. Topic: honeybees. Illustrate exactly what this page says: "Bees make honey in the hive." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-040-p06.png   (쪽 글: Bees carry pollen too.)
+Picture-book page illustration for "Busy Bees", page 6. Topic: honeybees. Illustrate exactly what this page says: "Bees carry pollen too." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-040-p07.png   (쪽 글: Pollen helps plants make fruit.)
+Picture-book page illustration for "Busy Bees", page 7. Topic: honeybees. Illustrate exactly what this page says: "Pollen helps plants make fruit." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-040-p08.png   (쪽 글: Bees are small, but they help a lot!)
+Picture-book page illustration for "Busy Bees", page 8. Topic: honeybees. Illustrate exactly what this page says: "Bees are small, but they help a lot!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

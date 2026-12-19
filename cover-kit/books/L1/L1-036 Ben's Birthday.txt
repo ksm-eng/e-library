@@ -1,0 +1,34 @@
+Ben's Birthday (L1-036) 그림 요청문 · 표지 1장 + 내지 8장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-036.png
+Story: "Ben's Birthday". Main characters: Ben, Mom, Dad, Ben's friends. Setting: at Ben's house on his birthday. Show this moment from the beginning of the story: Ben turned six and wanted a happy party. Match these details from the first page: "Today is Ben's birthday." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-036-p01.png   (쪽 글: Today is Ben's birthday.)
+Picture-book page illustration for "Ben's Birthday", page 1. Characters in this book: Ben, Mom, Dad, Ben's friends. Setting: at Ben's house on his birthday. Illustrate exactly what this page says: "Today is Ben's birthday." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-036-p02.png   (쪽 글: Mom makes a big cake.)
+Picture-book page illustration for "Ben's Birthday", page 2. Characters in this book: Ben, Mom, Dad, Ben's friends. Setting: at Ben's house on his birthday. Illustrate exactly what this page says: "Mom makes a big cake." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-036-p03.png   (쪽 글: Dad gets red balloons.)
+Picture-book page illustration for "Ben's Birthday", page 3. Characters in this book: Ben, Mom, Dad, Ben's friends. Setting: at Ben's house on his birthday. Illustrate exactly what this page says: "Dad gets red balloons." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-036-p04.png   (쪽 글: Ben's friends come to the party.)
+Picture-book page illustration for "Ben's Birthday", page 4. Characters in this book: Ben, Mom, Dad, Ben's friends. Setting: at Ben's house on his birthday. Illustrate exactly what this page says: "Ben's friends come to the party." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-036-p05.png   (쪽 글: They sing a happy song.)
+Picture-book page illustration for "Ben's Birthday", page 5. Characters in this book: Ben, Mom, Dad, Ben's friends. Setting: at Ben's house on his birthday. Illustrate exactly what this page says: "They sing a happy song." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-036-p06.png   (쪽 글: Ben makes a wish.)
+Picture-book page illustration for "Ben's Birthday", page 6. Characters in this book: Ben, Mom, Dad, Ben's friends. Setting: at Ben's house on his birthday. Illustrate exactly what this page says: "Ben makes a wish." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-036-p07.png   (쪽 글: He blows out six candles.)
+Picture-book page illustration for "Ben's Birthday", page 7. Characters in this book: Ben, Mom, Dad, Ben's friends. Setting: at Ben's house on his birthday. Illustrate exactly what this page says: "He blows out six candles." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-036-p08.png   (쪽 글: Everyone claps. Yay!)
+Picture-book page illustration for "Ben's Birthday", page 8. Characters in this book: Ben, Mom, Dad, Ben's friends. Setting: at Ben's house on his birthday. Illustrate exactly what this page says: "Everyone claps. Yay!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

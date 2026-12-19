@@ -1,0 +1,34 @@
+Why Do We Sleep? (L1-041) 그림 요청문 · 표지 1장 + 내지 8장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-041.png
+Nonfiction book: "Why Do We Sleep?". Topic: why we need sleep. Show an inviting scene that explains: Sleep helps our body rest. Book cover image in this style: clean, friendly flat vector illustration with simple shapes and clear colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-041-p01.png   (쪽 글: We sleep at night.)
+Picture-book page illustration for "Why Do We Sleep?", page 1. Topic: why we need sleep. Illustrate exactly what this page says: "We sleep at night." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-041-p02.png   (쪽 글: Sleep helps our body rest.)
+Picture-book page illustration for "Why Do We Sleep?", page 2. Topic: why we need sleep. Illustrate exactly what this page says: "Sleep helps our body rest." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-041-p03.png   (쪽 글: Sleep helps us grow.)
+Picture-book page illustration for "Why Do We Sleep?", page 3. Topic: why we need sleep. Illustrate exactly what this page says: "Sleep helps us grow." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-041-p04.png   (쪽 글: Sleep helps our brain.)
+Picture-book page illustration for "Why Do We Sleep?", page 4. Topic: why we need sleep. Illustrate exactly what this page says: "Sleep helps our brain." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-041-p05.png   (쪽 글: If we do not sleep, we feel tired.)
+Picture-book page illustration for "Why Do We Sleep?", page 5. Topic: why we need sleep. Illustrate exactly what this page says: "If we do not sleep, we feel tired." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-041-p06.png   (쪽 글: Kids need a lot of sleep.)
+Picture-book page illustration for "Why Do We Sleep?", page 6. Topic: why we need sleep. Illustrate exactly what this page says: "Kids need a lot of sleep." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-041-p07.png   (쪽 글: Read a book before bed.)
+Picture-book page illustration for "Why Do We Sleep?", page 7. Topic: why we need sleep. Illustrate exactly what this page says: "Read a book before bed." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-041-p08.png   (쪽 글: Then close your eyes. Good night!)
+Picture-book page illustration for "Why Do We Sleep?", page 8. Topic: why we need sleep. Illustrate exactly what this page says: "Then close your eyes. Good night!" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
