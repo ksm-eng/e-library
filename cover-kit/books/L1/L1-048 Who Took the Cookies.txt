@@ -1,0 +1,43 @@
+Who Took the Cookies? (L1-048) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-048.png
+Story: "Who Took the Cookies?". Main characters: Danny, Ruby, Mom, Buddy the dog. Setting: at home. Show this moment from the beginning of the story: The cookies were gone from the plate. Match these details from the first page: "Mom bakes a plate of cookies. She puts it on the table to cool." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-048-p01.png   (쪽 글: Mom bakes a plate of cookies. She puts it on the table to cool.)
+Picture-book page illustration for "Who Took the Cookies?", page 1. Characters in this book: Danny, Ruby, Mom, Buddy the dog. Setting: at home. Illustrate exactly what this page says: "Mom bakes a plate of cookies. She puts it on the table to cool." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-048-p02.png   (쪽 글: "Do not eat them yet," she says. "They are for after lunch.")
+Picture-book page illustration for "Who Took the Cookies?", page 2. Characters in this book: Danny, Ruby, Mom, Buddy the dog. Setting: at home. Illustrate exactly what this page says: ""Do not eat them yet," she says. "They are for after lunch."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-048-p03.png   (쪽 글: After lunch, Danny runs to the table. The plate is empty!)
+Picture-book page illustration for "Who Took the Cookies?", page 3. Characters in this book: Danny, Ruby, Mom, Buddy the dog. Setting: at home. Illustrate exactly what this page says: "After lunch, Danny runs to the table. The plate is empty!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-048-p04.png   (쪽 글: "Who took the cookies?" asks Danny. His sister Ruby shakes her head.)
+Picture-book page illustration for "Who Took the Cookies?", page 4. Characters in this book: Danny, Ruby, Mom, Buddy the dog. Setting: at home. Illustrate exactly what this page says: ""Who took the cookies?" asks Danny. His sister Ruby shakes her head." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-048-p05.png   (쪽 글: Then Danny sees little crumbs on the floor. "A clue!" he says.)
+Picture-book page illustration for "Who Took the Cookies?", page 5. Characters in this book: Danny, Ruby, Mom, Buddy the dog. Setting: at home. Illustrate exactly what this page says: "Then Danny sees little crumbs on the floor. "A clue!" he says." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-048-p06.png   (쪽 글: Danny and Ruby follow the crumbs. They go past the kitchen door.)
+Picture-book page illustration for "Who Took the Cookies?", page 6. Characters in this book: Danny, Ruby, Mom, Buddy the dog. Setting: at home. Illustrate exactly what this page says: "Danny and Ruby follow the crumbs. They go past the kitchen door." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-048-p07.png   (쪽 글: The crumbs go into the living room. They stop by the sofa.)
+Picture-book page illustration for "Who Took the Cookies?", page 7. Characters in this book: Danny, Ruby, Mom, Buddy the dog. Setting: at home. Illustrate exactly what this page says: "The crumbs go into the living room. They stop by the sofa." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-048-p08.png   (쪽 글: Ruby looks under the sofa. She sees a wagging tail.)
+Picture-book page illustration for "Who Took the Cookies?", page 8. Characters in this book: Danny, Ruby, Mom, Buddy the dog. Setting: at home. Illustrate exactly what this page says: "Ruby looks under the sofa. She sees a wagging tail." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-048-p09.png   (쪽 글: It is Buddy the dog! He has a cookie in his mouth.)
+Picture-book page illustration for "Who Took the Cookies?", page 9. Characters in this book: Danny, Ruby, Mom, Buddy the dog. Setting: at home. Illustrate exactly what this page says: "It is Buddy the dog! He has a cookie in his mouth." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-048-p10.png   (쪽 글: Mom laughs. "Buddy, cookies are not for dogs!")
+Picture-book page illustration for "Who Took the Cookies?", page 10. Characters in this book: Danny, Ruby, Mom, Buddy the dog. Setting: at home. Illustrate exactly what this page says: "Mom laughs. "Buddy, cookies are not for dogs!"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L1-048-p11.png   (쪽 글: She gives Buddy a dog treat. Then she bakes more cookies for everyone.)
+Picture-book page illustration for "Who Took the Cookies?", page 11. Characters in this book: Danny, Ruby, Mom, Buddy the dog. Setting: at home. Illustrate exactly what this page says: "She gives Buddy a dog treat. Then she bakes more cookies for everyone." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

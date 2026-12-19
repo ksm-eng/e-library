@@ -1,0 +1,31 @@
+Hello, Snowman (L1-021) 그림 요청문 · 표지 1장 + 내지 7장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-021.png
+Story: "Hello, Snowman". Main characters: Leo, Lily. Setting: outside on a snowy day. Show this moment from the beginning of the story: Leo and Lily wanted to make a snowman. Match these details from the first page: "Leo and Lily make a snowman." Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-021-p01.png   (쪽 글: Leo and Lily make a snowman.)
+Picture-book page illustration for "Hello, Snowman", page 1. Characters in this book: Leo, Lily. Setting: outside on a snowy day. Illustrate exactly what this page says: "Leo and Lily make a snowman." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-021-p02.png   (쪽 글: They roll a big ball.)
+Picture-book page illustration for "Hello, Snowman", page 2. Characters in this book: Leo, Lily. Setting: outside on a snowy day. Illustrate exactly what this page says: "They roll a big ball." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-021-p03.png   (쪽 글: They roll a small ball.)
+Picture-book page illustration for "Hello, Snowman", page 3. Characters in this book: Leo, Lily. Setting: outside on a snowy day. Illustrate exactly what this page says: "They roll a small ball." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-021-p04.png   (쪽 글: They put on two eyes.)
+Picture-book page illustration for "Hello, Snowman", page 4. Characters in this book: Leo, Lily. Setting: outside on a snowy day. Illustrate exactly what this page says: "They put on two eyes." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-021-p05.png   (쪽 글: They put on a carrot nose.)
+Picture-book page illustration for "Hello, Snowman", page 5. Characters in this book: Leo, Lily. Setting: outside on a snowy day. Illustrate exactly what this page says: "They put on a carrot nose." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-021-p06.png   (쪽 글: They put on a hat.)
+Picture-book page illustration for "Hello, Snowman", page 6. Characters in this book: Leo, Lily. Setting: outside on a snowy day. Illustrate exactly what this page says: "They put on a hat." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-021-p07.png   (쪽 글: Hello, Snowman!)
+Picture-book page illustration for "Hello, Snowman", page 7. Characters in this book: Leo, Lily. Setting: outside on a snowy day. Illustrate exactly what this page says: "Hello, Snowman!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

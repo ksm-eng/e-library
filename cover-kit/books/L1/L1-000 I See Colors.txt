@@ -1,0 +1,31 @@
+I See Colors (L1-000) 그림 요청문 · 표지 1장 + 내지 7장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-000.png
+Nonfiction book: "I See Colors". Topic: colors all around us. Show an inviting scene that explains: An apple can be red. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-000-p01.png   (쪽 글: I see a red apple.)
+Picture-book page illustration for "I See Colors", page 1. Topic: colors all around us. Illustrate exactly what this page says: "I see a red apple." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-000-p02.png   (쪽 글: I see a yellow banana.)
+Picture-book page illustration for "I See Colors", page 2. Topic: colors all around us. Illustrate exactly what this page says: "I see a yellow banana." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-000-p03.png   (쪽 글: I see a green leaf.)
+Picture-book page illustration for "I See Colors", page 3. Topic: colors all around us. Illustrate exactly what this page says: "I see a green leaf." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-000-p04.png   (쪽 글: I see a blue bird.)
+Picture-book page illustration for "I See Colors", page 4. Topic: colors all around us. Illustrate exactly what this page says: "I see a blue bird." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-000-p05.png   (쪽 글: I see a pink pig.)
+Picture-book page illustration for "I See Colors", page 5. Topic: colors all around us. Illustrate exactly what this page says: "I see a pink pig." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-000-p06.png   (쪽 글: I see a purple grape.)
+Picture-book page illustration for "I See Colors", page 6. Topic: colors all around us. Illustrate exactly what this page says: "I see a purple grape." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-000-p07.png   (쪽 글: I see a rainbow!)
+Picture-book page illustration for "I See Colors", page 7. Topic: colors all around us. Illustrate exactly what this page says: "I see a rainbow!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

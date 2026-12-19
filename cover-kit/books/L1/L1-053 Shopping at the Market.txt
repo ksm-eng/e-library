@@ -1,0 +1,43 @@
+Shopping at the Market (L1-053) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-053.png
+Story: "Shopping at the Market". Main characters: Lena, Dad, Mrs. Choi. Setting: at the market and at home. Show this moment from the beginning of the story: Lena and Dad forgot to buy eggs for the cake. Match these details from the first page: "Lena and Dad are going to the market. Lena has the shopping list." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-053-p01.png   (쪽 글: Lena and Dad are going to the market. Lena has the shopping list.)
+Picture-book page illustration for "Shopping at the Market", page 1. Characters in this book: Lena, Dad, Mrs. Choi. Setting: at the market and at home. Illustrate exactly what this page says: "Lena and Dad are going to the market. Lena has the shopping list." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-053-p02.png   (쪽 글: "First, tomatoes," reads Lena. They buy six red tomatoes.)
+Picture-book page illustration for "Shopping at the Market", page 2. Characters in this book: Lena, Dad, Mrs. Choi. Setting: at the market and at home. Illustrate exactly what this page says: ""First, tomatoes," reads Lena. They buy six red tomatoes." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-053-p03.png   (쪽 글: "Next, bread," she reads. The bread is warm and smells good.)
+Picture-book page illustration for "Shopping at the Market", page 3. Characters in this book: Lena, Dad, Mrs. Choi. Setting: at the market and at home. Illustrate exactly what this page says: ""Next, bread," she reads. The bread is warm and smells good." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-053-p04.png   (쪽 글: Then they get fish. The fish man wraps it in paper.)
+Picture-book page illustration for "Shopping at the Market", page 4. Characters in this book: Lena, Dad, Mrs. Choi. Setting: at the market and at home. Illustrate exactly what this page says: "Then they get fish. The fish man wraps it in paper." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-053-p05.png   (쪽 글: Lena sees pretty flowers. "Can we get some for Mom?" she asks.)
+Picture-book page illustration for "Shopping at the Market", page 5. Characters in this book: Lena, Dad, Mrs. Choi. Setting: at the market and at home. Illustrate exactly what this page says: "Lena sees pretty flowers. "Can we get some for Mom?" she asks." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-053-p06.png   (쪽 글: Dad smiles. "Yes, Mom will like them.")
+Picture-book page illustration for "Shopping at the Market", page 6. Characters in this book: Lena, Dad, Mrs. Choi. Setting: at the market and at home. Illustrate exactly what this page says: "Dad smiles. "Yes, Mom will like them."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-053-p07.png   (쪽 글: At home, Dad wants to make a cake. He looks in the bag.)
+Picture-book page illustration for "Shopping at the Market", page 7. Characters in this book: Lena, Dad, Mrs. Choi. Setting: at the market and at home. Illustrate exactly what this page says: "At home, Dad wants to make a cake. He looks in the bag." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-053-p08.png   (쪽 글: "Oh no! We forgot the eggs!" says Dad.)
+Picture-book page illustration for "Shopping at the Market", page 8. Characters in this book: Lena, Dad, Mrs. Choi. Setting: at the market and at home. Illustrate exactly what this page says: ""Oh no! We forgot the eggs!" says Dad." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-053-p09.png   (쪽 글: Lena looks at the list. Eggs is the last word on it.)
+Picture-book page illustration for "Shopping at the Market", page 9. Characters in this book: Lena, Dad, Mrs. Choi. Setting: at the market and at home. Illustrate exactly what this page says: "Lena looks at the list. Eggs is the last word on it." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-053-p10.png   (쪽 글: Just then, Mrs. Choi from next door knocks. She has a box of eggs.)
+Picture-book page illustration for "Shopping at the Market", page 10. Characters in this book: Lena, Dad, Mrs. Choi. Setting: at the market and at home. Illustrate exactly what this page says: "Just then, Mrs. Choi from next door knocks. She has a box of eggs." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L1-053-p11.png   (쪽 글: "I have too many," she says. Now Dad can make the cake!)
+Picture-book page illustration for "Shopping at the Market", page 11. Characters in this book: Lena, Dad, Mrs. Choi. Setting: at the market and at home. Illustrate exactly what this page says: ""I have too many," she says. Now Dad can make the cake!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

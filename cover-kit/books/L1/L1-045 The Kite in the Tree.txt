@@ -1,0 +1,40 @@
+The Kite in the Tree (L1-045) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-045.png
+Story: "The Kite in the Tree". Main characters: Owen, Zia. Setting: on a windy hill. Show this moment from the beginning of the story: Owen's kite got stuck in a tall tree. Match these details from the first page: "Owen has a new kite. It is red and yellow." Do not show the ending. Book cover image in this style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-045-p01.png   (쪽 글: Owen has a new kite. It is red and yellow.)
+Picture-book page illustration for "The Kite in the Tree", page 1. Characters in this book: Owen, Zia. Setting: on a windy hill. Illustrate exactly what this page says: "Owen has a new kite. It is red and yellow." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-045-p02.png   (쪽 글: He runs up the hill. The wind lifts the kite.)
+Picture-book page illustration for "The Kite in the Tree", page 2. Characters in this book: Owen, Zia. Setting: on a windy hill. Illustrate exactly what this page says: "He runs up the hill. The wind lifts the kite." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-045-p03.png   (쪽 글: Up, up, up it goes! Owen holds the string tight.)
+Picture-book page illustration for "The Kite in the Tree", page 3. Characters in this book: Owen, Zia. Setting: on a windy hill. Illustrate exactly what this page says: "Up, up, up it goes! Owen holds the string tight." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-045-p04.png   (쪽 글: Then the wind blows hard. Swoosh!)
+Picture-book page illustration for "The Kite in the Tree", page 4. Characters in this book: Owen, Zia. Setting: on a windy hill. Illustrate exactly what this page says: "Then the wind blows hard. Swoosh!" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-045-p05.png   (쪽 글: The kite gets stuck in a tall tree.)
+Picture-book page illustration for "The Kite in the Tree", page 5. Characters in this book: Owen, Zia. Setting: on a windy hill. Illustrate exactly what this page says: "The kite gets stuck in a tall tree." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-045-p06.png   (쪽 글: Owen pulls the string. The kite will not come down.)
+Picture-book page illustration for "The Kite in the Tree", page 6. Characters in this book: Owen, Zia. Setting: on a windy hill. Illustrate exactly what this page says: "Owen pulls the string. The kite will not come down." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-045-p07.png   (쪽 글: His friend Zia comes over. She has a long stick.)
+Picture-book page illustration for "The Kite in the Tree", page 7. Characters in this book: Owen, Zia. Setting: on a windy hill. Illustrate exactly what this page says: "His friend Zia comes over. She has a long stick." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-045-p08.png   (쪽 글: Zia holds the stick up. Owen pulls the string.)
+Picture-book page illustration for "The Kite in the Tree", page 8. Characters in this book: Owen, Zia. Setting: on a windy hill. Illustrate exactly what this page says: "Zia holds the stick up. Owen pulls the string." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-045-p09.png   (쪽 글: Pop! The kite comes down. It is not broken.)
+Picture-book page illustration for "The Kite in the Tree", page 9. Characters in this book: Owen, Zia. Setting: on a windy hill. Illustrate exactly what this page says: "Pop! The kite comes down. It is not broken." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L1-045-p10.png   (쪽 글: Owen and Zia fly the kite together.)
+Picture-book page illustration for "The Kite in the Tree", page 10. Characters in this book: Owen, Zia. Setting: on a windy hill. Illustrate exactly what this page says: "Owen and Zia fly the kite together." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

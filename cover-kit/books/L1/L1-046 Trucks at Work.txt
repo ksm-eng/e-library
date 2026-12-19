@@ -1,0 +1,34 @@
+Trucks at Work (L1-046) 그림 요청문 · 표지 1장 + 내지 8장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-046.png
+Nonfiction book: "Trucks at Work". Topic: trucks that work. Show an inviting scene that explains: A digger digs deep holes. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-046-p01.png   (쪽 글: Many trucks help us every day. Let's see what they do!)
+Picture-book page illustration for "Trucks at Work", page 1. Topic: trucks that work. Illustrate exactly what this page says: "Many trucks help us every day. Let's see what they do!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-046-p02.png   (쪽 글: A digger has a big scoop. It digs deep holes.)
+Picture-book page illustration for "Trucks at Work", page 2. Topic: trucks that work. Illustrate exactly what this page says: "A digger has a big scoop. It digs deep holes." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-046-p03.png   (쪽 글: A dump truck carries dirt and rocks. It tips back to dump them.)
+Picture-book page illustration for "Trucks at Work", page 3. Topic: trucks that work. Illustrate exactly what this page says: "A dump truck carries dirt and rocks. It tips back to dump them." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-046-p04.png   (쪽 글: A crane is very tall. It lifts heavy things up high.)
+Picture-book page illustration for "Trucks at Work", page 4. Topic: trucks that work. Illustrate exactly what this page says: "A crane is very tall. It lifts heavy things up high." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-046-p05.png   (쪽 글: A cement mixer turns and turns. It mixes cement for roads.)
+Picture-book page illustration for "Trucks at Work", page 5. Topic: trucks that work. Illustrate exactly what this page says: "A cement mixer turns and turns. It mixes cement for roads." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-046-p06.png   (쪽 글: A garbage truck picks up trash. It keeps our town clean.)
+Picture-book page illustration for "Trucks at Work", page 6. Topic: trucks that work. Illustrate exactly what this page says: "A garbage truck picks up trash. It keeps our town clean." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-046-p07.png   (쪽 글: A tow truck pulls cars that cannot go.)
+Picture-book page illustration for "Trucks at Work", page 7. Topic: trucks that work. Illustrate exactly what this page says: "A tow truck pulls cars that cannot go." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-046-p08.png   (쪽 글: Each truck has a job. They all work hard.)
+Picture-book page illustration for "Trucks at Work", page 8. Topic: trucks that work. Illustrate exactly what this page says: "Each truck has a job. They all work hard." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

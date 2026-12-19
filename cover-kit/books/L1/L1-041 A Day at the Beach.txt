@@ -1,0 +1,37 @@
+A Day at the Beach (L1-041) 그림 요청문 · 표지 1장 + 내지 9장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-041.png
+Nonfiction book: "A Day at the Beach". Topic: using my senses at the beach. Show an inviting scene that explains: I can see the blue sea. Book cover image in this style: clean, friendly flat vector illustration with simple shapes and clear colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-041-p01.png   (쪽 글: We go to the beach. Our senses help us learn about it.)
+Picture-book page illustration for "A Day at the Beach", page 1. Topic: using my senses at the beach. Illustrate exactly what this page says: "We go to the beach. Our senses help us learn about it." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-041-p02.png   (쪽 글: I can see the blue sea. I can see white boats.)
+Picture-book page illustration for "A Day at the Beach", page 2. Topic: using my senses at the beach. Illustrate exactly what this page says: "I can see the blue sea. I can see white boats." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-041-p03.png   (쪽 글: I can hear the waves. Swish, swish!)
+Picture-book page illustration for "A Day at the Beach", page 3. Topic: using my senses at the beach. Illustrate exactly what this page says: "I can hear the waves. Swish, swish!" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-041-p04.png   (쪽 글: I can hear the gulls too. They call, "Caw, caw!")
+Picture-book page illustration for "A Day at the Beach", page 4. Topic: using my senses at the beach. Illustrate exactly what this page says: "I can hear the gulls too. They call, "Caw, caw!"" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-041-p05.png   (쪽 글: I can smell the salty sea air.)
+Picture-book page illustration for "A Day at the Beach", page 5. Topic: using my senses at the beach. Illustrate exactly what this page says: "I can smell the salty sea air." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-041-p06.png   (쪽 글: I can touch the warm sand. It is soft under my feet.)
+Picture-book page illustration for "A Day at the Beach", page 6. Topic: using my senses at the beach. Illustrate exactly what this page says: "I can touch the warm sand. It is soft under my feet." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-041-p07.png   (쪽 글: I can taste cold watermelon. It is sweet!)
+Picture-book page illustration for "A Day at the Beach", page 7. Topic: using my senses at the beach. Illustrate exactly what this page says: "I can taste cold watermelon. It is sweet!" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-041-p08.png   (쪽 글: My eyes, ears, nose, hands and tongue are busy.)
+Picture-book page illustration for "A Day at the Beach", page 8. Topic: using my senses at the beach. Illustrate exactly what this page says: "My eyes, ears, nose, hands and tongue are busy." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L1-041-p09.png   (쪽 글: The beach is fun for all my senses!)
+Picture-book page illustration for "A Day at the Beach", page 9. Topic: using my senses at the beach. Illustrate exactly what this page says: "The beach is fun for all my senses!" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
