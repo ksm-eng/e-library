@@ -24,10 +24,10 @@
 
 ## 다시 이어서 작업하려면
 
-스크립트들은 `/home/user/english-reader` 경로를 기준으로 쓰여 있어요. 새 작업 환경에서 이 저장소를 `/home/user/e-library`에 받은 다음 아래처럼 복사하면 그대로 쓸 수 있어요.
+스크립트들은 `/home/user/english-reader` 경로를 기준으로 쓰여 있어요. 새 작업 환경에서 이 저장소를 `/home/user/the-books`에 받은 다음 아래처럼 복사하면 그대로 쓸 수 있어요.
 
 ```bash
-cp -r /home/user/e-library/source /home/user/english-reader
+cp -r /home/user/the-books/source /home/user/english-reader
 ```
 
 책 원고를 고친 뒤에는 이 순서로 반영해요.

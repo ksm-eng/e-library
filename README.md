@@ -1,6 +1,6 @@
-# e-library
+# the-books
 
-영어 원서 읽기 앱의 웹 버전이에요. 주소: https://ksm-eng.github.io/e-library/
+영어 원서 읽기 앱의 웹 버전이에요. 주소: https://ksm-eng.github.io/the-books/
 
 ## 폴더
 
