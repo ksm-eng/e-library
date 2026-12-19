@@ -3771,7 +3771,7 @@ function H() {
   let e = v(`#eyego`);
   e &&
     ((e.querySelector(`.ri`).textContent = V.on ? `❚❚` : `▶`),
-    (e.querySelector(`.cap`).textContent = V.on ? `멈추기` : `눈으로 읽기`),
+    (e.title = V.on ? `멈추기` : `눈으로 읽기`), e.setAttribute(`aria-label`, e.title),
     e.classList.toggle(`on`, V.on));
 }
 function He() {
@@ -3834,7 +3834,7 @@ function Ue() {
   let e = v(`#readp`);
   e &&
     ((e.querySelector(`.ri`).innerHTML = G.on ? `■` : x),
-    (e.querySelector(`.cap`).textContent = G.on ? `멈추기` : `듣기`),
+    (e.title = G.on ? `멈추기` : `듣기`), e.setAttribute(`aria-label`, e.title),
     e.classList.toggle(`on`, G.on));
 }
 function J() {
