@@ -1,0 +1,49 @@
+Kate's Volcano (L3-038) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-038.png
+Story: "Kate's Volcano". Main characters: Kate, Pete, Kate's class. Setting: at home and at the science fair. Show this moment from the beginning of the story: Kate's volcano did not work the first time. Match these details from the first page: "The science fair was in one week." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-038-p01.png   (쪽 글: The science fair was in one week.)
+Picture-book page illustration for "Kate's Volcano", page 1. Characters in this book: Kate, Pete, Kate's class. Setting: at home and at the science fair. Illustrate exactly what this page says: "The science fair was in one week." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-038-p02.png   (쪽 글: Kate wanted to make a volcano.)
+Picture-book page illustration for "Kate's Volcano", page 2. Characters in this book: Kate, Pete, Kate's class. Setting: at home and at the science fair. Illustrate exactly what this page says: "Kate wanted to make a volcano." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-038-p03.png   (쪽 글: She shaped clay into a tall cone with a hole on top.)
+Picture-book page illustration for "Kate's Volcano", page 3. Characters in this book: Kate, Pete, Kate's class. Setting: at home and at the science fair. Illustrate exactly what this page says: "She shaped clay into a tall cone with a hole on top." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-038-p04.png   (쪽 글: She painted it brown and gray.)
+Picture-book page illustration for "Kate's Volcano", page 4. Characters in this book: Kate, Pete, Kate's class. Setting: at home and at the science fair. Illustrate exactly what this page says: "She painted it brown and gray." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-038-p05.png   (쪽 글: Then she tried it out at home.)
+Picture-book page illustration for "Kate's Volcano", page 5. Characters in this book: Kate, Pete, Kate's class. Setting: at home and at the science fair. Illustrate exactly what this page says: "Then she tried it out at home." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-038-p06.png   (쪽 글: She put baking soda in the hole and added a drop of vinegar.)
+Picture-book page illustration for "Kate's Volcano", page 6. Characters in this book: Kate, Pete, Kate's class. Setting: at home and at the science fair. Illustrate exactly what this page says: "She put baking soda in the hole and added a drop of vinegar." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-038-p07.png   (쪽 글: Nothing happened. Kate felt like giving up.)
+Picture-book page illustration for "Kate's Volcano", page 7. Characters in this book: Kate, Pete, Kate's class. Setting: at home and at the science fair. Illustrate exactly what this page says: "Nothing happened. Kate felt like giving up." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-038-p08.png   (쪽 글: "Try more vinegar," said her big brother, Pete.)
+Picture-book page illustration for "Kate's Volcano", page 8. Characters in this book: Kate, Pete, Kate's class. Setting: at home and at the science fair. Illustrate exactly what this page says: ""Try more vinegar," said her big brother, Pete." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-038-p09.png   (쪽 글: Kate poured in a whole cup.)
+Picture-book page illustration for "Kate's Volcano", page 9. Characters in this book: Kate, Pete, Kate's class. Setting: at home and at the science fair. Illustrate exactly what this page says: "Kate poured in a whole cup." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-038-p10.png   (쪽 글: Fizz! Pink foam bubbled up and ran down the sides!)
+Picture-book page illustration for "Kate's Volcano", page 10. Characters in this book: Kate, Pete, Kate's class. Setting: at home and at the science fair. Illustrate exactly what this page says: "Fizz! Pink foam bubbled up and ran down the sides!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-038-p11.png   (쪽 글: On the day of the fair, Kate showed her class.)
+Picture-book page illustration for "Kate's Volcano", page 11. Characters in this book: Kate, Pete, Kate's class. Setting: at home and at the science fair. Illustrate exactly what this page says: "On the day of the fair, Kate showed her class." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-038-p12.png   (쪽 글: The foam came out again, and everyone cheered.)
+Picture-book page illustration for "Kate's Volcano", page 12. Characters in this book: Kate, Pete, Kate's class. Setting: at home and at the science fair. Illustrate exactly what this page says: "The foam came out again, and everyone cheered." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-038-p13.png   (쪽 글: Kate got a blue ribbon on her volcano.)
+Picture-book page illustration for "Kate's Volcano", page 13. Characters in this book: Kate, Pete, Kate's class. Setting: at home and at the science fair. Illustrate exactly what this page says: "Kate got a blue ribbon on her volcano." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

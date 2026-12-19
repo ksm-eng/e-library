@@ -1,0 +1,55 @@
+How a Bike Works (L3-058) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-058.png
+Nonfiction book: "How a Bike Works". Topic: how a bike works. Show an inviting scene that explains: Pushing the pedals turns a gear, and the chain turns the back wheel. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-058-p01.png   (쪽 글: A bike is a simple machine that makes riding fast and fun.)
+Picture-book page illustration for "How a Bike Works", page 1. Topic: how a bike works. Illustrate exactly what this page says: "A bike is a simple machine that makes riding fast and fun." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-058-p02.png   (쪽 글: You sit on the seat and hold the handlebars.)
+Picture-book page illustration for "How a Bike Works", page 2. Topic: how a bike works. Illustrate exactly what this page says: "You sit on the seat and hold the handlebars." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-058-p03.png   (쪽 글: When you push down on the pedals, they turn a wheel with teeth called a gear.)
+Picture-book page illustration for "How a Bike Works", page 3. Topic: how a bike works. Illustrate exactly what this page says: "When you push down on the pedals, they turn a wheel with teeth called a gear." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-058-p04.png   (쪽 글: A chain wraps around the front gear and a gear on the back wheel.)
+Picture-book page illustration for "How a Bike Works", page 4. Topic: how a bike works. Illustrate exactly what this page says: "A chain wraps around the front gear and a gear on the back wheel." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-058-p05.png   (쪽 글: As the pedals turn, the chain pulls the back wheel around.)
+Picture-book page illustration for "How a Bike Works", page 5. Topic: how a bike works. Illustrate exactly what this page says: "As the pedals turn, the chain pulls the back wheel around." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-058-p06.png   (쪽 글: That pushes the bike forward!)
+Picture-book page illustration for "How a Bike Works", page 6. Topic: how a bike works. Illustrate exactly what this page says: "That pushes the bike forward!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-058-p07.png   (쪽 글: You use the handlebars to steer left and right.)
+Picture-book page illustration for "How a Bike Works", page 7. Topic: how a bike works. Illustrate exactly what this page says: "You use the handlebars to steer left and right." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-058-p08.png   (쪽 글: To stop, you squeeze the brakes.)
+Picture-book page illustration for "How a Bike Works", page 8. Topic: how a bike works. Illustrate exactly what this page says: "To stop, you squeeze the brakes." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-058-p09.png   (쪽 글: The brakes press on the wheels and slow them down.)
+Picture-book page illustration for "How a Bike Works", page 9. Topic: how a bike works. Illustrate exactly what this page says: "The brakes press on the wheels and slow them down." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-058-p10.png   (쪽 글: Some bikes have many gears.)
+Picture-book page illustration for "How a Bike Works", page 10. Topic: how a bike works. Illustrate exactly what this page says: "Some bikes have many gears." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-058-p11.png   (쪽 글: A low gear makes it easy to ride up a steep hill.)
+Picture-book page illustration for "How a Bike Works", page 11. Topic: how a bike works. Illustrate exactly what this page says: "A low gear makes it easy to ride up a steep hill." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-058-p12.png   (쪽 글: A high gear helps you go fast on flat ground.)
+Picture-book page illustration for "How a Bike Works", page 12. Topic: how a bike works. Illustrate exactly what this page says: "A high gear helps you go fast on flat ground." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-058-p13.png   (쪽 글: The tires are filled with air to make the ride soft.)
+Picture-book page illustration for "How a Bike Works", page 13. Topic: how a bike works. Illustrate exactly what this page says: "The tires are filled with air to make the ride soft." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-058-p14.png   (쪽 글: Always check your tires and brakes before you ride.)
+Picture-book page illustration for "How a Bike Works", page 14. Topic: how a bike works. Illustrate exactly what this page says: "Always check your tires and brakes before you ride." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-058-p15.png   (쪽 글: And don't forget your helmet!)
+Picture-book page illustration for "How a Bike Works", page 15. Topic: how a bike works. Illustrate exactly what this page says: "And don't forget your helmet!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

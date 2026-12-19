@@ -1,0 +1,55 @@
+Monarchs on the Move (L3-052) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-052.png
+Nonfiction book: "Monarchs on the Move". Topic: monarch butterflies. Show an inviting scene that explains: Monarchs lay eggs on milkweed, and the eggs become caterpillars. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-052-p01.png   (쪽 글: Monarchs are orange and black butterflies.)
+Picture-book page illustration for "Monarchs on the Move", page 1. Topic: monarch butterflies. Illustrate exactly what this page says: "Monarchs are orange and black butterflies." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-052-p02.png   (쪽 글: They have a very long trip to make each year.)
+Picture-book page illustration for "Monarchs on the Move", page 2. Topic: monarch butterflies. Illustrate exactly what this page says: "They have a very long trip to make each year." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-052-p03.png   (쪽 글: In summer, monarchs live in Canada and the United States.)
+Picture-book page illustration for "Monarchs on the Move", page 3. Topic: monarch butterflies. Illustrate exactly what this page says: "In summer, monarchs live in Canada and the United States." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-052-p04.png   (쪽 글: They lay eggs on milkweed plants.)
+Picture-book page illustration for "Monarchs on the Move", page 4. Topic: monarch butterflies. Illustrate exactly what this page says: "They lay eggs on milkweed plants." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-052-p05.png   (쪽 글: The eggs hatch into striped caterpillars that eat and eat.)
+Picture-book page illustration for "Monarchs on the Move", page 5. Topic: monarch butterflies. Illustrate exactly what this page says: "The eggs hatch into striped caterpillars that eat and eat." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-052-p06.png   (쪽 글: Each caterpillar makes a hard case called a chrysalis.)
+Picture-book page illustration for "Monarchs on the Move", page 6. Topic: monarch butterflies. Illustrate exactly what this page says: "Each caterpillar makes a hard case called a chrysalis." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-052-p07.png   (쪽 글: A few weeks later, a new butterfly comes out.)
+Picture-book page illustration for "Monarchs on the Move", page 7. Topic: monarch butterflies. Illustrate exactly what this page says: "A few weeks later, a new butterfly comes out." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-052-p08.png   (쪽 글: When fall comes, the days get short and cool.)
+Picture-book page illustration for "Monarchs on the Move", page 8. Topic: monarch butterflies. Illustrate exactly what this page says: "When fall comes, the days get short and cool." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-052-p09.png   (쪽 글: Then millions of monarchs fly south to Mexico.)
+Picture-book page illustration for "Monarchs on the Move", page 9. Topic: monarch butterflies. Illustrate exactly what this page says: "Then millions of monarchs fly south to Mexico." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-052-p10.png   (쪽 글: Some fly more than four thousand kilometers!)
+Picture-book page illustration for "Monarchs on the Move", page 10. Topic: monarch butterflies. Illustrate exactly what this page says: "Some fly more than four thousand kilometers!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-052-p11.png   (쪽 글: They rest in tall pine trees high in the mountains.)
+Picture-book page illustration for "Monarchs on the Move", page 11. Topic: monarch butterflies. Illustrate exactly what this page says: "They rest in tall pine trees high in the mountains." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-052-p12.png   (쪽 글: So many butterflies land that the branches turn orange.)
+Picture-book page illustration for "Monarchs on the Move", page 12. Topic: monarch butterflies. Illustrate exactly what this page says: "So many butterflies land that the branches turn orange." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-052-p13.png   (쪽 글: When spring comes, the monarchs fly north again.)
+Picture-book page illustration for "Monarchs on the Move", page 13. Topic: monarch butterflies. Illustrate exactly what this page says: "When spring comes, the monarchs fly north again." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-052-p14.png   (쪽 글: On the way, they lay eggs, and the trip starts over.)
+Picture-book page illustration for "Monarchs on the Move", page 14. Topic: monarch butterflies. Illustrate exactly what this page says: "On the way, they lay eggs, and the trip starts over." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-052-p15.png   (쪽 글: No one is sure how they know the way, but they find it every year.)
+Picture-book page illustration for "Monarchs on the Move", page 15. Topic: monarch butterflies. Illustrate exactly what this page says: "No one is sure how they know the way, but they find it every year." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

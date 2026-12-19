@@ -1,0 +1,73 @@
+The Long Road Trip (L3-076) 그림 요청문 · 표지 1장 + 내지 21장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-076.png
+Story: "The Long Road Trip". Main characters: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Show this moment from the beginning of the story: Luke and Kate got bored and started to argue. Match these details from the first page: "Luke's family was driving to see Grandpa at the beach." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-076-p01.png   (쪽 글: Luke's family was driving to see Grandpa at the beach.)
+Picture-book page illustration for "The Long Road Trip", page 1. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: "Luke's family was driving to see Grandpa at the beach." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-076-p02.png   (쪽 글: The trip would take six whole hours.)
+Picture-book page illustration for "The Long Road Trip", page 2. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: "The trip would take six whole hours." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-076-p03.png   (쪽 글: Dad packed the car, and Mom made a big bag of snacks.)
+Picture-book page illustration for "The Long Road Trip", page 3. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: "Dad packed the car, and Mom made a big bag of snacks." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-076-p04.png   (쪽 글: For the first hour, Luke and his little sister, Kate, played with their toys.)
+Picture-book page illustration for "The Long Road Trip", page 4. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: "For the first hour, Luke and his little sister, Kate, played with their toys." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-076-p05.png   (쪽 글: Then they got bored.)
+Picture-book page illustration for "The Long Road Trip", page 5. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: "Then they got bored." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-076-p06.png   (쪽 글: "Are we there yet?" Kate asked.)
+Picture-book page illustration for "The Long Road Trip", page 6. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: ""Are we there yet?" Kate asked." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-076-p07.png   (쪽 글: "Not yet," said Dad. "We still have five hours to go.")
+Picture-book page illustration for "The Long Road Trip", page 7. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: ""Not yet," said Dad. "We still have five hours to go."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-076-p08.png   (쪽 글: "Stop kicking my seat!" Luke said to Kate.)
+Picture-book page illustration for "The Long Road Trip", page 8. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: ""Stop kicking my seat!" Luke said to Kate." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-076-p09.png   (쪽 글: "You stop taking up all the space!" Kate said back.)
+Picture-book page illustration for "The Long Road Trip", page 9. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: ""You stop taking up all the space!" Kate said back." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-076-p10.png   (쪽 글: Mom turned around. "I have an idea. Let's play a game.")
+Picture-book page illustration for "The Long Road Trip", page 10. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: "Mom turned around. "I have an idea. Let's play a game."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-076-p11.png   (쪽 글: "Who can find something red out the window?")
+Picture-book page illustration for "The Long Road Trip", page 11. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: ""Who can find something red out the window?"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-076-p12.png   (쪽 글: "A red truck!" Luke shouted.)
+Picture-book page illustration for "The Long Road Trip", page 12. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: ""A red truck!" Luke shouted." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-076-p13.png   (쪽 글: "A red barn!" Kate called out.)
+Picture-book page illustration for "The Long Road Trip", page 13. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: ""A red barn!" Kate called out." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-076-p14.png   (쪽 글: Then they looked for license plates from different states.)
+Picture-book page illustration for "The Long Road Trip", page 14. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: "Then they looked for license plates from different states." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-076-p15.png   (쪽 글: They counted cows and played I Spy.)
+Picture-book page illustration for "The Long Road Trip", page 15. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: "They counted cows and played I Spy." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-076-p16.png   (쪽 글: Dad told funny jokes, and they sang songs together.)
+Picture-book page illustration for "The Long Road Trip", page 16. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: "Dad told funny jokes, and they sang songs together." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-076-p17.png   (쪽 글: They stopped for lunch at a little diner with shiny red seats.)
+Picture-book page illustration for "The Long Road Trip", page 17. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: "They stopped for lunch at a little diner with shiny red seats." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-076-p18.png   (쪽 글: After lunch, Kate fell asleep with her head on her pillow.)
+Picture-book page illustration for "The Long Road Trip", page 18. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: "After lunch, Kate fell asleep with her head on her pillow." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-076-p19.png   (쪽 글: At last, Luke saw a flash of blue between the hills.)
+Picture-book page illustration for "The Long Road Trip", page 19. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: "At last, Luke saw a flash of blue between the hills." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L3-076-p20.png   (쪽 글: "The sea! I see the sea!" he cried.)
+Picture-book page illustration for "The Long Road Trip", page 20. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: ""The sea! I see the sea!" he cried." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L3-076-p21.png   (쪽 글: Grandpa was waiting on the porch with his arms open wide.)
+Picture-book page illustration for "The Long Road Trip", page 21. Characters in this book: Luke, Kate, Mom, Dad, Grandpa. Setting: in the car on the way to the beach. Illustrate exactly what this page says: "Grandpa was waiting on the porch with his arms open wide." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,73 @@
+The Little Red Hen (L3-099) 그림 요청문 · 표지 1장 + 내지 21장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-099.png
+Story: "The Little Red Hen". Main characters: the little red hen, the cat, the dog, the duck. Setting: on a farm. Show this moment from the beginning of the story: No one would help the hen plant, cut, carry or bake. Match these details from the first page: "A little red hen lived on a farm with a cat, a dog and a duck." Do not show the ending. Book cover image in this style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-099-p01.png   (쪽 글: A little red hen lived on a farm with a cat, a dog and a duck.)
+Picture-book page illustration for "The Little Red Hen", page 1. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: "A little red hen lived on a farm with a cat, a dog and a duck." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-099-p02.png   (쪽 글: One day, the hen found some seeds of wheat on the ground.)
+Picture-book page illustration for "The Little Red Hen", page 2. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: "One day, the hen found some seeds of wheat on the ground." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-099-p03.png   (쪽 글: "Who will help me plant these seeds?" she asked.)
+Picture-book page illustration for "The Little Red Hen", page 3. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: ""Who will help me plant these seeds?" she asked." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-099-p04.png   (쪽 글: "Not I," said the cat, the dog and the duck.)
+Picture-book page illustration for "The Little Red Hen", page 4. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: ""Not I," said the cat, the dog and the duck." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-099-p05.png   (쪽 글: "Then I will plant them myself," said the little red hen. And she did.)
+Picture-book page illustration for "The Little Red Hen", page 5. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: ""Then I will plant them myself," said the little red hen. And she did." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-099-p06.png   (쪽 글: The wheat grew tall and gold.)
+Picture-book page illustration for "The Little Red Hen", page 6. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: "The wheat grew tall and gold." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-099-p07.png   (쪽 글: "Who will help me cut the wheat?" asked the hen.)
+Picture-book page illustration for "The Little Red Hen", page 7. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: ""Who will help me cut the wheat?" asked the hen." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-099-p08.png   (쪽 글: "Not I," they said. They were too busy napping in the shade.)
+Picture-book page illustration for "The Little Red Hen", page 8. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: ""Not I," they said. They were too busy napping in the shade." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-099-p09.png   (쪽 글: So the little red hen cut the wheat herself.)
+Picture-book page illustration for "The Little Red Hen", page 9. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: "So the little red hen cut the wheat herself." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-099-p10.png   (쪽 글: "Who will help me take the wheat to the mill?" she asked.)
+Picture-book page illustration for "The Little Red Hen", page 10. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: ""Who will help me take the wheat to the mill?" she asked." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-099-p11.png   (쪽 글: "Not I," they all said again.)
+Picture-book page illustration for "The Little Red Hen", page 11. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: ""Not I," they all said again." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-099-p12.png   (쪽 글: So the hen carried the heavy sack to the mill by herself.)
+Picture-book page illustration for "The Little Red Hen", page 12. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: "So the hen carried the heavy sack to the mill by herself." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-099-p13.png   (쪽 글: The miller ground the wheat into soft white flour.)
+Picture-book page illustration for "The Little Red Hen", page 13. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: "The miller ground the wheat into soft white flour." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-099-p14.png   (쪽 글: "Who will help me bake the bread?" asked the hen.)
+Picture-book page illustration for "The Little Red Hen", page 14. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: ""Who will help me bake the bread?" asked the hen." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-099-p15.png   (쪽 글: "Not I," they said, and they went back to sleep.)
+Picture-book page illustration for "The Little Red Hen", page 15. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: ""Not I," they said, and they went back to sleep." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-099-p16.png   (쪽 글: So the hen mixed the dough and baked the bread all by herself.)
+Picture-book page illustration for "The Little Red Hen", page 16. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: "So the hen mixed the dough and baked the bread all by herself." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-099-p17.png   (쪽 글: Soon a warm, sweet smell drifted across the farm.)
+Picture-book page illustration for "The Little Red Hen", page 17. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: "Soon a warm, sweet smell drifted across the farm." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-099-p18.png   (쪽 글: "Who will help me eat the bread?" asked the hen.)
+Picture-book page illustration for "The Little Red Hen", page 18. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: ""Who will help me eat the bread?" asked the hen." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-099-p19.png   (쪽 글: "I will!" said the cat, the dog and the duck all at once.)
+Picture-book page illustration for "The Little Red Hen", page 19. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: ""I will!" said the cat, the dog and the duck all at once." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L3-099-p20.png   (쪽 글: "No," said the little red hen. "You did not help, so I will eat it myself.")
+Picture-book page illustration for "The Little Red Hen", page 20. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: ""No," said the little red hen. "You did not help, so I will eat it myself."" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L3-099-p21.png   (쪽 글: And she did, every last crumb.)
+Picture-book page illustration for "The Little Red Hen", page 21. Characters in this book: the little red hen, the cat, the dog, the duck. Setting: on a farm. Illustrate exactly what this page says: "And she did, every last crumb." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

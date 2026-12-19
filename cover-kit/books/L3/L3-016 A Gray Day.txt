@@ -1,0 +1,40 @@
+A Gray Day (L3-016) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-016.png
+Story: "A Gray Day". Main characters: Ray, Mom. Setting: at home on a rainy day. Show this moment from the beginning of the story: Ray could not go outside because it was raining. Match these details from the first page: "Rain fell all day. The sky was gray." Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-016-p01.png   (쪽 글: Rain fell all day. The sky was gray.)
+Picture-book page illustration for "A Gray Day", page 1. Characters in this book: Ray, Mom. Setting: at home on a rainy day. Illustrate exactly what this page says: "Rain fell all day. The sky was gray." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-016-p02.png   (쪽 글: Ray could not go outside to play.)
+Picture-book page illustration for "A Gray Day", page 2. Characters in this book: Ray, Mom. Setting: at home on a rainy day. Illustrate exactly what this page says: "Ray could not go outside to play." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-016-p03.png   (쪽 글: "What can I do?" he moaned.)
+Picture-book page illustration for "A Gray Day", page 3. Characters in this book: Ray, Mom. Setting: at home on a rainy day. Illustrate exactly what this page says: ""What can I do?" he moaned." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-016-p04.png   (쪽 글: Mom gave him a big box.)
+Picture-book page illustration for "A Gray Day", page 4. Characters in this book: Ray, Mom. Setting: at home on a rainy day. Illustrate exactly what this page says: "Mom gave him a big box." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-016-p05.png   (쪽 글: Ray made a boat out of the box.)
+Picture-book page illustration for "A Gray Day", page 5. Characters in this book: Ray, Mom. Setting: at home on a rainy day. Illustrate exactly what this page says: "Ray made a boat out of the box." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-016-p06.png   (쪽 글: He made a sail from an old sheet.)
+Picture-book page illustration for "A Gray Day", page 6. Characters in this book: Ray, Mom. Setting: at home on a rainy day. Illustrate exactly what this page says: "He made a sail from an old sheet." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-016-p07.png   (쪽 글: He sat in the boat and played he was at sea.)
+Picture-book page illustration for "A Gray Day", page 7. Characters in this book: Ray, Mom. Setting: at home on a rainy day. Illustrate exactly what this page says: "He sat in the boat and played he was at sea." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-016-p08.png   (쪽 글: He sailed past waves, whales and a big storm!)
+Picture-book page illustration for "A Gray Day", page 8. Characters in this book: Ray, Mom. Setting: at home on a rainy day. Illustrate exactly what this page says: "He sailed past waves, whales and a big storm!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-016-p09.png   (쪽 글: Then the sun came out, and the rain stopped.)
+Picture-book page illustration for "A Gray Day", page 9. Characters in this book: Ray, Mom. Setting: at home on a rainy day. Illustrate exactly what this page says: "Then the sun came out, and the rain stopped." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-016-p10.png   (쪽 글: But Ray stayed in his boat. He was having too much fun!)
+Picture-book page illustration for "A Gray Day", page 10. Characters in this book: Ray, Mom. Setting: at home on a rainy day. Illustrate exactly what this page says: "But Ray stayed in his boat. He was having too much fun!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

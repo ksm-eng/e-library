@@ -1,0 +1,55 @@
+Kite Day in India (L3-066) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-066.png
+Story: "Kite Day in India". Main characters: Raj, Grandpa, Priya. Setting: on the roofs of Raj's city in India. Show this moment from the beginning of the story: Raj's kite string broke, and the kite flew away. Match these details from the first page: "In Raj's city in India, there is a kite festival every January." Do not show the ending. Book cover image in this style: layered paper-cut collage with rich patterns and textures from the culture shown. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-066-p01.png   (쪽 글: In Raj's city in India, there is a kite festival every January.)
+Picture-book page illustration for "Kite Day in India", page 1. Characters in this book: Raj, Grandpa, Priya. Setting: on the roofs of Raj's city in India. Illustrate exactly what this page says: "In Raj's city in India, there is a kite festival every January." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-066-p02.png   (쪽 글: On that day, the sky is full of kites of every color.)
+Picture-book page illustration for "Kite Day in India", page 2. Characters in this book: Raj, Grandpa, Priya. Setting: on the roofs of Raj's city in India. Illustrate exactly what this page says: "On that day, the sky is full of kites of every color." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-066-p03.png   (쪽 글: Raj and his grandpa made a kite together.)
+Picture-book page illustration for "Kite Day in India", page 3. Characters in this book: Raj, Grandpa, Priya. Setting: on the roofs of Raj's city in India. Illustrate exactly what this page says: "Raj and his grandpa made a kite together." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-066-p04.png   (쪽 글: They used thin sticks, bright orange paper and glue.)
+Picture-book page illustration for "Kite Day in India", page 4. Characters in this book: Raj, Grandpa, Priya. Setting: on the roofs of Raj's city in India. Illustrate exactly what this page says: "They used thin sticks, bright orange paper and glue." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-066-p05.png   (쪽 글: Grandpa wound the string around a wooden spool.)
+Picture-book page illustration for "Kite Day in India", page 5. Characters in this book: Raj, Grandpa, Priya. Setting: on the roofs of Raj's city in India. Illustrate exactly what this page says: "Grandpa wound the string around a wooden spool." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-066-p06.png   (쪽 글: On kite day, Raj ran up to the roof of his home.)
+Picture-book page illustration for "Kite Day in India", page 6. Characters in this book: Raj, Grandpa, Priya. Setting: on the roofs of Raj's city in India. Illustrate exactly what this page says: "On kite day, Raj ran up to the roof of his home." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-066-p07.png   (쪽 글: People stood on every roof, shouting and waving.)
+Picture-book page illustration for "Kite Day in India", page 7. Characters in this book: Raj, Grandpa, Priya. Setting: on the roofs of Raj's city in India. Illustrate exactly what this page says: "People stood on every roof, shouting and waving." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-066-p08.png   (쪽 글: Raj let out the string, and his kite rose high into the sky.)
+Picture-book page illustration for "Kite Day in India", page 8. Characters in this book: Raj, Grandpa, Priya. Setting: on the roofs of Raj's city in India. Illustrate exactly what this page says: "Raj let out the string, and his kite rose high into the sky." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-066-p09.png   (쪽 글: It danced in the wind like a bird.)
+Picture-book page illustration for "Kite Day in India", page 9. Characters in this book: Raj, Grandpa, Priya. Setting: on the roofs of Raj's city in India. Illustrate exactly what this page says: "It danced in the wind like a bird." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-066-p10.png   (쪽 글: Then a strong gust came, and snap! The string broke!)
+Picture-book page illustration for "Kite Day in India", page 10. Characters in this book: Raj, Grandpa, Priya. Setting: on the roofs of Raj's city in India. Illustrate exactly what this page says: "Then a strong gust came, and snap! The string broke!" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-066-p11.png   (쪽 글: Raj's kite drifted away over the houses.)
+Picture-book page illustration for "Kite Day in India", page 11. Characters in this book: Raj, Grandpa, Priya. Setting: on the roofs of Raj's city in India. Illustrate exactly what this page says: "Raj's kite drifted away over the houses." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-066-p12.png   (쪽 글: Raj felt like crying.)
+Picture-book page illustration for "Kite Day in India", page 12. Characters in this book: Raj, Grandpa, Priya. Setting: on the roofs of Raj's city in India. Illustrate exactly what this page says: "Raj felt like crying." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-066-p13.png   (쪽 글: Then a girl on the next roof waved. She was holding his kite!)
+Picture-book page illustration for "Kite Day in India", page 13. Characters in this book: Raj, Grandpa, Priya. Setting: on the roofs of Raj's city in India. Illustrate exactly what this page says: "Then a girl on the next roof waved. She was holding his kite!" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-066-p14.png   (쪽 글: "I caught it," she called. "Want to fly kites together?")
+Picture-book page illustration for "Kite Day in India", page 14. Characters in this book: Raj, Grandpa, Priya. Setting: on the roofs of Raj's city in India. Illustrate exactly what this page says: ""I caught it," she called. "Want to fly kites together?"" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-066-p15.png   (쪽 글: Raj and the girl, named Priya, flew kites side by side until the sun went down.)
+Picture-book page illustration for "Kite Day in India", page 15. Characters in this book: Raj, Grandpa, Priya. Setting: on the roofs of Raj's city in India. Illustrate exactly what this page says: "Raj and the girl, named Priya, flew kites side by side until the sun went down." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

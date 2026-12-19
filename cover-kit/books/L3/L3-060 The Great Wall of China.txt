@@ -1,0 +1,55 @@
+The Great Wall of China (L3-060) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-060.png
+Nonfiction book: "The Great Wall of China". Topic: the Great Wall of China. Show an inviting scene that explains: The wall is more than twenty thousand kilometers long. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-060-p01.png   (쪽 글: The Great Wall of China is one of the longest walls in the world.)
+Picture-book page illustration for "The Great Wall of China", page 1. Topic: the Great Wall of China. Illustrate exactly what this page says: "The Great Wall of China is one of the longest walls in the world." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-060-p02.png   (쪽 글: It snakes over mountains, hills and deserts in the north of China.)
+Picture-book page illustration for "The Great Wall of China", page 2. Topic: the Great Wall of China. Illustrate exactly what this page says: "It snakes over mountains, hills and deserts in the north of China." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-060-p03.png   (쪽 글: With all its parts, it is more than twenty thousand kilometers long!)
+Picture-book page illustration for "The Great Wall of China", page 3. Topic: the Great Wall of China. Illustrate exactly what this page says: "With all its parts, it is more than twenty thousand kilometers long!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-060-p04.png   (쪽 글: People began to build the wall more than two thousand years ago.)
+Picture-book page illustration for "The Great Wall of China", page 4. Topic: the Great Wall of China. Illustrate exactly what this page says: "People began to build the wall more than two thousand years ago." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-060-p05.png   (쪽 글: Back then, China had enemies to the north.)
+Picture-book page illustration for "The Great Wall of China", page 5. Topic: the Great Wall of China. Illustrate exactly what this page says: "Back then, China had enemies to the north." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-060-p06.png   (쪽 글: The rulers wanted a wall to keep them out.)
+Picture-book page illustration for "The Great Wall of China", page 6. Topic: the Great Wall of China. Illustrate exactly what this page says: "The rulers wanted a wall to keep them out." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-060-p07.png   (쪽 글: Workers used stone, bricks and even packed dirt.)
+Picture-book page illustration for "The Great Wall of China", page 7. Topic: the Great Wall of China. Illustrate exactly what this page says: "Workers used stone, bricks and even packed dirt." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-060-p08.png   (쪽 글: They carried heavy loads up steep mountains by hand.)
+Picture-book page illustration for "The Great Wall of China", page 8. Topic: the Great Wall of China. Illustrate exactly what this page says: "They carried heavy loads up steep mountains by hand." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-060-p09.png   (쪽 글: It was very hard and slow work.)
+Picture-book page illustration for "The Great Wall of China", page 9. Topic: the Great Wall of China. Illustrate exactly what this page says: "It was very hard and slow work." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-060-p10.png   (쪽 글: Along the wall, there are tall towers.)
+Picture-book page illustration for "The Great Wall of China", page 10. Topic: the Great Wall of China. Illustrate exactly what this page says: "Along the wall, there are tall towers." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-060-p11.png   (쪽 글: Guards stood in the towers to watch for danger.)
+Picture-book page illustration for "The Great Wall of China", page 11. Topic: the Great Wall of China. Illustrate exactly what this page says: "Guards stood in the towers to watch for danger." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-060-p12.png   (쪽 글: If they saw enemies, they lit fires to send smoke signals.)
+Picture-book page illustration for "The Great Wall of China", page 12. Topic: the Great Wall of China. Illustrate exactly what this page says: "If they saw enemies, they lit fires to send smoke signals." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-060-p13.png   (쪽 글: Today, the wall does not keep anyone out.)
+Picture-book page illustration for "The Great Wall of China", page 13. Topic: the Great Wall of China. Illustrate exactly what this page says: "Today, the wall does not keep anyone out." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-060-p14.png   (쪽 글: Instead, millions of people visit to walk along the top.)
+Picture-book page illustration for "The Great Wall of China", page 14. Topic: the Great Wall of China. Illustrate exactly what this page says: "Instead, millions of people visit to walk along the top." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-060-p15.png   (쪽 글: From the wall, they can see for miles and miles.)
+Picture-book page illustration for "The Great Wall of China", page 15. Topic: the Great Wall of China. Illustrate exactly what this page says: "From the wall, they can see for miles and miles." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

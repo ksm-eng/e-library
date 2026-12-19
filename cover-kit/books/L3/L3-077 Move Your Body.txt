@@ -1,0 +1,70 @@
+Move Your Body (L3-077) 그림 요청문 · 표지 1장 + 내지 20장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-077.png
+Nonfiction book: "Move Your Body". Topic: exercise. Show an inviting scene that explains: Exercise makes your heart and lungs stronger. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-077-p01.png   (쪽 글: Do you like to run, jump, dance or swim?)
+Picture-book page illustration for "Move Your Body", page 1. Topic: exercise. Illustrate exactly what this page says: "Do you like to run, jump, dance or swim?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-077-p02.png   (쪽 글: When you move your body, you are getting exercise.)
+Picture-book page illustration for "Move Your Body", page 2. Topic: exercise. Illustrate exactly what this page says: "When you move your body, you are getting exercise." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-077-p03.png   (쪽 글: Exercise is one of the best things you can do to stay healthy.)
+Picture-book page illustration for "Move Your Body", page 3. Topic: exercise. Illustrate exactly what this page says: "Exercise is one of the best things you can do to stay healthy." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-077-p04.png   (쪽 글: When you exercise, your heart beats faster.)
+Picture-book page illustration for "Move Your Body", page 4. Topic: exercise. Illustrate exactly what this page says: "When you exercise, your heart beats faster." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-077-p05.png   (쪽 글: It pumps more blood all over your body.)
+Picture-book page illustration for "Move Your Body", page 5. Topic: exercise. Illustrate exactly what this page says: "It pumps more blood all over your body." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-077-p06.png   (쪽 글: Your lungs work harder to take in more air.)
+Picture-book page illustration for "Move Your Body", page 6. Topic: exercise. Illustrate exactly what this page says: "Your lungs work harder to take in more air." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-077-p07.png   (쪽 글: Over time, this makes your heart and lungs stronger.)
+Picture-book page illustration for "Move Your Body", page 7. Topic: exercise. Illustrate exactly what this page says: "Over time, this makes your heart and lungs stronger." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-077-p08.png   (쪽 글: Exercise also helps your muscles and bones grow strong.)
+Picture-book page illustration for "Move Your Body", page 8. Topic: exercise. Illustrate exactly what this page says: "Exercise also helps your muscles and bones grow strong." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-077-p09.png   (쪽 글: Running, jumping and climbing make your legs powerful.)
+Picture-book page illustration for "Move Your Body", page 9. Topic: exercise. Illustrate exactly what this page says: "Running, jumping and climbing make your legs powerful." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-077-p10.png   (쪽 글: Swinging on the monkey bars makes your arms strong.)
+Picture-book page illustration for "Move Your Body", page 10. Topic: exercise. Illustrate exactly what this page says: "Swinging on the monkey bars makes your arms strong." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-077-p11.png   (쪽 글: Stretching, like touching your toes, helps your body bend easily.)
+Picture-book page illustration for "Move Your Body", page 11. Topic: exercise. Illustrate exactly what this page says: "Stretching, like touching your toes, helps your body bend easily." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-077-p12.png   (쪽 글: Exercise is good for your mind, too.)
+Picture-book page illustration for "Move Your Body", page 12. Topic: exercise. Illustrate exactly what this page says: "Exercise is good for your mind, too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-077-p13.png   (쪽 글: After you play hard, you may feel happy and calm.)
+Picture-book page illustration for "Move Your Body", page 13. Topic: exercise. Illustrate exactly what this page says: "After you play hard, you may feel happy and calm." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-077-p14.png   (쪽 글: It can help you think clearly and sleep well at night.)
+Picture-book page illustration for "Move Your Body", page 14. Topic: exercise. Illustrate exactly what this page says: "It can help you think clearly and sleep well at night." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-077-p15.png   (쪽 글: Kids should try to move for about one hour every day.)
+Picture-book page illustration for "Move Your Body", page 15. Topic: exercise. Illustrate exactly what this page says: "Kids should try to move for about one hour every day." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-077-p16.png   (쪽 글: You do not need to play a sport to get exercise.)
+Picture-book page illustration for "Move Your Body", page 16. Topic: exercise. Illustrate exactly what this page says: "You do not need to play a sport to get exercise." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-077-p17.png   (쪽 글: You can ride a bike, walk the dog or jump rope.)
+Picture-book page illustration for "Move Your Body", page 17. Topic: exercise. Illustrate exactly what this page says: "You can ride a bike, walk the dog or jump rope." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-077-p18.png   (쪽 글: You can even have a dance party in your living room!)
+Picture-book page illustration for "Move Your Body", page 18. Topic: exercise. Illustrate exactly what this page says: "You can even have a dance party in your living room!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-077-p19.png   (쪽 글: Remember to drink water and warm up before you start.)
+Picture-book page illustration for "Move Your Body", page 19. Topic: exercise. Illustrate exactly what this page says: "Remember to drink water and warm up before you start." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L3-077-p20.png   (쪽 글: So turn off the screen, get up, and move your body!)
+Picture-book page illustration for "Move Your Body", page 20. Topic: exercise. Illustrate exactly what this page says: "So turn off the screen, get up, and move your body!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

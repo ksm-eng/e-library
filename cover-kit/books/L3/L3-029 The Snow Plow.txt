@@ -1,0 +1,49 @@
+The Snow Plow (L3-029) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-029.png
+Story: "The Snow Plow". Main characters: Dale, the kids, an ambulance. Setting: on snowy streets. Show this moment from the beginning of the story: Deep snow blocked the roads. Match these details from the first page: "Snow fell all night long." Do not show the ending. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-029-p01.png   (쪽 글: Snow fell all night long.)
+Picture-book page illustration for "The Snow Plow", page 1. Characters in this book: Dale, the kids, an ambulance. Setting: on snowy streets. Illustrate exactly what this page says: "Snow fell all night long." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-029-p02.png   (쪽 글: By morning, the roads were deep in white.)
+Picture-book page illustration for "The Snow Plow", page 2. Characters in this book: Dale, the kids, an ambulance. Setting: on snowy streets. Illustrate exactly what this page says: "By morning, the roads were deep in white." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-029-p03.png   (쪽 글: Cars could not drive. Buses could not go.)
+Picture-book page illustration for "The Snow Plow", page 3. Characters in this book: Dale, the kids, an ambulance. Setting: on snowy streets. Illustrate exactly what this page says: "Cars could not drive. Buses could not go." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-029-p04.png   (쪽 글: But Dale was up before the sun.)
+Picture-book page illustration for "The Snow Plow", page 4. Characters in this book: Dale, the kids, an ambulance. Setting: on snowy streets. Illustrate exactly what this page says: "But Dale was up before the sun." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-029-p05.png   (쪽 글: He climbed into his big orange snow plow.)
+Picture-book page illustration for "The Snow Plow", page 5. Characters in this book: Dale, the kids, an ambulance. Setting: on snowy streets. Illustrate exactly what this page says: "He climbed into his big orange snow plow." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-029-p06.png   (쪽 글: The plow had a wide blade on the front.)
+Picture-book page illustration for "The Snow Plow", page 6. Characters in this book: Dale, the kids, an ambulance. Setting: on snowy streets. Illustrate exactly what this page says: "The plow had a wide blade on the front." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-029-p07.png   (쪽 글: Scrape, push! Dale cleared the snow from Main Street.)
+Picture-book page illustration for "The Snow Plow", page 7. Characters in this book: Dale, the kids, an ambulance. Setting: on snowy streets. Illustrate exactly what this page says: "Scrape, push! Dale cleared the snow from Main Street." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-029-p08.png   (쪽 글: He made huge piles on the side of the road.)
+Picture-book page illustration for "The Snow Plow", page 8. Characters in this book: Dale, the kids, an ambulance. Setting: on snowy streets. Illustrate exactly what this page says: "He made huge piles on the side of the road." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-029-p09.png   (쪽 글: Then he heard a siren far away.)
+Picture-book page illustration for "The Snow Plow", page 9. Characters in this book: Dale, the kids, an ambulance. Setting: on snowy streets. Illustrate exactly what this page says: "Then he heard a siren far away." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-029-p10.png   (쪽 글: An ambulance needed to get to the hospital.)
+Picture-book page illustration for "The Snow Plow", page 10. Characters in this book: Dale, the kids, an ambulance. Setting: on snowy streets. Illustrate exactly what this page says: "An ambulance needed to get to the hospital." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-029-p11.png   (쪽 글: Dale cleared a path just in time.)
+Picture-book page illustration for "The Snow Plow", page 11. Characters in this book: Dale, the kids, an ambulance. Setting: on snowy streets. Illustrate exactly what this page says: "Dale cleared a path just in time." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-029-p12.png   (쪽 글: The ambulance zoomed by safely.)
+Picture-book page illustration for "The Snow Plow", page 12. Characters in this book: Dale, the kids, an ambulance. Setting: on snowy streets. Illustrate exactly what this page says: "The ambulance zoomed by safely." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-029-p13.png   (쪽 글: The kids on the street waved and cheered for Dale.)
+Picture-book page illustration for "The Snow Plow", page 13. Characters in this book: Dale, the kids, an ambulance. Setting: on snowy streets. Illustrate exactly what this page says: "The kids on the street waved and cheered for Dale." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

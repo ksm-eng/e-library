@@ -1,0 +1,37 @@
+Rose's Loose Tooth (L3-012) 그림 요청문 · 표지 1장 + 내지 9장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-012.png
+Story: "Rose's Loose Tooth". Main characters: Rose, Dad. Setting: at home and at lunch. Show this moment from the beginning of the story: Rose had a loose tooth that would not come out. Match these details from the first page: "Rose had a loose tooth." Do not show the ending. Book cover image in this style: clean, friendly flat vector illustration with simple shapes and clear colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-012-p01.png   (쪽 글: Rose had a loose tooth.)
+Picture-book page illustration for "Rose's Loose Tooth", page 1. Characters in this book: Rose, Dad. Setting: at home and at lunch. Illustrate exactly what this page says: "Rose had a loose tooth." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-012-p02.png   (쪽 글: It wiggled when she ate. It wiggled when she spoke.)
+Picture-book page illustration for "Rose's Loose Tooth", page 2. Characters in this book: Rose, Dad. Setting: at home and at lunch. Illustrate exactly what this page says: "It wiggled when she ate. It wiggled when she spoke." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-012-p03.png   (쪽 글: She tried to pull it, but it would not come out.)
+Picture-book page illustration for "Rose's Loose Tooth", page 3. Characters in this book: Rose, Dad. Setting: at home and at lunch. Illustrate exactly what this page says: "She tried to pull it, but it would not come out." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-012-p04.png   (쪽 글: "Be patient," said Dad. "It will come out on its own.")
+Picture-book page illustration for "Rose's Loose Tooth", page 4. Characters in this book: Rose, Dad. Setting: at home and at lunch. Illustrate exactly what this page says: ""Be patient," said Dad. "It will come out on its own."" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-012-p05.png   (쪽 글: At lunch, Rose took a bite of a crisp apple.)
+Picture-book page illustration for "Rose's Loose Tooth", page 5. Characters in this book: Rose, Dad. Setting: at home and at lunch. Illustrate exactly what this page says: "At lunch, Rose took a bite of a crisp apple." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-012-p06.png   (쪽 글: Pop! Out came the tooth!)
+Picture-book page illustration for "Rose's Loose Tooth", page 6. Characters in this book: Rose, Dad. Setting: at home and at lunch. Illustrate exactly what this page says: "Pop! Out came the tooth!" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-012-p07.png   (쪽 글: Rose rinsed it and put it in a little case.)
+Picture-book page illustration for "Rose's Loose Tooth", page 7. Characters in this book: Rose, Dad. Setting: at home and at lunch. Illustrate exactly what this page says: "Rose rinsed it and put it in a little case." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-012-p08.png   (쪽 글: Now she has a gap in her smile.)
+Picture-book page illustration for "Rose's Loose Tooth", page 8. Characters in this book: Rose, Dad. Setting: at home and at lunch. Illustrate exactly what this page says: "Now she has a gap in her smile." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-012-p09.png   (쪽 글: Soon a new tooth will grow in its place.)
+Picture-book page illustration for "Rose's Loose Tooth", page 9. Characters in this book: Rose, Dad. Setting: at home and at lunch. Illustrate exactly what this page says: "Soon a new tooth will grow in its place." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

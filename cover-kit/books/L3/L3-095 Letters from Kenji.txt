@@ -1,0 +1,73 @@
+Letters from Kenji (L3-095) 그림 요청문 · 표지 1장 + 내지 21장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-095.png
+Story: "Letters from Kenji". Main characters: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Show this moment from the beginning of the story: Daisy wanted to learn about her pen pal and his life in Japan. Match these details from the first page: "Daisy's class had pen pals in Japan." Do not show the ending. Book cover image in this style: layered paper-cut collage with rich patterns and textures from the culture shown. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-095-p01.png   (쪽 글: Daisy's class had pen pals in Japan.)
+Picture-book page illustration for "Letters from Kenji", page 1. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: "Daisy's class had pen pals in Japan." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-095-p02.png   (쪽 글: Daisy's pen pal was a boy named Kenji.)
+Picture-book page illustration for "Letters from Kenji", page 2. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: "Daisy's pen pal was a boy named Kenji." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-095-p03.png   (쪽 글: In her first letter, Daisy wrote about her dog, her school and her favorite food, pizza.)
+Picture-book page illustration for "Letters from Kenji", page 3. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: "In her first letter, Daisy wrote about her dog, her school and her favorite food, pizza." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-095-p04.png   (쪽 글: Two weeks later, a letter with a pretty stamp came in the mail.)
+Picture-book page illustration for "Letters from Kenji", page 4. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: "Two weeks later, a letter with a pretty stamp came in the mail." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-095-p05.png   (쪽 글: "Dear Daisy," it said. "My name is Kenji. I live in Kyoto.")
+Picture-book page illustration for "Letters from Kenji", page 5. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: ""Dear Daisy," it said. "My name is Kenji. I live in Kyoto."" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-095-p06.png   (쪽 글: "I have a pet fish named Kai. My favorite food is ramen.")
+Picture-book page illustration for "Letters from Kenji", page 6. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: ""I have a pet fish named Kai. My favorite food is ramen."" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-095-p07.png   (쪽 글: Kenji wrote that kids at his school clean their own classrooms each day.)
+Picture-book page illustration for "Letters from Kenji", page 7. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: "Kenji wrote that kids at his school clean their own classrooms each day." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-095-p08.png   (쪽 글: They also serve lunch to each other.)
+Picture-book page illustration for "Letters from Kenji", page 8. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: "They also serve lunch to each other." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-095-p09.png   (쪽 글: "That sounds fun," Daisy thought.)
+Picture-book page illustration for "Letters from Kenji", page 9. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: ""That sounds fun," Daisy thought." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-095-p10.png   (쪽 글: In her next letter, Daisy told Kenji about Thanksgiving.)
+Picture-book page illustration for "Letters from Kenji", page 10. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: "In her next letter, Daisy told Kenji about Thanksgiving." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-095-p11.png   (쪽 글: She drew a picture of her family eating turkey and pumpkin pie.)
+Picture-book page illustration for "Letters from Kenji", page 11. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: "She drew a picture of her family eating turkey and pumpkin pie." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-095-p12.png   (쪽 글: Kenji wrote back about New Year's Day in Japan.)
+Picture-book page illustration for "Letters from Kenji", page 12. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: "Kenji wrote back about New Year's Day in Japan." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-095-p13.png   (쪽 글: His family ate special food and visited a shrine.)
+Picture-book page illustration for "Letters from Kenji", page 13. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: "His family ate special food and visited a shrine." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-095-p14.png   (쪽 글: He sent a paper crane that he had folded himself.)
+Picture-book page illustration for "Letters from Kenji", page 14. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: "He sent a paper crane that he had folded himself." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-095-p15.png   (쪽 글: Daisy hung it over her bed.)
+Picture-book page illustration for "Letters from Kenji", page 15. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: "Daisy hung it over her bed." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-095-p16.png   (쪽 글: They found out that they both liked soccer, comic books and rainy days.)
+Picture-book page illustration for "Letters from Kenji", page 16. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: "They found out that they both liked soccer, comic books and rainy days." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-095-p17.png   (쪽 글: "We are different in some ways, but the same in lots of ways," Daisy said.)
+Picture-book page illustration for "Letters from Kenji", page 17. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: ""We are different in some ways, but the same in lots of ways," Daisy said." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-095-p18.png   (쪽 글: At the end of the year, the two classes had a video call.)
+Picture-book page illustration for "Letters from Kenji", page 18. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: "At the end of the year, the two classes had a video call." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-095-p19.png   (쪽 글: Daisy saw Kenji's face for the first time.)
+Picture-book page illustration for "Letters from Kenji", page 19. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: "Daisy saw Kenji's face for the first time." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L3-095-p20.png   (쪽 글: They both waved and laughed. "Hi, Daisy!" "Hi, Kenji!")
+Picture-book page illustration for "Letters from Kenji", page 20. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: "They both waved and laughed. "Hi, Daisy!" "Hi, Kenji!"" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L3-095-p21.png   (쪽 글: Daisy hopes to visit Japan someday.)
+Picture-book page illustration for "Letters from Kenji", page 21. Characters in this book: Daisy, Kenji, Daisy's class. Setting: in Daisy's town and in Kyoto, Japan. Illustrate exactly what this page says: "Daisy hopes to visit Japan someday." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,52 @@
+The Gingerbread Man (L3-049) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-049.png
+Story: "The Gingerbread Man". Main characters: the Gingerbread Man, an old woman, a cow, a pig, a fox. Setting: on a road and by a river. Show this moment from the beginning of the story: The Gingerbread Man ran away and could not cross the river. Match these details from the first page: "An old woman baked a gingerbread man." Do not show the ending. Book cover image in this style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-049-p01.png   (쪽 글: An old woman baked a gingerbread man.)
+Picture-book page illustration for "The Gingerbread Man", page 1. Characters in this book: the Gingerbread Man, an old woman, a cow, a pig, a fox. Setting: on a road and by a river. Illustrate exactly what this page says: "An old woman baked a gingerbread man." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-049-p02.png   (쪽 글: She gave him raisin eyes and a candy smile.)
+Picture-book page illustration for "The Gingerbread Man", page 2. Characters in this book: the Gingerbread Man, an old woman, a cow, a pig, a fox. Setting: on a road and by a river. Illustrate exactly what this page says: "She gave him raisin eyes and a candy smile." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-049-p03.png   (쪽 글: When she opened the oven, he jumped out and ran!)
+Picture-book page illustration for "The Gingerbread Man", page 3. Characters in this book: the Gingerbread Man, an old woman, a cow, a pig, a fox. Setting: on a road and by a river. Illustrate exactly what this page says: "When she opened the oven, he jumped out and ran!" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-049-p04.png   (쪽 글: "Run, run, as fast as you can!" he sang.)
+Picture-book page illustration for "The Gingerbread Man", page 4. Characters in this book: the Gingerbread Man, an old woman, a cow, a pig, a fox. Setting: on a road and by a river. Illustrate exactly what this page says: ""Run, run, as fast as you can!" he sang." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-049-p05.png   (쪽 글: "You can't catch me. I'm the Gingerbread Man!")
+Picture-book page illustration for "The Gingerbread Man", page 5. Characters in this book: the Gingerbread Man, an old woman, a cow, a pig, a fox. Setting: on a road and by a river. Illustrate exactly what this page says: ""You can't catch me. I'm the Gingerbread Man!"" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-049-p06.png   (쪽 글: The old woman ran after him, but he was too fast.)
+Picture-book page illustration for "The Gingerbread Man", page 6. Characters in this book: the Gingerbread Man, an old woman, a cow, a pig, a fox. Setting: on a road and by a river. Illustrate exactly what this page says: "The old woman ran after him, but he was too fast." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-049-p07.png   (쪽 글: A cow ran after him. A pig ran after him, too.)
+Picture-book page illustration for "The Gingerbread Man", page 7. Characters in this book: the Gingerbread Man, an old woman, a cow, a pig, a fox. Setting: on a road and by a river. Illustrate exactly what this page says: "A cow ran after him. A pig ran after him, too." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-049-p08.png   (쪽 글: Then he came to a wide river.)
+Picture-book page illustration for "The Gingerbread Man", page 8. Characters in this book: the Gingerbread Man, an old woman, a cow, a pig, a fox. Setting: on a road and by a river. Illustrate exactly what this page says: "Then he came to a wide river." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-049-p09.png   (쪽 글: "I can take you across," said a sly fox.)
+Picture-book page illustration for "The Gingerbread Man", page 9. Characters in this book: the Gingerbread Man, an old woman, a cow, a pig, a fox. Setting: on a road and by a river. Illustrate exactly what this page says: ""I can take you across," said a sly fox." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-049-p10.png   (쪽 글: "Hop on my tail." So the Gingerbread Man did.)
+Picture-book page illustration for "The Gingerbread Man", page 10. Characters in this book: the Gingerbread Man, an old woman, a cow, a pig, a fox. Setting: on a road and by a river. Illustrate exactly what this page says: ""Hop on my tail." So the Gingerbread Man did." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-049-p11.png   (쪽 글: "The water is deep. Hop on my nose," said the fox.)
+Picture-book page illustration for "The Gingerbread Man", page 11. Characters in this book: the Gingerbread Man, an old woman, a cow, a pig, a fox. Setting: on a road and by a river. Illustrate exactly what this page says: ""The water is deep. Hop on my nose," said the fox." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-049-p12.png   (쪽 글: The Gingerbread Man hopped up onto the nose.)
+Picture-book page illustration for "The Gingerbread Man", page 12. Characters in this book: the Gingerbread Man, an old woman, a cow, a pig, a fox. Setting: on a road and by a river. Illustrate exactly what this page says: "The Gingerbread Man hopped up onto the nose." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-049-p13.png   (쪽 글: Snap! The fox ate him in one bite.)
+Picture-book page illustration for "The Gingerbread Man", page 13. Characters in this book: the Gingerbread Man, an old woman, a cow, a pig, a fox. Setting: on a road and by a river. Illustrate exactly what this page says: "Snap! The fox ate him in one bite." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-049-p14.png   (쪽 글: He should not have trusted the sly fox.)
+Picture-book page illustration for "The Gingerbread Man", page 14. Characters in this book: the Gingerbread Man, an old woman, a cow, a pig, a fox. Setting: on a road and by a river. Illustrate exactly what this page says: "He should not have trusted the sly fox." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

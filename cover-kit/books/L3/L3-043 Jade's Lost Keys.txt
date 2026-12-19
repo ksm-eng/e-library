@@ -1,0 +1,55 @@
+Jade's Lost Keys (L3-043) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-043.png
+Story: "Jade's Lost Keys". Main characters: Jade, Mom. Setting: at home. Show this moment from the beginning of the story: Mom could not find her keys and would be late. Match these details from the first page: ""Where are my keys?" Mom cried." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-043-p01.png   (쪽 글: "Where are my keys?" Mom cried.)
+Picture-book page illustration for "Jade's Lost Keys", page 1. Characters in this book: Jade, Mom. Setting: at home. Illustrate exactly what this page says: ""Where are my keys?" Mom cried." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-043-p02.png   (쪽 글: "I will be late for work!")
+Picture-book page illustration for "Jade's Lost Keys", page 2. Characters in this book: Jade, Mom. Setting: at home. Illustrate exactly what this page says: ""I will be late for work!"" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-043-p03.png   (쪽 글: Jade put on her detective hat.)
+Picture-book page illustration for "Jade's Lost Keys", page 3. Characters in this book: Jade, Mom. Setting: at home. Illustrate exactly what this page says: "Jade put on her detective hat." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-043-p04.png   (쪽 글: "Let's think. Where did you go this morning?")
+Picture-book page illustration for "Jade's Lost Keys", page 4. Characters in this book: Jade, Mom. Setting: at home. Illustrate exactly what this page says: ""Let's think. Where did you go this morning?"" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-043-p05.png   (쪽 글: "I made my bed," said Mom.)
+Picture-book page illustration for "Jade's Lost Keys", page 5. Characters in this book: Jade, Mom. Setting: at home. Illustrate exactly what this page says: ""I made my bed," said Mom." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-043-p06.png   (쪽 글: They looked under the pillows. No keys.)
+Picture-book page illustration for "Jade's Lost Keys", page 6. Characters in this book: Jade, Mom. Setting: at home. Illustrate exactly what this page says: "They looked under the pillows. No keys." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-043-p07.png   (쪽 글: "Then I fed the cat.")
+Picture-book page illustration for "Jade's Lost Keys", page 7. Characters in this book: Jade, Mom. Setting: at home. Illustrate exactly what this page says: ""Then I fed the cat."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-043-p08.png   (쪽 글: They looked by the cat's dish and in the cat's bed. No keys.)
+Picture-book page illustration for "Jade's Lost Keys", page 8. Characters in this book: Jade, Mom. Setting: at home. Illustrate exactly what this page says: "They looked by the cat's dish and in the cat's bed. No keys." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-043-p09.png   (쪽 글: "Then I made a cup of coffee," said Mom.)
+Picture-book page illustration for "Jade's Lost Keys", page 9. Characters in this book: Jade, Mom. Setting: at home. Illustrate exactly what this page says: ""Then I made a cup of coffee," said Mom." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-043-p10.png   (쪽 글: They looked on the table by her cup. Still no keys!)
+Picture-book page illustration for "Jade's Lost Keys", page 10. Characters in this book: Jade, Mom. Setting: at home. Illustrate exactly what this page says: "They looked on the table by her cup. Still no keys!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-043-p11.png   (쪽 글: "Oh, wait. I got milk for my coffee, too.")
+Picture-book page illustration for "Jade's Lost Keys", page 11. Characters in this book: Jade, Mom. Setting: at home. Illustrate exactly what this page says: ""Oh, wait. I got milk for my coffee, too."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-043-p12.png   (쪽 글: Jade opened the fridge.)
+Picture-book page illustration for "Jade's Lost Keys", page 12. Characters in this book: Jade, Mom. Setting: at home. Illustrate exactly what this page says: "Jade opened the fridge." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-043-p13.png   (쪽 글: There, next to the milk, were the keys!)
+Picture-book page illustration for "Jade's Lost Keys", page 13. Characters in this book: Jade, Mom. Setting: at home. Illustrate exactly what this page says: "There, next to the milk, were the keys!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-043-p14.png   (쪽 글: Mom laughed and gave Jade a big hug.)
+Picture-book page illustration for "Jade's Lost Keys", page 14. Characters in this book: Jade, Mom. Setting: at home. Illustrate exactly what this page says: "Mom laughed and gave Jade a big hug." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-043-p15.png   (쪽 글: "You are the best detective in town!")
+Picture-book page illustration for "Jade's Lost Keys", page 15. Characters in this book: Jade, Mom. Setting: at home. Illustrate exactly what this page says: ""You are the best detective in town!"" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

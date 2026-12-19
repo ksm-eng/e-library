@@ -1,0 +1,43 @@
+Fishing with Gramps (L3-014) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-014.png
+Story: "Fishing with Gramps". Main characters: Leo, Gramps. Setting: in a little boat on the lake. Show this moment from the beginning of the story: Leo waited a long time, but nothing bit. Match these details from the first page: "Gramps and Leo went fishing on the lake." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-014-p01.png   (쪽 글: Gramps and Leo went fishing on the lake.)
+Picture-book page illustration for "Fishing with Gramps", page 1. Characters in this book: Leo, Gramps. Setting: in a little boat on the lake. Illustrate exactly what this page says: "Gramps and Leo went fishing on the lake." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-014-p02.png   (쪽 글: They sat in a little boat.)
+Picture-book page illustration for "Fishing with Gramps", page 2. Characters in this book: Leo, Gramps. Setting: in a little boat on the lake. Illustrate exactly what this page says: "They sat in a little boat." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-014-p03.png   (쪽 글: Leo put a worm on his hook.)
+Picture-book page illustration for "Fishing with Gramps", page 3. Characters in this book: Leo, Gramps. Setting: in a little boat on the lake. Illustrate exactly what this page says: "Leo put a worm on his hook." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-014-p04.png   (쪽 글: They waited and waited. Nothing bit.)
+Picture-book page illustration for "Fishing with Gramps", page 4. Characters in this book: Leo, Gramps. Setting: in a little boat on the lake. Illustrate exactly what this page says: "They waited and waited. Nothing bit." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-014-p05.png   (쪽 글: "Fishing takes time," said Gramps.)
+Picture-book page illustration for "Fishing with Gramps", page 5. Characters in this book: Leo, Gramps. Setting: in a little boat on the lake. Illustrate exactly what this page says: ""Fishing takes time," said Gramps." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-014-p06.png   (쪽 글: Leo watched a duck float by.)
+Picture-book page illustration for "Fishing with Gramps", page 6. Characters in this book: Leo, Gramps. Setting: in a little boat on the lake. Illustrate exactly what this page says: "Leo watched a duck float by." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-014-p07.png   (쪽 글: He watched the clouds drift by.)
+Picture-book page illustration for "Fishing with Gramps", page 7. Characters in this book: Leo, Gramps. Setting: in a little boat on the lake. Illustrate exactly what this page says: "He watched the clouds drift by." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-014-p08.png   (쪽 글: Then his line gave a big tug!)
+Picture-book page illustration for "Fishing with Gramps", page 8. Characters in this book: Leo, Gramps. Setting: in a little boat on the lake. Illustrate exactly what this page says: "Then his line gave a big tug!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-014-p09.png   (쪽 글: Leo reeled and reeled. Up came an old boot!)
+Picture-book page illustration for "Fishing with Gramps", page 9. Characters in this book: Leo, Gramps. Setting: in a little boat on the lake. Illustrate exactly what this page says: "Leo reeled and reeled. Up came an old boot!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-014-p10.png   (쪽 글: Gramps laughed so hard the boat rocked.)
+Picture-book page illustration for "Fishing with Gramps", page 10. Characters in this book: Leo, Gramps. Setting: in a little boat on the lake. Illustrate exactly what this page says: "Gramps laughed so hard the boat rocked." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-014-p11.png   (쪽 글: They did not catch a fish, but it was the best day.)
+Picture-book page illustration for "Fishing with Gramps", page 11. Characters in this book: Leo, Gramps. Setting: in a little boat on the lake. Illustrate exactly what this page says: "They did not catch a fish, but it was the best day." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

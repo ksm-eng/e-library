@@ -1,0 +1,37 @@
+What Is Snow? (L3-001) 그림 요청문 · 표지 1장 + 내지 9장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-001.png
+Nonfiction book: "What Is Snow?". Topic: snow. Show an inviting scene that explains: Snow falls when the air is very cold. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-001-p01.png   (쪽 글: Snow falls from clouds when the air is very cold.)
+Picture-book page illustration for "What Is Snow?", page 1. Topic: snow. Illustrate exactly what this page says: "Snow falls from clouds when the air is very cold." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-001-p02.png   (쪽 글: Tiny drops of water freeze into ice.)
+Picture-book page illustration for "What Is Snow?", page 2. Topic: snow. Illustrate exactly what this page says: "Tiny drops of water freeze into ice." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-001-p03.png   (쪽 글: The ice makes shapes called snowflakes.)
+Picture-book page illustration for "What Is Snow?", page 3. Topic: snow. Illustrate exactly what this page says: "The ice makes shapes called snowflakes." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-001-p04.png   (쪽 글: Most snowflakes have six sides.)
+Picture-book page illustration for "What Is Snow?", page 4. Topic: snow. Illustrate exactly what this page says: "Most snowflakes have six sides." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-001-p05.png   (쪽 글: No two snowflakes look the same!)
+Picture-book page illustration for "What Is Snow?", page 5. Topic: snow. Illustrate exactly what this page says: "No two snowflakes look the same!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-001-p06.png   (쪽 글: Snow is white because it reflects light.)
+Picture-book page illustration for "What Is Snow?", page 6. Topic: snow. Illustrate exactly what this page says: "Snow is white because it reflects light." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-001-p07.png   (쪽 글: Snow can keep animals warm, like a blanket.)
+Picture-book page illustration for "What Is Snow?", page 7. Topic: snow. Illustrate exactly what this page says: "Snow can keep animals warm, like a blanket." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-001-p08.png   (쪽 글: When the sun warms the air, snow melts into water.)
+Picture-book page illustration for "What Is Snow?", page 8. Topic: snow. Illustrate exactly what this page says: "When the sun warms the air, snow melts into water." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-001-p09.png   (쪽 글: The water flows into rivers and lakes.)
+Picture-book page illustration for "What Is Snow?", page 9. Topic: snow. Illustrate exactly what this page says: "The water flows into rivers and lakes." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,46 @@
+Where Does Rain Come From? (L3-031) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-031.png
+Nonfiction book: "Where Does Rain Come From?". Topic: where rain comes from. Show an inviting scene that explains: The sun heats water, and it rises as water vapor. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-031-p01.png   (쪽 글: Have you ever wondered where rain comes from?)
+Picture-book page illustration for "Where Does Rain Come From?", page 1. Topic: where rain comes from. Illustrate exactly what this page says: "Have you ever wondered where rain comes from?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-031-p02.png   (쪽 글: It starts with the sun.)
+Picture-book page illustration for "Where Does Rain Come From?", page 2. Topic: where rain comes from. Illustrate exactly what this page says: "It starts with the sun." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-031-p03.png   (쪽 글: The sun heats water in seas, lakes and rivers.)
+Picture-book page illustration for "Where Does Rain Come From?", page 3. Topic: where rain comes from. Illustrate exactly what this page says: "The sun heats water in seas, lakes and rivers." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-031-p04.png   (쪽 글: The warm water turns into a gas called water vapor.)
+Picture-book page illustration for "Where Does Rain Come From?", page 4. Topic: where rain comes from. Illustrate exactly what this page says: "The warm water turns into a gas called water vapor." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-031-p05.png   (쪽 글: You cannot see it, but it rises up into the sky.)
+Picture-book page illustration for "Where Does Rain Come From?", page 5. Topic: where rain comes from. Illustrate exactly what this page says: "You cannot see it, but it rises up into the sky." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-031-p06.png   (쪽 글: High in the sky, the air is cold.)
+Picture-book page illustration for "Where Does Rain Come From?", page 6. Topic: where rain comes from. Illustrate exactly what this page says: "High in the sky, the air is cold." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-031-p07.png   (쪽 글: The vapor cools and turns into tiny drops of water.)
+Picture-book page illustration for "Where Does Rain Come From?", page 7. Topic: where rain comes from. Illustrate exactly what this page says: "The vapor cools and turns into tiny drops of water." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-031-p08.png   (쪽 글: Lots of tiny drops make a cloud.)
+Picture-book page illustration for "Where Does Rain Come From?", page 8. Topic: where rain comes from. Illustrate exactly what this page says: "Lots of tiny drops make a cloud." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-031-p09.png   (쪽 글: The drops bump together and get bigger.)
+Picture-book page illustration for "Where Does Rain Come From?", page 9. Topic: where rain comes from. Illustrate exactly what this page says: "The drops bump together and get bigger." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-031-p10.png   (쪽 글: When they get too heavy, they fall as rain.)
+Picture-book page illustration for "Where Does Rain Come From?", page 10. Topic: where rain comes from. Illustrate exactly what this page says: "When they get too heavy, they fall as rain." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-031-p11.png   (쪽 글: The rain fills seas, lakes and rivers again.)
+Picture-book page illustration for "Where Does Rain Come From?", page 11. Topic: where rain comes from. Illustrate exactly what this page says: "The rain fills seas, lakes and rivers again." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-031-p12.png   (쪽 글: Then it all starts over. This is called the water cycle.)
+Picture-book page illustration for "Where Does Rain Come From?", page 12. Topic: where rain comes from. Illustrate exactly what this page says: "Then it all starts over. This is called the water cycle." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

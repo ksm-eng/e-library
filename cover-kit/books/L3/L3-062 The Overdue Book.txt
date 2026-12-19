@@ -1,0 +1,55 @@
+The Overdue Book (L3-062) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-062.png
+Story: "The Overdue Book". Main characters: Luke, Dad, Miss Shay, Grandma. Setting: at home, the library and Grandma's car. Show this moment from the beginning of the story: Luke lost his library book and was afraid to tell. Match these details from the first page: "Luke loved his library book about sharks." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-062-p01.png   (쪽 글: Luke loved his library book about sharks.)
+Picture-book page illustration for "The Overdue Book", page 1. Characters in this book: Luke, Dad, Miss Shay, Grandma. Setting: at home, the library and Grandma's car. Illustrate exactly what this page says: "Luke loved his library book about sharks." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-062-p02.png   (쪽 글: He read it at breakfast, in the bath and in bed.)
+Picture-book page illustration for "The Overdue Book", page 2. Characters in this book: Luke, Dad, Miss Shay, Grandma. Setting: at home, the library and Grandma's car. Illustrate exactly what this page says: "He read it at breakfast, in the bath and in bed." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-062-p03.png   (쪽 글: But one day, he could not find it anywhere.)
+Picture-book page illustration for "The Overdue Book", page 3. Characters in this book: Luke, Dad, Miss Shay, Grandma. Setting: at home, the library and Grandma's car. Illustrate exactly what this page says: "But one day, he could not find it anywhere." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-062-p04.png   (쪽 글: He looked under his bed and in his backpack. No book.)
+Picture-book page illustration for "The Overdue Book", page 4. Characters in this book: Luke, Dad, Miss Shay, Grandma. Setting: at home, the library and Grandma's car. Illustrate exactly what this page says: "He looked under his bed and in his backpack. No book." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-062-p05.png   (쪽 글: The book was due back on Friday.)
+Picture-book page illustration for "The Overdue Book", page 5. Characters in this book: Luke, Dad, Miss Shay, Grandma. Setting: at home, the library and Grandma's car. Illustrate exactly what this page says: "The book was due back on Friday." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-062-p06.png   (쪽 글: "What if the library lady gets mad?" Luke thought.)
+Picture-book page illustration for "The Overdue Book", page 6. Characters in this book: Luke, Dad, Miss Shay, Grandma. Setting: at home, the library and Grandma's car. Illustrate exactly what this page says: ""What if the library lady gets mad?" Luke thought." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-062-p07.png   (쪽 글: He wanted to hide and never go to the library again.)
+Picture-book page illustration for "The Overdue Book", page 7. Characters in this book: Luke, Dad, Miss Shay, Grandma. Setting: at home, the library and Grandma's car. Illustrate exactly what this page says: "He wanted to hide and never go to the library again." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-062-p08.png   (쪽 글: "It is best to tell the truth," said Dad.)
+Picture-book page illustration for "The Overdue Book", page 8. Characters in this book: Luke, Dad, Miss Shay, Grandma. Setting: at home, the library and Grandma's car. Illustrate exactly what this page says: ""It is best to tell the truth," said Dad." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-062-p09.png   (쪽 글: On Friday, Luke walked up to the desk with his heart pounding.)
+Picture-book page illustration for "The Overdue Book", page 9. Characters in this book: Luke, Dad, Miss Shay, Grandma. Setting: at home, the library and Grandma's car. Illustrate exactly what this page says: "On Friday, Luke walked up to the desk with his heart pounding." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-062-p10.png   (쪽 글: "I lost my shark book," he said in a small voice. "I'm sorry.")
+Picture-book page illustration for "The Overdue Book", page 10. Characters in this book: Luke, Dad, Miss Shay, Grandma. Setting: at home, the library and Grandma's car. Illustrate exactly what this page says: ""I lost my shark book," he said in a small voice. "I'm sorry."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-062-p11.png   (쪽 글: Miss Shay smiled. "Thank you for telling me, Luke.")
+Picture-book page illustration for "The Overdue Book", page 11. Characters in this book: Luke, Dad, Miss Shay, Grandma. Setting: at home, the library and Grandma's car. Illustrate exactly what this page says: "Miss Shay smiled. "Thank you for telling me, Luke."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-062-p12.png   (쪽 글: "Let's give it one more week. It may turn up.")
+Picture-book page illustration for "The Overdue Book", page 12. Characters in this book: Luke, Dad, Miss Shay, Grandma. Setting: at home, the library and Grandma's car. Illustrate exactly what this page says: ""Let's give it one more week. It may turn up."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-062-p13.png   (쪽 글: That weekend, Luke rode in Grandma's car.)
+Picture-book page illustration for "The Overdue Book", page 13. Characters in this book: Luke, Dad, Miss Shay, Grandma. Setting: at home, the library and Grandma's car. Illustrate exactly what this page says: "That weekend, Luke rode in Grandma's car." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-062-p14.png   (쪽 글: There, under the seat, was the shark book!)
+Picture-book page illustration for "The Overdue Book", page 14. Characters in this book: Luke, Dad, Miss Shay, Grandma. Setting: at home, the library and Grandma's car. Illustrate exactly what this page says: "There, under the seat, was the shark book!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-062-p15.png   (쪽 글: On Monday, Luke gave it back, and Miss Shay let him take out two more.)
+Picture-book page illustration for "The Overdue Book", page 15. Characters in this book: Luke, Dad, Miss Shay, Grandma. Setting: at home, the library and Grandma's car. Illustrate exactly what this page says: "On Monday, Luke gave it back, and Miss Shay let him take out two more." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

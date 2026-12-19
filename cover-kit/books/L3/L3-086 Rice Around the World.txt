@@ -1,0 +1,67 @@
+Rice Around the World (L3-086) 그림 요청문 · 표지 1장 + 내지 19장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-086.png
+Nonfiction book: "Rice Around the World". Topic: rice around the world. Show an inviting scene that explains: Rice grows in wet fields called paddies. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-086-p01.png   (쪽 글: Rice is a tiny grain, but it feeds more than half of the people in the world!)
+Picture-book page illustration for "Rice Around the World", page 1. Topic: rice around the world. Illustrate exactly what this page says: "Rice is a tiny grain, but it feeds more than half of the people in the world!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-086-p02.png   (쪽 글: Rice grows best in warm, wet places.)
+Picture-book page illustration for "Rice Around the World", page 2. Topic: rice around the world. Illustrate exactly what this page says: "Rice grows best in warm, wet places." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-086-p03.png   (쪽 글: Many farmers grow rice in fields filled with water called paddies.)
+Picture-book page illustration for "Rice Around the World", page 3. Topic: rice around the world. Illustrate exactly what this page says: "Many farmers grow rice in fields filled with water called paddies." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-086-p04.png   (쪽 글: Young rice plants poke up out of the water in neat green rows.)
+Picture-book page illustration for "Rice Around the World", page 4. Topic: rice around the world. Illustrate exactly what this page says: "Young rice plants poke up out of the water in neat green rows." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-086-p05.png   (쪽 글: After a few months, the plants turn gold.)
+Picture-book page illustration for "Rice Around the World", page 5. Topic: rice around the world. Illustrate exactly what this page says: "After a few months, the plants turn gold." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-086-p06.png   (쪽 글: Then the farmers cut the plants and dry the grains in the sun.)
+Picture-book page illustration for "Rice Around the World", page 6. Topic: rice around the world. Illustrate exactly what this page says: "Then the farmers cut the plants and dry the grains in the sun." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-086-p07.png   (쪽 글: The hard outer shell is taken off, and the rice is ready to cook.)
+Picture-book page illustration for "Rice Around the World", page 7. Topic: rice around the world. Illustrate exactly what this page says: "The hard outer shell is taken off, and the rice is ready to cook." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-086-p08.png   (쪽 글: People eat rice in many different ways.)
+Picture-book page illustration for "Rice Around the World", page 8. Topic: rice around the world. Illustrate exactly what this page says: "People eat rice in many different ways." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-086-p09.png   (쪽 글: In Korea, rice is served with almost every meal.)
+Picture-book page illustration for "Rice Around the World", page 9. Topic: rice around the world. Illustrate exactly what this page says: "In Korea, rice is served with almost every meal." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-086-p10.png   (쪽 글: People roll rice and vegetables in seaweed to make gimbap.)
+Picture-book page illustration for "Rice Around the World", page 10. Topic: rice around the world. Illustrate exactly what this page says: "People roll rice and vegetables in seaweed to make gimbap." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-086-p11.png   (쪽 글: In Japan, people make sushi with rice and fish.)
+Picture-book page illustration for "Rice Around the World", page 11. Topic: rice around the world. Illustrate exactly what this page says: "In Japan, people make sushi with rice and fish." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-086-p12.png   (쪽 글: In Spain, cooks make paella, a big pan of yellow rice with seafood.)
+Picture-book page illustration for "Rice Around the World", page 12. Topic: rice around the world. Illustrate exactly what this page says: "In Spain, cooks make paella, a big pan of yellow rice with seafood." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-086-p13.png   (쪽 글: In Italy, people stir rice with cheese to make a creamy dish called risotto.)
+Picture-book page illustration for "Rice Around the World", page 13. Topic: rice around the world. Illustrate exactly what this page says: "In Italy, people stir rice with cheese to make a creamy dish called risotto." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-086-p14.png   (쪽 글: In India, biryani is rice cooked with spices and meat.)
+Picture-book page illustration for "Rice Around the World", page 14. Topic: rice around the world. Illustrate exactly what this page says: "In India, biryani is rice cooked with spices and meat." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-086-p15.png   (쪽 글: In Mexico, rice is often cooked with tomatoes and served with beans.)
+Picture-book page illustration for "Rice Around the World", page 15. Topic: rice around the world. Illustrate exactly what this page says: "In Mexico, rice is often cooked with tomatoes and served with beans." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-086-p16.png   (쪽 글: In many places, people even make rice into noodles, cakes and drinks.)
+Picture-book page illustration for "Rice Around the World", page 16. Topic: rice around the world. Illustrate exactly what this page says: "In many places, people even make rice into noodles, cakes and drinks." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-086-p17.png   (쪽 글: There are thousands of kinds of rice.)
+Picture-book page illustration for "Rice Around the World", page 17. Topic: rice around the world. Illustrate exactly what this page says: "There are thousands of kinds of rice." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-086-p18.png   (쪽 글: Some rice is white, some is brown, and some is even black or red!)
+Picture-book page illustration for "Rice Around the World", page 18. Topic: rice around the world. Illustrate exactly what this page says: "Some rice is white, some is brown, and some is even black or red!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-086-p19.png   (쪽 글: What is your favorite way to eat rice?)
+Picture-book page illustration for "Rice Around the World", page 19. Topic: rice around the world. Illustrate exactly what this page says: "What is your favorite way to eat rice?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

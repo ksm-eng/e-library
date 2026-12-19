@@ -1,0 +1,55 @@
+Amelia Flies Alone (L3-055) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-055.png
+Nonfiction book: "Amelia Flies Alone". Topic: Amelia Earhart. Show an inviting scene that explains: Amelia decided to fly after a ride at an air show. Show the person respectfully as an illustration, not a photo. Book cover image in this style: painterly realistic illustration with warm historical tones. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-055-p01.png   (쪽 글: Amelia Earhart was born in Kansas in 1897.)
+Picture-book page illustration for "Amelia Flies Alone", page 1. Topic: Amelia Earhart. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Amelia Earhart was born in Kansas in 1897." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-055-p02.png   (쪽 글: As a girl, she liked to climb trees and slide down hills on a sled.)
+Picture-book page illustration for "Amelia Flies Alone", page 2. Topic: Amelia Earhart. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "As a girl, she liked to climb trees and slide down hills on a sled." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-055-p03.png   (쪽 글: When she was twenty-three, she went to an air show.)
+Picture-book page illustration for "Amelia Flies Alone", page 3. Topic: Amelia Earhart. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "When she was twenty-three, she went to an air show." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-055-p04.png   (쪽 글: She took a short ride in a plane, and she knew what she wanted to do.)
+Picture-book page illustration for "Amelia Flies Alone", page 4. Topic: Amelia Earhart. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She took a short ride in a plane, and she knew what she wanted to do." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-055-p05.png   (쪽 글: "I have to fly!" she said.)
+Picture-book page illustration for "Amelia Flies Alone", page 5. Topic: Amelia Earhart. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: ""I have to fly!" she said." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-055-p06.png   (쪽 글: Amelia worked hard and saved her money for flying lessons.)
+Picture-book page illustration for "Amelia Flies Alone", page 6. Topic: Amelia Earhart. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Amelia worked hard and saved her money for flying lessons." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-055-p07.png   (쪽 글: Soon she bought her own bright yellow plane.)
+Picture-book page illustration for "Amelia Flies Alone", page 7. Topic: Amelia Earhart. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Soon she bought her own bright yellow plane." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-055-p08.png   (쪽 글: In those days, most pilots were men.)
+Picture-book page illustration for "Amelia Flies Alone", page 8. Topic: Amelia Earhart. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "In those days, most pilots were men." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-055-p09.png   (쪽 글: Some people said girls should not fly planes.)
+Picture-book page illustration for "Amelia Flies Alone", page 9. Topic: Amelia Earhart. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Some people said girls should not fly planes." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-055-p10.png   (쪽 글: Amelia did not listen to them.)
+Picture-book page illustration for "Amelia Flies Alone", page 10. Topic: Amelia Earhart. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Amelia did not listen to them." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-055-p11.png   (쪽 글: In 1932, she flew all the way across the Atlantic Ocean by herself.)
+Picture-book page illustration for "Amelia Flies Alone", page 11. Topic: Amelia Earhart. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "In 1932, she flew all the way across the Atlantic Ocean by herself." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-055-p12.png   (쪽 글: The trip took about fifteen hours.)
+Picture-book page illustration for "Amelia Flies Alone", page 12. Topic: Amelia Earhart. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "The trip took about fifteen hours." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-055-p13.png   (쪽 글: Her plane shook in the wind, and ice formed on the wings.)
+Picture-book page illustration for "Amelia Flies Alone", page 13. Topic: Amelia Earhart. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Her plane shook in the wind, and ice formed on the wings." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-055-p14.png   (쪽 글: But she landed safely in a field in Ireland.)
+Picture-book page illustration for "Amelia Flies Alone", page 14. Topic: Amelia Earhart. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "But she landed safely in a field in Ireland." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-055-p15.png   (쪽 글: Amelia showed the world that women can do brave things, too.)
+Picture-book page illustration for "Amelia Flies Alone", page 15. Topic: Amelia Earhart. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Amelia showed the world that women can do brave things, too." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

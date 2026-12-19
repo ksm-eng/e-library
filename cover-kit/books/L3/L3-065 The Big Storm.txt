@@ -1,0 +1,55 @@
+The Big Storm (L3-065) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-065.png
+Story: "The Big Storm". Main characters: Luke, Mom, Dad, Grandma. Setting: at home during a storm. Show this moment from the beginning of the story: The lights went out in the storm, and Luke was scared. Match these details from the first page: "The TV said a big storm was on the way." Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-065-p01.png   (쪽 글: The TV said a big storm was on the way.)
+Picture-book page illustration for "The Big Storm", page 1. Characters in this book: Luke, Mom, Dad, Grandma. Setting: at home during a storm. Illustrate exactly what this page says: "The TV said a big storm was on the way." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-065-p02.png   (쪽 글: Dad brought the bikes inside. Mom filled jugs with water.)
+Picture-book page illustration for "The Big Storm", page 2. Characters in this book: Luke, Mom, Dad, Grandma. Setting: at home during a storm. Illustrate exactly what this page says: "Dad brought the bikes inside. Mom filled jugs with water." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-065-p03.png   (쪽 글: Luke helped find flashlights and put new batteries in them.)
+Picture-book page illustration for "The Big Storm", page 3. Characters in this book: Luke, Mom, Dad, Grandma. Setting: at home during a storm. Illustrate exactly what this page says: "Luke helped find flashlights and put new batteries in them." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-065-p04.png   (쪽 글: By late afternoon, the sky was dark gray.)
+Picture-book page illustration for "The Big Storm", page 4. Characters in this book: Luke, Mom, Dad, Grandma. Setting: at home during a storm. Illustrate exactly what this page says: "By late afternoon, the sky was dark gray." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-065-p05.png   (쪽 글: The wind began to howl, and rain hit the windows.)
+Picture-book page illustration for "The Big Storm", page 5. Characters in this book: Luke, Mom, Dad, Grandma. Setting: at home during a storm. Illustrate exactly what this page says: "The wind began to howl, and rain hit the windows." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-065-p06.png   (쪽 글: Then, with a loud crack, the lights went out!)
+Picture-book page illustration for "The Big Storm", page 6. Characters in this book: Luke, Mom, Dad, Grandma. Setting: at home during a storm. Illustrate exactly what this page says: "Then, with a loud crack, the lights went out!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-065-p07.png   (쪽 글: Luke's heart thumped. "I don't like this," he said.)
+Picture-book page illustration for "The Big Storm", page 7. Characters in this book: Luke, Mom, Dad, Grandma. Setting: at home during a storm. Illustrate exactly what this page says: "Luke's heart thumped. "I don't like this," he said." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-065-p08.png   (쪽 글: Mom hugged him. "We are safe and dry in here.")
+Picture-book page illustration for "The Big Storm", page 8. Characters in this book: Luke, Mom, Dad, Grandma. Setting: at home during a storm. Illustrate exactly what this page says: "Mom hugged him. "We are safe and dry in here."" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-065-p09.png   (쪽 글: Dad lit a candle and set it on the table.)
+Picture-book page illustration for "The Big Storm", page 9. Characters in this book: Luke, Mom, Dad, Grandma. Setting: at home during a storm. Illustrate exactly what this page says: "Dad lit a candle and set it on the table." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-065-p10.png   (쪽 글: Then he made shadow animals on the wall with his hands.)
+Picture-book page illustration for "The Big Storm", page 10. Characters in this book: Luke, Mom, Dad, Grandma. Setting: at home during a storm. Illustrate exactly what this page says: "Then he made shadow animals on the wall with his hands." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-065-p11.png   (쪽 글: There was a duck, a dog and a snake.)
+Picture-book page illustration for "The Big Storm", page 11. Characters in this book: Luke, Mom, Dad, Grandma. Setting: at home during a storm. Illustrate exactly what this page says: "There was a duck, a dog and a snake." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-065-p12.png   (쪽 글: Luke made a rabbit with long ears. Everyone laughed.)
+Picture-book page illustration for "The Big Storm", page 12. Characters in this book: Luke, Mom, Dad, Grandma. Setting: at home during a storm. Illustrate exactly what this page says: "Luke made a rabbit with long ears. Everyone laughed." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-065-p13.png   (쪽 글: Grandma told stories about storms from when she was a girl.)
+Picture-book page illustration for "The Big Storm", page 13. Characters in this book: Luke, Mom, Dad, Grandma. Setting: at home during a storm. Illustrate exactly what this page says: "Grandma told stories about storms from when she was a girl." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-065-p14.png   (쪽 글: Soon Luke forgot to be scared and fell asleep.)
+Picture-book page illustration for "The Big Storm", page 14. Characters in this book: Luke, Mom, Dad, Grandma. Setting: at home during a storm. Illustrate exactly what this page says: "Soon Luke forgot to be scared and fell asleep." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-065-p15.png   (쪽 글: In the morning, the sun was out, and they all cleaned up the yard together.)
+Picture-book page illustration for "The Big Storm", page 15. Characters in this book: Luke, Mom, Dad, Grandma. Setting: at home during a storm. Illustrate exactly what this page says: "In the morning, the sun was out, and they all cleaned up the yard together." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,55 @@
+Why Seasons Change (L3-064) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-064.png
+Nonfiction book: "Why Seasons Change". Topic: why seasons change. Show an inviting scene that explains: The Earth goes around the sun once a year and is tilted. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-064-p01.png   (쪽 글: In spring, flowers bloom. In summer, it is hot.)
+Picture-book page illustration for "Why Seasons Change", page 1. Topic: why seasons change. Illustrate exactly what this page says: "In spring, flowers bloom. In summer, it is hot." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-064-p02.png   (쪽 글: In fall, leaves drop. In winter, it is cold.)
+Picture-book page illustration for "Why Seasons Change", page 2. Topic: why seasons change. Illustrate exactly what this page says: "In fall, leaves drop. In winter, it is cold." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-064-p03.png   (쪽 글: Why do the seasons change?)
+Picture-book page illustration for "Why Seasons Change", page 3. Topic: why seasons change. Illustrate exactly what this page says: "Why do the seasons change?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-064-p04.png   (쪽 글: It has to do with the Earth and the sun.)
+Picture-book page illustration for "Why Seasons Change", page 4. Topic: why seasons change. Illustrate exactly what this page says: "It has to do with the Earth and the sun." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-064-p05.png   (쪽 글: The Earth goes around the sun one time each year.)
+Picture-book page illustration for "Why Seasons Change", page 5. Topic: why seasons change. Illustrate exactly what this page says: "The Earth goes around the sun one time each year." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-064-p06.png   (쪽 글: But the Earth does not stand up straight. It is tilted.)
+Picture-book page illustration for "Why Seasons Change", page 6. Topic: why seasons change. Illustrate exactly what this page says: "But the Earth does not stand up straight. It is tilted." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-064-p07.png   (쪽 글: As the Earth moves, the tilt stays the same.)
+Picture-book page illustration for "Why Seasons Change", page 7. Topic: why seasons change. Illustrate exactly what this page says: "As the Earth moves, the tilt stays the same." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-064-p08.png   (쪽 글: For part of the year, our half of the Earth leans toward the sun.)
+Picture-book page illustration for "Why Seasons Change", page 8. Topic: why seasons change. Illustrate exactly what this page says: "For part of the year, our half of the Earth leans toward the sun." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-064-p09.png   (쪽 글: The sunlight hits us more directly, so it is summer.)
+Picture-book page illustration for "Why Seasons Change", page 9. Topic: why seasons change. Illustrate exactly what this page says: "The sunlight hits us more directly, so it is summer." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-064-p10.png   (쪽 글: The days are long, and the air is warm.)
+Picture-book page illustration for "Why Seasons Change", page 10. Topic: why seasons change. Illustrate exactly what this page says: "The days are long, and the air is warm." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-064-p11.png   (쪽 글: For another part of the year, our half leans away from the sun.)
+Picture-book page illustration for "Why Seasons Change", page 11. Topic: why seasons change. Illustrate exactly what this page says: "For another part of the year, our half leans away from the sun." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-064-p12.png   (쪽 글: The sunlight is weaker, so it is winter.)
+Picture-book page illustration for "Why Seasons Change", page 12. Topic: why seasons change. Illustrate exactly what this page says: "The sunlight is weaker, so it is winter." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-064-p13.png   (쪽 글: The days are short, and the air is cold.)
+Picture-book page illustration for "Why Seasons Change", page 13. Topic: why seasons change. Illustrate exactly what this page says: "The days are short, and the air is cold." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-064-p14.png   (쪽 글: In between, we have spring and fall.)
+Picture-book page illustration for "Why Seasons Change", page 14. Topic: why seasons change. Illustrate exactly what this page says: "In between, we have spring and fall." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-064-p15.png   (쪽 글: When it is summer where you live, it is winter on the other side of the world!)
+Picture-book page illustration for "Why Seasons Change", page 15. Topic: why seasons change. Illustrate exactly what this page says: "When it is summer where you live, it is winter on the other side of the world!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

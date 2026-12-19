@@ -1,0 +1,58 @@
+The Missing Lunch (L3-051) 그림 요청문 · 표지 1장 + 내지 16장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-051.png
+Story: "The Missing Lunch". Main characters: Trey, Mia, Jake, Mr. Gray, a squirrel. Setting: in the classroom. Show this moment from the beginning of the story: Someone was taking part of Trey's lunch every day. Match these details from the first page: "Every day, part of Trey's lunch went missing." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-051-p01.png   (쪽 글: Every day, part of Trey's lunch went missing.)
+Picture-book page illustration for "The Missing Lunch", page 1. Characters in this book: Trey, Mia, Jake, Mr. Gray, a squirrel. Setting: in the classroom. Illustrate exactly what this page says: "Every day, part of Trey's lunch went missing." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-051-p02.png   (쪽 글: On Monday, his grapes were gone.)
+Picture-book page illustration for "The Missing Lunch", page 2. Characters in this book: Trey, Mia, Jake, Mr. Gray, a squirrel. Setting: in the classroom. Illustrate exactly what this page says: "On Monday, his grapes were gone." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-051-p03.png   (쪽 글: On Tuesday, half his sandwich was gone.)
+Picture-book page illustration for "The Missing Lunch", page 3. Characters in this book: Trey, Mia, Jake, Mr. Gray, a squirrel. Setting: in the classroom. Illustrate exactly what this page says: "On Tuesday, half his sandwich was gone." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-051-p04.png   (쪽 글: On Wednesday, someone nibbled his cheese crackers.)
+Picture-book page illustration for "The Missing Lunch", page 4. Characters in this book: Trey, Mia, Jake, Mr. Gray, a squirrel. Setting: in the classroom. Illustrate exactly what this page says: "On Wednesday, someone nibbled his cheese crackers." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-051-p05.png   (쪽 글: "Who is taking my lunch?" Trey said with a frown.)
+Picture-book page illustration for "The Missing Lunch", page 5. Characters in this book: Trey, Mia, Jake, Mr. Gray, a squirrel. Setting: in the classroom. Illustrate exactly what this page says: ""Who is taking my lunch?" Trey said with a frown." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-051-p06.png   (쪽 글: "Let's be detectives," said his friends, Mia and Jake.)
+Picture-book page illustration for "The Missing Lunch", page 6. Characters in this book: Trey, Mia, Jake, Mr. Gray, a squirrel. Setting: in the classroom. Illustrate exactly what this page says: ""Let's be detectives," said his friends, Mia and Jake." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-051-p07.png   (쪽 글: They looked for clues around the classroom.)
+Picture-book page illustration for "The Missing Lunch", page 7. Characters in this book: Trey, Mia, Jake, Mr. Gray, a squirrel. Setting: in the classroom. Illustrate exactly what this page says: "They looked for clues around the classroom." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-051-p08.png   (쪽 글: Mia found crumbs on the windowsill.)
+Picture-book page illustration for "The Missing Lunch", page 8. Characters in this book: Trey, Mia, Jake, Mr. Gray, a squirrel. Setting: in the classroom. Illustrate exactly what this page says: "Mia found crumbs on the windowsill." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-051-p09.png   (쪽 글: Jake found tiny muddy prints on Trey's desk.)
+Picture-book page illustration for "The Missing Lunch", page 9. Characters in this book: Trey, Mia, Jake, Mr. Gray, a squirrel. Setting: in the classroom. Illustrate exactly what this page says: "Jake found tiny muddy prints on Trey's desk." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-051-p10.png   (쪽 글: "The thief comes in through the window!" said Trey.)
+Picture-book page illustration for "The Missing Lunch", page 10. Characters in this book: Trey, Mia, Jake, Mr. Gray, a squirrel. Setting: in the classroom. Illustrate exactly what this page says: ""The thief comes in through the window!" said Trey." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-051-p11.png   (쪽 글: On Thursday, the three of them hid behind the bookshelf to watch.)
+Picture-book page illustration for "The Missing Lunch", page 11. Characters in this book: Trey, Mia, Jake, Mr. Gray, a squirrel. Setting: in the classroom. Illustrate exactly what this page says: "On Thursday, the three of them hid behind the bookshelf to watch." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-051-p12.png   (쪽 글: At snack time, a fluffy tail popped up at the open window.)
+Picture-book page illustration for "The Missing Lunch", page 12. Characters in this book: Trey, Mia, Jake, Mr. Gray, a squirrel. Setting: in the classroom. Illustrate exactly what this page says: "At snack time, a fluffy tail popped up at the open window." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-051-p13.png   (쪽 글: A squirrel hopped in and grabbed Trey's cheese!)
+Picture-book page illustration for "The Missing Lunch", page 13. Characters in this book: Trey, Mia, Jake, Mr. Gray, a squirrel. Setting: in the classroom. Illustrate exactly what this page says: "A squirrel hopped in and grabbed Trey's cheese!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-051-p14.png   (쪽 글: The class burst out laughing.)
+Picture-book page illustration for "The Missing Lunch", page 14. Characters in this book: Trey, Mia, Jake, Mr. Gray, a squirrel. Setting: in the classroom. Illustrate exactly what this page says: "The class burst out laughing." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-051-p15.png   (쪽 글: After that, Mr. Gray kept the window closed.)
+Picture-book page illustration for "The Missing Lunch", page 15. Characters in this book: Trey, Mia, Jake, Mr. Gray, a squirrel. Setting: in the classroom. Illustrate exactly what this page says: "After that, Mr. Gray kept the window closed." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-051-p16.png   (쪽 글: But every day, Trey left a few peanuts outside for his little furry friend.)
+Picture-book page illustration for "The Missing Lunch", page 16. Characters in this book: Trey, Mia, Jake, Mr. Gray, a squirrel. Setting: in the classroom. Illustrate exactly what this page says: "But every day, Trey left a few peanuts outside for his little furry friend." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

@@ -1,0 +1,55 @@
+Firefighters (L3-061) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-061.png
+Nonfiction book: "Firefighters". Topic: firefighters. Show an inviting scene that explains: Firefighters put on thick coats, helmets and air tanks. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-061-p01.png   (쪽 글: Firefighters are brave people who help keep us safe.)
+Picture-book page illustration for "Firefighters", page 1. Topic: firefighters. Illustrate exactly what this page says: "Firefighters are brave people who help keep us safe." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-061-p02.png   (쪽 글: They work at a fire station.)
+Picture-book page illustration for "Firefighters", page 2. Topic: firefighters. Illustrate exactly what this page says: "They work at a fire station." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-061-p03.png   (쪽 글: When an alarm rings, they must get ready fast.)
+Picture-book page illustration for "Firefighters", page 3. Topic: firefighters. Illustrate exactly what this page says: "When an alarm rings, they must get ready fast." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-061-p04.png   (쪽 글: They pull on thick coats, pants and boots that can stand the heat.)
+Picture-book page illustration for "Firefighters", page 4. Topic: firefighters. Illustrate exactly what this page says: "They pull on thick coats, pants and boots that can stand the heat." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-061-p05.png   (쪽 글: They put on helmets to keep their heads safe.)
+Picture-book page illustration for "Firefighters", page 5. Topic: firefighters. Illustrate exactly what this page says: "They put on helmets to keep their heads safe." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-061-p06.png   (쪽 글: Some wear masks and carry tanks of air on their backs.)
+Picture-book page illustration for "Firefighters", page 6. Topic: firefighters. Illustrate exactly what this page says: "Some wear masks and carry tanks of air on their backs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-061-p07.png   (쪽 글: Then they jump into the fire truck, and off they go!)
+Picture-book page illustration for "Firefighters", page 7. Topic: firefighters. Illustrate exactly what this page says: "Then they jump into the fire truck, and off they go!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-061-p08.png   (쪽 글: The truck has long hoses that spray lots of water.)
+Picture-book page illustration for "Firefighters", page 8. Topic: firefighters. Illustrate exactly what this page says: "The truck has long hoses that spray lots of water." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-061-p09.png   (쪽 글: It also has tall ladders to reach high windows.)
+Picture-book page illustration for "Firefighters", page 9. Topic: firefighters. Illustrate exactly what this page says: "It also has tall ladders to reach high windows." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-061-p10.png   (쪽 글: Firefighters do more than put out fires.)
+Picture-book page illustration for "Firefighters", page 10. Topic: firefighters. Illustrate exactly what this page says: "Firefighters do more than put out fires." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-061-p11.png   (쪽 글: They help people in car crashes and rescue animals.)
+Picture-book page illustration for "Firefighters", page 11. Topic: firefighters. Illustrate exactly what this page says: "They help people in car crashes and rescue animals." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-061-p12.png   (쪽 글: When they are not on a call, they clean the trucks and check their tools.)
+Picture-book page illustration for "Firefighters", page 12. Topic: firefighters. Illustrate exactly what this page says: "When they are not on a call, they clean the trucks and check their tools." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-061-p13.png   (쪽 글: They also visit schools to teach kids about fire safety.)
+Picture-book page illustration for "Firefighters", page 13. Topic: firefighters. Illustrate exactly what this page says: "They also visit schools to teach kids about fire safety." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-061-p14.png   (쪽 글: If your clothes catch fire, stop, drop and roll!)
+Picture-book page illustration for "Firefighters", page 14. Topic: firefighters. Illustrate exactly what this page says: "If your clothes catch fire, stop, drop and roll!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-061-p15.png   (쪽 글: And always know two ways out of your home.)
+Picture-book page illustration for "Firefighters", page 15. Topic: firefighters. Illustrate exactly what this page says: "And always know two ways out of your home." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

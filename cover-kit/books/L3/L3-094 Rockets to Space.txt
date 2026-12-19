@@ -1,0 +1,67 @@
+Rockets to Space (L3-094) 그림 요청문 · 표지 1장 + 내지 19장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-094.png
+Nonfiction book: "Rockets to Space". Topic: rockets. Show an inviting scene that explains: Rockets burn fuel, and hot gas pushes them up. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-094-p01.png   (쪽 글: Have you ever seen a rocket blast off on TV?)
+Picture-book page illustration for "Rockets to Space", page 1. Topic: rockets. Illustrate exactly what this page says: "Have you ever seen a rocket blast off on TV?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-094-p02.png   (쪽 글: Rockets are the only machines that can carry people and things into space.)
+Picture-book page illustration for "Rockets to Space", page 2. Topic: rockets. Illustrate exactly what this page says: "Rockets are the only machines that can carry people and things into space." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-094-p03.png   (쪽 글: Space is very far above the clouds, where there is no air to breathe.)
+Picture-book page illustration for "Rockets to Space", page 3. Topic: rockets. Illustrate exactly what this page says: "Space is very far above the clouds, where there is no air to breathe." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-094-p04.png   (쪽 글: To get there, a rocket must go very, very fast.)
+Picture-book page illustration for "Rockets to Space", page 4. Topic: rockets. Illustrate exactly what this page says: "To get there, a rocket must go very, very fast." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-094-p05.png   (쪽 글: It has to fly faster than a speeding bullet to break free from Earth.)
+Picture-book page illustration for "Rockets to Space", page 5. Topic: rockets. Illustrate exactly what this page says: "It has to fly faster than a speeding bullet to break free from Earth." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-094-p06.png   (쪽 글: How does a rocket go so fast?)
+Picture-book page illustration for "Rockets to Space", page 6. Topic: rockets. Illustrate exactly what this page says: "How does a rocket go so fast?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-094-p07.png   (쪽 글: A rocket carries a lot of fuel inside its long body.)
+Picture-book page illustration for "Rockets to Space", page 7. Topic: rockets. Illustrate exactly what this page says: "A rocket carries a lot of fuel inside its long body." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-094-p08.png   (쪽 글: When the fuel burns, it makes hot gas.)
+Picture-book page illustration for "Rockets to Space", page 8. Topic: rockets. Illustrate exactly what this page says: "When the fuel burns, it makes hot gas." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-094-p09.png   (쪽 글: The gas shoots out of the bottom of the rocket with great force.)
+Picture-book page illustration for "Rockets to Space", page 9. Topic: rockets. Illustrate exactly what this page says: "The gas shoots out of the bottom of the rocket with great force." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-094-p10.png   (쪽 글: This pushes the rocket up into the sky.)
+Picture-book page illustration for "Rockets to Space", page 10. Topic: rockets. Illustrate exactly what this page says: "This pushes the rocket up into the sky." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-094-p11.png   (쪽 글: You can try this with a balloon.)
+Picture-book page illustration for "Rockets to Space", page 11. Topic: rockets. Illustrate exactly what this page says: "You can try this with a balloon." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-094-p12.png   (쪽 글: Blow it up and let it go. The air rushes out one way, and the balloon zooms the other way!)
+Picture-book page illustration for "Rockets to Space", page 12. Topic: rockets. Illustrate exactly what this page says: "Blow it up and let it go. The air rushes out one way, and the balloon zooms the other way!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-094-p13.png   (쪽 글: Big rockets are made of parts called stages.)
+Picture-book page illustration for "Rockets to Space", page 13. Topic: rockets. Illustrate exactly what this page says: "Big rockets are made of parts called stages." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-094-p14.png   (쪽 글: When one stage runs out of fuel, it drops away.)
+Picture-book page illustration for "Rockets to Space", page 14. Topic: rockets. Illustrate exactly what this page says: "When one stage runs out of fuel, it drops away." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-094-p15.png   (쪽 글: This makes the rocket lighter, so it can go even faster.)
+Picture-book page illustration for "Rockets to Space", page 15. Topic: rockets. Illustrate exactly what this page says: "This makes the rocket lighter, so it can go even faster." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-094-p16.png   (쪽 글: At the very top is the part that carries astronauts or a satellite.)
+Picture-book page illustration for "Rockets to Space", page 16. Topic: rockets. Illustrate exactly what this page says: "At the very top is the part that carries astronauts or a satellite." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-094-p17.png   (쪽 글: Satellites help us with maps, phones and weather reports.)
+Picture-book page illustration for "Rockets to Space", page 17. Topic: rockets. Illustrate exactly what this page says: "Satellites help us with maps, phones and weather reports." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-094-p18.png   (쪽 글: Some rockets can now land back on Earth so they can be used again.)
+Picture-book page illustration for "Rockets to Space", page 18. Topic: rockets. Illustrate exactly what this page says: "Some rockets can now land back on Earth so they can be used again." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-094-p19.png   (쪽 글: Someday, rockets may take people to live on the moon or Mars.)
+Picture-book page illustration for "Rockets to Space", page 19. Topic: rockets. Illustrate exactly what this page says: "Someday, rockets may take people to live on the moon or Mars." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

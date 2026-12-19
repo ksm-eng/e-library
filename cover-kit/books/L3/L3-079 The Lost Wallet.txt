@@ -1,0 +1,73 @@
+The Lost Wallet (L3-079) 그림 요청문 · 표지 1장 + 내지 21장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-079.png
+Story: "The Lost Wallet". Main characters: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Show this moment from the beginning of the story: Faye found a wallet with money and wanted to keep it. Match these details from the first page: "Faye and her big brother, Dave, were walking home from the park." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-079-p01.png   (쪽 글: Faye and her big brother, Dave, were walking home from the park.)
+Picture-book page illustration for "The Lost Wallet", page 1. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: "Faye and her big brother, Dave, were walking home from the park." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-079-p02.png   (쪽 글: Near a bench, Faye saw something brown on the grass.)
+Picture-book page illustration for "The Lost Wallet", page 2. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: "Near a bench, Faye saw something brown on the grass." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-079-p03.png   (쪽 글: It was a wallet!)
+Picture-book page illustration for "The Lost Wallet", page 3. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: "It was a wallet!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-079-p04.png   (쪽 글: Faye picked it up and looked inside.)
+Picture-book page illustration for "The Lost Wallet", page 4. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: "Faye picked it up and looked inside." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-079-p05.png   (쪽 글: There were three twenty-dollar bills, some cards and a photo of a little girl.)
+Picture-book page illustration for "The Lost Wallet", page 5. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: "There were three twenty-dollar bills, some cards and a photo of a little girl." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-079-p06.png   (쪽 글: "Wow, sixty dollars!" said Dave.)
+Picture-book page illustration for "The Lost Wallet", page 6. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: ""Wow, sixty dollars!" said Dave." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-079-p07.png   (쪽 글: Faye thought about the toy horse she wanted at the store.)
+Picture-book page illustration for "The Lost Wallet", page 7. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: "Faye thought about the toy horse she wanted at the store." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-079-p08.png   (쪽 글: With this money, she could buy it today.)
+Picture-book page illustration for "The Lost Wallet", page 8. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: "With this money, she could buy it today." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-079-p09.png   (쪽 글: But then she looked at the photo again.)
+Picture-book page illustration for "The Lost Wallet", page 9. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: "But then she looked at the photo again." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-079-p10.png   (쪽 글: "Someone must be very worried," she said.)
+Picture-book page illustration for "The Lost Wallet", page 10. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: ""Someone must be very worried," she said." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-079-p11.png   (쪽 글: "How would I feel if I lost my money?")
+Picture-book page illustration for "The Lost Wallet", page 11. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: ""How would I feel if I lost my money?"" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-079-p12.png   (쪽 글: Faye found a card with a name and address on it.)
+Picture-book page illustration for "The Lost Wallet", page 12. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: "Faye found a card with a name and address on it." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-079-p13.png   (쪽 글: It said: Mr. James Gray, 12 Pine Lane.)
+Picture-book page illustration for "The Lost Wallet", page 13. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: "It said: Mr. James Gray, 12 Pine Lane." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-079-p14.png   (쪽 글: "That's just two streets away," said Dave.)
+Picture-book page illustration for "The Lost Wallet", page 14. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: ""That's just two streets away," said Dave." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-079-p15.png   (쪽 글: They walked to Pine Lane and knocked on the door of number twelve.)
+Picture-book page illustration for "The Lost Wallet", page 15. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: "They walked to Pine Lane and knocked on the door of number twelve." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-079-p16.png   (쪽 글: An old man with white hair opened it.)
+Picture-book page illustration for "The Lost Wallet", page 16. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: "An old man with white hair opened it." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-079-p17.png   (쪽 글: When he saw the wallet, his face lit up.)
+Picture-book page illustration for "The Lost Wallet", page 17. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: "When he saw the wallet, his face lit up." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-079-p18.png   (쪽 글: "I looked everywhere for that!" he said. "The photo is of my granddaughter.")
+Picture-book page illustration for "The Lost Wallet", page 18. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: ""I looked everywhere for that!" he said. "The photo is of my granddaughter."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-079-p19.png   (쪽 글: He tried to give Faye a reward, but she shook her head.)
+Picture-book page illustration for "The Lost Wallet", page 19. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: "He tried to give Faye a reward, but she shook her head." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L3-079-p20.png   (쪽 글: "I just wanted you to have it back," she said.)
+Picture-book page illustration for "The Lost Wallet", page 20. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: ""I just wanted you to have it back," she said." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L3-079-p21.png   (쪽 글: As they walked home, Faye felt proud and light, like she was floating.)
+Picture-book page illustration for "The Lost Wallet", page 21. Characters in this book: Faye, Dave, Mr. Gray. Setting: at the park and on Pine Lane. Illustrate exactly what this page says: "As they walked home, Faye felt proud and light, like she was floating." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

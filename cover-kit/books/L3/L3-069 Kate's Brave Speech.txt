@@ -1,0 +1,55 @@
+Kate's Brave Speech (L3-069) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-069.png
+Story: "Kate's Brave Speech". Main characters: Kate, Grandma, Faye, Mrs. Lane. Setting: at home and at school. Show this moment from the beginning of the story: Kate was scared to give a speech. Match these details from the first page: "Each kid in Mrs. Lane's class had to give a speech." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-069-p01.png   (쪽 글: Each kid in Mrs. Lane's class had to give a speech.)
+Picture-book page illustration for "Kate's Brave Speech", page 1. Characters in this book: Kate, Grandma, Faye, Mrs. Lane. Setting: at home and at school. Illustrate exactly what this page says: "Each kid in Mrs. Lane's class had to give a speech." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-069-p02.png   (쪽 글: Kate chose to talk about her pet snake, Ziggy.)
+Picture-book page illustration for "Kate's Brave Speech", page 2. Characters in this book: Kate, Grandma, Faye, Mrs. Lane. Setting: at home and at school. Illustrate exactly what this page says: "Kate chose to talk about her pet snake, Ziggy." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-069-p03.png   (쪽 글: She knew all about snakes. But she was scared.)
+Picture-book page illustration for "Kate's Brave Speech", page 3. Characters in this book: Kate, Grandma, Faye, Mrs. Lane. Setting: at home and at school. Illustrate exactly what this page says: "She knew all about snakes. But she was scared." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-069-p04.png   (쪽 글: "What if I forget? What if they laugh?" she asked.)
+Picture-book page illustration for "Kate's Brave Speech", page 4. Characters in this book: Kate, Grandma, Faye, Mrs. Lane. Setting: at home and at school. Illustrate exactly what this page says: ""What if I forget? What if they laugh?" she asked." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-069-p05.png   (쪽 글: At home, she practiced in front of the mirror.)
+Picture-book page illustration for "Kate's Brave Speech", page 5. Characters in this book: Kate, Grandma, Faye, Mrs. Lane. Setting: at home and at school. Illustrate exactly what this page says: "At home, she practiced in front of the mirror." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-069-p06.png   (쪽 글: Then she practiced for her cat and her baby brother.)
+Picture-book page illustration for "Kate's Brave Speech", page 6. Characters in this book: Kate, Grandma, Faye, Mrs. Lane. Setting: at home and at school. Illustrate exactly what this page says: "Then she practiced for her cat and her baby brother." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-069-p07.png   (쪽 글: "When I get nervous, I look at one kind face," said Grandma.)
+Picture-book page illustration for "Kate's Brave Speech", page 7. Characters in this book: Kate, Grandma, Faye, Mrs. Lane. Setting: at home and at school. Illustrate exactly what this page says: ""When I get nervous, I look at one kind face," said Grandma." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-069-p08.png   (쪽 글: "Then I pretend I am just talking to a friend.")
+Picture-book page illustration for "Kate's Brave Speech", page 8. Characters in this book: Kate, Grandma, Faye, Mrs. Lane. Setting: at home and at school. Illustrate exactly what this page says: ""Then I pretend I am just talking to a friend."" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-069-p09.png   (쪽 글: On the day of the speech, Kate's hands shook.)
+Picture-book page illustration for "Kate's Brave Speech", page 9. Characters in this book: Kate, Grandma, Faye, Mrs. Lane. Setting: at home and at school. Illustrate exactly what this page says: "On the day of the speech, Kate's hands shook." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-069-p10.png   (쪽 글: She walked to the front of the room and took a deep breath.)
+Picture-book page illustration for "Kate's Brave Speech", page 10. Characters in this book: Kate, Grandma, Faye, Mrs. Lane. Setting: at home and at school. Illustrate exactly what this page says: "She walked to the front of the room and took a deep breath." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-069-p11.png   (쪽 글: She found her best friend, Faye, in the second row.)
+Picture-book page illustration for "Kate's Brave Speech", page 11. Characters in this book: Kate, Grandma, Faye, Mrs. Lane. Setting: at home and at school. Illustrate exactly what this page says: "She found her best friend, Faye, in the second row." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-069-p12.png   (쪽 글: Faye smiled and gave her a thumbs-up.)
+Picture-book page illustration for "Kate's Brave Speech", page 12. Characters in this book: Kate, Grandma, Faye, Mrs. Lane. Setting: at home and at school. Illustrate exactly what this page says: "Faye smiled and gave her a thumbs-up." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-069-p13.png   (쪽 글: Kate looked at Faye and began. Her voice was soft at first.)
+Picture-book page illustration for "Kate's Brave Speech", page 13. Characters in this book: Kate, Grandma, Faye, Mrs. Lane. Setting: at home and at school. Illustrate exactly what this page says: "Kate looked at Faye and began. Her voice was soft at first." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-069-p14.png   (쪽 글: Then it got louder and louder. She even made the class laugh, on purpose!)
+Picture-book page illustration for "Kate's Brave Speech", page 14. Characters in this book: Kate, Grandma, Faye, Mrs. Lane. Setting: at home and at school. Illustrate exactly what this page says: "Then it got louder and louder. She even made the class laugh, on purpose!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-069-p15.png   (쪽 글: When she was done, everyone clapped. Kate felt as tall as a tree.)
+Picture-book page illustration for "Kate's Brave Speech", page 15. Characters in this book: Kate, Grandma, Faye, Mrs. Lane. Setting: at home and at school. Illustrate exactly what this page says: "When she was done, everyone clapped. Kate felt as tall as a tree." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

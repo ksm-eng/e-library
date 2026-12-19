@@ -1,0 +1,58 @@
+The Three Billy Goats Gruff (L3-074) 그림 요청문 · 표지 1장 + 내지 16장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-074.png
+Story: "The Three Billy Goats Gruff". Main characters: three billy goats, a troll. Setting: a hill, a bridge and a green field. Show this moment from the beginning of the story: A mean troll under the bridge wanted to eat the goats. Match these details from the first page: "Once upon a time, there were three billy goats named Gruff." Do not show the ending. Book cover image in this style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-074-p01.png   (쪽 글: Once upon a time, there were three billy goats named Gruff.)
+Picture-book page illustration for "The Three Billy Goats Gruff", page 1. Characters in this book: three billy goats, a troll. Setting: a hill, a bridge and a green field. Illustrate exactly what this page says: "Once upon a time, there were three billy goats named Gruff." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-074-p02.png   (쪽 글: They lived on a hill where the grass was dry and brown.)
+Picture-book page illustration for "The Three Billy Goats Gruff", page 2. Characters in this book: three billy goats, a troll. Setting: a hill, a bridge and a green field. Illustrate exactly what this page says: "They lived on a hill where the grass was dry and brown." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-074-p03.png   (쪽 글: Across the river, the grass was green and sweet.)
+Picture-book page illustration for "The Three Billy Goats Gruff", page 3. Characters in this book: three billy goats, a troll. Setting: a hill, a bridge and a green field. Illustrate exactly what this page says: "Across the river, the grass was green and sweet." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-074-p04.png   (쪽 글: But to get there, they had to cross a bridge.)
+Picture-book page illustration for "The Three Billy Goats Gruff", page 4. Characters in this book: three billy goats, a troll. Setting: a hill, a bridge and a green field. Illustrate exactly what this page says: "But to get there, they had to cross a bridge." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-074-p05.png   (쪽 글: Under the bridge lived a mean, ugly troll.)
+Picture-book page illustration for "The Three Billy Goats Gruff", page 5. Characters in this book: three billy goats, a troll. Setting: a hill, a bridge and a green field. Illustrate exactly what this page says: "Under the bridge lived a mean, ugly troll." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-074-p06.png   (쪽 글: The little goat went first. Trip, trap went his feet on the bridge.)
+Picture-book page illustration for "The Three Billy Goats Gruff", page 6. Characters in this book: three billy goats, a troll. Setting: a hill, a bridge and a green field. Illustrate exactly what this page says: "The little goat went first. Trip, trap went his feet on the bridge." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-074-p07.png   (쪽 글: "Who is that?" roared the troll. "I will eat you up!")
+Picture-book page illustration for "The Three Billy Goats Gruff", page 7. Characters in this book: three billy goats, a troll. Setting: a hill, a bridge and a green field. Illustrate exactly what this page says: ""Who is that?" roared the troll. "I will eat you up!"" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-074-p08.png   (쪽 글: "Please wait for my big brother," said the little goat. "He is much bigger.")
+Picture-book page illustration for "The Three Billy Goats Gruff", page 8. Characters in this book: three billy goats, a troll. Setting: a hill, a bridge and a green field. Illustrate exactly what this page says: ""Please wait for my big brother," said the little goat. "He is much bigger."" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-074-p09.png   (쪽 글: So the troll let him go by.)
+Picture-book page illustration for "The Three Billy Goats Gruff", page 9. Characters in this book: three billy goats, a troll. Setting: a hill, a bridge and a green field. Illustrate exactly what this page says: "So the troll let him go by." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-074-p10.png   (쪽 글: Then the middle goat crossed. Trip, trap, trip, trap!)
+Picture-book page illustration for "The Three Billy Goats Gruff", page 10. Characters in this book: three billy goats, a troll. Setting: a hill, a bridge and a green field. Illustrate exactly what this page says: "Then the middle goat crossed. Trip, trap, trip, trap!" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-074-p11.png   (쪽 글: He said the same thing, and the troll let him go, too.)
+Picture-book page illustration for "The Three Billy Goats Gruff", page 11. Characters in this book: three billy goats, a troll. Setting: a hill, a bridge and a green field. Illustrate exactly what this page says: "He said the same thing, and the troll let him go, too." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-074-p12.png   (쪽 글: At last, the biggest goat came. TRIP, TRAP went his heavy hooves.)
+Picture-book page illustration for "The Three Billy Goats Gruff", page 12. Characters in this book: three billy goats, a troll. Setting: a hill, a bridge and a green field. Illustrate exactly what this page says: "At last, the biggest goat came. TRIP, TRAP went his heavy hooves." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-074-p13.png   (쪽 글: "I will eat you up!" roared the troll as he climbed onto the bridge.)
+Picture-book page illustration for "The Three Billy Goats Gruff", page 13. Characters in this book: three billy goats, a troll. Setting: a hill, a bridge and a green field. Illustrate exactly what this page says: ""I will eat you up!" roared the troll as he climbed onto the bridge." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-074-p14.png   (쪽 글: But the big goat lowered his horns and butted the troll into the river.)
+Picture-book page illustration for "The Three Billy Goats Gruff", page 14. Characters in this book: three billy goats, a troll. Setting: a hill, a bridge and a green field. Illustrate exactly what this page says: "But the big goat lowered his horns and butted the troll into the river." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-074-p15.png   (쪽 글: The troll swam away and never came back.)
+Picture-book page illustration for "The Three Billy Goats Gruff", page 15. Characters in this book: three billy goats, a troll. Setting: a hill, a bridge and a green field. Illustrate exactly what this page says: "The troll swam away and never came back." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-074-p16.png   (쪽 글: The three goats ate the sweet green grass all summer long.)
+Picture-book page illustration for "The Three Billy Goats Gruff", page 16. Characters in this book: three billy goats, a troll. Setting: a hill, a bridge and a green field. Illustrate exactly what this page says: "The three goats ate the sweet green grass all summer long." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

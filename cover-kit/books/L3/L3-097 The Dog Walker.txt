@@ -1,0 +1,73 @@
+The Dog Walker (L3-097) 그림 요청문 · 표지 1장 + 내지 21장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-097.png
+Story: "The Dog Walker". Main characters: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Show this moment from the beginning of the story: Jake needed money for a bike, but Duke pulled him everywhere. Match these details from the first page: "Jake wanted a new bike, but it cost one hundred dollars." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-097-p01.png   (쪽 글: Jake wanted a new bike, but it cost one hundred dollars.)
+Picture-book page illustration for "The Dog Walker", page 1. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: "Jake wanted a new bike, but it cost one hundred dollars." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-097-p02.png   (쪽 글: "How can I earn money?" he asked Mom.)
+Picture-book page illustration for "The Dog Walker", page 2. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: ""How can I earn money?" he asked Mom." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-097-p03.png   (쪽 글: "Lots of people on our street have dogs," said Mom. "Maybe you could walk them.")
+Picture-book page illustration for "The Dog Walker", page 3. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: ""Lots of people on our street have dogs," said Mom. "Maybe you could walk them."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-097-p04.png   (쪽 글: Jake made a sign: DOG WALKER. FIVE DOLLARS A WALK.)
+Picture-book page illustration for "The Dog Walker", page 4. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: "Jake made a sign: DOG WALKER. FIVE DOLLARS A WALK." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-097-p05.png   (쪽 글: He put it on the board at the corner store.)
+Picture-book page illustration for "The Dog Walker", page 5. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: "He put it on the board at the corner store." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-097-p06.png   (쪽 글: The next day, Mrs. Lane called. "Can you walk my dog, Duke?")
+Picture-book page illustration for "The Dog Walker", page 6. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: "The next day, Mrs. Lane called. "Can you walk my dog, Duke?"" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-097-p07.png   (쪽 글: Jake was so excited. But Duke turned out to be a huge dog!)
+Picture-book page illustration for "The Dog Walker", page 7. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: "Jake was so excited. But Duke turned out to be a huge dog!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-097-p08.png   (쪽 글: As soon as Jake held the leash, Duke took off running.)
+Picture-book page illustration for "The Dog Walker", page 8. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: "As soon as Jake held the leash, Duke took off running." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-097-p09.png   (쪽 글: He dragged Jake through a puddle and into a bush.)
+Picture-book page illustration for "The Dog Walker", page 9. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: "He dragged Jake through a puddle and into a bush." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-097-p10.png   (쪽 글: Jake came home muddy and tired.)
+Picture-book page illustration for "The Dog Walker", page 10. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: "Jake came home muddy and tired." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-097-p11.png   (쪽 글: "Maybe this was a bad idea," he said.)
+Picture-book page illustration for "The Dog Walker", page 11. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: ""Maybe this was a bad idea," he said." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-097-p12.png   (쪽 글: "Every job takes practice," said Dad. "Let's learn how to train Duke.")
+Picture-book page illustration for "The Dog Walker", page 12. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: ""Every job takes practice," said Dad. "Let's learn how to train Duke."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-097-p13.png   (쪽 글: Dad showed Jake how to hold the leash short and stand tall.)
+Picture-book page illustration for "The Dog Walker", page 13. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: "Dad showed Jake how to hold the leash short and stand tall." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-097-p14.png   (쪽 글: "When Duke walks nicely beside you, give him a treat.")
+Picture-book page illustration for "The Dog Walker", page 14. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: ""When Duke walks nicely beside you, give him a treat."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-097-p15.png   (쪽 글: The next day, Jake tried it.)
+Picture-book page illustration for "The Dog Walker", page 15. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: "The next day, Jake tried it." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-097-p16.png   (쪽 글: Each time Duke pulled, Jake stopped and waited.)
+Picture-book page illustration for "The Dog Walker", page 16. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: "Each time Duke pulled, Jake stopped and waited." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-097-p17.png   (쪽 글: When Duke came back to his side, Jake gave him a treat.)
+Picture-book page illustration for "The Dog Walker", page 17. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: "When Duke came back to his side, Jake gave him a treat." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-097-p18.png   (쪽 글: Soon Duke was walking calmly next to Jake.)
+Picture-book page illustration for "The Dog Walker", page 18. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: "Soon Duke was walking calmly next to Jake." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-097-p19.png   (쪽 글: Word spread, and more neighbors asked Jake to walk their dogs.)
+Picture-book page illustration for "The Dog Walker", page 19. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: "Word spread, and more neighbors asked Jake to walk their dogs." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L3-097-p20.png   (쪽 글: By the end of summer, Jake had saved one hundred dollars.)
+Picture-book page illustration for "The Dog Walker", page 20. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: "By the end of summer, Jake had saved one hundred dollars." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L3-097-p21.png   (쪽 글: He rode his shiny new bike to Mrs. Lane's house to say thank you to Duke.)
+Picture-book page illustration for "The Dog Walker", page 21. Characters in this book: Jake, Duke, Mrs. Lane, Mom, Dad. Setting: on Jake's street. Illustrate exactly what this page says: "He rode his shiny new bike to Mrs. Lane's house to say thank you to Duke." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

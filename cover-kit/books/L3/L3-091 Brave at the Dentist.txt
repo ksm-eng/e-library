@@ -1,0 +1,70 @@
+Brave at the Dentist (L3-091) 그림 요청문 · 표지 1장 + 내지 20장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-091.png
+Story: "Brave at the Dentist". Main characters: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Show this moment from the beginning of the story: Mae was scared of her first dentist visit. Match these details from the first page: "Mae had a dentist visit on Tuesday." Do not show the ending. Book cover image in this style: clean, friendly flat vector illustration with simple shapes and clear colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-091-p01.png   (쪽 글: Mae had a dentist visit on Tuesday.)
+Picture-book page illustration for "Brave at the Dentist", page 1. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: "Mae had a dentist visit on Tuesday." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-091-p02.png   (쪽 글: It was her first time, and she felt butterflies in her tummy.)
+Picture-book page illustration for "Brave at the Dentist", page 2. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: "It was her first time, and she felt butterflies in her tummy." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-091-p03.png   (쪽 글: "What if it hurts?" she asked Mom on the way.)
+Picture-book page illustration for "Brave at the Dentist", page 3. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: ""What if it hurts?" she asked Mom on the way." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-091-p04.png   (쪽 글: "The dentist just wants to help keep your teeth healthy," Mom said.)
+Picture-book page illustration for "Brave at the Dentist", page 4. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: ""The dentist just wants to help keep your teeth healthy," Mom said." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-091-p05.png   (쪽 글: In the waiting room, there was a fish tank with bright blue fish.)
+Picture-book page illustration for "Brave at the Dentist", page 5. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: "In the waiting room, there was a fish tank with bright blue fish." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-091-p06.png   (쪽 글: Mae watched them swim while she waited.)
+Picture-book page illustration for "Brave at the Dentist", page 6. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: "Mae watched them swim while she waited." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-091-p07.png   (쪽 글: Then a nurse called, "Mae Lee?")
+Picture-book page illustration for "Brave at the Dentist", page 7. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: "Then a nurse called, "Mae Lee?"" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-091-p08.png   (쪽 글: Mae climbed into a big chair that could go up and down.)
+Picture-book page illustration for "Brave at the Dentist", page 8. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: "Mae climbed into a big chair that could go up and down." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-091-p09.png   (쪽 글: Dr. Kay came in with a friendly smile.)
+Picture-book page illustration for "Brave at the Dentist", page 9. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: "Dr. Kay came in with a friendly smile." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-091-p10.png   (쪽 글: "Before we start, let me show you my tools," she said.)
+Picture-book page illustration for "Brave at the Dentist", page 10. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: ""Before we start, let me show you my tools," she said." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-091-p11.png   (쪽 글: She held up a tiny mirror. "This helps me see the backs of your teeth.")
+Picture-book page illustration for "Brave at the Dentist", page 11. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: "She held up a tiny mirror. "This helps me see the backs of your teeth."" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-091-p12.png   (쪽 글: Then she showed a little hook. "This tickles a bit, but it does not hurt.")
+Picture-book page illustration for "Brave at the Dentist", page 12. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: "Then she showed a little hook. "This tickles a bit, but it does not hurt."" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-091-p13.png   (쪽 글: She even let Mae hold the water sprayer.)
+Picture-book page illustration for "Brave at the Dentist", page 13. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: "She even let Mae hold the water sprayer." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-091-p14.png   (쪽 글: Mae took a deep breath and opened wide.)
+Picture-book page illustration for "Brave at the Dentist", page 14. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: "Mae took a deep breath and opened wide." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-091-p15.png   (쪽 글: Dr. Kay counted Mae's teeth and checked each one.)
+Picture-book page illustration for "Brave at the Dentist", page 15. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: "Dr. Kay counted Mae's teeth and checked each one." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L3-091-p16.png   (쪽 글: Then she brushed them with a special paste that tasted like bubble gum.)
+Picture-book page illustration for "Brave at the Dentist", page 16. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: "Then she brushed them with a special paste that tasted like bubble gum." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L3-091-p17.png   (쪽 글: "Great news!" said Dr. Kay. "You have no cavities.")
+Picture-book page illustration for "Brave at the Dentist", page 17. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: ""Great news!" said Dr. Kay. "You have no cavities."" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L3-091-p18.png   (쪽 글: "Keep brushing two times a day and flossing at night.")
+Picture-book page illustration for "Brave at the Dentist", page 18. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: ""Keep brushing two times a day and flossing at night."" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L3-091-p19.png   (쪽 글: Mae got to pick a sticker and a new purple toothbrush.)
+Picture-book page illustration for "Brave at the Dentist", page 19. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: "Mae got to pick a sticker and a new purple toothbrush." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L3-091-p20.png   (쪽 글: On the way home, she said, "That was easy! When can I go back?")
+Picture-book page illustration for "Brave at the Dentist", page 20. Characters in this book: Mae, Mom, Dr. Kay, a nurse. Setting: at the dentist's office. Illustrate exactly what this page says: "On the way home, she said, "That was easy! When can I go back?"" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

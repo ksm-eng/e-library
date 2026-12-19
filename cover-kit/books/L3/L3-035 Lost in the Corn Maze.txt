@@ -1,0 +1,49 @@
+Lost in the Corn Maze (L3-035) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-035.png
+Story: "Lost in the Corn Maze". Main characters: Jane, Gabi. Setting: in a corn maze at the fall fair. Show this moment from the beginning of the story: Jane and Gabi got lost in the corn maze. Match these details from the first page: "It was the fall fair at Mapleton Farm." Do not show the ending. Book cover image in this style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-035-p01.png   (쪽 글: It was the fall fair at Mapleton Farm.)
+Picture-book page illustration for "Lost in the Corn Maze", page 1. Characters in this book: Jane, Gabi. Setting: in a corn maze at the fall fair. Illustrate exactly what this page says: "It was the fall fair at Mapleton Farm." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-035-p02.png   (쪽 글: Jane and her friend Gabi ran into the corn maze.)
+Picture-book page illustration for "Lost in the Corn Maze", page 2. Characters in this book: Jane, Gabi. Setting: in a corn maze at the fall fair. Illustrate exactly what this page says: "Jane and her friend Gabi ran into the corn maze." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-035-p03.png   (쪽 글: The corn was taller than their heads.)
+Picture-book page illustration for "Lost in the Corn Maze", page 3. Characters in this book: Jane, Gabi. Setting: in a corn maze at the fall fair. Illustrate exactly what this page says: "The corn was taller than their heads." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-035-p04.png   (쪽 글: They turned left. They turned right.)
+Picture-book page illustration for "Lost in the Corn Maze", page 4. Characters in this book: Jane, Gabi. Setting: in a corn maze at the fall fair. Illustrate exactly what this page says: "They turned left. They turned right." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-035-p05.png   (쪽 글: Every path looked the same.)
+Picture-book page illustration for "Lost in the Corn Maze", page 5. Characters in this book: Jane, Gabi. Setting: in a corn maze at the fall fair. Illustrate exactly what this page says: "Every path looked the same." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-035-p06.png   (쪽 글: "I think we are lost," said Gabi in a small voice.)
+Picture-book page illustration for "Lost in the Corn Maze", page 6. Characters in this book: Jane, Gabi. Setting: in a corn maze at the fall fair. Illustrate exactly what this page says: ""I think we are lost," said Gabi in a small voice." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-035-p07.png   (쪽 글: Jane looked up. She could see a scarecrow on a pole.)
+Picture-book page illustration for "Lost in the Corn Maze", page 7. Characters in this book: Jane, Gabi. Setting: in a corn maze at the fall fair. Illustrate exactly what this page says: "Jane looked up. She could see a scarecrow on a pole." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-035-p08.png   (쪽 글: "The way out is by the scarecrow," she said.)
+Picture-book page illustration for "Lost in the Corn Maze", page 8. Characters in this book: Jane, Gabi. Setting: in a corn maze at the fall fair. Illustrate exactly what this page says: ""The way out is by the scarecrow," she said." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-035-p09.png   (쪽 글: "Let's keep our hands on the right wall of corn.")
+Picture-book page illustration for "Lost in the Corn Maze", page 9. Characters in this book: Jane, Gabi. Setting: in a corn maze at the fall fair. Illustrate exactly what this page says: ""Let's keep our hands on the right wall of corn."" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-035-p10.png   (쪽 글: They walked and walked, keeping to the right.)
+Picture-book page illustration for "Lost in the Corn Maze", page 10. Characters in this book: Jane, Gabi. Setting: in a corn maze at the fall fair. Illustrate exactly what this page says: "They walked and walked, keeping to the right." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-035-p11.png   (쪽 글: The scarecrow got closer and closer.)
+Picture-book page illustration for "Lost in the Corn Maze", page 11. Characters in this book: Jane, Gabi. Setting: in a corn maze at the fall fair. Illustrate exactly what this page says: "The scarecrow got closer and closer." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-035-p12.png   (쪽 글: At last, they came out by the hay rides!)
+Picture-book page illustration for "Lost in the Corn Maze", page 12. Characters in this book: Jane, Gabi. Setting: in a corn maze at the fall fair. Illustrate exactly what this page says: "At last, they came out by the hay rides!" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-035-p13.png   (쪽 글: They grinned and ran in again.)
+Picture-book page illustration for "Lost in the Corn Maze", page 13. Characters in this book: Jane, Gabi. Setting: in a corn maze at the fall fair. Illustrate exactly what this page says: "They grinned and ran in again." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+

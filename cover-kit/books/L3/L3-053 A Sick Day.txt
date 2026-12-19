@@ -1,0 +1,55 @@
+A Sick Day (L3-053) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L3-053.png
+Story: "A Sick Day". Main characters: Jane, Mom, Dad, Jane's friends. Setting: at home and at school. Show this moment from the beginning of the story: Jane was sick with a fever and had to miss art day. Match these details from the first page: "Jane woke up with a sore throat and a hot face." Do not show the ending. Book cover image in this style: clean, friendly flat vector illustration with simple shapes and clear colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L3-053-p01.png   (쪽 글: Jane woke up with a sore throat and a hot face.)
+Picture-book page illustration for "A Sick Day", page 1. Characters in this book: Jane, Mom, Dad, Jane's friends. Setting: at home and at school. Illustrate exactly what this page says: "Jane woke up with a sore throat and a hot face." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L3-053-p02.png   (쪽 글: Mom felt her head. "You have a fever. No school today.")
+Picture-book page illustration for "A Sick Day", page 2. Characters in this book: Jane, Mom, Dad, Jane's friends. Setting: at home and at school. Illustrate exactly what this page says: "Mom felt her head. "You have a fever. No school today."" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L3-053-p03.png   (쪽 글: "But today is art day!" Jane moaned.)
+Picture-book page illustration for "A Sick Day", page 3. Characters in this book: Jane, Mom, Dad, Jane's friends. Setting: at home and at school. Illustrate exactly what this page says: ""But today is art day!" Jane moaned." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L3-053-p04.png   (쪽 글: "Your body needs rest so it can fight the germs," said Mom.)
+Picture-book page illustration for "A Sick Day", page 4. Characters in this book: Jane, Mom, Dad, Jane's friends. Setting: at home and at school. Illustrate exactly what this page says: ""Your body needs rest so it can fight the germs," said Mom." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L3-053-p05.png   (쪽 글: Jane stayed in bed with her soft blanket.)
+Picture-book page illustration for "A Sick Day", page 5. Characters in this book: Jane, Mom, Dad, Jane's friends. Setting: at home and at school. Illustrate exactly what this page says: "Jane stayed in bed with her soft blanket." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L3-053-p06.png   (쪽 글: Mom gave her medicine and a big glass of water.)
+Picture-book page illustration for "A Sick Day", page 6. Characters in this book: Jane, Mom, Dad, Jane's friends. Setting: at home and at school. Illustrate exactly what this page says: "Mom gave her medicine and a big glass of water." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L3-053-p07.png   (쪽 글: At lunch, Dad brought her warm chicken soup.)
+Picture-book page illustration for "A Sick Day", page 7. Characters in this book: Jane, Mom, Dad, Jane's friends. Setting: at home and at school. Illustrate exactly what this page says: "At lunch, Dad brought her warm chicken soup." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L3-053-p08.png   (쪽 글: It felt good on her sore throat.)
+Picture-book page illustration for "A Sick Day", page 8. Characters in this book: Jane, Mom, Dad, Jane's friends. Setting: at home and at school. Illustrate exactly what this page says: "It felt good on her sore throat." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L3-053-p09.png   (쪽 글: In the afternoon, Jane felt bored.)
+Picture-book page illustration for "A Sick Day", page 9. Characters in this book: Jane, Mom, Dad, Jane's friends. Setting: at home and at school. Illustrate exactly what this page says: "In the afternoon, Jane felt bored." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L3-053-p10.png   (쪽 글: She read a book and looked out the window.)
+Picture-book page illustration for "A Sick Day", page 10. Characters in this book: Jane, Mom, Dad, Jane's friends. Setting: at home and at school. Illustrate exactly what this page says: "She read a book and looked out the window." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L3-053-p11.png   (쪽 글: Then she took a long nap.)
+Picture-book page illustration for "A Sick Day", page 11. Characters in this book: Jane, Mom, Dad, Jane's friends. Setting: at home and at school. Illustrate exactly what this page says: "Then she took a long nap." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L3-053-p12.png   (쪽 글: The next day, her fever was gone, but she still felt weak.)
+Picture-book page illustration for "A Sick Day", page 12. Characters in this book: Jane, Mom, Dad, Jane's friends. Setting: at home and at school. Illustrate exactly what this page says: "The next day, her fever was gone, but she still felt weak." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L3-053-p13.png   (쪽 글: She rested one more day and drank lots of water.)
+Picture-book page illustration for "A Sick Day", page 13. Characters in this book: Jane, Mom, Dad, Jane's friends. Setting: at home and at school. Illustrate exactly what this page says: "She rested one more day and drank lots of water." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L3-053-p14.png   (쪽 글: On the third day, Jane felt like herself again.)
+Picture-book page illustration for "A Sick Day", page 14. Characters in this book: Jane, Mom, Dad, Jane's friends. Setting: at home and at school. Illustrate exactly what this page says: "On the third day, Jane felt like herself again." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L3-053-p15.png   (쪽 글: She ran into art class, and her friends cheered, "Jane is back!")
+Picture-book page illustration for "A Sick Day", page 15. Characters in this book: Jane, Mom, Dad, Jane's friends. Setting: at home and at school. Illustrate exactly what this page says: "She ran into art class, and her friends cheered, "Jane is back!"" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
