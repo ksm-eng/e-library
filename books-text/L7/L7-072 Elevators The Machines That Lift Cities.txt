@@ -1,0 +1,109 @@
+Elevators: The Machines That Lift Cities  (L7-072)
+============================================================
+Level 7 ·  · nonfiction · Machines & Tools · 1049 words · 23 pages
+학습 초점: 설명문(기술) : 원리와 역사
+
+[줄거리]
+엘리베이터가 줄과 도르래, 균형추로 움직이는 원리, 엘리샤 오티스의 안전 장치 발명이 고층 빌딩을 가능하게 한 이야기, 유압식 엘리베이터, 초고층 빌딩의 엘리베이터 기술, 안전 수칙과 미래의 우주 엘리베이터 구상을 소개해요.
+
+[본문]
+(1) Going Up. Every day, elevators carry billions of trips' worth of passengers around the world. We step inside, press a button and a few seconds later, we're on the twentieth floor. Elevators are so common that we rarely think about them.
+
+(2) But without elevators, modern cities would look completely different. Skyscrapers would be impossible, because few people would want to climb fifty flights of stairs to get to work. Elevators also make buildings accessible for people who use wheelchairs, older people and anyone carrying heavy things. These machines quietly shape the way we live.
+
+(3) Ancient Lifts. The idea of lifting things with ropes is very old. In ancient times, people used simple hoists, with ropes and pulleys turned by humans or animals, to lift water, building materials and goods. The ancient Roman Colosseum had lifts operated by workers turning wheels, which raised animals and scenery up to the arena floor.
+
+(4) In later centuries, some palaces had lifting chairs for kings and nobles. But these early lifts had a serious problem. If the rope broke, the platform would fall, which made them too dangerous for regular passenger use.
+
+(5) Pulleys and Counterweights. Most modern elevators in tall buildings are traction elevators. The elevator car hangs from strong steel cables, or in some newer systems, belts. These cables pass over a grooved wheel called a sheave, at the top of the elevator shaft, which is turned by an electric motor.
+
+(6) On the other end of the cables is a heavy counterweight. The counterweight usually weighs about as much as the elevator car plus roughly half of its maximum load. When the car goes up, the counterweight goes down, and vice versa.
+
+(7) Why Counterweights Matter. The counterweight makes the elevator much more energy-efficient. Without it, the motor would have to lift the entire weight of the car and its passengers every time. With a counterweight balancing the car, the motor only needs to move the difference in weight between the two sides.
+
+(8) It's like a seesaw. If two people of similar weight sit on each end, it takes only a little push to move them up and down. Counterweights also put less strain on the motor and brakes, making the system safer and longer-lasting.
+
+(9) The Safety Problem. In the mid-nineteenth century, an American mechanic named Elisha Otis worked on solving the most frightening problem with elevators: what happens if the rope breaks? He designed a safety device using a strong spring and metal teeth. If the rope snapped, the spring would push metal arms outward into notched rails along the sides of the shaft, catching the platform and stopping it from falling.
+
+(10) Elevators with this kind of safety device became known as "safety elevators."
+
+(11) A Daring Demonstration. To convince people that his invention worked, Otis gave a dramatic demonstration at an exhibition in New York in 1854. He stood on an open elevator platform high above a crowd. Then he ordered the rope holding the platform to be cut.
+
+(12) The crowd gasped as the platform dropped a short distance, then stopped as the safety brake caught. According to accounts, Otis declared, "All safe, gentlemen, all safe!" The demonstration helped build public trust.
+
+(13) The Rise of Skyscrapers. Safe passenger elevators, along with new methods of building with steel frames, made skyscrapers possible. In the late nineteenth and early twentieth centuries, cities like Chicago and New York began building taller and taller buildings. Before elevators, the top floors of buildings were often the least desirable, because people had to climb so many stairs.
+
+(14) After elevators, the top floors became the most desirable, with the best views. Electric elevators, which replaced earlier steam-powered and hydraulic systems in many buildings, made elevators faster and more reliable.
+
+(15) Hydraulic Elevators. Many low-rise buildings, with just a few floors, use hydraulic elevators. These work using a piston inside a cylinder. A pump pushes fluid, usually oil, into the cylinder, which pushes the piston up and lifts the car.
+
+(16) To go down, a valve opens and the fluid flows back slowly into a tank, letting the car descend gently. Hydraulic elevators are simpler and can be less expensive to install in short buildings, but they are slower and generally not practical for very tall buildings.
+
+(17) Super-Tall Challenges. Engineers have developed solutions such as lighter, stronger cables made from materials like carbon fiber. Many tall buildings also use "sky lobbies," where passengers ride an express elevator to a middle floor and then transfer to local elevators. This saves space, because fewer elevator shafts need to run the full height of the building.
+
+(18) Speed and Comfort. Some of the world's fastest elevators can travel at well over sixty kilometers per hour. Changes in air pressure can make passengers' ears pop, so some high-speed elevators have systems that adjust the air pressure inside the car. Engineers also design elevators to speed up and slow down smoothly, so passengers feel comfortable.
+
+(19) When you enter your floor number in the lobby, the system assigns you to a specific elevator, grouping people traveling to nearby floors to reduce waiting and travel time.
+
+(20) Riding Safely. Modern elevators are among the safest forms of transportation, thanks to multiple safety systems, including brakes, safety gears, sensors on the doors and regular inspections. Still, it's important to ride them safely. Don't jump or play inside an elevator.
+
+(21) Never try to force the doors open. Don't hold the doors open for a long time. If an elevator stops between floors, stay calm, press the emergency button or use the intercom to call for help and wait for trained workers. During a fire or earthquake, use the stairs instead, unless officials instruct otherwise.
+
+(22) Elevators of the Future. Engineers are always developing new elevator ideas. Some companies have tested elevators that can move sideways as well as up and down, using magnetic technology instead of cables. Elevators are becoming more energy-efficient, with some able to generate electricity when braking.
+
+(23) Some scientists and science fiction writers have even imagined a "space elevator": an incredibly long cable stretching from Earth's equator to a counterweight far out in space, along which vehicles could climb into orbit. Today's materials are not yet strong enough to build one. But who knows? The future of elevators may reach higher than we can imagine.
+
+[낱말]
+- passenger: 승객
+- skyscraper: 초고층 빌딩
+- accessible: 이용하기 쉬운
+- hoist: 승강 장치
+- pulley: 도르래
+- scenery: 무대 배경
+- traction: 견인
+- sheave: 도르래 바퀴
+- counterweight: 균형추
+- vice versa: 그 반대도 마찬가지
+- strain: 부담
+- mechanic: 기계공
+- notched: 톱니 모양 홈이 있는
+- demonstration: 시연
+- desirable: 바람직한
+- hydraulic: 유압식의
+- descend: 내려가다
+- inspection: 점검
+
+[퀴즈]
+1. (내용 이해) Why is a counterweight important in a traction elevator?
+   ① It makes the elevator heavier. / ② It balances the car so the motor only moves the difference in weight. / ③ It opens the doors. / ④ It cools the motor.  → 정답 It balances the car so the motor only moves the difference in weight.
+2. (내용 이해) What problem did Elisha Otis solve?
+   ① slow elevators / ② what happens if the rope breaks / ③ noisy motors / ④ expensive buttons  → 정답 what happens if the rope breaks
+3. (내용 이해) What happened at Otis's 1854 demonstration?
+   ① The platform crashed. / ② The rope was cut and the safety brake stopped the platform. / ③ He climbed the stairs. / ④ The crowd left.  → 정답 The rope was cut and the safety brake stopped the platform.
+4. (내용 이해) How did elevators change which floors were desirable?
+   ① Bottom floors became the most popular. / ② Top floors became the most desirable because of the views. / ③ All floors became equal. / ④ Nobody wanted tall buildings.  → 정답 Top floors became the most desirable because of the views.
+5. (내용 이해) What should you do if an elevator stops between floors?
+   ① Force the doors open. / ② Stay calm and press the emergency button or use the intercom. / ③ Jump to restart it. / ④ Climb out of the roof.  → 정답 Stay calm and press the emergency button or use the intercom.
+6. (어휘) 'passenger'의 뜻은?
+   ① 운전사 / ② 승객 / ③ 정비공 / ④ 건축가  → 정답 승객
+7. (어휘) 'descend'의 뜻은?
+   ① 올라가다 / ② 멈추다 / ③ 내려가다 / ④ 회전하다  → 정답 내려가다
+8. (어휘) 'inspection'의 뜻은?
+   ① 점검 / ② 설치 / ③ 시연 / ④ 고장  → 정답 점검
+9. (어휘) 'accessible'의 뜻은?
+   ① 위험한 / ② 비싼 / ③ 느린 / ④ 이용하기 쉬운  → 정답 이용하기 쉬운
+
+[생각해 보기]
+- 엘리베이터가 움직이는 원리를 그림으로 그려 설명해 보세요.
+- 엘리베이터가 없다면 우리 생활이 어떻게 달라질지 상상해 써 보세요.
+
+[독후 활동 예시 답]
+- elevators
+- Traction elevators use steel cables, a sheave turned by a motor and a counterweight.
+- Elisha Otis invented a safety brake that made passenger elevators safe.
+- Safe elevators made skyscrapers possible and changed how cities are built.
+- how elevators work and how they changed cities
+- hydraulic elevators use a piston and fluid in low buildings
+- super-tall buildings use sky lobbies and lighter cables
+- modern elevators have many safety systems
+- whether a space elevator could ever be built

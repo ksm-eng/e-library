@@ -1,0 +1,113 @@
+Money Around the World: From Shells to Smartphones  (L7-034)
+============================================================
+Level 7 ·  · nonfiction · World & Culture · 1056 words · 25 pages
+학습 초점: 설명문(역사·경제) : 시대에 따른 변화
+
+[줄거리]
+물물교환에서 시작해 조개껍데기, 금속 동전, 지폐, 은행, 신용카드, 모바일 결제까지 돈의 역사와 세계 여러 나라의 화폐 이야기, 돈의 가치가 정해지는 원리를 알려 주는 설명문이에요.
+
+[본문]
+(1) What Is Money? Money is something we use every day, but have you ever wondered what money actually is? A ten-thousand-won note is just a piece of special paper. A coin is just a small piece of metal.
+
+(2) The numbers in a bank app are just data on a computer. Yet people accept them in exchange for food, clothes, games and many other things. That's because money works only when people agree to trust it. Economists usually describe money as having three main jobs: it is a medium of exchange, a unit of account and a store of value.
+
+(3) Before Money: Barter. Long before money existed, people traded goods directly. This is called barter. A farmer with extra wheat might trade it for a pot made by a potter.
+
+(4) But barter has problems. What if the potter didn't want wheat? The farmer would have to find someone who had what he wanted and also wanted what he had. Economists call this the problem of the "double coincidence of wants."
+
+(5) Also, how many pots is a cow worth? Can you trade half a cow? These difficulties encouraged people to find something everyone would accept.
+
+(6) Commodity Money. Over time, many societies began to use certain objects as money. In different times and places, people used salt, cattle, grain, beads, tea and metals. One of the most widespread forms of early money was the cowrie shell, a small, shiny seashell.
+
+(7) Cowrie shells were used as money in parts of Africa, South Asia and China. They were durable, hard to fake and easy to count. In fact, the ancient Chinese character for money and valuable things is related to the picture of a shell.
+
+(8) The First Coins. Metal was a good material for money because it was durable and could be divided into small pieces. But weighing and testing metal for every trade was slow. Then people began making coins, pieces of metal with a standard weight, stamped with a mark to show they were official.
+
+(9) Historians believe that some of the earliest coins were made in the kingdom of Lydia, in what is now Turkey, around the seventh century BCE. Early coins were also developed independently in China and India. Coins spread around the world and are still used today.
+
+(10) Coins in Korea. Korea has its own long history of money. In the Goryeo Dynasty, the government tried to introduce metal coins, but people often preferred to trade with cloth or grain. Later, during the Joseon Dynasty, a coin called Sangpyeong Tongbo became widely used from the seventeenth century.
+
+(11) It had a square hole in the middle, a common design in East Asia, so coins could be strung together on a cord. People sometimes carried long strings of coins over their shoulders. Today, you can see these old coins in museums.
+
+(12) Paper Money. Carrying large amounts of heavy coins was difficult and dangerous. In China, merchants began using paper certificates that represented deposits of coins. During the Song Dynasty, around the eleventh century, the government began issuing official paper money, one of the earliest in the world.
+
+(13) When the Italian traveler Marco Polo visited China later, he was amazed that people used paper as money. Paper money did not become common in Europe until centuries later, when banks began issuing notes.
+
+(14) Why Is Paper Valuable? For a long time, many countries' paper money could be exchanged for a fixed amount of gold or silver. Instead, they use fiat money, whose value comes from the government's declaration that it is legal money and from people's trust in it. If people lose trust in a currency, its value can fall sharply.
+
+(15) That's why central banks work hard to keep currencies stable.
+
+(16) Money Around the World. Korea uses the won, Japan uses the yen, China uses the yuan, the United States uses the dollar and the United Kingdom uses the pound. Many countries in Europe share a single currency, the euro. When you travel to another country, you usually need to exchange your money for the local currency.
+
+(17) The exchange rate tells you how much of one currency you can get for another. Exchange rates change constantly, depending on economic conditions and the demand for each currency.
+
+(18) The Faces on Money. Banknotes and coins often show people, places and symbols that are important to a country. Korean banknotes feature famous historical figures: the scholar Yi Hwang on the one-thousand-won note, the scholar Yi I on the five-thousand-won note, King Sejong on the ten-thousand-won note and the artist Shin Saimdang on the fifty-thousand-won note.
+
+(19) Banknotes also contain security features, such as holograms, watermarks and special inks, to make them very difficult to counterfeit.
+
+(20) Banks and Plastic. Banks keep people's money safe, lend money to people and businesses and help money move from one person to another. In the twentieth century, new ways of paying appeared. Credit cards allowed people to buy things and pay later, while debit cards took money directly from a bank account.
+
+(21) These cards made shopping easier, but they also required people to manage money carefully. Spending money with a credit card is really borrowing money, and if it isn't paid back on time, the borrower may have to pay extra money called interest.
+
+(22) Digital Money. Today, more and more payments are made digitally. Many people pay by tapping their phones or using apps, and some people rarely carry cash at all. Korea is one of the countries where card and mobile payments are especially common.
+
+(23) In some countries, mobile payment systems have helped people who don't have bank accounts to save and send money. There are also cryptocurrencies, digital currencies that use special computer technology, though their values can rise and fall dramatically, and many experts warn that they can be risky.
+
+(24) Using Money Wisely. Throughout history, money has changed form many times, from shells to coins to paper to digital numbers. But its basic purpose remains the same: to make trading easier and to store value for the future. Learning about money is an important life skill.
+
+(25) It's wise to know the difference between needs and wants, to save part of any money you receive and to think carefully before spending. Whatever form money takes in the future, understanding how it works will help you make good choices.
+
+[낱말]
+- economist: 경제학자
+- medium: 수단, 매개
+- barter: 물물교환
+- coincidence: 일치
+- commodity: 상품
+- widespread: 널리 퍼진
+- durable: 내구성 있는
+- standard: 표준의
+- independently: 독자적으로
+- certificate: 증서
+- deposit: 예금, 맡긴 것
+- issue: 발행하다
+- declaration: 선언
+- currency: 통화
+- exchange rate: 환율
+- counterfeit: 위조하다
+- interest: 이자
+- cryptocurrency: 암호화폐
+
+[퀴즈]
+1. (내용 이해) What is a problem with barter?
+   ① It is too fast. / ② Both people must have what the other wants, and it's hard to divide goods. / ③ Everyone uses coins. / ④ It requires a bank.  → 정답 Both people must have what the other wants, and it's hard to divide goods.
+2. (내용 이해) Why were cowrie shells useful as money?
+   ① They were huge. / ② They were durable, hard to fake and easy to count. / ③ They tasted good. / ④ They were made of gold.  → 정답 They were durable, hard to fake and easy to count.
+3. (내용 이해) Where were some of the earliest coins made, according to historians?
+   ① in Korea / ② in the kingdom of Lydia, in what is now Turkey / ③ in Germany / ④ in the United States  → 정답 in the kingdom of Lydia, in what is now Turkey
+4. (내용 이해) What gives fiat money its value?
+   ① the gold inside it / ② the government's declaration and people's trust / ③ the paper's quality / ④ its age  → 정답 the government's declaration and people's trust
+5. (내용 이해) Whose portrait is on Korea's fifty-thousand-won note?
+   ① King Sejong / ② Yi Hwang / ③ Shin Saimdang / ④ Yi I  → 정답 Shin Saimdang
+6. (어휘) 'currency'의 뜻은?
+   ① 은행 / ② 통화 / ③ 이자 / ④ 예금  → 정답 통화
+7. (어휘) 'counterfeit'의 뜻은?
+   ① 위조하다 / ② 저축하다 / ③ 교환하다 / ④ 발행하다  → 정답 위조하다
+8. (어휘) 'durable'의 뜻은?
+   ① 가벼운 / ② 비싼 / ③ 내구성 있는 / ④ 반짝이는  → 정답 내구성 있는
+9. (어휘) 'barter'의 뜻은?
+   ① 은행 / ② 동전 / ③ 카드 / ④ 물물교환  → 정답 물물교환
+
+[생각해 보기]
+- 돈의 형태가 시대에 따라 어떻게 바뀌었는지 연표로 정리해 보세요.
+- 내가 용돈을 현명하게 쓰기 위한 규칙을 세 가지 만들어 보세요.
+
+[독후 활동 예시 답]
+- money and its history
+- People first used barter and then commodity money like cowrie shells.
+- Coins appeared around the seventh century BCE, and China issued early paper money.
+- Today, most money is fiat money, and digital payments are growing.
+- how money changed from shells to smartphones
+- money works because people agree to trust it
+- Korean banknotes feature historical figures and security features
+- credit cards are a form of borrowing that can involve interest
+- how central banks decide how much money to print

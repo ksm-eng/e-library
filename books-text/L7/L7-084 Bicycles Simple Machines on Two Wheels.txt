@@ -1,0 +1,109 @@
+Bicycles: Simple Machines on Two Wheels  (L7-084)
+============================================================
+Level 7 ·  · nonfiction · Machines & Tools · 1057 words · 23 pages
+학습 초점: 설명문(기술) : 원리 설명
+
+[줄거리]
+자전거가 바퀴, 지렛대, 기어, 체인 같은 단순 기계의 조합으로 움직이는 원리를 설명해요. 넘어지지 않고 균형을 잡는 과학, 자전거의 발명 역사, 기어 변속의 원리, 브레이크, 친환경 교통수단으로서의 가치와 안전하게 타는 방법을 소개하는 글이에요.
+
+[본문]
+(1) An Amazing Machine. The bicycle may be one of the most efficient machines ever invented. With a bicycle, a person can travel several times faster than walking while using about the same amount of energy, or even less. Some experts say that a person on a bicycle is one of the most energy-efficient ways for any animal or machine to travel.
+
+(2) Around the world, there are believed to be more than a billion bicycles, and they are used for everything from commuting and delivering goods to racing and having fun. Yet bicycles are built from a handful of simple machines working together.
+
+(3) Before the Pedal. The bicycle's history is shorter than you might think. In 1817, a German inventor named Karl Drais created a two-wheeled machine called a "running machine." It had no pedals.
+
+(4) Riders sat on it and pushed themselves along with their feet, like a balance bike that young children use today. In the 1860s, inventors in France attached pedals directly to the front wheel. These early bicycles were nicknamed "boneshakers," because their wooden or iron wheels and rough roads made the ride very bumpy and uncomfortable.
+
+(5) The High Wheeler. Because the pedals were attached directly to the front wheel, each turn of the pedals turned the wheel only once. To go faster, inventors made the front wheel bigger and bigger, because a larger wheel travels farther with each turn. This led to the "penny-farthing" or high wheeler of the 1870s and 1880s, which had a huge front wheel and a tiny back wheel.
+
+(6) Riders sat high above the ground. These bicycles were fast but dangerous; if the front wheel hit a bump, the rider could be thrown over the handlebars headfirst.
+
+(7) The Safety Bicycle. In the 1880s, a new design appeared that looks much like today's bicycles. Called the "safety bicycle," it had two wheels of equal size and a chain that connected the pedals to the rear wheel. Soon, air-filled rubber tires were added, making the ride much more comfortable.
+
+(8) The safety bicycle was easier and safer to ride, and it quickly became popular. Bicycles gave many people, including women, a new sense of freedom to travel on their own. Some historians say the bicycle played a role in changing women's clothing and independence in that era.
+
+(9) Wheels and Axles. The wheel and axle is one of the most important. An axle is a rod at the center of a wheel. When the wheel turns, the axle turns with it, or the wheel spins around the axle.
+
+(10) Wheels reduce friction, the force that resists movement when surfaces rub together. Dragging a heavy box across the floor is hard, but rolling it on wheels is much easier. Bicycle wheels also use ball bearings, small metal balls around the axle that allow the wheels to spin smoothly with very little friction.
+
+(11) Levers. When you push down on a pedal, you're using a lever. The pedal crank, the arm that connects the pedal to the center of the bicycle, acts as a lever that turns the front gear. The longer the crank, the more turning force your push creates, though cranks can't be too long or they would hit the ground.
+
+(12) Because they are wide, a small push on one end of the handlebars can easily turn the front wheel. Even the brake levers on the handlebars use leverage to multiply the force of your fingers.
+
+(13) Gears and Chains. The chain connects a toothed wheel near the pedals, called the chainring, to a smaller toothed wheel on the rear wheel, called a sprocket or cog. Suppose the front chainring has forty-eight teeth and the rear cog has sixteen. Each time you turn the pedals once, the chain moves forty-eight teeth, which turns the rear cog three times.
+
+(14) So the rear wheel turns three times for every one turn of the pedals. This is how bicycles solved the problem of the high wheeler: instead of a giant wheel, gears multiply the wheel's turns.
+
+(15) Shifting Gears. When you're riding up a steep hill, you can shift to a "low" gear, with a small chainring in front or a large cog in back. In a low gear, pedaling is easier, but you have to pedal many times to travel a short distance. A device called a derailleur moves the chain from one gear to another.
+
+(16) Staying Balanced. One of the great mysteries of bicycles is why they don't fall over. When a bicycle is standing still, it tips over easily. But when it's moving, it stays upright.
+
+(17) Scientists have studied this question for more than a century and found that it's more complex than it seems. A big part of the answer is that riders constantly make tiny steering corrections. When a bicycle starts to lean to one side, the rider steers slightly in that direction, which brings the wheels back under the rider.
+
+(18) The design of the front fork and the spinning wheels also helps a moving bike steer itself back upright.
+
+(19) Stopping Safely. Most bicycles use brakes that create friction. Rim brakes squeeze pads against the rims of the wheels. Coaster brakes, found on some children's and city bikes, work when you pedal backward.
+
+(20) Good for People and the Planet. Bicycles are a great form of transportation. They don't burn fuel or produce exhaust while riding, so they help reduce air pollution and greenhouse gases. Riding a bicycle is excellent exercise for your heart, lungs and leg muscles.
+
+(21) Bicycles also take up much less space than cars on roads and in parking areas. Many cities around the world, such as Amsterdam and Copenhagen, are famous for their bike lanes, and more cities, including Seoul, have built bike paths and public bike-sharing systems. Electric bicycles, which add a small motor, are also becoming popular for longer trips and hills.
+
+(22) Ride Smart. To enjoy bicycles safely, always wear a properly fitted helmet. Use lights and wear bright or reflective clothing when riding at dusk or at night. Follow traffic rules: ride in the same direction as traffic where you're supposed to, use bike lanes when available and watch out for pedestrians.
+
+(23) Never wear headphones that block traffic sounds. With a little care, a bicycle can take you on countless adventures, powered by nothing but your own legs and a few clever simple machines.
+
+[낱말]
+- efficient: 효율적인
+- commute: 통근하다, 통학하다
+- nickname: 별명을 붙이다
+- handlebar: 핸들
+- rear: 뒤쪽의
+- independence: 독립
+- axle: 바퀴 축
+- friction: 마찰
+- bearing: 베어링
+- lever: 지렛대
+- crank: 크랭크
+- leverage: 지렛대 작용
+- sprocket: 톱니바퀴
+- steep: 가파른
+- derailleur: 변속기
+- upright: 똑바로 선
+- exhaust: 배기가스
+- pedestrian: 보행자
+
+[퀴즈]
+1. (내용 이해) What was special about Karl Drais's "running machine"?
+   ① It had a motor. / ② It had no pedals; riders pushed with their feet. / ③ It had three wheels. / ④ It was made of rubber.  → 정답 It had no pedals; riders pushed with their feet.
+2. (내용 이해) Why did high wheelers have huge front wheels?
+   ① to look fancy / ② A larger wheel travels farther with each turn of the pedals. / ③ to carry more people / ④ to make them safer  → 정답 A larger wheel travels farther with each turn of the pedals.
+3. (내용 이해) If the chainring has 48 teeth and the rear cog has 16, how many times does the rear wheel turn per pedal turn?
+   ① once / ② twice / ③ three times / ④ sixteen times  → 정답 three times
+4. (내용 이해) Which gear makes it easier to ride up a steep hill?
+   ① a high gear / ② a low gear / ③ no gear / ④ the biggest front chainring  → 정답 a low gear
+5. (내용 이해) What helps a moving bicycle stay upright?
+   ① It has heavy wheels only. / ② The rider makes tiny steering corrections, helped by the bike's design. / ③ The handlebars are wide. / ④ Air in the tires.  → 정답 The rider makes tiny steering corrections, helped by the bike's design.
+6. (어휘) 'friction'의 뜻은?
+   ① 속도 / ② 마찰 / ③ 균형 / ④ 무게  → 정답 마찰
+7. (어휘) 'steep'의 뜻은?
+   ① 평평한 / ② 넓은 / ③ 가파른 / ④ 미끄러운  → 정답 가파른
+8. (어휘) 'pedestrian'의 뜻은?
+   ① 보행자 / ② 운전자 / ③ 선수 / ④ 정비사  → 정답 보행자
+9. (어휘) 'efficient'의 뜻은?
+   ① 위험한 / ② 무거운 / ③ 오래된 / ④ 효율적인  → 정답 효율적인
+
+[생각해 보기]
+- 자전거에 쓰인 단순 기계(바퀴와 축, 지렛대, 기어)를 그림에 표시하고 설명해 보세요.
+- 우리 동네에서 자전거를 더 안전하게 탈 수 있게 하는 아이디어를 써 보세요.
+
+[독후 활동 예시 답]
+- bicycles
+- Bicycles developed from Drais's running machine to the high wheeler and then the safety bicycle.
+- They use simple machines such as wheels and axles, levers and gears with a chain.
+- Riders stay balanced by making tiny steering corrections while moving.
+- how bicycles work and why they are useful
+- low gears make climbing hills easier
+- ball bearings reduce friction in the wheels
+- bicycles reduce pollution and are good exercise
+- how electric bicycles help riders on long trips

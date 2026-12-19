@@ -1,0 +1,113 @@
+Satellites: Machines That Circle the Earth  (L7-060)
+============================================================
+Level 7 ·  · nonfiction · Machines & Tools · 1054 words · 25 pages
+학습 초점: 설명문(과학·기술) : 원리와 활용
+
+[줄거리]
+인공위성이 떨어지지 않고 지구를 도는 원리, 스푸트니크 1호로 시작된 위성의 역사, 정지 궤도와 저궤도 위성의 차이, GPS·기상·통신 위성의 역할, 한국의 우리별 1호와 누리호, 우주 쓰레기 문제를 설명하는 글이에요.
+
+[본문]
+(1) Machines Above Us. Right now, thousands of machines are circling high above your head. You can't usually see them, but they affect your life every day. They help you find directions on a map app, let you watch live TV from other countries, help weather forecasters predict storms and allow scientists to study Earth and space.
+
+(2) These machines are artificial satellites. A satellite is any object that orbits a larger object. The Moon is Earth's natural satellite. Artificial satellites are machines that people have built and launched into orbit.
+
+(3) Why Don't They Fall? If you throw a ball, it falls back to the ground because of gravity. So why don't satellites fall? In fact, they are falling, all the time.
+
+(4) Imagine throwing a ball faster and faster. Each time, it lands farther away. If you could throw it fast enough, the ground would curve away beneath it as quickly as it fell, and it would keep falling around Earth without ever hitting the ground. That's what an orbit is.
+
+(5) A satellite in low orbit must travel at about twenty-eight thousand kilometers per hour to stay in orbit.
+
+(6) Getting There. To reach orbit, satellites are carried by rockets. A rocket works by burning fuel to produce hot gases that rush out of its engines at high speed. According to Newton's third law of motion, for every action there is an equal and opposite reaction.
+
+(7) As the gases are pushed down, the rocket is pushed up. Most rockets have several stages. When a stage runs out of fuel, it drops away, making the rocket lighter. Finally, when the rocket reaches the right height and speed, it releases the satellite into orbit.
+
+(8) The First Satellite. On October 4, 1957, the Soviet Union launched Sputnik 1, the world's first artificial satellite. It was a shiny metal ball about fifty-eight centimeters across, with four long antennas. It sent out simple radio beeps that could be picked up by radio operators around the world.
+
+(9) Sputnik shocked many people, especially in the United States, and started the "space race" between the two countries. In 1958, the United States launched its first satellite, Explorer 1, which discovered belts of radiation surrounding Earth.
+
+(10) Different Orbits. Satellites travel in different orbits depending on their jobs. Low Earth orbit is relatively close to Earth, often a few hundred to around two thousand kilometers up. Satellites there circle Earth quickly, about once every ninety minutes to two hours.
+
+(11) The International Space Station orbits at about four hundred kilometers. Much higher, at about thirty-six thousand kilometers above the equator, is geostationary orbit. A satellite there takes exactly one day to circle Earth, so it seems to stay in the same spot in the sky. This is ideal for TV and weather satellites.
+
+(12) Weather Satellites. Weather satellites watch clouds, storms and temperatures from above. Geostationary weather satellites can take pictures of the same area many times an hour, allowing forecasters to watch typhoons form and move. Other weather satellites in lower orbits pass over the poles, scanning the entire planet as it rotates beneath them.
+
+(13) Korea operates its own geostationary weather satellites, including the Cheollian series, which help monitor weather around the Korean Peninsula and Asia. Satellite data has made weather forecasts far more accurate than they were in the past.
+
+(14) Finding Your Way. The Global Positioning System, or GPS, is a system of satellites operated by the United States. Each one constantly sends out signals that include the exact time and the satellite's position. A GPS receiver, like the one in your phone, picks up signals from several satellites at once.
+
+(15) By measuring how long each signal took to arrive, it can calculate its distance from each satellite and work out its location on Earth. Other countries and regions have similar systems, such as Europe's Galileo.
+
+(16) Talking Across the World. Communication satellites relay signals from one place on Earth to another. They make it possible to make international phone calls, broadcast TV around the world and connect remote areas to the internet. Signals are sent up to the satellite from a ground station, and the satellite sends them back down to another place, sometimes on the other side of the world.
+
+(17) In recent years, some companies have launched thousands of small satellites into low Earth orbit to provide internet service, even to ships at sea and villages far from cities.
+
+(18) Watching Earth and Space. Some satellites observe Earth itself. They track changes in forests, ice sheets, oceans and cities. Scientists use their data to study climate change, measure crop health and respond to disasters like floods and wildfires.
+
+(19) Other satellites are telescopes that look out into space. The Hubble Space Telescope, launched in 1990, has taken stunning images of distant galaxies. The James Webb Space Telescope, launched in 2021, observes the universe in infrared light and orbits the Sun about one and a half million kilometers from Earth.
+
+(20) Korea in Space. Korea's first satellite, KITSAT-1, also known as Uribyeol-1, was launched in 1992 with help from a British university. Since then, Korea has developed many satellites for communication, weather and Earth observation. For a long time, Korea used other countries' rockets to launch its satellites.
+
+(21) Then, in June 2022, Korea's own rocket, Nuri, successfully placed satellites into orbit. In the same year, Korea's lunar orbiter, Danuri, was launched toward the Moon.
+
+(22) Space Junk. As more satellites are launched, space around Earth is becoming crowded. Old satellites that no longer work, used rocket stages and tiny pieces from collisions all stay in orbit, sometimes for many years. This is called space debris, or space junk.
+
+(23) Because objects in orbit move so fast, even a small piece of debris can damage a working satellite or a spacecraft. Engineers are now designing satellites that can safely leave orbit at the end of their lives and testing ways to clean up existing debris.
+
+(24) Looking Up. On a clear night, shortly after sunset or before sunrise, look for a small point of light moving steadily across the sky without blinking. That might be a satellite reflecting sunlight. The International Space Station is especially bright and can be seen from many places, including Korea.
+
+(25) Websites and apps can tell you when it will pass overhead. The next time you use a map app or check the weather forecast, remember the remarkable machines silently circling high above, connecting our world.
+
+[낱말]
+- artificial: 인공의
+- orbit: 궤도를 돌다
+- launch: 발사하다
+- gravity: 중력
+- curve: 휘다
+- stage: 단(로켓의 단계)
+- release: 내보내다
+- antenna: 안테나
+- radiation: 방사선
+- geostationary: 정지 궤도의
+- ideal: 이상적인
+- forecaster: 예보관
+- receiver: 수신기
+- relay: 중계하다
+- remote: 외딴
+- infrared: 적외선의
+- lunar: 달의
+- debris: 잔해
+
+[퀴즈]
+1. (내용 이해) Why don't satellites fall to Earth?
+   ① There is no gravity in space. / ② They move so fast sideways that they keep falling around Earth. / ③ They are held by strings. / ④ They float on air.  → 정답 They move so fast sideways that they keep falling around Earth.
+2. (내용 이해) Why do rockets have several stages?
+   ① to look bigger / ② Dropping empty stages makes the rocket lighter. / ③ to carry more people / ④ to make noise  → 정답 Dropping empty stages makes the rocket lighter.
+3. (내용 이해) What is special about geostationary orbit?
+   ① Satellites there move very fast. / ② A satellite there seems to stay in the same spot above Earth. / ③ It is closest to Earth. / ④ It is around the Moon.  → 정답 A satellite there seems to stay in the same spot above Earth.
+4. (내용 이해) How does GPS find your location?
+   ① by taking photos / ② by measuring how long signals from several satellites take to arrive / ③ by asking cell towers only / ④ by guessing  → 정답 by measuring how long signals from several satellites take to arrive
+5. (내용 이해) What did Korea achieve in June 2022?
+   ① It launched Sputnik. / ② Its own rocket, Nuri, successfully placed satellites into orbit. / ③ It built the Hubble telescope. / ④ It landed on Mars.  → 정답 Its own rocket, Nuri, successfully placed satellites into orbit.
+6. (어휘) 'artificial'의 뜻은?
+   ① 자연의 / ② 인공의 / ③ 거대한 / ④ 오래된  → 정답 인공의
+7. (어휘) 'debris'의 뜻은?
+   ① 연료 / ② 신호 / ③ 잔해 / ④ 궤도  → 정답 잔해
+8. (어휘) 'launch'의 뜻은?
+   ① 발사하다 / ② 착륙하다 / ③ 수리하다 / ④ 관찰하다  → 정답 발사하다
+9. (어휘) 'remote'의 뜻은?
+   ① 가까운 / ② 붐비는 / ③ 현대의 / ④ 외딴  → 정답 외딴
+
+[생각해 보기]
+- 인공위성의 종류와 하는 일을 표로 정리해 보세요.
+- 우주 쓰레기 문제를 해결할 수 있는 아이디어를 생각해 써 보세요.
+
+[독후 활동 예시 답]
+- satellites
+- Satellites stay in orbit because they move fast enough to keep falling around Earth.
+- Different orbits suit different jobs, like geostationary weather satellites and low-orbit space stations.
+- Satellites help with GPS, weather forecasts, communication and studying Earth and space.
+- how satellites work and why they are important
+- Sputnik 1 was the first artificial satellite in 1957
+- Korea's rocket Nuri successfully launched satellites in 2022
+- space debris is becoming a serious problem
+- how engineers plan to clean up space junk

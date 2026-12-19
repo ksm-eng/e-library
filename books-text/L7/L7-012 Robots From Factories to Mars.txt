@@ -1,0 +1,111 @@
+Robots: From Factories to Mars  (L7-012)
+============================================================
+Level 7 ·  · nonfiction · Machines & Tools · 1048 words · 24 pages
+학습 초점: 설명문(기술) : 원리와 사회적 영향
+
+[줄거리]
+'로봇'이라는 말의 유래부터 공장의 산업용 로봇, 수술 로봇, 청소 로봇, 화성 탐사 로버, 휴머노이드까지 로봇의 종류와 작동 원리(센서-제어-구동)를 설명하고, 로봇과 인공 지능이 가져올 변화와 고민할 점을 알려 주는 설명문이에요.
+
+[본문]
+(1) Where the Word Came From. The word "robot" is about one hundred years old. It first appeared in a 1920 play called R.U.R. by the Czech writer Karel Čapek. In the play, factories produce artificial workers called robots, a word based on the Czech word "robota," which means forced labor or hard work.
+
+(2) Today, the word describes a huge variety of machines. Some robots look like humans, but most don't. A robot can be an arm in a car factory, a vacuum cleaner that moves around your living room or a six-wheeled vehicle exploring another planet.
+
+(3) What Makes a Robot? Engineers often describe a robot as a machine that can sense its environment, make decisions and take action. These three abilities are sometimes summarized as "sense, think, act." Sensors, like cameras, microphones, touch sensors and distance sensors, gather information.
+
+(4) A computer, often called the controller, processes this information and decides what to do based on its programming. Actuators, such as motors, then move the robot's parts. A toaster that turns off when the bread is done isn't usually called a robot, but a machine that can respond to many situations flexibly often is.
+
+(5) Robots in Factories. The first industrial robot, called Unimate, began working in a General Motors car factory in the United States in 1961. It lifted and stacked hot pieces of metal, a dangerous job for humans. Today, millions of industrial robots work in factories around the world.
+
+(6) They weld, paint, assemble and package products with incredible speed and precision. They don't get tired or bored, and they can work in conditions that would be dangerous for people. South Korea has one of the highest numbers of industrial robots per worker of any country in the world, especially in its car and electronics industries.
+
+(7) Robots That Help Doctors. Robots have also entered hospitals. In some surgeries, a surgeon sits at a console and controls robotic arms that hold tiny instruments and a camera. The robot doesn't operate on its own.
+
+(8) Instead, it translates the surgeon's hand movements into very small, precise motions and can filter out tiny shakes in the surgeon's hands. This allows some operations to be done through small cuts instead of large ones, which can help patients recover faster. Other robots in hospitals deliver medicine, disinfect rooms or help patients with physical therapy.
+
+(9) Robots at Home. Many people already have robots in their homes, even if they don't think of them that way. Robot vacuum cleaners use sensors to detect walls, furniture and stairs, and some create maps of a room to clean efficiently. Robotic lawn mowers cut grass by themselves.
+
+(10) Some homes have smart speakers that respond to voice commands, although these are not usually considered robots because they can't move. Engineers are working on robots that can help elderly people, for example by reminding them to take medicine or helping them get up if they fall.
+
+(11) Exploring Where Humans Can't. Underwater robots explore the deep ocean, where the pressure would crush a person. Robots inspect damaged nuclear power plants and search collapsed buildings after earthquakes. Bomb-disposal robots help keep police and soldiers safe.
+
+(12) In space, robotic arms on the International Space Station help astronauts move equipment. Robots can go where people can't and send back information that helps us understand our world and beyond.
+
+(13) Rovers on Mars. Because Mars is so far away, radio signals can take several minutes to travel between Earth and Mars, depending on where the two planets are. This means engineers can't drive a rover in real time with a joystick. Instead, they send instructions, and the rover must carry them out partly on its own, using cameras and software to avoid obstacles.
+
+(14) NASA's Perseverance rover, which landed in 2021, has been collecting rock samples and searching for signs of ancient life. It even carried a small helicopter called Ingenuity, the first aircraft to make a powered, controlled flight on another planet.
+
+(15) Humanoid Robots. Humanoid robots are designed to look and move somewhat like humans, with a head, a body, two arms and sometimes two legs. Walking on two legs is surprisingly difficult for robots, because they must constantly balance, just as humans do without thinking. Engineers have spent decades working on this problem.
+
+(16) Some humanoid robots can now walk, run, climb stairs and even jump. One reason for building humanoid robots is that our world is designed for human bodies. A robot shaped like a person might be able to use the same tools, doors and stairs that we do.
+
+(17) Robots and Artificial Intelligence. AI allows computers to learn from data and improve their performance over time, rather than following only fixed instructions. For example, an AI system might learn to recognize objects by studying thousands of images. Robots with AI can adapt to new situations, like a warehouse robot learning to pick up objects of different shapes.
+
+(18) But AI also has limits. It can make mistakes, especially in situations it hasn't encountered before, and it doesn't understand the world the way people do.
+
+(19) Jobs and Robots. As robots and AI become more capable, people have asked an important question: will robots take away human jobs? Robots have certainly replaced some jobs, especially repetitive tasks in factories. Many experts believe that in the future, robots will often work alongside humans rather than replace them completely, handling dangerous or repetitive work while people focus on tasks that need creativity, judgment and empathy.
+
+(20) How societies prepare workers for these changes is an important challenge.
+
+(21) Big Questions. Robots also raise questions about safety, privacy and responsibility. If a self-driving car is involved in an accident, who is responsible: the owner, the company or the programmer? How should robots be used by militaries?
+
+(22) Scientists, engineers, lawmakers and citizens around the world are discussing these questions.
+
+(23) Your Future with Robots. You will probably live and work alongside more robots than any generation before you. Maybe you'll ride in a self-driving bus, visit a doctor who uses robotic tools or work with robots in your job. Many schools now teach coding and robotics, and students around the world compete in robot-building competitions.
+
+(24) Learning how robots work, and thinking carefully about how they should be used, will help you shape a future where robots make life better for everyone.
+
+[낱말]
+- artificial: 인공의
+- variety: 다양함
+- environment: 환경
+- sensor: 감지기
+- controller: 제어 장치
+- actuator: 구동 장치
+- flexibly: 유연하게
+- industrial: 산업의
+- weld: 용접하다
+- precision: 정밀함
+- surgeon: 외과 의사
+- disinfect: 소독하다
+- inspect: 점검하다
+- obstacle: 장애물
+- humanoid: 인간형 로봇
+- encounter: 마주치다
+- repetitive: 반복적인
+- empathy: 공감
+
+[퀴즈]
+1. (내용 이해) Where did the word "robot" come from?
+   ① an American movie / ② a 1920 Czech play, from a word meaning forced labor / ③ a Japanese factory / ④ a NASA mission  → 정답 a 1920 Czech play, from a word meaning forced labor
+2. (내용 이해) What do "sense, think, act" describe?
+   ① three types of robots / ② the three abilities that make a machine a robot / ③ three robot companies / ④ the steps of building a robot  → 정답 the three abilities that make a machine a robot
+3. (내용 이해) Why can't engineers drive a Mars rover in real time?
+   ① Mars has no roads. / ② Radio signals take several minutes to travel between Earth and Mars. / ③ The rover has no wheels. / ④ It's too dark on Mars.  → 정답 Radio signals take several minutes to travel between Earth and Mars.
+4. (내용 이해) Why is walking on two legs difficult for robots?
+   ① Legs are too heavy. / ② They must constantly balance, which humans do without thinking. / ③ Robots don't have motors. / ④ Floors are slippery.  → 정답 They must constantly balance, which humans do without thinking.
+5. (내용 이해) What do many experts believe about robots and jobs in the future?
+   ① Robots will do every job. / ② Robots will often work alongside humans rather than replace them completely. / ③ Robots will disappear. / ④ Humans will stop working.  → 정답 Robots will often work alongside humans rather than replace them completely.
+6. (어휘) 'precision'의 뜻은?
+   ① 속도 / ② 정밀함 / ③ 위험 / ④ 크기  → 정답 정밀함
+7. (어휘) 'obstacle'의 뜻은?
+   ① 목표 / ② 도구 / ③ 장애물 / ④ 바퀴  → 정답 장애물
+8. (어휘) 'repetitive'의 뜻은?
+   ① 반복적인 / ② 창의적인 / ③ 위험한 / ④ 재미있는  → 정답 반복적인
+9. (어휘) 'empathy'의 뜻은?
+   ① 지능 / ② 힘 / ③ 기억 / ④ 공감  → 정답 공감
+
+[생각해 보기]
+- 로봇이 쓰이는 곳과 하는 일을 분야별로 정리해 보세요.
+- 내가 로봇을 설계한다면 어떤 문제를 해결하는 로봇을 만들고 싶은지 써 보세요.
+
+[독후 활동 예시 답]
+- robots
+- A robot senses its environment, makes decisions and takes action.
+- Robots work in factories, hospitals, homes and on Mars.
+- Robots with AI can adapt but also make mistakes.
+- how robots work and how they are changing our world
+- the word robot comes from a Czech word meaning forced labor
+- the Perseverance rover carried the first helicopter to fly on another planet
+- robots raise questions about jobs, safety and responsibility
+- how engineers teach robots to walk on two legs
