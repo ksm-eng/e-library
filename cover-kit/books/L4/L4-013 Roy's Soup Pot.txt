@@ -1,0 +1,63 @@
+Roy's Soup Pot (L4-013) 그림 요청문 · 표지 1장 + 내지 18장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-013.png
+Story: "Roy's Soup Pot". Main characters: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Show this moment from the beginning of the story: Roy was bored on a cold day. Match these details from the first page: "It was a cold, gray Saturday, and Roy was bored." Do not show the ending. Book cover image in this style: warm, rich oil-pastel style illustration that makes the food look delicious. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-013-p01.png   (쪽 글: It was a cold, gray Saturday, and Roy was bored.)
+Picture-book page illustration for "Roy's Soup Pot", page 1. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: "It was a cold, gray Saturday, and Roy was bored." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-013-p02.png   (쪽 글: "Let's make soup," said Grandma. "It is the perfect day for it.")
+Picture-book page illustration for "Roy's Soup Pot", page 2. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: ""Let's make soup," said Grandma. "It is the perfect day for it."" Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-013-p03.png   (쪽 글: First, they walked to the market with a big basket.)
+Picture-book page illustration for "Roy's Soup Pot", page 3. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: "First, they walked to the market with a big basket." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-013-p04.png   (쪽 글: Roy picked out carrots, potatoes, onions and a bunch of celery.)
+Picture-book page illustration for "Roy's Soup Pot", page 4. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: "Roy picked out carrots, potatoes, onions and a bunch of celery." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-013-p05.png   (쪽 글: Grandma chose some fresh herbs and a loaf of crusty bread.)
+Picture-book page illustration for "Roy's Soup Pot", page 5. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: "Grandma chose some fresh herbs and a loaf of crusty bread." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-013-p06.png   (쪽 글: Back home, Grandma showed Roy how to wash the vegetables.)
+Picture-book page illustration for "Roy's Soup Pot", page 6. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: "Back home, Grandma showed Roy how to wash the vegetables." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-013-p07.png   (쪽 글: Then she cut the hard ones, and Roy cut the soft celery with a kid's knife.)
+Picture-book page illustration for "Roy's Soup Pot", page 7. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: "Then she cut the hard ones, and Roy cut the soft celery with a kid's knife." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-013-p08.png   (쪽 글: Grandma poured some oil into her big old soup pot.)
+Picture-book page illustration for "Roy's Soup Pot", page 8. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: "Grandma poured some oil into her big old soup pot." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-013-p09.png   (쪽 글: The onions sizzled and turned soft and gold.)
+Picture-book page illustration for "Roy's Soup Pot", page 9. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: "The onions sizzled and turned soft and gold." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-013-p10.png   (쪽 글: They added the carrots, potatoes, celery, water and herbs.)
+Picture-book page illustration for "Roy's Soup Pot", page 10. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: "They added the carrots, potatoes, celery, water and herbs." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-013-p11.png   (쪽 글: "Now we wait," said Grandma, turning down the heat.)
+Picture-book page illustration for "Roy's Soup Pot", page 11. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: ""Now we wait," said Grandma, turning down the heat." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-013-p12.png   (쪽 글: "How long?" asked Roy. "One whole hour," said Grandma.)
+Picture-book page illustration for "Roy's Soup Pot", page 12. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: ""How long?" asked Roy. "One whole hour," said Grandma." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-013-p13.png   (쪽 글: While the soup bubbled, they played cards and told jokes.)
+Picture-book page illustration for "Roy's Soup Pot", page 13. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: "While the soup bubbled, they played cards and told jokes." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-013-p14.png   (쪽 글: Soon the house was filled with a warm, yummy smell.)
+Picture-book page illustration for "Roy's Soup Pot", page 14. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: "Soon the house was filled with a warm, yummy smell." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-013-p15.png   (쪽 글: At last, Grandma ladled the soup into bowls.)
+Picture-book page illustration for "Roy's Soup Pot", page 15. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: "At last, Grandma ladled the soup into bowls." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-013-p16.png   (쪽 글: Roy took a sip. It was the best soup he had ever tasted!)
+Picture-book page illustration for "Roy's Soup Pot", page 16. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: "Roy took a sip. It was the best soup he had ever tasted!" Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-013-p17.png   (쪽 글: "Good soup takes time," Grandma said with a wink.)
+Picture-book page illustration for "Roy's Soup Pot", page 17. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: ""Good soup takes time," Grandma said with a wink." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-013-p18.png   (쪽 글: They filled a jar with the extra soup and took it to Mr. Lopez next door, who had a cold.)
+Picture-book page illustration for "Roy's Soup Pot", page 18. Characters in this book: Roy, Grandma, Mr. Lopez. Setting: at the market, at home and next door. Illustrate exactly what this page says: "They filled a jar with the extra soup and took it to Mr. Lopez next door, who had a cold." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

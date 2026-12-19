@@ -1,0 +1,78 @@
+Garth Learns to Read (L4-047) 그림 요청문 · 표지 1장 + 내지 23장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-047.png
+Story: "Garth Learns to Read". Main characters: Garth, Mom, Ms. Morgan. Setting: at home and at school. Show this moment from the beginning of the story: Reading was very hard for Garth, and he thought he was not smart. Match these details from the first page: "Garth was good at many things." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-047-p01.png   (쪽 글: Garth was good at many things.)
+Picture-book page illustration for "Garth Learns to Read", page 1. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: "Garth was good at many things." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-047-p02.png   (쪽 글: He had lots of friends, too.)
+Picture-book page illustration for "Garth Learns to Read", page 2. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: "He had lots of friends, too." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-047-p03.png   (쪽 글: He could build tall towers and draw amazing birds.)
+Picture-book page illustration for "Garth Learns to Read", page 3. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: "He could build tall towers and draw amazing birds." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-047-p04.png   (쪽 글: He was the fastest runner in second grade.)
+Picture-book page illustration for "Garth Learns to Read", page 4. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: "He was the fastest runner in second grade." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-047-p05.png   (쪽 글: But reading was very hard for him.)
+Picture-book page illustration for "Garth Learns to Read", page 5. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: "But reading was very hard for him." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-047-p06.png   (쪽 글: When Garth looked at a page, the letters seemed to jump around.)
+Picture-book page illustration for "Garth Learns to Read", page 6. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: "When Garth looked at a page, the letters seemed to jump around." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-047-p07.png   (쪽 글: A b looked like a d, and was looked like saw.)
+Picture-book page illustration for "Garth Learns to Read", page 7. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: "A b looked like a d, and was looked like saw." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-047-p08.png   (쪽 글: When it was his turn to read out loud, his face turned red.)
+Picture-book page illustration for "Garth Learns to Read", page 8. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: "When it was his turn to read out loud, his face turned red." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-047-p09.png   (쪽 글: Some kids giggled, and Garth wanted to hide under his desk.)
+Picture-book page illustration for "Garth Learns to Read", page 9. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: "Some kids giggled, and Garth wanted to hide under his desk." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-047-p10.png   (쪽 글: "I'm just not smart," he told his mom one night.)
+Picture-book page illustration for "Garth Learns to Read", page 10. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: ""I'm just not smart," he told his mom one night." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-047-p11.png   (쪽 글: "That is not true," said Mom, and she hugged him tight.)
+Picture-book page illustration for "Garth Learns to Read", page 11. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: ""That is not true," said Mom, and she hugged him tight." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-047-p12.png   (쪽 글: The next week, Garth met with Ms. Morgan, the reading teacher.)
+Picture-book page illustration for "Garth Learns to Read", page 12. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: "The next week, Garth met with Ms. Morgan, the reading teacher." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-047-p13.png   (쪽 글: She played word games with him and listened carefully.)
+Picture-book page illustration for "Garth Learns to Read", page 13. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: "She played word games with him and listened carefully." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-047-p14.png   (쪽 글: "Garth, you are very smart," she said.)
+Picture-book page illustration for "Garth Learns to Read", page 14. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: ""Garth, you are very smart," she said." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-047-p15.png   (쪽 글: "Your brain just works in a different way. It is called dyslexia.")
+Picture-book page illustration for "Garth Learns to Read", page 15. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: ""Your brain just works in a different way. It is called dyslexia."" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-047-p16.png   (쪽 글: "Lots of smart people have it. We can find tricks that work for you.")
+Picture-book page illustration for "Garth Learns to Read", page 16. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: ""Lots of smart people have it. We can find tricks that work for you."" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-047-p17.png   (쪽 글: Ms. Morgan showed him how to trace each word with his finger.)
+Picture-book page illustration for "Garth Learns to Read", page 17. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: "Ms. Morgan showed him how to trace each word with his finger." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-047-p18.png   (쪽 글: She gave him a blue plastic sheet to lay on the page.)
+Picture-book page illustration for "Garth Learns to Read", page 18. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: "She gave him a blue plastic sheet to lay on the page." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-047-p19.png   (쪽 글: Somehow, the letters stayed still under the blue color!)
+Picture-book page illustration for "Garth Learns to Read", page 19. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: "Somehow, the letters stayed still under the blue color!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-047-p20.png   (쪽 글: They practiced every day, a little at a time.)
+Picture-book page illustration for "Garth Learns to Read", page 20. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: "They practiced every day, a little at a time." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-047-p21.png   (쪽 글: One rainy Friday, Garth read a whole book about birds by himself.)
+Picture-book page illustration for "Garth Learns to Read", page 21. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: "One rainy Friday, Garth read a whole book about birds by himself." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-047-p22.png   (쪽 글: When he got to the last page, he jumped up and cheered.)
+Picture-book page illustration for "Garth Learns to Read", page 22. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: "When he got to the last page, he jumped up and cheered." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-047-p23.png   (쪽 글: "I did it!" he said. Ms. Morgan gave him a high five.)
+Picture-book page illustration for "Garth Learns to Read", page 23. Characters in this book: Garth, Mom, Ms. Morgan. Setting: at home and at school. Illustrate exactly what this page says: ""I did it!" he said. Ms. Morgan gave him a high five." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

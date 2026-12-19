@@ -1,0 +1,84 @@
+Wilma Runs (L4-044) 그림 요청문 · 표지 1장 + 내지 25장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-044.png
+Nonfiction book: "Wilma Runs". Topic: Wilma Rudolph. Show an inviting scene that explains: As a child, Wilma got polio and had to wear a leg brace. Show the person respectfully as an illustration, not a photo. Book cover image in this style: painterly realistic illustration with warm historical tones. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-044-p01.png   (쪽 글: Wilma Rudolph was born in Tennessee in 1940.)
+Picture-book page illustration for "Wilma Runs", page 1. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Wilma Rudolph was born in Tennessee in 1940." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-044-p02.png   (쪽 글: She was one of twenty-two children in her big family!)
+Picture-book page illustration for "Wilma Runs", page 2. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She was one of twenty-two children in her big family!" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-044-p03.png   (쪽 글: Wilma was small and often sick when she was little.)
+Picture-book page illustration for "Wilma Runs", page 3. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Wilma was small and often sick when she was little." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-044-p04.png   (쪽 글: When she was four, she got a serious illness called polio.)
+Picture-book page illustration for "Wilma Runs", page 4. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "When she was four, she got a serious illness called polio." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-044-p05.png   (쪽 글: It made her left leg weak and twisted.)
+Picture-book page illustration for "Wilma Runs", page 5. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "It made her left leg weak and twisted." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-044-p06.png   (쪽 글: The doctors said she might never walk again.)
+Picture-book page illustration for "Wilma Runs", page 6. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "The doctors said she might never walk again." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-044-p07.png   (쪽 글: Wilma had to wear a heavy metal brace on her leg.)
+Picture-book page illustration for "Wilma Runs", page 7. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Wilma had to wear a heavy metal brace on her leg." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-044-p08.png   (쪽 글: It was hard to walk, and it hurt.)
+Picture-book page illustration for "Wilma Runs", page 8. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "It was hard to walk, and it hurt." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-044-p09.png   (쪽 글: She could not run at all.)
+Picture-book page illustration for "Wilma Runs", page 9. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She could not run at all." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-044-p10.png   (쪽 글: Other kids teased her, and she could not play games with them.)
+Picture-book page illustration for "Wilma Runs", page 10. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Other kids teased her, and she could not play games with them." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-044-p11.png   (쪽 글: But Wilma's family did not give up.)
+Picture-book page illustration for "Wilma Runs", page 11. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "But Wilma's family did not give up." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-044-p12.png   (쪽 글: Every week, her mom drove her to a hospital far away for treatment.)
+Picture-book page illustration for "Wilma Runs", page 12. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Every week, her mom drove her to a hospital far away for treatment." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-044-p13.png   (쪽 글: At home, her brothers and sisters took turns rubbing her sore leg.)
+Picture-book page illustration for "Wilma Runs", page 13. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "At home, her brothers and sisters took turns rubbing her sore leg." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-044-p14.png   (쪽 글: Wilma worked hard to make it stronger.)
+Picture-book page illustration for "Wilma Runs", page 14. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Wilma worked hard to make it stronger." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-044-p15.png   (쪽 글: When she was twelve, she took off the brace for good!)
+Picture-book page illustration for "Wilma Runs", page 15. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "When she was twelve, she took off the brace for good!" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-044-p16.png   (쪽 글: She started to play basketball, and she was very fast.)
+Picture-book page illustration for "Wilma Runs", page 16. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She started to play basketball, and she was very fast." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-044-p17.png   (쪽 글: A coach saw her run and asked her to join his track team.)
+Picture-book page illustration for "Wilma Runs", page 17. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "A coach saw her run and asked her to join his track team." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-044-p18.png   (쪽 글: Wilma trained every day, rain or shine.)
+Picture-book page illustration for "Wilma Runs", page 18. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Wilma trained every day, rain or shine." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-044-p19.png   (쪽 글: She ran up hills and ran on the track.)
+Picture-book page illustration for "Wilma Runs", page 19. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She ran up hills and ran on the track." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-044-p20.png   (쪽 글: She got faster and faster.)
+Picture-book page illustration for "Wilma Runs", page 20. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She got faster and faster." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-044-p21.png   (쪽 글: In 1960, she went to the Olympic Games in Rome.)
+Picture-book page illustration for "Wilma Runs", page 21. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "In 1960, she went to the Olympic Games in Rome." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-044-p22.png   (쪽 글: She won three gold medals in running races.)
+Picture-book page illustration for "Wilma Runs", page 22. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She won three gold medals in running races." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-044-p23.png   (쪽 글: People called her the fastest woman in the world.)
+Picture-book page illustration for "Wilma Runs", page 23. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "People called her the fastest woman in the world." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-044-p24.png   (쪽 글: After the Olympics, Wilma became a teacher and a coach.)
+Picture-book page illustration for "Wilma Runs", page 24. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "After the Olympics, Wilma became a teacher and a coach." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-044-p25.png   (쪽 글: She told kids, "Never let anyone tell you that you can't do something.")
+Picture-book page illustration for "Wilma Runs", page 25. Topic: Wilma Rudolph. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She told kids, "Never let anyone tell you that you can't do something."" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

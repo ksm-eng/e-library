@@ -1,0 +1,102 @@
+How Your Skin Heals (L4-076) 그림 요청문 · 표지 1장 + 내지 31장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-076.png
+Nonfiction book: "How Your Skin Heals". Topic: how skin heals. Show an inviting scene that explains: Skin covers your body and keeps germs out. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-076-p01.png   (쪽 글: Ouch! You fell off your bike and scraped your knee.)
+Picture-book page illustration for "How Your Skin Heals", page 1. Topic: how skin heals. Illustrate exactly what this page says: "Ouch! You fell off your bike and scraped your knee." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-076-p02.png   (쪽 글: A little blood comes out, and it stings.)
+Picture-book page illustration for "How Your Skin Heals", page 2. Topic: how skin heals. Illustrate exactly what this page says: "A little blood comes out, and it stings." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-076-p03.png   (쪽 글: But don't worry. Your skin knows how to fix itself!)
+Picture-book page illustration for "How Your Skin Heals", page 3. Topic: how skin heals. Illustrate exactly what this page says: "But don't worry. Your skin knows how to fix itself!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-076-p04.png   (쪽 글: Skin is the biggest part of your body.)
+Picture-book page illustration for "How Your Skin Heals", page 4. Topic: how skin heals. Illustrate exactly what this page says: "Skin is the biggest part of your body." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-076-p05.png   (쪽 글: It covers you from your head to your toes.)
+Picture-book page illustration for "How Your Skin Heals", page 5. Topic: how skin heals. Illustrate exactly what this page says: "It covers you from your head to your toes." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-076-p06.png   (쪽 글: It keeps germs out and keeps water in.)
+Picture-book page illustration for "How Your Skin Heals", page 6. Topic: how skin heals. Illustrate exactly what this page says: "It keeps germs out and keeps water in." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-076-p07.png   (쪽 글: It helps you feel things, like hot, cold, soft and sharp.)
+Picture-book page illustration for "How Your Skin Heals", page 7. Topic: how skin heals. Illustrate exactly what this page says: "It helps you feel things, like hot, cold, soft and sharp." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-076-p08.png   (쪽 글: When you get a cut or a scrape, your body gets to work right away.)
+Picture-book page illustration for "How Your Skin Heals", page 8. Topic: how skin heals. Illustrate exactly what this page says: "When you get a cut or a scrape, your body gets to work right away." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-076-p09.png   (쪽 글: First, tiny parts in your blood called platelets rush to the cut.)
+Picture-book page illustration for "How Your Skin Heals", page 9. Topic: how skin heals. Illustrate exactly what this page says: "First, tiny parts in your blood called platelets rush to the cut." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-076-p10.png   (쪽 글: They stick together like glue to stop the bleeding.)
+Picture-book page illustration for "How Your Skin Heals", page 10. Topic: how skin heals. Illustrate exactly what this page says: "They stick together like glue to stop the bleeding." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-076-p11.png   (쪽 글: Soon, a dry, hard crust forms on top. This is called a scab.)
+Picture-book page illustration for "How Your Skin Heals", page 11. Topic: how skin heals. Illustrate exactly what this page says: "Soon, a dry, hard crust forms on top. This is called a scab." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-076-p12.png   (쪽 글: A scab is like a bandage that your body makes.)
+Picture-book page illustration for "How Your Skin Heals", page 12. Topic: how skin heals. Illustrate exactly what this page says: "A scab is like a bandage that your body makes." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-076-p13.png   (쪽 글: It keeps dirt and germs out while new skin grows under it.)
+Picture-book page illustration for "How Your Skin Heals", page 13. Topic: how skin heals. Illustrate exactly what this page says: "It keeps dirt and germs out while new skin grows under it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-076-p14.png   (쪽 글: Under the scab, your body is very busy.)
+Picture-book page illustration for "How Your Skin Heals", page 14. Topic: how skin heals. Illustrate exactly what this page says: "Under the scab, your body is very busy." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-076-p15.png   (쪽 글: White blood cells fight any germs that got in.)
+Picture-book page illustration for "How Your Skin Heals", page 15. Topic: how skin heals. Illustrate exactly what this page says: "White blood cells fight any germs that got in." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-076-p16.png   (쪽 글: New skin cells grow from the edges toward the middle.)
+Picture-book page illustration for "How Your Skin Heals", page 16. Topic: how skin heals. Illustrate exactly what this page says: "New skin cells grow from the edges toward the middle." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-076-p17.png   (쪽 글: Slowly, the hole fills in.)
+Picture-book page illustration for "How Your Skin Heals", page 17. Topic: how skin heals. Illustrate exactly what this page says: "Slowly, the hole fills in." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-076-p18.png   (쪽 글: After a week or two, the scab falls off by itself.)
+Picture-book page illustration for "How Your Skin Heals", page 18. Topic: how skin heals. Illustrate exactly what this page says: "After a week or two, the scab falls off by itself." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-076-p19.png   (쪽 글: Under it, there is new pink skin!)
+Picture-book page illustration for "How Your Skin Heals", page 19. Topic: how skin heals. Illustrate exactly what this page says: "Under it, there is new pink skin!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-076-p20.png   (쪽 글: Try not to pick your scab. Picking can let germs in.)
+Picture-book page illustration for "How Your Skin Heals", page 20. Topic: how skin heals. Illustrate exactly what this page says: "Try not to pick your scab. Picking can let germs in." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-076-p21.png   (쪽 글: It can also make the cut take longer to heal.)
+Picture-book page illustration for "How Your Skin Heals", page 21. Topic: how skin heals. Illustrate exactly what this page says: "It can also make the cut take longer to heal." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-076-p22.png   (쪽 글: A bruise is a different kind of hurt.)
+Picture-book page illustration for "How Your Skin Heals", page 22. Topic: how skin heals. Illustrate exactly what this page says: "A bruise is a different kind of hurt." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-076-p23.png   (쪽 글: You get a bruise when you bump into something hard.)
+Picture-book page illustration for "How Your Skin Heals", page 23. Topic: how skin heals. Illustrate exactly what this page says: "You get a bruise when you bump into something hard." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-076-p24.png   (쪽 글: Tiny tubes under your skin break and leak a little blood.)
+Picture-book page illustration for "How Your Skin Heals", page 24. Topic: how skin heals. Illustrate exactly what this page says: "Tiny tubes under your skin break and leak a little blood." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-076-p25.png   (쪽 글: The blood can't get out, so it makes a dark spot.)
+Picture-book page illustration for "How Your Skin Heals", page 25. Topic: how skin heals. Illustrate exactly what this page says: "The blood can't get out, so it makes a dark spot." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-076-p26.png   (쪽 글: A bruise changes colors as it heals.)
+Picture-book page illustration for "How Your Skin Heals", page 26. Topic: how skin heals. Illustrate exactly what this page says: "A bruise changes colors as it heals." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-076-p27.png   (쪽 글: It can be blue, then purple, then green and yellow.)
+Picture-book page illustration for "How Your Skin Heals", page 27. Topic: how skin heals. Illustrate exactly what this page says: "It can be blue, then purple, then green and yellow." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[28쪽] 파일 이름: L4-076-p28.png   (쪽 글: Then it fades away.)
+Picture-book page illustration for "How Your Skin Heals", page 28. Topic: how skin heals. Illustrate exactly what this page says: "Then it fades away." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[29쪽] 파일 이름: L4-076-p29.png   (쪽 글: To help a cut heal, wash it with soap and clean water.)
+Picture-book page illustration for "How Your Skin Heals", page 29. Topic: how skin heals. Illustrate exactly what this page says: "To help a cut heal, wash it with soap and clean water." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[30쪽] 파일 이름: L4-076-p30.png   (쪽 글: Then cover it with a bandage.)
+Picture-book page illustration for "How Your Skin Heals", page 30. Topic: how skin heals. Illustrate exactly what this page says: "Then cover it with a bandage." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[31쪽] 파일 이름: L4-076-p31.png   (쪽 글: Your amazing skin will do the rest!)
+Picture-book page illustration for "How Your Skin Heals", page 31. Topic: how skin heals. Illustrate exactly what this page says: "Your amazing skin will do the rest!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

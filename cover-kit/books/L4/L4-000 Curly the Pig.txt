@@ -1,0 +1,63 @@
+Curly the Pig (L4-000) 그림 요청문 · 표지 1장 + 내지 18장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-000.png
+Story: "Curly the Pig". Main characters: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Show this moment from the beginning of the story: The animals teased Curly for rolling in the mud, then suffered in the heat. Match these details from the first page: "Curly was a little pink pig with a twisty tail." Do not show the ending. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-000-p01.png   (쪽 글: Curly was a little pink pig with a twisty tail.)
+Picture-book page illustration for "Curly the Pig", page 1. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: "Curly was a little pink pig with a twisty tail." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-000-p02.png   (쪽 글: More than anything, Curly loved to roll in the mud.)
+Picture-book page illustration for "Curly the Pig", page 2. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: "More than anything, Curly loved to roll in the mud." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-000-p03.png   (쪽 글: The other farm animals turned up their noses.)
+Picture-book page illustration for "Curly the Pig", page 3. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: "The other farm animals turned up their noses." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-000-p04.png   (쪽 글: "You are so dirty," said the horse.)
+Picture-book page illustration for "Curly the Pig", page 4. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: ""You are so dirty," said the horse." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-000-p05.png   (쪽 글: "Don't you ever take a bath?" clucked the hen.)
+Picture-book page illustration for "Curly the Pig", page 5. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: ""Don't you ever take a bath?" clucked the hen." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-000-p06.png   (쪽 글: Curly's ears drooped. She just liked the cool, squishy mud.)
+Picture-book page illustration for "Curly the Pig", page 6. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: "Curly's ears drooped. She just liked the cool, squishy mud." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-000-p07.png   (쪽 글: Then came the hottest summer anyone could remember.)
+Picture-book page illustration for "Curly the Pig", page 7. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: "Then came the hottest summer anyone could remember." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-000-p08.png   (쪽 글: The sun burned down day after day, and there was no shade.)
+Picture-book page illustration for "Curly the Pig", page 8. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: "The sun burned down day after day, and there was no shade." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-000-p09.png   (쪽 글: The horse panted. The hen's feathers drooped. The sheep lay flat in the dust.)
+Picture-book page illustration for "Curly the Pig", page 9. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: "The horse panted. The hen's feathers drooped. The sheep lay flat in the dust." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-000-p10.png   (쪽 글: But Curly trotted around, happy and cool.)
+Picture-book page illustration for "Curly the Pig", page 10. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: "But Curly trotted around, happy and cool." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-000-p11.png   (쪽 글: "How are you not hot?" asked the horse.)
+Picture-book page illustration for "Curly the Pig", page 11. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: ""How are you not hot?" asked the horse." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-000-p12.png   (쪽 글: "It's the mud," Curly explained.)
+Picture-book page illustration for "Curly the Pig", page 12. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: ""It's the mud," Curly explained." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-000-p13.png   (쪽 글: "Pigs can't sweat much, so we roll in mud to cool off.")
+Picture-book page illustration for "Curly the Pig", page 13. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: ""Pigs can't sweat much, so we roll in mud to cool off."" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-000-p14.png   (쪽 글: "It keeps the sun off our skin, too, like sunscreen.")
+Picture-book page illustration for "Curly the Pig", page 14. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: ""It keeps the sun off our skin, too, like sunscreen."" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-000-p15.png   (쪽 글: The animals looked at each other.)
+Picture-book page illustration for "Curly the Pig", page 15. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: "The animals looked at each other." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-000-p16.png   (쪽 글: The next day, the horse rolled in the mud. So did the sheep.)
+Picture-book page illustration for "Curly the Pig", page 16. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: "The next day, the horse rolled in the mud. So did the sheep." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-000-p17.png   (쪽 글: Even the hen dipped her feet in it!)
+Picture-book page illustration for "Curly the Pig", page 17. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: "Even the hen dipped her feet in it!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-000-p18.png   (쪽 글: From then on, no one called Curly dirty. They called her smart.)
+Picture-book page illustration for "Curly the Pig", page 18. Characters in this book: Curly the pig, the horse, the hen, the sheep. Setting: on a farm in a hot summer. Illustrate exactly what this page says: "From then on, no one called Curly dirty. They called her smart." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

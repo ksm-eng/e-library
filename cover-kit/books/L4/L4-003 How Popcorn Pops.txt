@@ -1,0 +1,63 @@
+How Popcorn Pops (L4-003) 그림 요청문 · 표지 1장 + 내지 18장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-003.png
+Nonfiction book: "How Popcorn Pops". Topic: how popcorn pops. Show an inviting scene that explains: Each kernel has a hard shell with starch and a tiny drop of water inside. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-003-p01.png   (쪽 글: Pop, pop, pop! Few snacks are as fun to make as popcorn.)
+Picture-book page illustration for "How Popcorn Pops", page 1. Topic: how popcorn pops. Illustrate exactly what this page says: "Pop, pop, pop! Few snacks are as fun to make as popcorn." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-003-p02.png   (쪽 글: But how does a hard little kernel turn into a fluffy white puff?)
+Picture-book page illustration for "How Popcorn Pops", page 2. Topic: how popcorn pops. Illustrate exactly what this page says: "But how does a hard little kernel turn into a fluffy white puff?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-003-p03.png   (쪽 글: Popcorn is made from a special kind of corn.)
+Picture-book page illustration for "How Popcorn Pops", page 3. Topic: how popcorn pops. Illustrate exactly what this page says: "Popcorn is made from a special kind of corn." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-003-p04.png   (쪽 글: Each kernel has a hard outer shell.)
+Picture-book page illustration for "How Popcorn Pops", page 4. Topic: how popcorn pops. Illustrate exactly what this page says: "Each kernel has a hard outer shell." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-003-p05.png   (쪽 글: Inside the shell is soft starch and a tiny drop of water.)
+Picture-book page illustration for "How Popcorn Pops", page 5. Topic: how popcorn pops. Illustrate exactly what this page says: "Inside the shell is soft starch and a tiny drop of water." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-003-p06.png   (쪽 글: When you heat the kernel, the water turns into steam.)
+Picture-book page illustration for "How Popcorn Pops", page 6. Topic: how popcorn pops. Illustrate exactly what this page says: "When you heat the kernel, the water turns into steam." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-003-p07.png   (쪽 글: The steam pushes harder and harder on the shell.)
+Picture-book page illustration for "How Popcorn Pops", page 7. Topic: how popcorn pops. Illustrate exactly what this page says: "The steam pushes harder and harder on the shell." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-003-p08.png   (쪽 글: At last, the shell cannot hold it in, and it bursts with a loud pop!)
+Picture-book page illustration for "How Popcorn Pops", page 8. Topic: how popcorn pops. Illustrate exactly what this page says: "At last, the shell cannot hold it in, and it bursts with a loud pop!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-003-p09.png   (쪽 글: The soft starch puffs out and cools into the white, crunchy shape we eat.)
+Picture-book page illustration for "How Popcorn Pops", page 9. Topic: how popcorn pops. Illustrate exactly what this page says: "The soft starch puffs out and cools into the white, crunchy shape we eat." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-003-p10.png   (쪽 글: Not every kernel pops.)
+Picture-book page illustration for "How Popcorn Pops", page 10. Topic: how popcorn pops. Illustrate exactly what this page says: "Not every kernel pops." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-003-p11.png   (쪽 글: If a kernel's shell has a crack, the steam leaks out, and nothing happens.)
+Picture-book page illustration for "How Popcorn Pops", page 11. Topic: how popcorn pops. Illustrate exactly what this page says: "If a kernel's shell has a crack, the steam leaks out, and nothing happens." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-003-p12.png   (쪽 글: Those kernels are called old maids.)
+Picture-book page illustration for "How Popcorn Pops", page 12. Topic: how popcorn pops. Illustrate exactly what this page says: "Those kernels are called old maids." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-003-p13.png   (쪽 글: People have been eating popcorn for thousands of years.)
+Picture-book page illustration for "How Popcorn Pops", page 13. Topic: how popcorn pops. Illustrate exactly what this page says: "People have been eating popcorn for thousands of years." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-003-p14.png   (쪽 글: Long ago, people in North and South America popped corn over hot fires.)
+Picture-book page illustration for "How Popcorn Pops", page 14. Topic: how popcorn pops. Illustrate exactly what this page says: "Long ago, people in North and South America popped corn over hot fires." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-003-p15.png   (쪽 글: Today, many people make popcorn in a pot or a microwave.)
+Picture-book page illustration for "How Popcorn Pops", page 15. Topic: how popcorn pops. Illustrate exactly what this page says: "Today, many people make popcorn in a pot or a microwave." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-003-p16.png   (쪽 글: Some like it with butter and salt.)
+Picture-book page illustration for "How Popcorn Pops", page 16. Topic: how popcorn pops. Illustrate exactly what this page says: "Some like it with butter and salt." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-003-p17.png   (쪽 글: Others like it sweet, with caramel or cheese.)
+Picture-book page illustration for "How Popcorn Pops", page 17. Topic: how popcorn pops. Illustrate exactly what this page says: "Others like it sweet, with caramel or cheese." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-003-p18.png   (쪽 글: However you like it, popcorn is a crunchy treat made by science!)
+Picture-book page illustration for "How Popcorn Pops", page 18. Topic: how popcorn pops. Illustrate exactly what this page says: "However you like it, popcorn is a crunchy treat made by science!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

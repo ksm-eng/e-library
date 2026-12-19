@@ -1,0 +1,78 @@
+Tornado Warning (L4-037) 그림 요청문 · 표지 1장 + 내지 23장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-037.png
+Nonfiction book: "Tornado Warning". Topic: tornadoes. Show an inviting scene that explains: A tornado is a fast, spinning column of air that comes down from a storm cloud. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-037-p01.png   (쪽 글: A tornado is a fast, spinning column of air.)
+Picture-book page illustration for "Tornado Warning", page 1. Topic: tornadoes. Illustrate exactly what this page says: "A tornado is a fast, spinning column of air." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-037-p02.png   (쪽 글: It reaches from a dark storm cloud all the way down to the ground.)
+Picture-book page illustration for "Tornado Warning", page 2. Topic: tornadoes. Illustrate exactly what this page says: "It reaches from a dark storm cloud all the way down to the ground." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-037-p03.png   (쪽 글: From far away, it looks like a giant gray funnel.)
+Picture-book page illustration for "Tornado Warning", page 3. Topic: tornadoes. Illustrate exactly what this page says: "From far away, it looks like a giant gray funnel." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-037-p04.png   (쪽 글: Tornadoes can spin faster than a race car.)
+Picture-book page illustration for "Tornado Warning", page 4. Topic: tornadoes. Illustrate exactly what this page says: "Tornadoes can spin faster than a race car." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-037-p05.png   (쪽 글: They can pull up trees, flip over cars and tear the roofs off houses.)
+Picture-book page illustration for "Tornado Warning", page 5. Topic: tornadoes. Illustrate exactly what this page says: "They can pull up trees, flip over cars and tear the roofs off houses." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-037-p06.png   (쪽 글: How does a tornado form?)
+Picture-book page illustration for "Tornado Warning", page 6. Topic: tornadoes. Illustrate exactly what this page says: "How does a tornado form?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-037-p07.png   (쪽 글: It often starts on a hot, sticky day in spring or early summer.)
+Picture-book page illustration for "Tornado Warning", page 7. Topic: tornadoes. Illustrate exactly what this page says: "It often starts on a hot, sticky day in spring or early summer." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-037-p08.png   (쪽 글: Warm, wet air near the ground meets cool, dry air higher up.)
+Picture-book page illustration for "Tornado Warning", page 8. Topic: tornadoes. Illustrate exactly what this page says: "Warm, wet air near the ground meets cool, dry air higher up." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-037-p09.png   (쪽 글: The air starts to turn, like water going down a drain.)
+Picture-book page illustration for "Tornado Warning", page 9. Topic: tornadoes. Illustrate exactly what this page says: "The air starts to turn, like water going down a drain." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-037-p10.png   (쪽 글: A huge storm cloud forms, and sometimes a tornado drops down from it.)
+Picture-book page illustration for "Tornado Warning", page 10. Topic: tornadoes. Illustrate exactly what this page says: "A huge storm cloud forms, and sometimes a tornado drops down from it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-037-p11.png   (쪽 글: Most tornadoes last only a few minutes.)
+Picture-book page illustration for "Tornado Warning", page 11. Topic: tornadoes. Illustrate exactly what this page says: "Most tornadoes last only a few minutes." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-037-p12.png   (쪽 글: Some are thin like a rope.)
+Picture-book page illustration for "Tornado Warning", page 12. Topic: tornadoes. Illustrate exactly what this page says: "Some are thin like a rope." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-037-p13.png   (쪽 글: Some are wide and dark.)
+Picture-book page illustration for "Tornado Warning", page 13. Topic: tornadoes. Illustrate exactly what this page says: "Some are wide and dark." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-037-p14.png   (쪽 글: But in that short time, they can cause a lot of harm.)
+Picture-book page illustration for "Tornado Warning", page 14. Topic: tornadoes. Illustrate exactly what this page says: "But in that short time, they can cause a lot of harm." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-037-p15.png   (쪽 글: Scientists who study weather watch the sky with radar.)
+Picture-book page illustration for "Tornado Warning", page 15. Topic: tornadoes. Illustrate exactly what this page says: "Scientists who study weather watch the sky with radar." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-037-p16.png   (쪽 글: When they see a tornado might form, they send out a warning.)
+Picture-book page illustration for "Tornado Warning", page 16. Topic: tornadoes. Illustrate exactly what this page says: "When they see a tornado might form, they send out a warning." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-037-p17.png   (쪽 글: Sirens wail, and phones and TVs beep loudly.)
+Picture-book page illustration for "Tornado Warning", page 17. Topic: tornadoes. Illustrate exactly what this page says: "Sirens wail, and phones and TVs beep loudly." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-037-p18.png   (쪽 글: If you hear a tornado warning, act fast!)
+Picture-book page illustration for "Tornado Warning", page 18. Topic: tornadoes. Illustrate exactly what this page says: "If you hear a tornado warning, act fast!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-037-p19.png   (쪽 글: Go to the lowest floor of your home, like a basement.)
+Picture-book page illustration for "Tornado Warning", page 19. Topic: tornadoes. Illustrate exactly what this page says: "Go to the lowest floor of your home, like a basement." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-037-p20.png   (쪽 글: Stay in a small room with no windows, like a closet or a bathroom.)
+Picture-book page illustration for "Tornado Warning", page 20. Topic: tornadoes. Illustrate exactly what this page says: "Stay in a small room with no windows, like a closet or a bathroom." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-037-p21.png   (쪽 글: Cover your head with your arms or a pillow.)
+Picture-book page illustration for "Tornado Warning", page 21. Topic: tornadoes. Illustrate exactly what this page says: "Cover your head with your arms or a pillow." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-037-p22.png   (쪽 글: Stay there until a grown-up says it is safe.)
+Picture-book page illustration for "Tornado Warning", page 22. Topic: tornadoes. Illustrate exactly what this page says: "Stay there until a grown-up says it is safe." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-037-p23.png   (쪽 글: Being ready and knowing what to do can keep your family safe.)
+Picture-book page illustration for "Tornado Warning", page 23. Topic: tornadoes. Illustrate exactly what this page says: "Being ready and knowing what to do can keep your family safe." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

@@ -1,0 +1,69 @@
+The Peanut Man (L4-034) 그림 요청문 · 표지 1장 + 내지 20장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-034.png
+Nonfiction book: "The Peanut Man". Topic: George Washington Carver. Show an inviting scene that explains: George loved plants and was called the plant doctor. Show the person respectfully as an illustration, not a photo. Book cover image in this style: painterly realistic illustration with warm historical tones. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-034-p01.png   (쪽 글: George Washington Carver was born around 1864 on a farm in Missouri.)
+Picture-book page illustration for "The Peanut Man", page 1. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "George Washington Carver was born around 1864 on a farm in Missouri." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-034-p02.png   (쪽 글: He was born a slave, but slavery ended when he was a baby.)
+Picture-book page illustration for "The Peanut Man", page 2. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He was born a slave, but slavery ended when he was a baby." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-034-p03.png   (쪽 글: George was often sick, so he could not do hard farm work.)
+Picture-book page illustration for "The Peanut Man", page 3. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "George was often sick, so he could not do hard farm work." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-034-p04.png   (쪽 글: Instead, he spent his time in the woods and gardens.)
+Picture-book page illustration for "The Peanut Man", page 4. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Instead, he spent his time in the woods and gardens." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-034-p05.png   (쪽 글: He loved plants so much that neighbors called him the plant doctor.)
+Picture-book page illustration for "The Peanut Man", page 5. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He loved plants so much that neighbors called him the plant doctor." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-034-p06.png   (쪽 글: If a plant was sick, George could help it grow strong again.)
+Picture-book page illustration for "The Peanut Man", page 6. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "If a plant was sick, George could help it grow strong again." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-034-p07.png   (쪽 글: George wanted to go to school, but many schools did not let Black children in.)
+Picture-book page illustration for "The Peanut Man", page 7. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "George wanted to go to school, but many schools did not let Black children in." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-034-p08.png   (쪽 글: He did not give up. He moved from town to town to find schools that would teach him.)
+Picture-book page illustration for "The Peanut Man", page 8. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He did not give up. He moved from town to town to find schools that would teach him." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-034-p09.png   (쪽 글: At last, he went to college and studied plants and farming.)
+Picture-book page illustration for "The Peanut Man", page 9. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "At last, he went to college and studied plants and farming." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-034-p10.png   (쪽 글: Later, George became a teacher at a college in Alabama.)
+Picture-book page illustration for "The Peanut Man", page 10. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Later, George became a teacher at a college in Alabama." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-034-p11.png   (쪽 글: Many farmers there grew only cotton, year after year.)
+Picture-book page illustration for "The Peanut Man", page 11. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Many farmers there grew only cotton, year after year." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-034-p12.png   (쪽 글: The cotton used up the good things in the soil, and the crops got smaller.)
+Picture-book page illustration for "The Peanut Man", page 12. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "The cotton used up the good things in the soil, and the crops got smaller." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-034-p13.png   (쪽 글: George told the farmers to plant peanuts and sweet potatoes.)
+Picture-book page illustration for "The Peanut Man", page 13. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "George told the farmers to plant peanuts and sweet potatoes." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-034-p14.png   (쪽 글: These plants put good things back into the soil.)
+Picture-book page illustration for "The Peanut Man", page 14. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "These plants put good things back into the soil." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-034-p15.png   (쪽 글: Soon the farmers had more peanuts than they could sell.)
+Picture-book page illustration for "The Peanut Man", page 15. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Soon the farmers had more peanuts than they could sell." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-034-p16.png   (쪽 글: So George went to his lab to find new ways to use them.)
+Picture-book page illustration for "The Peanut Man", page 16. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "So George went to his lab to find new ways to use them." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-034-p17.png   (쪽 글: He found more than three hundred things to make from peanuts!)
+Picture-book page illustration for "The Peanut Man", page 17. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He found more than three hundred things to make from peanuts!" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-034-p18.png   (쪽 글: He made milk, flour, ink, soap and even paint.)
+Picture-book page illustration for "The Peanut Man", page 18. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He made milk, flour, ink, soap and even paint." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-034-p19.png   (쪽 글: George Washington Carver helped farmers all over the South.)
+Picture-book page illustration for "The Peanut Man", page 19. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "George Washington Carver helped farmers all over the South." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-034-p20.png   (쪽 글: He showed that one curious mind can make the world better.)
+Picture-book page illustration for "The Peanut Man", page 20. Topic: George Washington Carver. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He showed that one curious mind can make the world better." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

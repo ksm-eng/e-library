@@ -1,0 +1,99 @@
+Beethoven's Music (L4-072) 그림 요청문 · 표지 1장 + 내지 30장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-072.png
+Nonfiction book: "Beethoven's Music". Topic: Ludwig van Beethoven. Show an inviting scene that explains: Beethoven practiced the piano for hours as a boy and became famous in Vienna. Show the person respectfully as an illustration, not a photo. Book cover image in this style: painterly realistic illustration with warm historical tones. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-072-p01.png   (쪽 글: Ludwig van Beethoven was born in Germany in 1770.)
+Picture-book page illustration for "Beethoven's Music", page 1. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Ludwig van Beethoven was born in Germany in 1770." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-072-p02.png   (쪽 글: His father was a singer, and he wanted Ludwig to be a star.)
+Picture-book page illustration for "Beethoven's Music", page 2. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "His father was a singer, and he wanted Ludwig to be a star." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-072-p03.png   (쪽 글: He made Ludwig practice the piano for hours every day.)
+Picture-book page illustration for "Beethoven's Music", page 3. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He made Ludwig practice the piano for hours every day." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-072-p04.png   (쪽 글: Sometimes he even woke Ludwig up at night to play!)
+Picture-book page illustration for "Beethoven's Music", page 4. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Sometimes he even woke Ludwig up at night to play!" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-072-p05.png   (쪽 글: Ludwig worked very hard. By age seven, he played for crowds.)
+Picture-book page illustration for "Beethoven's Music", page 5. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Ludwig worked very hard. By age seven, he played for crowds." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-072-p06.png   (쪽 글: By age twelve, he was writing his own music.)
+Picture-book page illustration for "Beethoven's Music", page 6. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "By age twelve, he was writing his own music." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-072-p07.png   (쪽 글: When he was a young man, Beethoven moved to the city of Vienna.)
+Picture-book page illustration for "Beethoven's Music", page 7. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "When he was a young man, Beethoven moved to the city of Vienna." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-072-p08.png   (쪽 글: Vienna was the music city of the world.)
+Picture-book page illustration for "Beethoven's Music", page 8. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Vienna was the music city of the world." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-072-p09.png   (쪽 글: Beethoven played the piano with lots of feeling.)
+Picture-book page illustration for "Beethoven's Music", page 9. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Beethoven played the piano with lots of feeling." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-072-p10.png   (쪽 글: He played loud and soft, fast and slow.)
+Picture-book page illustration for "Beethoven's Music", page 10. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He played loud and soft, fast and slow." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-072-p11.png   (쪽 글: People had never heard anything like it.)
+Picture-book page illustration for "Beethoven's Music", page 11. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "People had never heard anything like it." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-072-p12.png   (쪽 글: Soon, everyone in Vienna knew his name.)
+Picture-book page illustration for "Beethoven's Music", page 12. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Soon, everyone in Vienna knew his name." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-072-p13.png   (쪽 글: When Beethoven was about thirty, something terrible happened.)
+Picture-book page illustration for "Beethoven's Music", page 13. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "When Beethoven was about thirty, something terrible happened." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-072-p14.png   (쪽 글: He started to lose his hearing.)
+Picture-book page illustration for "Beethoven's Music", page 14. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He started to lose his hearing." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-072-p15.png   (쪽 글: At first, he heard buzzing and ringing in his ears.)
+Picture-book page illustration for "Beethoven's Music", page 15. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "At first, he heard buzzing and ringing in his ears." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-072-p16.png   (쪽 글: Then it got harder and harder to hear people talk.)
+Picture-book page illustration for "Beethoven's Music", page 16. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Then it got harder and harder to hear people talk." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-072-p17.png   (쪽 글: Beethoven felt sad and alone.)
+Picture-book page illustration for "Beethoven's Music", page 17. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Beethoven felt sad and alone." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-072-p18.png   (쪽 글: How could a musician who could not hear make music?)
+Picture-book page illustration for "Beethoven's Music", page 18. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "How could a musician who could not hear make music?" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-072-p19.png   (쪽 글: But he did not give up.)
+Picture-book page illustration for "Beethoven's Music", page 19. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "But he did not give up." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-072-p20.png   (쪽 글: He tried special horns that he held up to his ear.)
+Picture-book page illustration for "Beethoven's Music", page 20. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He tried special horns that he held up to his ear." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-072-p21.png   (쪽 글: He could still hear the music in his head.)
+Picture-book page illustration for "Beethoven's Music", page 21. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He could still hear the music in his head." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-072-p22.png   (쪽 글: He wrote it down, note by note.)
+Picture-book page illustration for "Beethoven's Music", page 22. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He wrote it down, note by note." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-072-p23.png   (쪽 글: He wrote some of his best music when he could hardly hear at all.)
+Picture-book page illustration for "Beethoven's Music", page 23. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He wrote some of his best music when he could hardly hear at all." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-072-p24.png   (쪽 글: One of his last works was a huge piece for many players and a choir.)
+Picture-book page illustration for "Beethoven's Music", page 24. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "One of his last works was a huge piece for many players and a choir." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-072-p25.png   (쪽 글: At the end of the first show, the crowd stood up and cheered.)
+Picture-book page illustration for "Beethoven's Music", page 25. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "At the end of the first show, the crowd stood up and cheered." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-072-p26.png   (쪽 글: But Beethoven could not hear them.)
+Picture-book page illustration for "Beethoven's Music", page 26. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "But Beethoven could not hear them." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-072-p27.png   (쪽 글: A singer gently turned him around so he could see the crowd.)
+Picture-book page illustration for "Beethoven's Music", page 27. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "A singer gently turned him around so he could see the crowd." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[28쪽] 파일 이름: L4-072-p28.png   (쪽 글: They were waving their hats and hands in the air.)
+Picture-book page illustration for "Beethoven's Music", page 28. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "They were waving their hats and hands in the air." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[29쪽] 파일 이름: L4-072-p29.png   (쪽 글: Today, people all over the world still love his music.)
+Picture-book page illustration for "Beethoven's Music", page 29. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Today, people all over the world still love his music." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[30쪽] 파일 이름: L4-072-p30.png   (쪽 글: He showed that hard work and a strong heart can beat almost anything.)
+Picture-book page illustration for "Beethoven's Music", page 30. Topic: Ludwig van Beethoven. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He showed that hard work and a strong heart can beat almost anything." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

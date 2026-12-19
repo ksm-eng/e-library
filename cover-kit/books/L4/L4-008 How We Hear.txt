@@ -1,0 +1,60 @@
+How We Hear (L4-008) 그림 요청문 · 표지 1장 + 내지 17장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-008.png
+Nonfiction book: "How We Hear". Topic: how we hear. Show an inviting scene that explains: Sounds are vibrations that travel through the air in waves. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-008-p01.png   (쪽 글: Close your eyes and listen. What sounds can you hear?)
+Picture-book page illustration for "How We Hear", page 1. Topic: how we hear. Illustrate exactly what this page says: "Close your eyes and listen. What sounds can you hear?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-008-p02.png   (쪽 글: Maybe you hear birds, a car or someone talking.)
+Picture-book page illustration for "How We Hear", page 2. Topic: how we hear. Illustrate exactly what this page says: "Maybe you hear birds, a car or someone talking." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-008-p03.png   (쪽 글: Every sound is made when something shakes back and forth very fast.)
+Picture-book page illustration for "How We Hear", page 3. Topic: how we hear. Illustrate exactly what this page says: "Every sound is made when something shakes back and forth very fast." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-008-p04.png   (쪽 글: These shakes are called vibrations.)
+Picture-book page illustration for "How We Hear", page 4. Topic: how we hear. Illustrate exactly what this page says: "These shakes are called vibrations." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-008-p05.png   (쪽 글: The vibrations travel through the air in waves, like ripples in a pond.)
+Picture-book page illustration for "How We Hear", page 5. Topic: how we hear. Illustrate exactly what this page says: "The vibrations travel through the air in waves, like ripples in a pond." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-008-p06.png   (쪽 글: Your outer ear is shaped like a cup to catch the sound waves.)
+Picture-book page illustration for "How We Hear", page 6. Topic: how we hear. Illustrate exactly what this page says: "Your outer ear is shaped like a cup to catch the sound waves." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-008-p07.png   (쪽 글: The waves go down a short tunnel to your eardrum.)
+Picture-book page illustration for "How We Hear", page 7. Topic: how we hear. Illustrate exactly what this page says: "The waves go down a short tunnel to your eardrum." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-008-p08.png   (쪽 글: Your eardrum is a thin piece of skin stretched tight, like the top of a drum.)
+Picture-book page illustration for "How We Hear", page 8. Topic: how we hear. Illustrate exactly what this page says: "Your eardrum is a thin piece of skin stretched tight, like the top of a drum." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-008-p09.png   (쪽 글: When sound waves hit it, it shakes, too.)
+Picture-book page illustration for "How We Hear", page 9. Topic: how we hear. Illustrate exactly what this page says: "When sound waves hit it, it shakes, too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-008-p10.png   (쪽 글: Behind your eardrum are three tiny bones.)
+Picture-book page illustration for "How We Hear", page 10. Topic: how we hear. Illustrate exactly what this page says: "Behind your eardrum are three tiny bones." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-008-p11.png   (쪽 글: They are the smallest bones in your whole body!)
+Picture-book page illustration for "How We Hear", page 11. Topic: how we hear. Illustrate exactly what this page says: "They are the smallest bones in your whole body!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-008-p12.png   (쪽 글: The bones pass the shaking on to a part shaped like a snail shell.)
+Picture-book page illustration for "How We Hear", page 12. Topic: how we hear. Illustrate exactly what this page says: "The bones pass the shaking on to a part shaped like a snail shell." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-008-p13.png   (쪽 글: It is filled with liquid and tiny hairs.)
+Picture-book page illustration for "How We Hear", page 13. Topic: how we hear. Illustrate exactly what this page says: "It is filled with liquid and tiny hairs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-008-p14.png   (쪽 글: The hairs turn the shaking into signals and send them to your brain.)
+Picture-book page illustration for "How We Hear", page 14. Topic: how we hear. Illustrate exactly what this page says: "The hairs turn the shaking into signals and send them to your brain." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-008-p15.png   (쪽 글: Your brain tells you what the sound is: a dog barking, a bell ringing or your mom calling.)
+Picture-book page illustration for "How We Hear", page 15. Topic: how we hear. Illustrate exactly what this page says: "Your brain tells you what the sound is: a dog barking, a bell ringing or your mom calling." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-008-p16.png   (쪽 글: Very loud sounds can hurt the tiny hairs in your ears.)
+Picture-book page illustration for "How We Hear", page 16. Topic: how we hear. Illustrate exactly what this page says: "Very loud sounds can hurt the tiny hairs in your ears." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-008-p17.png   (쪽 글: So turn down the sound, and cover your ears near loud noises.)
+Picture-book page illustration for "How We Hear", page 17. Topic: how we hear. Illustrate exactly what this page says: "So turn down the sound, and cover your ears near loud noises." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

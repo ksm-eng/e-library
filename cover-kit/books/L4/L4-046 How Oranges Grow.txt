@@ -1,0 +1,84 @@
+How Oranges Grow (L4-046) 그림 요청문 · 표지 1장 + 내지 25장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-046.png
+Nonfiction book: "How Oranges Grow". Topic: how oranges grow. Show an inviting scene that explains: Orange trees grow in warm places and have sweet white flowers in spring. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-046-p01.png   (쪽 글: Oranges grow on trees in warm, sunny places.)
+Picture-book page illustration for "How Oranges Grow", page 1. Topic: how oranges grow. Illustrate exactly what this page says: "Oranges grow on trees in warm, sunny places." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-046-p02.png   (쪽 글: Florida, Spain and Brazil are famous for their orange groves.)
+Picture-book page illustration for "How Oranges Grow", page 2. Topic: how oranges grow. Illustrate exactly what this page says: "Florida, Spain and Brazil are famous for their orange groves." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-046-p03.png   (쪽 글: They have lots of sun and not much frost.)
+Picture-book page illustration for "How Oranges Grow", page 3. Topic: how oranges grow. Illustrate exactly what this page says: "They have lots of sun and not much frost." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-046-p04.png   (쪽 글: A grove is a farm full of fruit trees.)
+Picture-book page illustration for "How Oranges Grow", page 4. Topic: how oranges grow. Illustrate exactly what this page says: "A grove is a farm full of fruit trees." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-046-p05.png   (쪽 글: Orange trees have dark green, shiny leaves all year long.)
+Picture-book page illustration for "How Oranges Grow", page 5. Topic: how oranges grow. Illustrate exactly what this page says: "Orange trees have dark green, shiny leaves all year long." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-046-p06.png   (쪽 글: In spring, the trees are covered with small white flowers.)
+Picture-book page illustration for "How Oranges Grow", page 6. Topic: how oranges grow. Illustrate exactly what this page says: "In spring, the trees are covered with small white flowers." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-046-p07.png   (쪽 글: The flowers smell so sweet that you can smell them from far away!)
+Picture-book page illustration for "How Oranges Grow", page 7. Topic: how oranges grow. Illustrate exactly what this page says: "The flowers smell so sweet that you can smell them from far away!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-046-p08.png   (쪽 글: Bees buzz from flower to flower to drink the nectar.)
+Picture-book page illustration for "How Oranges Grow", page 8. Topic: how oranges grow. Illustrate exactly what this page says: "Bees buzz from flower to flower to drink the nectar." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-046-p09.png   (쪽 글: As they do, they carry yellow pollen from one flower to another.)
+Picture-book page illustration for "How Oranges Grow", page 9. Topic: how oranges grow. Illustrate exactly what this page says: "As they do, they carry yellow pollen from one flower to another." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-046-p10.png   (쪽 글: This helps the flowers turn into fruit.)
+Picture-book page illustration for "How Oranges Grow", page 10. Topic: how oranges grow. Illustrate exactly what this page says: "This helps the flowers turn into fruit." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-046-p11.png   (쪽 글: After the petals fall off, tiny green balls start to grow.)
+Picture-book page illustration for "How Oranges Grow", page 11. Topic: how oranges grow. Illustrate exactly what this page says: "After the petals fall off, tiny green balls start to grow." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-046-p12.png   (쪽 글: They are baby oranges!)
+Picture-book page illustration for "How Oranges Grow", page 12. Topic: how oranges grow. Illustrate exactly what this page says: "They are baby oranges!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-046-p13.png   (쪽 글: All summer long, the oranges get bigger and bigger.)
+Picture-book page illustration for "How Oranges Grow", page 13. Topic: how oranges grow. Illustrate exactly what this page says: "All summer long, the oranges get bigger and bigger." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-046-p14.png   (쪽 글: They stay green for many months.)
+Picture-book page illustration for "How Oranges Grow", page 14. Topic: how oranges grow. Illustrate exactly what this page says: "They stay green for many months." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-046-p15.png   (쪽 글: When the weather turns cool in the fall and winter, the oranges turn orange.)
+Picture-book page illustration for "How Oranges Grow", page 15. Topic: how oranges grow. Illustrate exactly what this page says: "When the weather turns cool in the fall and winter, the oranges turn orange." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-046-p16.png   (쪽 글: Then they are sweet and juicy and ready to pick.)
+Picture-book page illustration for "How Oranges Grow", page 16. Topic: how oranges grow. Illustrate exactly what this page says: "Then they are sweet and juicy and ready to pick." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-046-p17.png   (쪽 글: They are big and round and bright.)
+Picture-book page illustration for "How Oranges Grow", page 17. Topic: how oranges grow. Illustrate exactly what this page says: "They are big and round and bright." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-046-p18.png   (쪽 글: Farm workers climb tall ladders and twist the oranges off the branches.)
+Picture-book page illustration for "How Oranges Grow", page 18. Topic: how oranges grow. Illustrate exactly what this page says: "Farm workers climb tall ladders and twist the oranges off the branches." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-046-p19.png   (쪽 글: It is hard work in the hot sun.)
+Picture-book page illustration for "How Oranges Grow", page 19. Topic: how oranges grow. Illustrate exactly what this page says: "It is hard work in the hot sun." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-046-p20.png   (쪽 글: They put them in big bags that hang from their shoulders.)
+Picture-book page illustration for "How Oranges Grow", page 20. Topic: how oranges grow. Illustrate exactly what this page says: "They put them in big bags that hang from their shoulders." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-046-p21.png   (쪽 글: Some oranges go to stores.)
+Picture-book page illustration for "How Oranges Grow", page 21. Topic: how oranges grow. Illustrate exactly what this page says: "Some oranges go to stores." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-046-p22.png   (쪽 글: Some go to a factory to be made into juice.)
+Picture-book page illustration for "How Oranges Grow", page 22. Topic: how oranges grow. Illustrate exactly what this page says: "Some go to a factory to be made into juice." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-046-p23.png   (쪽 글: Oranges are full of vitamin C.)
+Picture-book page illustration for "How Oranges Grow", page 23. Topic: how oranges grow. Illustrate exactly what this page says: "Oranges are full of vitamin C." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-046-p24.png   (쪽 글: It helps keep you from getting sick.)
+Picture-book page illustration for "How Oranges Grow", page 24. Topic: how oranges grow. Illustrate exactly what this page says: "It helps keep you from getting sick." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-046-p25.png   (쪽 글: Next time you peel an orange, think of the bees and the sunny groves where it grew.)
+Picture-book page illustration for "How Oranges Grow", page 25. Topic: how oranges grow. Illustrate exactly what this page says: "Next time you peel an orange, think of the bees and the sunny groves where it grew." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

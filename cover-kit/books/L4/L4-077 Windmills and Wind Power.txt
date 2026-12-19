@@ -1,0 +1,96 @@
+Windmills and Wind Power (L4-077) 그림 요청문 · 표지 1장 + 내지 29장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-077.png
+Nonfiction book: "Windmills and Wind Power". Topic: windmills and wind power. Show an inviting scene that explains: Long ago, windmills ground grain into flour and pumped water. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-077-p01.png   (쪽 글: Have you ever seen a windmill turning in the breeze?)
+Picture-book page illustration for "Windmills and Wind Power", page 1. Topic: windmills and wind power. Illustrate exactly what this page says: "Have you ever seen a windmill turning in the breeze?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-077-p02.png   (쪽 글: Windmills are machines that use the power of the wind.)
+Picture-book page illustration for "Windmills and Wind Power", page 2. Topic: windmills and wind power. Illustrate exactly what this page says: "Windmills are machines that use the power of the wind." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-077-p03.png   (쪽 글: People have built them for a very long time.)
+Picture-book page illustration for "Windmills and Wind Power", page 3. Topic: windmills and wind power. Illustrate exactly what this page says: "People have built them for a very long time." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-077-p04.png   (쪽 글: Long ago, windmills had big sails made of cloth or wood.)
+Picture-book page illustration for "Windmills and Wind Power", page 4. Topic: windmills and wind power. Illustrate exactly what this page says: "Long ago, windmills had big sails made of cloth or wood." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-077-p05.png   (쪽 글: When the wind blew, the sails turned around and around.)
+Picture-book page illustration for "Windmills and Wind Power", page 5. Topic: windmills and wind power. Illustrate exactly what this page says: "When the wind blew, the sails turned around and around." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-077-p06.png   (쪽 글: The turning sails spun a long pole inside the windmill.)
+Picture-book page illustration for "Windmills and Wind Power", page 6. Topic: windmills and wind power. Illustrate exactly what this page says: "The turning sails spun a long pole inside the windmill." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-077-p07.png   (쪽 글: The pole turned heavy stones that ground grain into flour.)
+Picture-book page illustration for "Windmills and Wind Power", page 7. Topic: windmills and wind power. Illustrate exactly what this page says: "The pole turned heavy stones that ground grain into flour." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-077-p08.png   (쪽 글: That is how windmills got their name. A mill is a place where grain is ground.)
+Picture-book page illustration for "Windmills and Wind Power", page 8. Topic: windmills and wind power. Illustrate exactly what this page says: "That is how windmills got their name. A mill is a place where grain is ground." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-077-p09.png   (쪽 글: Farmers also used windmills to pump water up from under the ground.)
+Picture-book page illustration for "Windmills and Wind Power", page 9. Topic: windmills and wind power. Illustrate exactly what this page says: "Farmers also used windmills to pump water up from under the ground." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-077-p10.png   (쪽 글: The water was used for animals and crops.)
+Picture-book page illustration for "Windmills and Wind Power", page 10. Topic: windmills and wind power. Illustrate exactly what this page says: "The water was used for animals and crops." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-077-p11.png   (쪽 글: In some low, wet lands, windmills pumped water off the land.)
+Picture-book page illustration for "Windmills and Wind Power", page 11. Topic: windmills and wind power. Illustrate exactly what this page says: "In some low, wet lands, windmills pumped water off the land." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-077-p12.png   (쪽 글: That made room for farms and towns.)
+Picture-book page illustration for "Windmills and Wind Power", page 12. Topic: windmills and wind power. Illustrate exactly what this page says: "That made room for farms and towns." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-077-p13.png   (쪽 글: Today, there are new kinds of windmills called wind turbines.)
+Picture-book page illustration for "Windmills and Wind Power", page 13. Topic: windmills and wind power. Illustrate exactly what this page says: "Today, there are new kinds of windmills called wind turbines." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-077-p14.png   (쪽 글: They are very tall, with three long, thin blades.)
+Picture-book page illustration for "Windmills and Wind Power", page 14. Topic: windmills and wind power. Illustrate exactly what this page says: "They are very tall, with three long, thin blades." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-077-p15.png   (쪽 글: Some are taller than a thirty-story building!)
+Picture-book page illustration for "Windmills and Wind Power", page 15. Topic: windmills and wind power. Illustrate exactly what this page says: "Some are taller than a thirty-story building!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-077-p16.png   (쪽 글: Their blades can be as long as a football field is wide.)
+Picture-book page illustration for "Windmills and Wind Power", page 16. Topic: windmills and wind power. Illustrate exactly what this page says: "Their blades can be as long as a football field is wide." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-077-p17.png   (쪽 글: Wind turbines do not grind flour. Instead, they make electricity.)
+Picture-book page illustration for "Windmills and Wind Power", page 17. Topic: windmills and wind power. Illustrate exactly what this page says: "Wind turbines do not grind flour. Instead, they make electricity." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-077-p18.png   (쪽 글: The blades spin a machine inside.)
+Picture-book page illustration for "Windmills and Wind Power", page 18. Topic: windmills and wind power. Illustrate exactly what this page says: "The blades spin a machine inside." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-077-p19.png   (쪽 글: It is called a generator.)
+Picture-book page illustration for "Windmills and Wind Power", page 19. Topic: windmills and wind power. Illustrate exactly what this page says: "It is called a generator." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-077-p20.png   (쪽 글: The generator makes power that travels through wires to homes and schools.)
+Picture-book page illustration for "Windmills and Wind Power", page 20. Topic: windmills and wind power. Illustrate exactly what this page says: "The generator makes power that travels through wires to homes and schools." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-077-p21.png   (쪽 글: Many wind turbines stand together in a group called a wind farm.)
+Picture-book page illustration for "Windmills and Wind Power", page 21. Topic: windmills and wind power. Illustrate exactly what this page says: "Many wind turbines stand together in a group called a wind farm." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-077-p22.png   (쪽 글: Some wind farms are on windy hills. Others are out in the sea.)
+Picture-book page illustration for "Windmills and Wind Power", page 22. Topic: windmills and wind power. Illustrate exactly what this page says: "Some wind farms are on windy hills. Others are out in the sea." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-077-p23.png   (쪽 글: Wind power is clean. It does not make smoke or dirty the air.)
+Picture-book page illustration for "Windmills and Wind Power", page 23. Topic: windmills and wind power. Illustrate exactly what this page says: "Wind power is clean. It does not make smoke or dirty the air." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-077-p24.png   (쪽 글: Wind turbines make a soft whooshing sound as they turn.)
+Picture-book page illustration for "Windmills and Wind Power", page 24. Topic: windmills and wind power. Illustrate exactly what this page says: "Wind turbines make a soft whooshing sound as they turn." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-077-p25.png   (쪽 글: And the wind will never, ever run out!)
+Picture-book page illustration for "Windmills and Wind Power", page 25. Topic: windmills and wind power. Illustrate exactly what this page says: "And the wind will never, ever run out!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-077-p26.png   (쪽 글: That is good news for all of us.)
+Picture-book page illustration for "Windmills and Wind Power", page 26. Topic: windmills and wind power. Illustrate exactly what this page says: "That is good news for all of us." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-077-p27.png   (쪽 글: But wind turbines only work when the wind blows.)
+Picture-book page illustration for "Windmills and Wind Power", page 27. Topic: windmills and wind power. Illustrate exactly what this page says: "But wind turbines only work when the wind blows." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[28쪽] 파일 이름: L4-077-p28.png   (쪽 글: So we also need other ways to make power.)
+Picture-book page illustration for "Windmills and Wind Power", page 28. Topic: windmills and wind power. Illustrate exactly what this page says: "So we also need other ways to make power." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[29쪽] 파일 이름: L4-077-p29.png   (쪽 글: The next time you feel a strong wind, think about all the work it could do!)
+Picture-book page illustration for "Windmills and Wind Power", page 29. Topic: windmills and wind power. Illustrate exactly what this page says: "The next time you feel a strong wind, think about all the work it could do!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

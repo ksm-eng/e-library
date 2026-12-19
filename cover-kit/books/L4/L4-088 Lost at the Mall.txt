@@ -1,0 +1,105 @@
+Lost at the Mall (L4-088) 그림 요청문 · 표지 1장 + 내지 32장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-088.png
+Story: "Lost at the Mall". Main characters: Norma, Dad, Marta. Setting: a big, crowded mall. Show this moment from the beginning of the story: Norma stopped to watch a puppy and lost her dad at the mall. Match these details from the first page: "On Saturday, Norma went to the mall with her dad to buy new sneakers." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-088-p01.png   (쪽 글: On Saturday, Norma went to the mall with her dad to buy new sneakers.)
+Picture-book page illustration for "Lost at the Mall", page 1. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "On Saturday, Norma went to the mall with her dad to buy new sneakers." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-088-p02.png   (쪽 글: The mall was huge and very crowded.)
+Picture-book page illustration for "Lost at the Mall", page 2. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "The mall was huge and very crowded." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-088-p03.png   (쪽 글: There were stores with toys, clothes, books and shiny phones.)
+Picture-book page illustration for "Lost at the Mall", page 3. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "There were stores with toys, clothes, books and shiny phones." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-088-p04.png   (쪽 글: Music played, and people bustled everywhere.)
+Picture-book page illustration for "Lost at the Mall", page 4. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "Music played, and people bustled everywhere." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-088-p05.png   (쪽 글: "Stay close to me," said Dad. "It's easy to get lost in here.")
+Picture-book page illustration for "Lost at the Mall", page 5. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: ""Stay close to me," said Dad. "It's easy to get lost in here."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-088-p06.png   (쪽 글: First, they went to the shoe store.)
+Picture-book page illustration for "Lost at the Mall", page 6. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "First, they went to the shoe store." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-088-p07.png   (쪽 글: Norma tried on a pair of purple sneakers with white stars.)
+Picture-book page illustration for "Lost at the Mall", page 7. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "Norma tried on a pair of purple sneakers with white stars." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-088-p08.png   (쪽 글: They fit perfectly! Dad paid for them, and they walked out.)
+Picture-book page illustration for "Lost at the Mall", page 8. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "They fit perfectly! Dad paid for them, and they walked out." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-088-p09.png   (쪽 글: Then Norma saw a pet store with puppies in the window.)
+Picture-book page illustration for "Lost at the Mall", page 9. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "Then Norma saw a pet store with puppies in the window." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-088-p10.png   (쪽 글: She stopped to watch a fluffy brown puppy chase its tail.)
+Picture-book page illustration for "Lost at the Mall", page 10. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "She stopped to watch a fluffy brown puppy chase its tail." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-088-p11.png   (쪽 글: It was so cute that she forgot about everything else.)
+Picture-book page illustration for "Lost at the Mall", page 11. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "It was so cute that she forgot about everything else." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-088-p12.png   (쪽 글: When she turned around, Dad was gone.)
+Picture-book page illustration for "Lost at the Mall", page 12. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "When she turned around, Dad was gone." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-088-p13.png   (쪽 글: "Dad?" Norma called. She looked left and right.)
+Picture-book page illustration for "Lost at the Mall", page 13. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: ""Dad?" Norma called. She looked left and right." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-088-p14.png   (쪽 글: All she could see were strangers hurrying by.)
+Picture-book page illustration for "Lost at the Mall", page 14. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "All she could see were strangers hurrying by." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-088-p15.png   (쪽 글: Her heart started to pound, and tears filled her eyes.)
+Picture-book page illustration for "Lost at the Mall", page 15. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "Her heart started to pound, and tears filled her eyes." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-088-p16.png   (쪽 글: Then she remembered what Dad had told her in the car.)
+Picture-book page illustration for "Lost at the Mall", page 16. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "Then she remembered what Dad had told her in the car." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-088-p17.png   (쪽 글: "If we get split up, find a worker with a name tag.")
+Picture-book page illustration for "Lost at the Mall", page 17. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: ""If we get split up, find a worker with a name tag."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-088-p18.png   (쪽 글: "Or find a mom with kids. Tell them you are lost.")
+Picture-book page illustration for "Lost at the Mall", page 18. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: ""Or find a mom with kids. Tell them you are lost."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-088-p19.png   (쪽 글: Norma wiped her eyes and looked around.)
+Picture-book page illustration for "Lost at the Mall", page 19. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "Norma wiped her eyes and looked around." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-088-p20.png   (쪽 글: Across the hall was a toy store with a woman at the counter.)
+Picture-book page illustration for "Lost at the Mall", page 20. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "Across the hall was a toy store with a woman at the counter." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-088-p21.png   (쪽 글: The woman had a name tag that said "Marta.")
+Picture-book page illustration for "Lost at the Mall", page 21. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "The woman had a name tag that said "Marta."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-088-p22.png   (쪽 글: Norma walked over. "Excuse me," she said. "I lost my dad.")
+Picture-book page illustration for "Lost at the Mall", page 22. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "Norma walked over. "Excuse me," she said. "I lost my dad."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-088-p23.png   (쪽 글: Marta smiled kindly. "Don't worry. We'll find him together.")
+Picture-book page illustration for "Lost at the Mall", page 23. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "Marta smiled kindly. "Don't worry. We'll find him together."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-088-p24.png   (쪽 글: "What is your name, and what is your dad's name?")
+Picture-book page illustration for "Lost at the Mall", page 24. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: ""What is your name, and what is your dad's name?"" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-088-p25.png   (쪽 글: "I'm Norma Turner. My dad is Robert Turner.")
+Picture-book page illustration for "Lost at the Mall", page 25. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: ""I'm Norma Turner. My dad is Robert Turner."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-088-p26.png   (쪽 글: Marta picked up a phone and talked to the mall office.)
+Picture-book page illustration for "Lost at the Mall", page 26. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "Marta picked up a phone and talked to the mall office." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-088-p27.png   (쪽 글: A moment later, a voice came over the loudspeaker.)
+Picture-book page illustration for "Lost at the Mall", page 27. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "A moment later, a voice came over the loudspeaker." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[28쪽] 파일 이름: L4-088-p28.png   (쪽 글: "Robert Turner, please come to the toy store. Norma is waiting for you.")
+Picture-book page illustration for "Lost at the Mall", page 28. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: ""Robert Turner, please come to the toy store. Norma is waiting for you."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[29쪽] 파일 이름: L4-088-p29.png   (쪽 글: In two minutes, Dad came rushing through the door.)
+Picture-book page illustration for "Lost at the Mall", page 29. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "In two minutes, Dad came rushing through the door." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[30쪽] 파일 이름: L4-088-p30.png   (쪽 글: He scooped Norma up in a big hug.)
+Picture-book page illustration for "Lost at the Mall", page 30. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "He scooped Norma up in a big hug." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[31쪽] 파일 이름: L4-088-p31.png   (쪽 글: "I was so worried!" he said. "You did just the right thing.")
+Picture-book page illustration for "Lost at the Mall", page 31. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: ""I was so worried!" he said. "You did just the right thing."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[32쪽] 파일 이름: L4-088-p32.png   (쪽 글: Norma hugged him back. "I'll stay close next time," she promised.)
+Picture-book page illustration for "Lost at the Mall", page 32. Characters in this book: Norma, Dad, Marta. Setting: a big, crowded mall. Illustrate exactly what this page says: "Norma hugged him back. "I'll stay close next time," she promised." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

@@ -1,0 +1,75 @@
+Turner Can't Sleep (L4-021) 그림 요청문 · 표지 1장 + 내지 22장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-021.png
+Story: "Turner Can't Sleep". Main characters: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Show this moment from the beginning of the story: Turner played games late and drank soda, so he could not sleep. Match these details from the first page: "Turner had a new video game, and he loved it." Do not show the ending. Book cover image in this style: clean, friendly flat vector illustration with simple shapes and clear colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-021-p01.png   (쪽 글: Turner had a new video game, and he loved it.)
+Picture-book page illustration for "Turner Can't Sleep", page 1. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "Turner had a new video game, and he loved it." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-021-p02.png   (쪽 글: Every night, he played it in bed until very late.)
+Picture-book page illustration for "Turner Can't Sleep", page 2. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "Every night, he played it in bed until very late." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-021-p03.png   (쪽 글: He also drank a big glass of soda with dinner.)
+Picture-book page illustration for "Turner Can't Sleep", page 3. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "He also drank a big glass of soda with dinner." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-021-p04.png   (쪽 글: When Turner turned off the light, his mind kept racing.)
+Picture-book page illustration for "Turner Can't Sleep", page 4. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "When Turner turned off the light, his mind kept racing." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-021-p05.png   (쪽 글: He tossed and turned for hours.)
+Picture-book page illustration for "Turner Can't Sleep", page 5. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "He tossed and turned for hours." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-021-p06.png   (쪽 글: In the morning, he could hardly open his eyes.)
+Picture-book page illustration for "Turner Can't Sleep", page 6. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "In the morning, he could hardly open his eyes." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-021-p07.png   (쪽 글: At school, Turner yawned all through math.)
+Picture-book page illustration for "Turner Can't Sleep", page 7. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "At school, Turner yawned all through math." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-021-p08.png   (쪽 글: He forgot his lunch and tripped over his own feet in gym.)
+Picture-book page illustration for "Turner Can't Sleep", page 8. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "He forgot his lunch and tripped over his own feet in gym." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-021-p09.png   (쪽 글: He even fell asleep during story time!)
+Picture-book page illustration for "Turner Can't Sleep", page 9. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "He even fell asleep during story time!" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-021-p10.png   (쪽 글: "I'm worried about you," said Mom.)
+Picture-book page illustration for "Turner Can't Sleep", page 10. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: ""I'm worried about you," said Mom." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-021-p11.png   (쪽 글: So she took Turner to see Dr. Garcia.)
+Picture-book page illustration for "Turner Can't Sleep", page 11. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "So she took Turner to see Dr. Garcia." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-021-p12.png   (쪽 글: "Your body and brain need about ten hours of sleep each night," said the doctor.)
+Picture-book page illustration for "Turner Can't Sleep", page 12. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: ""Your body and brain need about ten hours of sleep each night," said the doctor." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-021-p13.png   (쪽 글: "Sleep helps you grow, learn and stay healthy.")
+Picture-book page illustration for "Turner Can't Sleep", page 13. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: ""Sleep helps you grow, learn and stay healthy."" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-021-p14.png   (쪽 글: She gave Turner some sleep tips.)
+Picture-book page illustration for "Turner Can't Sleep", page 14. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "She gave Turner some sleep tips." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-021-p15.png   (쪽 글: No screens for one hour before bed.)
+Picture-book page illustration for "Turner Can't Sleep", page 15. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "No screens for one hour before bed." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-021-p16.png   (쪽 글: No soda or sweet snacks at night.)
+Picture-book page illustration for "Turner Can't Sleep", page 16. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "No soda or sweet snacks at night." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-021-p17.png   (쪽 글: Go to bed at the same time every night.)
+Picture-book page illustration for "Turner Can't Sleep", page 17. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "Go to bed at the same time every night." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-021-p18.png   (쪽 글: Read a book or take a warm bath to relax.)
+Picture-book page illustration for "Turner Can't Sleep", page 18. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "Read a book or take a warm bath to relax." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-021-p19.png   (쪽 글: Turner tried the tips. The first night was hard, but he did it.)
+Picture-book page illustration for "Turner Can't Sleep", page 19. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "Turner tried the tips. The first night was hard, but he did it." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-021-p20.png   (쪽 글: By the end of the week, he was falling asleep fast.)
+Picture-book page illustration for "Turner Can't Sleep", page 20. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "By the end of the week, he was falling asleep fast." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-021-p21.png   (쪽 글: He woke up feeling bright and full of energy.)
+Picture-book page illustration for "Turner Can't Sleep", page 21. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: "He woke up feeling bright and full of energy." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-021-p22.png   (쪽 글: "I scored a goal in soccer today!" he told Mom. "Sleep is my secret power!")
+Picture-book page illustration for "Turner Can't Sleep", page 22. Characters in this book: Turner, Mom, Dr. Garcia. Setting: at home, at school and at the doctor's office. Illustrate exactly what this page says: ""I scored a goal in soccer today!" he told Mom. "Sleep is my secret power!"" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

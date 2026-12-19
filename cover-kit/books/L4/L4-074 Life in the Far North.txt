@@ -1,0 +1,102 @@
+Life in the Far North (L4-074) 그림 요청문 · 표지 1장 + 내지 31장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-074.png
+Nonfiction book: "Life in the Far North". Topic: life in the Arctic. Show an inviting scene that explains: The Arctic is dark for weeks in winter and sunny all night in summer. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-074-p01.png   (쪽 글: Far in the north is a cold place called the Arctic.)
+Picture-book page illustration for "Life in the Far North", page 1. Topic: life in the Arctic. Illustrate exactly what this page says: "Far in the north is a cold place called the Arctic." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-074-p02.png   (쪽 글: It is near the top of the world.)
+Picture-book page illustration for "Life in the Far North", page 2. Topic: life in the Arctic. Illustrate exactly what this page says: "It is near the top of the world." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-074-p03.png   (쪽 글: In winter, it is dark almost all day and all night.)
+Picture-book page illustration for "Life in the Far North", page 3. Topic: life in the Arctic. Illustrate exactly what this page says: "In winter, it is dark almost all day and all night." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-074-p04.png   (쪽 글: The sun does not come up for weeks!)
+Picture-book page illustration for "Life in the Far North", page 4. Topic: life in the Arctic. Illustrate exactly what this page says: "The sun does not come up for weeks!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-074-p05.png   (쪽 글: In summer, it is the other way around.)
+Picture-book page illustration for "Life in the Far North", page 5. Topic: life in the Arctic. Illustrate exactly what this page says: "In summer, it is the other way around." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-074-p06.png   (쪽 글: The sun shines all day and all night.)
+Picture-book page illustration for "Life in the Far North", page 6. Topic: life in the Arctic. Illustrate exactly what this page says: "The sun shines all day and all night." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-074-p07.png   (쪽 글: The Inuit people have lived there for a very long time.)
+Picture-book page illustration for "Life in the Far North", page 7. Topic: life in the Arctic. Illustrate exactly what this page says: "The Inuit people have lived there for a very long time." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-074-p08.png   (쪽 글: Long ago, they lived by hunting and fishing.)
+Picture-book page illustration for "Life in the Far North", page 8. Topic: life in the Arctic. Illustrate exactly what this page says: "Long ago, they lived by hunting and fishing." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-074-p09.png   (쪽 글: They hunted seals, whales and caribou.)
+Picture-book page illustration for "Life in the Far North", page 9. Topic: life in the Arctic. Illustrate exactly what this page says: "They hunted seals, whales and caribou." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-074-p10.png   (쪽 글: They used every part of the animals for food, clothes and tools.)
+Picture-book page illustration for "Life in the Far North", page 10. Topic: life in the Arctic. Illustrate exactly what this page says: "They used every part of the animals for food, clothes and tools." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-074-p11.png   (쪽 글: Some families built snow houses on hunting trips.)
+Picture-book page illustration for "Life in the Far North", page 11. Topic: life in the Arctic. Illustrate exactly what this page says: "Some families built snow houses on hunting trips." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-074-p12.png   (쪽 글: These houses are called igloos.)
+Picture-book page illustration for "Life in the Far North", page 12. Topic: life in the Arctic. Illustrate exactly what this page says: "These houses are called igloos." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-074-p13.png   (쪽 글: An igloo is made of big blocks of hard snow.)
+Picture-book page illustration for "Life in the Far North", page 13. Topic: life in the Arctic. Illustrate exactly what this page says: "An igloo is made of big blocks of hard snow." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-074-p14.png   (쪽 글: The blocks are stacked in a circle that gets smaller at the top.)
+Picture-book page illustration for "Life in the Far North", page 14. Topic: life in the Arctic. Illustrate exactly what this page says: "The blocks are stacked in a circle that gets smaller at the top." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-074-p15.png   (쪽 글: It might seem strange, but the snow keeps the inside warm!)
+Picture-book page illustration for "Life in the Far North", page 15. Topic: life in the Arctic. Illustrate exactly what this page says: "It might seem strange, but the snow keeps the inside warm!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-074-p16.png   (쪽 글: People traveled on sleds pulled by teams of strong dogs.)
+Picture-book page illustration for "Life in the Far North", page 16. Topic: life in the Arctic. Illustrate exactly what this page says: "People traveled on sleds pulled by teams of strong dogs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-074-p17.png   (쪽 글: Today, most Inuit live in towns with houses, schools and stores.)
+Picture-book page illustration for "Life in the Far North", page 17. Topic: life in the Arctic. Illustrate exactly what this page says: "Today, most Inuit live in towns with houses, schools and stores." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-074-p18.png   (쪽 글: Kids play hockey, use phones and watch TV.)
+Picture-book page illustration for "Life in the Far North", page 18. Topic: life in the Arctic. Illustrate exactly what this page says: "Kids play hockey, use phones and watch TV." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-074-p19.png   (쪽 글: Many people ride snowmobiles instead of dog sleds.)
+Picture-book page illustration for "Life in the Far North", page 19. Topic: life in the Arctic. Illustrate exactly what this page says: "Many people ride snowmobiles instead of dog sleds." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-074-p20.png   (쪽 글: But many families still go hunting and fishing.)
+Picture-book page illustration for "Life in the Far North", page 20. Topic: life in the Arctic. Illustrate exactly what this page says: "But many families still go hunting and fishing." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-074-p21.png   (쪽 글: Kids learn to fish through holes in the ice.)
+Picture-book page illustration for "Life in the Far North", page 21. Topic: life in the Arctic. Illustrate exactly what this page says: "Kids learn to fish through holes in the ice." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-074-p22.png   (쪽 글: They learn the old stories and songs from their grandparents.)
+Picture-book page illustration for "Life in the Far North", page 22. Topic: life in the Arctic. Illustrate exactly what this page says: "They learn the old stories and songs from their grandparents." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-074-p23.png   (쪽 글: Many Inuit speak their own language.)
+Picture-book page illustration for "Life in the Far North", page 23. Topic: life in the Arctic. Illustrate exactly what this page says: "Many Inuit speak their own language." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-074-p24.png   (쪽 글: Warm clothes are very important in the Arctic.)
+Picture-book page illustration for "Life in the Far North", page 24. Topic: life in the Arctic. Illustrate exactly what this page says: "Warm clothes are very important in the Arctic." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-074-p25.png   (쪽 글: Some people still wear parkas made of animal fur.)
+Picture-book page illustration for "Life in the Far North", page 25. Topic: life in the Arctic. Illustrate exactly what this page says: "Some people still wear parkas made of animal fur." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-074-p26.png   (쪽 글: A parka has a big hood to keep the wind off your face.)
+Picture-book page illustration for "Life in the Far North", page 26. Topic: life in the Arctic. Illustrate exactly what this page says: "A parka has a big hood to keep the wind off your face." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-074-p27.png   (쪽 글: In summer, the snow melts, and tiny flowers pop up everywhere.)
+Picture-book page illustration for "Life in the Far North", page 27. Topic: life in the Arctic. Illustrate exactly what this page says: "In summer, the snow melts, and tiny flowers pop up everywhere." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[28쪽] 파일 이름: L4-074-p28.png   (쪽 글: Families camp, pick berries and fish in the cold rivers.)
+Picture-book page illustration for "Life in the Far North", page 28. Topic: life in the Arctic. Illustrate exactly what this page says: "Families camp, pick berries and fish in the cold rivers." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[29쪽] 파일 이름: L4-074-p29.png   (쪽 글: Life in the Arctic can be hard.)
+Picture-book page illustration for "Life in the Far North", page 29. Topic: life in the Arctic. Illustrate exactly what this page says: "Life in the Arctic can be hard." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[30쪽] 파일 이름: L4-074-p30.png   (쪽 글: But the Inuit know how to live well in the cold.)
+Picture-book page illustration for "Life in the Far North", page 30. Topic: life in the Arctic. Illustrate exactly what this page says: "But the Inuit know how to live well in the cold." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[31쪽] 파일 이름: L4-074-p31.png   (쪽 글: They work together, share food and take care of each other.)
+Picture-book page illustration for "Life in the Far North", page 31. Topic: life in the Arctic. Illustrate exactly what this page says: "They work together, share food and take care of each other." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

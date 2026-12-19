@@ -1,0 +1,81 @@
+Diggers and Dozers (L4-042) 그림 요청문 · 표지 1장 + 내지 24장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-042.png
+Nonfiction book: "Diggers and Dozers". Topic: machines at a building site. Show an inviting scene that explains: An excavator digs holes with a bucket on a long arm. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-042-p01.png   (쪽 글: Have you ever stopped to watch a building site?)
+Picture-book page illustration for "Diggers and Dozers", page 1. Topic: machines at a building site. Illustrate exactly what this page says: "Have you ever stopped to watch a building site?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-042-p02.png   (쪽 글: It is full of big, noisy machines.)
+Picture-book page illustration for "Diggers and Dozers", page 2. Topic: machines at a building site. Illustrate exactly what this page says: "It is full of big, noisy machines." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-042-p03.png   (쪽 글: Each machine has its own special job.)
+Picture-book page illustration for "Diggers and Dozers", page 3. Topic: machines at a building site. Illustrate exactly what this page says: "Each machine has its own special job." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-042-p04.png   (쪽 글: Before anything can be built, the ground must be made ready.)
+Picture-book page illustration for "Diggers and Dozers", page 4. Topic: machines at a building site. Illustrate exactly what this page says: "Before anything can be built, the ground must be made ready." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-042-p05.png   (쪽 글: The land may be full of rocks, roots and bumps.)
+Picture-book page illustration for "Diggers and Dozers", page 5. Topic: machines at a building site. Illustrate exactly what this page says: "The land may be full of rocks, roots and bumps." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-042-p06.png   (쪽 글: The machines fix that.)
+Picture-book page illustration for "Diggers and Dozers", page 6. Topic: machines at a building site. Illustrate exactly what this page says: "The machines fix that." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-042-p07.png   (쪽 글: An excavator is a digger with a long arm.)
+Picture-book page illustration for "Diggers and Dozers", page 7. Topic: machines at a building site. Illustrate exactly what this page says: "An excavator is a digger with a long arm." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-042-p08.png   (쪽 글: At the end of the arm is a big bucket with sharp teeth.)
+Picture-book page illustration for "Diggers and Dozers", page 8. Topic: machines at a building site. Illustrate exactly what this page says: "At the end of the arm is a big bucket with sharp teeth." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-042-p09.png   (쪽 글: The driver uses levers to dig deep holes and lift heavy rocks.)
+Picture-book page illustration for "Diggers and Dozers", page 9. Topic: machines at a building site. Illustrate exactly what this page says: "The driver uses levers to dig deep holes and lift heavy rocks." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-042-p10.png   (쪽 글: A bulldozer has a wide metal blade on the front.)
+Picture-book page illustration for "Diggers and Dozers", page 10. Topic: machines at a building site. Illustrate exactly what this page says: "A bulldozer has a wide metal blade on the front." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-042-p11.png   (쪽 글: It pushes dirt and rocks out of the way.)
+Picture-book page illustration for "Diggers and Dozers", page 11. Topic: machines at a building site. Illustrate exactly what this page says: "It pushes dirt and rocks out of the way." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-042-p12.png   (쪽 글: It makes the ground smooth and flat.)
+Picture-book page illustration for "Diggers and Dozers", page 12. Topic: machines at a building site. Illustrate exactly what this page says: "It makes the ground smooth and flat." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-042-p13.png   (쪽 글: Bulldozers roll on tracks instead of tires.)
+Picture-book page illustration for "Diggers and Dozers", page 13. Topic: machines at a building site. Illustrate exactly what this page says: "Bulldozers roll on tracks instead of tires." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-042-p14.png   (쪽 글: The tracks keep them from sinking into soft mud.)
+Picture-book page illustration for "Diggers and Dozers", page 14. Topic: machines at a building site. Illustrate exactly what this page says: "The tracks keep them from sinking into soft mud." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-042-p15.png   (쪽 글: A dump truck carries dirt and rocks away from the site.)
+Picture-book page illustration for "Diggers and Dozers", page 15. Topic: machines at a building site. Illustrate exactly what this page says: "A dump truck carries dirt and rocks away from the site." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-042-p16.png   (쪽 글: Some dump trucks are as big as a house!)
+Picture-book page illustration for "Diggers and Dozers", page 16. Topic: machines at a building site. Illustrate exactly what this page says: "Some dump trucks are as big as a house!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-042-p17.png   (쪽 글: When it gets to the right spot, the back of the truck tips up.)
+Picture-book page illustration for "Diggers and Dozers", page 17. Topic: machines at a building site. Illustrate exactly what this page says: "When it gets to the right spot, the back of the truck tips up." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-042-p18.png   (쪽 글: Crash! The whole load slides out.)
+Picture-book page illustration for "Diggers and Dozers", page 18. Topic: machines at a building site. Illustrate exactly what this page says: "Crash! The whole load slides out." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-042-p19.png   (쪽 글: A loader has a big scoop on the front.)
+Picture-book page illustration for "Diggers and Dozers", page 19. Topic: machines at a building site. Illustrate exactly what this page says: "A loader has a big scoop on the front." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-042-p20.png   (쪽 글: It scoops up gravel and pours it into the dump trucks.)
+Picture-book page illustration for "Diggers and Dozers", page 20. Topic: machines at a building site. Illustrate exactly what this page says: "It scoops up gravel and pours it into the dump trucks." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-042-p21.png   (쪽 글: A road roller has a heavy, smooth drum instead of front wheels.)
+Picture-book page illustration for "Diggers and Dozers", page 21. Topic: machines at a building site. Illustrate exactly what this page says: "A road roller has a heavy, smooth drum instead of front wheels." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-042-p22.png   (쪽 글: It rolls back and forth to press the ground down hard.)
+Picture-book page illustration for "Diggers and Dozers", page 22. Topic: machines at a building site. Illustrate exactly what this page says: "It rolls back and forth to press the ground down hard." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-042-p23.png   (쪽 글: When all the machines work together, they can build roads, schools and homes.)
+Picture-book page illustration for "Diggers and Dozers", page 23. Topic: machines at a building site. Illustrate exactly what this page says: "When all the machines work together, they can build roads, schools and homes." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-042-p24.png   (쪽 글: But remember: building sites are not for playing. Always watch from far away!)
+Picture-book page illustration for "Diggers and Dozers", page 24. Topic: machines at a building site. Illustrate exactly what this page says: "But remember: building sites are not for playing. Always watch from far away!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

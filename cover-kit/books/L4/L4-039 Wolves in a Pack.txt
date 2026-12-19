@@ -1,0 +1,78 @@
+Wolves in a Pack (L4-039) 그림 요청문 · 표지 1장 + 내지 23장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-039.png
+Nonfiction book: "Wolves in a Pack". Topic: wolves. Show an inviting scene that explains: Wolves live in family packs led by a mother and father. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-039-p01.png   (쪽 글: Wolves are wild dogs that live in forests, mountains and open plains.)
+Picture-book page illustration for "Wolves in a Pack", page 1. Topic: wolves. Illustrate exactly what this page says: "Wolves are wild dogs that live in forests, mountains and open plains." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-039-p02.png   (쪽 글: They have thick gray, brown or white fur and long bushy tails.)
+Picture-book page illustration for "Wolves in a Pack", page 2. Topic: wolves. Illustrate exactly what this page says: "They have thick gray, brown or white fur and long bushy tails." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-039-p03.png   (쪽 글: Wolves live in family groups called packs.)
+Picture-book page illustration for "Wolves in a Pack", page 3. Topic: wolves. Illustrate exactly what this page says: "Wolves live in family groups called packs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-039-p04.png   (쪽 글: A pack has about six to ten wolves.)
+Picture-book page illustration for "Wolves in a Pack", page 4. Topic: wolves. Illustrate exactly what this page says: "A pack has about six to ten wolves." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-039-p05.png   (쪽 글: Most packs are led by a mother and a father wolf.)
+Picture-book page illustration for "Wolves in a Pack", page 5. Topic: wolves. Illustrate exactly what this page says: "Most packs are led by a mother and a father wolf." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-039-p06.png   (쪽 글: The rest of the pack is made up of their pups from different years.)
+Picture-book page illustration for "Wolves in a Pack", page 6. Topic: wolves. Illustrate exactly what this page says: "The rest of the pack is made up of their pups from different years." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-039-p07.png   (쪽 글: Wolves work as a team.)
+Picture-book page illustration for "Wolves in a Pack", page 7. Topic: wolves. Illustrate exactly what this page says: "Wolves work as a team." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-039-p08.png   (쪽 글: They hunt together for large animals like deer and elk.)
+Picture-book page illustration for "Wolves in a Pack", page 8. Topic: wolves. Illustrate exactly what this page says: "They hunt together for large animals like deer and elk." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-039-p09.png   (쪽 글: One wolf cannot catch a big deer alone, but a pack can.)
+Picture-book page illustration for "Wolves in a Pack", page 9. Topic: wolves. Illustrate exactly what this page says: "One wolf cannot catch a big deer alone, but a pack can." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-039-p10.png   (쪽 글: So they run as a team and take turns.)
+Picture-book page illustration for "Wolves in a Pack", page 10. Topic: wolves. Illustrate exactly what this page says: "So they run as a team and take turns." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-039-p11.png   (쪽 글: It is hard work, and many hunts fail.)
+Picture-book page illustration for "Wolves in a Pack", page 11. Topic: wolves. Illustrate exactly what this page says: "It is hard work, and many hunts fail." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-039-p12.png   (쪽 글: After the hunt, the whole family shares the food.)
+Picture-book page illustration for "Wolves in a Pack", page 12. Topic: wolves. Illustrate exactly what this page says: "After the hunt, the whole family shares the food." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-039-p13.png   (쪽 글: In spring, the mother wolf has her pups in a den.)
+Picture-book page illustration for "Wolves in a Pack", page 13. Topic: wolves. Illustrate exactly what this page says: "In spring, the mother wolf has her pups in a den." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-039-p14.png   (쪽 글: A den is a safe hole dug into the side of a hill.)
+Picture-book page illustration for "Wolves in a Pack", page 14. Topic: wolves. Illustrate exactly what this page says: "A den is a safe hole dug into the side of a hill." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-039-p15.png   (쪽 글: The pups are born with their eyes shut, and they drink milk.)
+Picture-book page illustration for "Wolves in a Pack", page 15. Topic: wolves. Illustrate exactly what this page says: "The pups are born with their eyes shut, and they drink milk." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-039-p16.png   (쪽 글: All of the wolves in the pack help take care of them.)
+Picture-book page illustration for "Wolves in a Pack", page 16. Topic: wolves. Illustrate exactly what this page says: "All of the wolves in the pack help take care of them." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-039-p17.png   (쪽 글: They bring food back to the den and play with the pups.)
+Picture-book page illustration for "Wolves in a Pack", page 17. Topic: wolves. Illustrate exactly what this page says: "They bring food back to the den and play with the pups." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-039-p18.png   (쪽 글: Wolves talk to each other in many ways.)
+Picture-book page illustration for "Wolves in a Pack", page 18. Topic: wolves. Illustrate exactly what this page says: "Wolves talk to each other in many ways." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-039-p19.png   (쪽 글: They wag their tails, show their teeth and growl.)
+Picture-book page illustration for "Wolves in a Pack", page 19. Topic: wolves. Illustrate exactly what this page says: "They wag their tails, show their teeth and growl." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-039-p20.png   (쪽 글: They also howl!)
+Picture-book page illustration for "Wolves in a Pack", page 20. Topic: wolves. Illustrate exactly what this page says: "They also howl!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-039-p21.png   (쪽 글: A howl can be heard far away.)
+Picture-book page illustration for "Wolves in a Pack", page 21. Topic: wolves. Illustrate exactly what this page says: "A howl can be heard far away." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-039-p22.png   (쪽 글: It tells other wolves, "Here I am," or "Come back to the pack.")
+Picture-book page illustration for "Wolves in a Pack", page 22. Topic: wolves. Illustrate exactly what this page says: "It tells other wolves, "Here I am," or "Come back to the pack."" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-039-p23.png   (쪽 글: Wolves help keep forests healthy because they stop deer from eating too many young trees.)
+Picture-book page illustration for "Wolves in a Pack", page 23. Topic: wolves. Illustrate exactly what this page says: "Wolves help keep forests healthy because they stop deer from eating too many young trees." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
