@@ -1,0 +1,69 @@
+From Cocoa Bean to Chocolate (L4-024) 그림 요청문 · 표지 1장 + 내지 20장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-024.png
+Nonfiction book: "From Cocoa Bean to Chocolate". Topic: how chocolate is made. Show an inviting scene that explains: Chocolate starts as seeds in pods on cacao trees. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-024-p01.png   (쪽 글: Do you love chocolate? Most people do!)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 1. Topic: how chocolate is made. Illustrate exactly what this page says: "Do you love chocolate? Most people do!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-024-p02.png   (쪽 글: But chocolate does not grow on trees. Or does it?)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 2. Topic: how chocolate is made. Illustrate exactly what this page says: "But chocolate does not grow on trees. Or does it?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-024-p03.png   (쪽 글: Chocolate starts as seeds from the cacao tree.)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 3. Topic: how chocolate is made. Illustrate exactly what this page says: "Chocolate starts as seeds from the cacao tree." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-024-p04.png   (쪽 글: Cacao trees grow in hot, rainy places near the middle of the Earth.)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 4. Topic: how chocolate is made. Illustrate exactly what this page says: "Cacao trees grow in hot, rainy places near the middle of the Earth." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-024-p05.png   (쪽 글: The pods grow right on the trunk of the tree.)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 5. Topic: how chocolate is made. Illustrate exactly what this page says: "The pods grow right on the trunk of the tree." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-024-p06.png   (쪽 글: Each pod is about as big as a football and can be yellow, red or purple.)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 6. Topic: how chocolate is made. Illustrate exactly what this page says: "Each pod is about as big as a football and can be yellow, red or purple." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-024-p07.png   (쪽 글: Farmers cut the pods off the trees with big knives.)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 7. Topic: how chocolate is made. Illustrate exactly what this page says: "Farmers cut the pods off the trees with big knives." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-024-p08.png   (쪽 글: Inside each pod are about forty seeds in a sticky white pulp.)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 8. Topic: how chocolate is made. Illustrate exactly what this page says: "Inside each pod are about forty seeds in a sticky white pulp." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-024-p09.png   (쪽 글: These seeds are called cocoa beans.)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 9. Topic: how chocolate is made. Illustrate exactly what this page says: "These seeds are called cocoa beans." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-024-p10.png   (쪽 글: The farmers pile the beans under banana leaves for about a week.)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 10. Topic: how chocolate is made. Illustrate exactly what this page says: "The farmers pile the beans under banana leaves for about a week." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-024-p11.png   (쪽 글: This makes them taste better.)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 11. Topic: how chocolate is made. Illustrate exactly what this page says: "This makes them taste better." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-024-p12.png   (쪽 글: Then the beans are spread out to dry in the hot sun.)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 12. Topic: how chocolate is made. Illustrate exactly what this page says: "Then the beans are spread out to dry in the hot sun." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-024-p13.png   (쪽 글: Next, the dry beans are sent to a chocolate factory.)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 13. Topic: how chocolate is made. Illustrate exactly what this page says: "Next, the dry beans are sent to a chocolate factory." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-024-p14.png   (쪽 글: At the factory, the beans are roasted in big ovens.)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 14. Topic: how chocolate is made. Illustrate exactly what this page says: "At the factory, the beans are roasted in big ovens." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-024-p15.png   (쪽 글: That makes them smell rich and brown.)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 15. Topic: how chocolate is made. Illustrate exactly what this page says: "That makes them smell rich and brown." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-024-p16.png   (쪽 글: The beans are crushed and ground into a thick, dark paste.)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 16. Topic: how chocolate is made. Illustrate exactly what this page says: "The beans are crushed and ground into a thick, dark paste." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-024-p17.png   (쪽 글: Then sugar, milk and cocoa butter are mixed in.)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 17. Topic: how chocolate is made. Illustrate exactly what this page says: "Then sugar, milk and cocoa butter are mixed in." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-024-p18.png   (쪽 글: The warm chocolate is poured into molds and cooled until it is hard.)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 18. Topic: how chocolate is made. Illustrate exactly what this page says: "The warm chocolate is poured into molds and cooled until it is hard." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-024-p19.png   (쪽 글: It takes about four hundred beans to make one pound of chocolate!)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 19. Topic: how chocolate is made. Illustrate exactly what this page says: "It takes about four hundred beans to make one pound of chocolate!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-024-p20.png   (쪽 글: Next time you eat a chocolate bar, think about the farmers far away who grew it.)
+Picture-book page illustration for "From Cocoa Bean to Chocolate", page 20. Topic: how chocolate is made. Illustrate exactly what this page says: "Next time you eat a chocolate bar, think about the farmers far away who grew it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

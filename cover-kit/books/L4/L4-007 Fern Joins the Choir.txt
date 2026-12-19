@@ -1,0 +1,63 @@
+Fern Joins the Choir (L4-007) 그림 요청문 · 표지 1장 + 내지 18장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-007.png
+Story: "Fern Joins the Choir". Main characters: Fern, Shirley, Mr. Turner. Setting: at school. Show this moment from the beginning of the story: Fern loved to sing but was too shy to join the choir. Match these details from the first page: "Fern loved to sing, but only in her room with the door shut." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-007-p01.png   (쪽 글: Fern loved to sing, but only in her room with the door shut.)
+Picture-book page illustration for "Fern Joins the Choir", page 1. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: "Fern loved to sing, but only in her room with the door shut." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-007-p02.png   (쪽 글: Her voice was soft, and she was shy.)
+Picture-book page illustration for "Fern Joins the Choir", page 2. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: "Her voice was soft, and she was shy." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-007-p03.png   (쪽 글: One morning, Mr. Turner hung a sign in the hall.)
+Picture-book page illustration for "Fern Joins the Choir", page 3. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: "One morning, Mr. Turner hung a sign in the hall." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-007-p04.png   (쪽 글: It said, JOIN THE SCHOOL CHOIR! PRACTICE ON THURSDAYS.)
+Picture-book page illustration for "Fern Joins the Choir", page 4. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: "It said, JOIN THE SCHOOL CHOIR! PRACTICE ON THURSDAYS." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-007-p05.png   (쪽 글: Fern's heart jumped. She wanted to join so badly.)
+Picture-book page illustration for "Fern Joins the Choir", page 5. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: "Fern's heart jumped. She wanted to join so badly." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-007-p06.png   (쪽 글: But what if the other kids heard her and laughed?)
+Picture-book page illustration for "Fern Joins the Choir", page 6. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: "But what if the other kids heard her and laughed?" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-007-p07.png   (쪽 글: "Just come and listen first," said her friend Shirley.)
+Picture-book page illustration for "Fern Joins the Choir", page 7. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: ""Just come and listen first," said her friend Shirley." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-007-p08.png   (쪽 글: So on Thursday, Fern sat in the back of the music room.)
+Picture-book page illustration for "Fern Joins the Choir", page 8. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: "So on Thursday, Fern sat in the back of the music room." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-007-p09.png   (쪽 글: The choir sang a song about birds flying north in spring.)
+Picture-book page illustration for "Fern Joins the Choir", page 9. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: "The choir sang a song about birds flying north in spring." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-007-p10.png   (쪽 글: It sounded so lovely that Fern began to hum along.)
+Picture-book page illustration for "Fern Joins the Choir", page 10. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: "It sounded so lovely that Fern began to hum along." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-007-p11.png   (쪽 글: Mr. Turner smiled at her. "Come and stand with us," he said.)
+Picture-book page illustration for "Fern Joins the Choir", page 11. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: "Mr. Turner smiled at her. "Come and stand with us," he said." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-007-p12.png   (쪽 글: Fern stood next to Shirley and sang very quietly at first.)
+Picture-book page illustration for "Fern Joins the Choir", page 12. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: "Fern stood next to Shirley and sang very quietly at first." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-007-p13.png   (쪽 글: Week after week, she practiced, and her voice grew stronger.)
+Picture-book page illustration for "Fern Joins the Choir", page 13. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: "Week after week, she practiced, and her voice grew stronger." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-007-p14.png   (쪽 글: Then Mr. Turner asked her to sing the first line of the spring song alone.)
+Picture-book page illustration for "Fern Joins the Choir", page 14. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: "Then Mr. Turner asked her to sing the first line of the spring song alone." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-007-p15.png   (쪽 글: On the night of the concert, Fern's knees shook.)
+Picture-book page illustration for "Fern Joins the Choir", page 15. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: "On the night of the concert, Fern's knees shook." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-007-p16.png   (쪽 글: But when the music started, she took a deep breath and sang out clearly.)
+Picture-book page illustration for "Fern Joins the Choir", page 16. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: "But when the music started, she took a deep breath and sang out clearly." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-007-p17.png   (쪽 글: The audience burst into cheers.)
+Picture-book page illustration for "Fern Joins the Choir", page 17. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: "The audience burst into cheers." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-007-p18.png   (쪽 글: Fern smiled. She did not need to hide her voice anymore.)
+Picture-book page illustration for "Fern Joins the Choir", page 18. Characters in this book: Fern, Shirley, Mr. Turner. Setting: at school. Illustrate exactly what this page says: "Fern smiled. She did not need to hide her voice anymore." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

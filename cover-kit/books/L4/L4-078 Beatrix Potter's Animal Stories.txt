@@ -1,0 +1,111 @@
+Beatrix Potter's Animal Stories (L4-078) 그림 요청문 · 표지 1장 + 내지 34장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-078.png
+Nonfiction book: "Beatrix Potter's Animal Stories". Topic: Beatrix Potter. Show an inviting scene that explains: Beatrix loved animals and drew her pets and the countryside. Show the person respectfully as an illustration, not a photo. Book cover image in this style: painterly realistic illustration with warm historical tones. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-078-p01.png   (쪽 글: Beatrix Potter was born in England in 1866.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 1. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Beatrix Potter was born in England in 1866." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-078-p02.png   (쪽 글: As a girl, she did not go to school. She learned at home with a teacher.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 2. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "As a girl, she did not go to school. She learned at home with a teacher." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-078-p03.png   (쪽 글: She did not have many friends.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 3. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She did not have many friends." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-078-p04.png   (쪽 글: But she had lots of pets.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 4. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "But she had lots of pets." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-078-p05.png   (쪽 글: She kept rabbits, mice, frogs, lizards and even a hedgehog!)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 5. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She kept rabbits, mice, frogs, lizards and even a hedgehog!" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-078-p06.png   (쪽 글: She watched her pets closely and drew pictures of them.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 6. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She watched her pets closely and drew pictures of them." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-078-p07.png   (쪽 글: Every summer, her family went on long trips to the countryside.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 7. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Every summer, her family went on long trips to the countryside." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-078-p08.png   (쪽 글: She loved the farms, the hills and the lakes.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 8. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She loved the farms, the hills and the lakes." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-078-p09.png   (쪽 글: She walked in the woods.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 9. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She walked in the woods." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-078-p10.png   (쪽 글: She drew mushrooms, flowers and birds.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 10. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She drew mushrooms, flowers and birds." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-078-p11.png   (쪽 글: She worked hard to make her drawings just right.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 11. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She worked hard to make her drawings just right." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-078-p12.png   (쪽 글: When Beatrix grew up, she wrote to a sick little boy.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 12. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "When Beatrix grew up, she wrote to a sick little boy." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-078-p13.png   (쪽 글: To cheer him up, she told him a story in one letter.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 13. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "To cheer him up, she told him a story in one letter." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-078-p14.png   (쪽 글: It was about a naughty rabbit named Peter.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 14. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "It was about a naughty rabbit named Peter." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-078-p15.png   (쪽 글: Peter did not listen to his mother.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 15. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Peter did not listen to his mother." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-078-p16.png   (쪽 글: He went into a farmer's garden and ate the vegetables!)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 16. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He went into a farmer's garden and ate the vegetables!" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-078-p17.png   (쪽 글: She drew pictures to go with the story.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 17. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She drew pictures to go with the story." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-078-p18.png   (쪽 글: Later, she turned the story into a little book.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 18. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Later, she turned the story into a little book." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-078-p19.png   (쪽 글: At first, no one wanted to print it.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 19. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "At first, no one wanted to print it." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-078-p20.png   (쪽 글: So she paid to print it herself.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 20. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "So she paid to print it herself." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-078-p21.png   (쪽 글: The book was a big hit! Soon, many more copies were printed.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 21. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "The book was a big hit! Soon, many more copies were printed." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-078-p22.png   (쪽 글: She wrote more than twenty little books about animals.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 22. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She wrote more than twenty little books about animals." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-078-p23.png   (쪽 글: There were stories about ducks, squirrels, frogs and mice.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 23. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "There were stories about ducks, squirrels, frogs and mice." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-078-p24.png   (쪽 글: Children all over the world loved them.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 24. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Children all over the world loved them." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-078-p25.png   (쪽 글: With the money from her books, she bought a farm.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 25. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "With the money from her books, she bought a farm." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-078-p26.png   (쪽 글: She raised sheep and took care of the land.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 26. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She raised sheep and took care of the land." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-078-p27.png   (쪽 글: Over the years, she bought more and more farms.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 27. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Over the years, she bought more and more farms." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[28쪽] 파일 이름: L4-078-p28.png   (쪽 글: She wanted to keep the countryside safe.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 28. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She wanted to keep the countryside safe." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[29쪽] 파일 이름: L4-078-p29.png   (쪽 글: She did not want new buildings there.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 29. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She did not want new buildings there." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[30쪽] 파일 이름: L4-078-p30.png   (쪽 글: When she died, she gave all of her land to the country.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 30. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "When she died, she gave all of her land to the country." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[31쪽] 파일 이름: L4-078-p31.png   (쪽 글: People can still visit those hills and lakes today.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 31. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "People can still visit those hills and lakes today." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[32쪽] 파일 이름: L4-078-p32.png   (쪽 글: And children still read about Peter Rabbit.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 32. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "And children still read about Peter Rabbit." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[33쪽] 파일 이름: L4-078-p33.png   (쪽 글: Beatrix Potter loved animals.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 33. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Beatrix Potter loved animals." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[34쪽] 파일 이름: L4-078-p34.png   (쪽 글: She turned that love into stories that will last forever.)
+Picture-book page illustration for "Beatrix Potter's Animal Stories", page 34. Topic: Beatrix Potter. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She turned that love into stories that will last forever." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

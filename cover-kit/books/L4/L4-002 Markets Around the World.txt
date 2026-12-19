@@ -1,0 +1,69 @@
+Markets Around the World (L4-002) 그림 요청문 · 표지 1장 + 내지 20장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-002.png
+Nonfiction book: "Markets Around the World". Topic: markets around the world. Show an inviting scene that explains: Thailand has floating markets where people sell from boats. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-002-p01.png   (쪽 글: A market is a place where people buy and sell things.)
+Picture-book page illustration for "Markets Around the World", page 1. Topic: markets around the world. Illustrate exactly what this page says: "A market is a place where people buy and sell things." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-002-p02.png   (쪽 글: There are markets in most towns in the world.)
+Picture-book page illustration for "Markets Around the World", page 2. Topic: markets around the world. Illustrate exactly what this page says: "There are markets in most towns in the world." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-002-p03.png   (쪽 글: But each one is a little different.)
+Picture-book page illustration for "Markets Around the World", page 3. Topic: markets around the world. Illustrate exactly what this page says: "But each one is a little different." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-002-p04.png   (쪽 글: In Thailand, some markets float on the river.)
+Picture-book page illustration for "Markets Around the World", page 4. Topic: markets around the world. Illustrate exactly what this page says: "In Thailand, some markets float on the river." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-002-p05.png   (쪽 글: Farmers paddle small boats full of fruit, flowers and hot noodles.)
+Picture-book page illustration for "Markets Around the World", page 5. Topic: markets around the world. Illustrate exactly what this page says: "Farmers paddle small boats full of fruit, flowers and hot noodles." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-002-p06.png   (쪽 글: Shoppers buy food right from the boats!)
+Picture-book page illustration for "Markets Around the World", page 6. Topic: markets around the world. Illustrate exactly what this page says: "Shoppers buy food right from the boats!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-002-p07.png   (쪽 글: In Morocco, the old markets have narrow lanes.)
+Picture-book page illustration for "Markets Around the World", page 7. Topic: markets around the world. Illustrate exactly what this page says: "In Morocco, the old markets have narrow lanes." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-002-p08.png   (쪽 글: Sellers sit by big baskets of red and yellow spices.)
+Picture-book page illustration for "Markets Around the World", page 8. Topic: markets around the world. Illustrate exactly what this page says: "Sellers sit by big baskets of red and yellow spices." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-002-p09.png   (쪽 글: The air smells sweet and hot.)
+Picture-book page illustration for "Markets Around the World", page 9. Topic: markets around the world. Illustrate exactly what this page says: "The air smells sweet and hot." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-002-p10.png   (쪽 글: In Japan, a fish market opens before the sun comes up.)
+Picture-book page illustration for "Markets Around the World", page 10. Topic: markets around the world. Illustrate exactly what this page says: "In Japan, a fish market opens before the sun comes up." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-002-p11.png   (쪽 글: Cooks come early to get the best fish for their shops.)
+Picture-book page illustration for "Markets Around the World", page 11. Topic: markets around the world. Illustrate exactly what this page says: "Cooks come early to get the best fish for their shops." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-002-p12.png   (쪽 글: In Germany, there are markets in the cold winter.)
+Picture-book page illustration for "Markets Around the World", page 12. Topic: markets around the world. Illustrate exactly what this page says: "In Germany, there are markets in the cold winter." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-002-p13.png   (쪽 글: Little wooden huts sell toys, candles and warm cookies.)
+Picture-book page illustration for "Markets Around the World", page 13. Topic: markets around the world. Illustrate exactly what this page says: "Little wooden huts sell toys, candles and warm cookies." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-002-p14.png   (쪽 글: Lights shine all around.)
+Picture-book page illustration for "Markets Around the World", page 14. Topic: markets around the world. Illustrate exactly what this page says: "Lights shine all around." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-002-p15.png   (쪽 글: In Korea, markets sell rice cakes and kimchi.)
+Picture-book page illustration for "Markets Around the World", page 15. Topic: markets around the world. Illustrate exactly what this page says: "In Korea, markets sell rice cakes and kimchi." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-002-p16.png   (쪽 글: Pancakes sizzle on hot pans, and the smell makes you hungry.)
+Picture-book page illustration for "Markets Around the World", page 16. Topic: markets around the world. Illustrate exactly what this page says: "Pancakes sizzle on hot pans, and the smell makes you hungry." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-002-p17.png   (쪽 글: At some markets, it is okay to bargain.)
+Picture-book page illustration for "Markets Around the World", page 17. Topic: markets around the world. Illustrate exactly what this page says: "At some markets, it is okay to bargain." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-002-p18.png   (쪽 글: That means the buyer and the seller talk until they agree on a fair price.)
+Picture-book page illustration for "Markets Around the World", page 18. Topic: markets around the world. Illustrate exactly what this page says: "That means the buyer and the seller talk until they agree on a fair price." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-002-p19.png   (쪽 글: A market is a fun place to learn about a new land.)
+Picture-book page illustration for "Markets Around the World", page 19. Topic: markets around the world. Illustrate exactly what this page says: "A market is a fun place to learn about a new land." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-002-p20.png   (쪽 글: What can you find at a market near you?)
+Picture-book page illustration for "Markets Around the World", page 20. Topic: markets around the world. Illustrate exactly what this page says: "What can you find at a market near you?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

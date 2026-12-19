@@ -1,0 +1,78 @@
+Tori Catches the Flu (L4-045) 그림 요청문 · 표지 1장 + 내지 23장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-045.png
+Story: "Tori Catches the Flu". Main characters: Tori, Mom, Mark, the doctor. Setting: at home and at school. Show this moment from the beginning of the story: Tori did not wash her hands and caught the flu. Match these details from the first page: "Tori was always in a hurry." Do not show the ending. Book cover image in this style: clean, friendly flat vector illustration with simple shapes and clear colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-045-p01.png   (쪽 글: Tori was always in a hurry.)
+Picture-book page illustration for "Tori Catches the Flu", page 1. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "Tori was always in a hurry." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-045-p02.png   (쪽 글: After recess, she did not wash her hands. She just ran to her seat.)
+Picture-book page illustration for "Tori Catches the Flu", page 2. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "After recess, she did not wash her hands. She just ran to her seat." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-045-p03.png   (쪽 글: At lunch, she ate her sandwich with dirty fingers.)
+Picture-book page illustration for "Tori Catches the Flu", page 3. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "At lunch, she ate her sandwich with dirty fingers." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-045-p04.png   (쪽 글: One morning, Tori woke up with a sore throat and a pounding head.)
+Picture-book page illustration for "Tori Catches the Flu", page 4. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "One morning, Tori woke up with a sore throat and a pounding head." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-045-p05.png   (쪽 글: Her body ached all over, and she felt hot and then cold.)
+Picture-book page illustration for "Tori Catches the Flu", page 5. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "Her body ached all over, and she felt hot and then cold." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-045-p06.png   (쪽 글: Mom felt her forehead and took her temperature.)
+Picture-book page illustration for "Tori Catches the Flu", page 6. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "Mom felt her forehead and took her temperature." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-045-p07.png   (쪽 글: "You have a fever," she said. "I think it is the flu.")
+Picture-book page illustration for "Tori Catches the Flu", page 7. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: ""You have a fever," she said. "I think it is the flu."" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-045-p08.png   (쪽 글: The doctor said it was the flu, too.)
+Picture-book page illustration for "Tori Catches the Flu", page 8. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "The doctor said it was the flu, too." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-045-p09.png   (쪽 글: "The flu is caused by a germ called a virus," he said.)
+Picture-book page illustration for "Tori Catches the Flu", page 9. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: ""The flu is caused by a germ called a virus," he said." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-045-p10.png   (쪽 글: "It spreads when people cough or sneeze, or when they touch dirty hands.")
+Picture-book page illustration for "Tori Catches the Flu", page 10. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: ""It spreads when people cough or sneeze, or when they touch dirty hands."" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-045-p11.png   (쪽 글: Tori had to stay home from school for a whole week.)
+Picture-book page illustration for "Tori Catches the Flu", page 11. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "Tori had to stay home from school for a whole week." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-045-p12.png   (쪽 글: She slept a lot and drank lots of water and warm soup.)
+Picture-book page illustration for "Tori Catches the Flu", page 12. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "She slept a lot and drank lots of water and warm soup." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-045-p13.png   (쪽 글: She felt sad to miss her friends.)
+Picture-book page illustration for "Tori Catches the Flu", page 13. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "She felt sad to miss her friends." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-045-p14.png   (쪽 글: Her family was careful not to catch the flu, too.)
+Picture-book page illustration for "Tori Catches the Flu", page 14. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "Her family was careful not to catch the flu, too." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-045-p15.png   (쪽 글: They washed their hands often with soap and warm water.)
+Picture-book page illustration for "Tori Catches the Flu", page 15. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "They washed their hands often with soap and warm water." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-045-p16.png   (쪽 글: Tori's little brother, Mark, was not allowed in her room.)
+Picture-book page illustration for "Tori Catches the Flu", page 16. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "Tori's little brother, Mark, was not allowed in her room." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-045-p17.png   (쪽 글: When Tori coughed, she covered her mouth with her elbow.)
+Picture-book page illustration for "Tori Catches the Flu", page 17. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "When Tori coughed, she covered her mouth with her elbow." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-045-p18.png   (쪽 글: By the next Monday, Tori felt better.)
+Picture-book page illustration for "Tori Catches the Flu", page 18. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "By the next Monday, Tori felt better." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-045-p19.png   (쪽 글: She was not sick at all.)
+Picture-book page illustration for "Tori Catches the Flu", page 19. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "She was not sick at all." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-045-p20.png   (쪽 글: Before she went back to school, she made a poster.)
+Picture-book page illustration for "Tori Catches the Flu", page 20. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "Before she went back to school, she made a poster." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-045-p21.png   (쪽 글: It said: WASH YOUR HANDS! SCRUB FOR TWENTY SECONDS!)
+Picture-book page illustration for "Tori Catches the Flu", page 21. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "It said: WASH YOUR HANDS! SCRUB FOR TWENTY SECONDS!" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-045-p22.png   (쪽 글: She hung it up by the sink in her classroom.)
+Picture-book page illustration for "Tori Catches the Flu", page 22. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "She hung it up by the sink in her classroom." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-045-p23.png   (쪽 글: Now Tori never forgets to wash her hands, even when she is in a hurry.)
+Picture-book page illustration for "Tori Catches the Flu", page 23. Characters in this book: Tori, Mom, Mark, the doctor. Setting: at home and at school. Illustrate exactly what this page says: "Now Tori never forgets to wash her hands, even when she is in a hurry." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

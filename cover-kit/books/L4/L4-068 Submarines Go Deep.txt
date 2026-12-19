@@ -1,0 +1,90 @@
+Submarines Go Deep (L4-068) 그림 요청문 · 표지 1장 + 내지 27장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-068.png
+Nonfiction book: "Submarines Go Deep". Topic: submarines. Show an inviting scene that explains: Submarines fill tanks with water to sink and with air to rise. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-068-p01.png   (쪽 글: A submarine is a ship that can go under the water.)
+Picture-book page illustration for "Submarines Go Deep", page 1. Topic: submarines. Illustrate exactly what this page says: "A submarine is a ship that can go under the water." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-068-p02.png   (쪽 글: It can dive deep into the dark sea and come back up again.)
+Picture-book page illustration for "Submarines Go Deep", page 2. Topic: submarines. Illustrate exactly what this page says: "It can dive deep into the dark sea and come back up again." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-068-p03.png   (쪽 글: How does it do that?)
+Picture-book page illustration for "Submarines Go Deep", page 3. Topic: submarines. Illustrate exactly what this page says: "How does it do that?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-068-p04.png   (쪽 글: Let's take a look inside.)
+Picture-book page illustration for "Submarines Go Deep", page 4. Topic: submarines. Illustrate exactly what this page says: "Let's take a look inside." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-068-p05.png   (쪽 글: A submarine has big tanks along its sides.)
+Picture-book page illustration for "Submarines Go Deep", page 5. Topic: submarines. Illustrate exactly what this page says: "A submarine has big tanks along its sides." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-068-p06.png   (쪽 글: To dive, the crew lets sea water into the tanks.)
+Picture-book page illustration for "Submarines Go Deep", page 6. Topic: submarines. Illustrate exactly what this page says: "To dive, the crew lets sea water into the tanks." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-068-p07.png   (쪽 글: The water makes the submarine heavy, so it sinks.)
+Picture-book page illustration for "Submarines Go Deep", page 7. Topic: submarines. Illustrate exactly what this page says: "The water makes the submarine heavy, so it sinks." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-068-p08.png   (쪽 글: To come back up, the crew pumps air into the tanks.)
+Picture-book page illustration for "Submarines Go Deep", page 8. Topic: submarines. Illustrate exactly what this page says: "To come back up, the crew pumps air into the tanks." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-068-p09.png   (쪽 글: The air pushes the water out, and the submarine floats up.)
+Picture-book page illustration for "Submarines Go Deep", page 9. Topic: submarines. Illustrate exactly what this page says: "The air pushes the water out, and the submarine floats up." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-068-p10.png   (쪽 글: It is a bit like holding your breath to float in a pool!)
+Picture-book page illustration for "Submarines Go Deep", page 10. Topic: submarines. Illustrate exactly what this page says: "It is a bit like holding your breath to float in a pool!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-068-p11.png   (쪽 글: A propeller at the back spins to push the ship forward.)
+Picture-book page illustration for "Submarines Go Deep", page 11. Topic: submarines. Illustrate exactly what this page says: "A propeller at the back spins to push the ship forward." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-068-p12.png   (쪽 글: Fins on the sides help it steer up, down, left and right.)
+Picture-book page illustration for "Submarines Go Deep", page 12. Topic: submarines. Illustrate exactly what this page says: "Fins on the sides help it steer up, down, left and right." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-068-p13.png   (쪽 글: Deep under the sea, it is very dark.)
+Picture-book page illustration for "Submarines Go Deep", page 13. Topic: submarines. Illustrate exactly what this page says: "Deep under the sea, it is very dark." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-068-p14.png   (쪽 글: Submarines use bright lights to see.)
+Picture-book page illustration for "Submarines Go Deep", page 14. Topic: submarines. Illustrate exactly what this page says: "Submarines use bright lights to see." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-068-p15.png   (쪽 글: They also use sound to find their way.)
+Picture-book page illustration for "Submarines Go Deep", page 15. Topic: submarines. Illustrate exactly what this page says: "They also use sound to find their way." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-068-p16.png   (쪽 글: They send out a ping and listen for it to bounce back.)
+Picture-book page illustration for "Submarines Go Deep", page 16. Topic: submarines. Illustrate exactly what this page says: "They send out a ping and listen for it to bounce back." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-068-p17.png   (쪽 글: The ping tells them how far away things are.)
+Picture-book page illustration for "Submarines Go Deep", page 17. Topic: submarines. Illustrate exactly what this page says: "The ping tells them how far away things are." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-068-p18.png   (쪽 글: Some submarines are big enough for more than one hundred people.)
+Picture-book page illustration for "Submarines Go Deep", page 18. Topic: submarines. Illustrate exactly what this page says: "Some submarines are big enough for more than one hundred people." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-068-p19.png   (쪽 글: The crew sleeps, eats and works inside for weeks.)
+Picture-book page illustration for "Submarines Go Deep", page 19. Topic: submarines. Illustrate exactly what this page says: "The crew sleeps, eats and works inside for weeks." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-068-p20.png   (쪽 글: The rooms are small, and the beds are stacked on top of each other.)
+Picture-book page illustration for "Submarines Go Deep", page 20. Topic: submarines. Illustrate exactly what this page says: "The rooms are small, and the beds are stacked on top of each other." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-068-p21.png   (쪽 글: They can't see the sun, so they use clocks to know when it is day or night.)
+Picture-book page illustration for "Submarines Go Deep", page 21. Topic: submarines. Illustrate exactly what this page says: "They can't see the sun, so they use clocks to know when it is day or night." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-068-p22.png   (쪽 글: Some small submarines carry only two or three scientists.)
+Picture-book page illustration for "Submarines Go Deep", page 22. Topic: submarines. Illustrate exactly what this page says: "Some small submarines carry only two or three scientists." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-068-p23.png   (쪽 글: They explore the very bottom of the sea.)
+Picture-book page illustration for "Submarines Go Deep", page 23. Topic: submarines. Illustrate exactly what this page says: "They explore the very bottom of the sea." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-068-p24.png   (쪽 글: There, they have found strange fish that glow in the dark!)
+Picture-book page illustration for "Submarines Go Deep", page 24. Topic: submarines. Illustrate exactly what this page says: "There, they have found strange fish that glow in the dark!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-068-p25.png   (쪽 글: They have also found shipwrecks from long ago.)
+Picture-book page illustration for "Submarines Go Deep", page 25. Topic: submarines. Illustrate exactly what this page says: "They have also found shipwrecks from long ago." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-068-p26.png   (쪽 글: The deep sea is still full of mysteries.)
+Picture-book page illustration for "Submarines Go Deep", page 26. Topic: submarines. Illustrate exactly what this page says: "The deep sea is still full of mysteries." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-068-p27.png   (쪽 글: Submarines help us learn more about it.)
+Picture-book page illustration for "Submarines Go Deep", page 27. Topic: submarines. Illustrate exactly what this page says: "Submarines help us learn more about it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

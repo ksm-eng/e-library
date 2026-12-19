@@ -1,0 +1,69 @@
+The Northern Lights (L4-019) 그림 요청문 · 표지 1장 + 내지 20장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-019.png
+Story: "The Northern Lights". Main characters: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Show this moment from the beginning of the story: Nora and Grandpa waited a long time in the cold to see the northern lights. Match these details from the first page: "Nora lives in a small town in the far north of Norway." Do not show the ending. Book cover image in this style: layered paper-cut collage with rich patterns and textures from the culture shown. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-019-p01.png   (쪽 글: Nora lives in a small town in the far north of Norway.)
+Picture-book page illustration for "The Northern Lights", page 1. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: "Nora lives in a small town in the far north of Norway." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-019-p02.png   (쪽 글: In winter, the sun hardly comes up at all.)
+Picture-book page illustration for "The Northern Lights", page 2. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: "In winter, the sun hardly comes up at all." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-019-p03.png   (쪽 글: The days are short, and the nights are long and dark.)
+Picture-book page illustration for "The Northern Lights", page 3. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: "The days are short, and the nights are long and dark." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-019-p04.png   (쪽 글: But winter nights in Norway can be full of wonder.)
+Picture-book page illustration for "The Northern Lights", page 4. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: "But winter nights in Norway can be full of wonder." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-019-p05.png   (쪽 글: "The sky is clear tonight," said Grandpa one evening.)
+Picture-book page illustration for "The Northern Lights", page 5. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: ""The sky is clear tonight," said Grandpa one evening." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-019-p06.png   (쪽 글: "Let's go look for the northern lights.")
+Picture-book page illustration for "The Northern Lights", page 6. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: ""Let's go look for the northern lights."" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-019-p07.png   (쪽 글: Nora put on her warmest coat, two pairs of socks and her fur hat.)
+Picture-book page illustration for "The Northern Lights", page 7. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: "Nora put on her warmest coat, two pairs of socks and her fur hat." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-019-p08.png   (쪽 글: They walked out to a frozen field far from the town lights.)
+Picture-book page illustration for "The Northern Lights", page 8. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: "They walked out to a frozen field far from the town lights." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-019-p09.png   (쪽 글: Snow crunched under their boots, and their breath made little clouds.)
+Picture-book page illustration for "The Northern Lights", page 9. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: "Snow crunched under their boots, and their breath made little clouds." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-019-p10.png   (쪽 글: They waited and waited. Nora's toes began to feel numb.)
+Picture-book page illustration for "The Northern Lights", page 10. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: "They waited and waited. Nora's toes began to feel numb." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-019-p11.png   (쪽 글: Then, far to the north, a faint green glow appeared.)
+Picture-book page illustration for "The Northern Lights", page 11. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: "Then, far to the north, a faint green glow appeared." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-019-p12.png   (쪽 글: It grew brighter and brighter.)
+Picture-book page illustration for "The Northern Lights", page 12. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: "It grew brighter and brighter." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-019-p13.png   (쪽 글: Soon long ribbons of green and purple light were swirling across the sky.)
+Picture-book page illustration for "The Northern Lights", page 13. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: "Soon long ribbons of green and purple light were swirling across the sky." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-019-p14.png   (쪽 글: They waved and danced like curtains in the wind.)
+Picture-book page illustration for "The Northern Lights", page 14. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: "They waved and danced like curtains in the wind." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-019-p15.png   (쪽 글: "Grandpa, what makes the lights?" Nora whispered.)
+Picture-book page illustration for "The Northern Lights", page 15. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: ""Grandpa, what makes the lights?" Nora whispered." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-019-p16.png   (쪽 글: "Tiny bits of energy fly from the sun," he said.)
+Picture-book page illustration for "The Northern Lights", page 16. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: ""Tiny bits of energy fly from the sun," he said." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-019-p17.png   (쪽 글: "When they hit the air high above the Earth, the air glows.")
+Picture-book page illustration for "The Northern Lights", page 17. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: ""When they hit the air high above the Earth, the air glows."" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-019-p18.png   (쪽 글: Nora watched until the lights slowly faded away.)
+Picture-book page illustration for "The Northern Lights", page 18. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: "Nora watched until the lights slowly faded away." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-019-p19.png   (쪽 글: Back home, they drank hot cocoa by the fire.)
+Picture-book page illustration for "The Northern Lights", page 19. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: "Back home, they drank hot cocoa by the fire." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-019-p20.png   (쪽 글: "That was the most beautiful thing I have ever seen," Nora said sleepily.)
+Picture-book page illustration for "The Northern Lights", page 20. Characters in this book: Nora, Grandpa. Setting: a frozen field in the far north of Norway. Illustrate exactly what this page says: ""That was the most beautiful thing I have ever seen," Nora said sleepily." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

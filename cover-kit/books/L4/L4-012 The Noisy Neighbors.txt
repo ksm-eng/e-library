@@ -1,0 +1,63 @@
+The Noisy Neighbors (L4-012) 그림 요청문 · 표지 1장 + 내지 18장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-012.png
+Story: "The Noisy Neighbors". Main characters: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Show this moment from the beginning of the story: Loud noise from the new neighbors kept Roy awake every night. Match these details from the first page: "A new family moved into the house next door to Roy." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-012-p01.png   (쪽 글: A new family moved into the house next door to Roy.)
+Picture-book page illustration for "The Noisy Neighbors", page 1. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: "A new family moved into the house next door to Roy." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-012-p02.png   (쪽 글: On their very first night, a loud noise began.)
+Picture-book page illustration for "The Noisy Neighbors", page 2. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: "On their very first night, a loud noise began." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-012-p03.png   (쪽 글: Boom, bang, crash! The walls of Roy's room shook.)
+Picture-book page illustration for "The Noisy Neighbors", page 3. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: "Boom, bang, crash! The walls of Roy's room shook." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-012-p04.png   (쪽 글: The noise went on every night until it was very late.)
+Picture-book page illustration for "The Noisy Neighbors", page 4. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: "The noise went on every night until it was very late." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-012-p05.png   (쪽 글: Roy could not sleep, and he was grumpy at school.)
+Picture-book page illustration for "The Noisy Neighbors", page 5. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: "Roy could not sleep, and he was grumpy at school." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-012-p06.png   (쪽 글: "I am going to tell them to stop!" he said, his voice full of anger.)
+Picture-book page illustration for "The Noisy Neighbors", page 6. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: ""I am going to tell them to stop!" he said, his voice full of anger." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-012-p07.png   (쪽 글: "Let's go together," said Mom, "but let's be kind.")
+Picture-book page illustration for "The Noisy Neighbors", page 7. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: ""Let's go together," said Mom, "but let's be kind."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-012-p08.png   (쪽 글: "Maybe they don't know how loud it is.")
+Picture-book page illustration for "The Noisy Neighbors", page 8. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: ""Maybe they don't know how loud it is."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-012-p09.png   (쪽 글: They baked some cookies and knocked on the neighbors' door.)
+Picture-book page illustration for "The Noisy Neighbors", page 9. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: "They baked some cookies and knocked on the neighbors' door." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-012-p10.png   (쪽 글: A boy about Roy's age opened it. He was holding two drumsticks.)
+Picture-book page illustration for "The Noisy Neighbors", page 10. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: "A boy about Roy's age opened it. He was holding two drumsticks." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-012-p11.png   (쪽 글: "Hi, I'm Joel," he said. "I just got a drum set for my birthday.")
+Picture-book page illustration for "The Noisy Neighbors", page 11. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: ""Hi, I'm Joel," he said. "I just got a drum set for my birthday."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-012-p12.png   (쪽 글: Roy's anger melted away. "You play drums? That's so cool!")
+Picture-book page illustration for "The Noisy Neighbors", page 12. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: "Roy's anger melted away. "You play drums? That's so cool!"" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-012-p13.png   (쪽 글: Joel's mom's face turned pink. "Oh no, is it too loud?")
+Picture-book page illustration for "The Noisy Neighbors", page 13. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: "Joel's mom's face turned pink. "Oh no, is it too loud?"" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-012-p14.png   (쪽 글: "A bit, at night," said Mom gently.)
+Picture-book page illustration for "The Noisy Neighbors", page 14. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: ""A bit, at night," said Mom gently." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-012-p15.png   (쪽 글: So the two families made a plan.)
+Picture-book page illustration for "The Noisy Neighbors", page 15. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: "So the two families made a plan." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-012-p16.png   (쪽 글: Joel would only play his drums after school until dinner time.)
+Picture-book page illustration for "The Noisy Neighbors", page 16. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: "Joel would only play his drums after school until dinner time." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-012-p17.png   (쪽 글: And on Saturdays, Roy could come over and learn to play, too.)
+Picture-book page illustration for "The Noisy Neighbors", page 17. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: "And on Saturdays, Roy could come over and learn to play, too." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-012-p18.png   (쪽 글: Now the boys are best friends, and they are starting a band called The Noisy Neighbors!)
+Picture-book page illustration for "The Noisy Neighbors", page 18. Characters in this book: Roy, Mom, Joel, Joel's mom. Setting: at Roy's house and the house next door. Illustrate exactly what this page says: "Now the boys are best friends, and they are starting a band called The Noisy Neighbors!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

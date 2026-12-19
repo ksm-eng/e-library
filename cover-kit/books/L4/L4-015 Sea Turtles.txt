@@ -1,0 +1,72 @@
+Sea Turtles (L4-015) 그림 요청문 · 표지 1장 + 내지 21장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-015.png
+Nonfiction book: "Sea Turtles". Topic: sea turtles. Show an inviting scene that explains: Sea turtles have hard shells and flippers and live in warm oceans. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-015-p01.png   (쪽 글: Sea turtles live in warm seas all over the world.)
+Picture-book page illustration for "Sea Turtles", page 1. Topic: sea turtles. Illustrate exactly what this page says: "Sea turtles live in warm seas all over the world." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-015-p02.png   (쪽 글: They have been on Earth since the time of the dinosaurs!)
+Picture-book page illustration for "Sea Turtles", page 2. Topic: sea turtles. Illustrate exactly what this page says: "They have been on Earth since the time of the dinosaurs!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-015-p03.png   (쪽 글: A sea turtle has a hard shell to keep its body safe.)
+Picture-book page illustration for "Sea Turtles", page 3. Topic: sea turtles. Illustrate exactly what this page says: "A sea turtle has a hard shell to keep its body safe." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-015-p04.png   (쪽 글: It has flippers instead of feet.)
+Picture-book page illustration for "Sea Turtles", page 4. Topic: sea turtles. Illustrate exactly what this page says: "It has flippers instead of feet." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-015-p05.png   (쪽 글: The flippers help it swim far and fast.)
+Picture-book page illustration for "Sea Turtles", page 5. Topic: sea turtles. Illustrate exactly what this page says: "The flippers help it swim far and fast." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-015-p06.png   (쪽 글: Some sea turtles eat sea grass.)
+Picture-book page illustration for "Sea Turtles", page 6. Topic: sea turtles. Illustrate exactly what this page says: "Some sea turtles eat sea grass." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-015-p07.png   (쪽 글: Others eat jellyfish and crabs.)
+Picture-book page illustration for "Sea Turtles", page 7. Topic: sea turtles. Illustrate exactly what this page says: "Others eat jellyfish and crabs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-015-p08.png   (쪽 글: Sea turtles spend almost all of their lives in the sea.)
+Picture-book page illustration for "Sea Turtles", page 8. Topic: sea turtles. Illustrate exactly what this page says: "Sea turtles spend almost all of their lives in the sea." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-015-p09.png   (쪽 글: But a mother turtle comes back to land to lay her eggs.)
+Picture-book page illustration for "Sea Turtles", page 9. Topic: sea turtles. Illustrate exactly what this page says: "But a mother turtle comes back to land to lay her eggs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-015-p10.png   (쪽 글: She goes back to the beach where she was born.)
+Picture-book page illustration for "Sea Turtles", page 10. Topic: sea turtles. Illustrate exactly what this page says: "She goes back to the beach where she was born." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-015-p11.png   (쪽 글: At night, she crawls up onto the sand.)
+Picture-book page illustration for "Sea Turtles", page 11. Topic: sea turtles. Illustrate exactly what this page says: "At night, she crawls up onto the sand." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-015-p12.png   (쪽 글: She digs a deep hole with her flippers and lays about one hundred eggs.)
+Picture-book page illustration for "Sea Turtles", page 12. Topic: sea turtles. Illustrate exactly what this page says: "She digs a deep hole with her flippers and lays about one hundred eggs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-015-p13.png   (쪽 글: Then she covers them with sand and goes back to the sea.)
+Picture-book page illustration for "Sea Turtles", page 13. Topic: sea turtles. Illustrate exactly what this page says: "Then she covers them with sand and goes back to the sea." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-015-p14.png   (쪽 글: About two months later, the baby turtles hatch.)
+Picture-book page illustration for "Sea Turtles", page 14. Topic: sea turtles. Illustrate exactly what this page says: "About two months later, the baby turtles hatch." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-015-p15.png   (쪽 글: They dig their way out and race to the water.)
+Picture-book page illustration for "Sea Turtles", page 15. Topic: sea turtles. Illustrate exactly what this page says: "They dig their way out and race to the water." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-015-p16.png   (쪽 글: They find the sea by following the moonlight on the waves.)
+Picture-book page illustration for "Sea Turtles", page 16. Topic: sea turtles. Illustrate exactly what this page says: "They find the sea by following the moonlight on the waves." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-015-p17.png   (쪽 글: Sea turtles are in danger.)
+Picture-book page illustration for "Sea Turtles", page 17. Topic: sea turtles. Illustrate exactly what this page says: "Sea turtles are in danger." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-015-p18.png   (쪽 글: They can get stuck in fishing nets.)
+Picture-book page illustration for "Sea Turtles", page 18. Topic: sea turtles. Illustrate exactly what this page says: "They can get stuck in fishing nets." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-015-p19.png   (쪽 글: They can eat plastic bags that look like jellyfish.)
+Picture-book page illustration for "Sea Turtles", page 19. Topic: sea turtles. Illustrate exactly what this page says: "They can eat plastic bags that look like jellyfish." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-015-p20.png   (쪽 글: Bright lights on the beach can lead the babies the wrong way.)
+Picture-book page illustration for "Sea Turtles", page 20. Topic: sea turtles. Illustrate exactly what this page says: "Bright lights on the beach can lead the babies the wrong way." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-015-p21.png   (쪽 글: You can help by picking up trash and turning off beach lights at night.)
+Picture-book page illustration for "Sea Turtles", page 21. Topic: sea turtles. Illustrate exactly what this page says: "You can help by picking up trash and turning off beach lights at night." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

@@ -1,0 +1,96 @@
+The Barber Shop (L4-055) 그림 요청문 · 표지 1장 + 내지 29장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-055.png
+Story: "The Barber Shop". Main characters: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Show this moment from the beginning of the story: Arnie was worried his first haircut at a barber shop would hurt. Match these details from the first page: "Arnie's hair was getting long." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-055-p01.png   (쪽 글: Arnie's hair was getting long.)
+Picture-book page illustration for "The Barber Shop", page 1. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "Arnie's hair was getting long." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-055-p02.png   (쪽 글: It was so long that it covered his eyes.)
+Picture-book page illustration for "The Barber Shop", page 2. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "It was so long that it covered his eyes." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-055-p03.png   (쪽 글: "Time for a haircut," said Dad.)
+Picture-book page illustration for "The Barber Shop", page 3. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: ""Time for a haircut," said Dad." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-055-p04.png   (쪽 글: Arnie had never been to a barber shop before.)
+Picture-book page illustration for "The Barber Shop", page 4. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "Arnie had never been to a barber shop before." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-055-p05.png   (쪽 글: Mom always cut his hair in the kitchen.)
+Picture-book page illustration for "The Barber Shop", page 5. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "Mom always cut his hair in the kitchen." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-055-p06.png   (쪽 글: "Will it hurt?" Arnie asked.)
+Picture-book page illustration for "The Barber Shop", page 6. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: ""Will it hurt?" Arnie asked." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-055-p07.png   (쪽 글: "Not one bit," Dad said.)
+Picture-book page illustration for "The Barber Shop", page 7. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: ""Not one bit," Dad said." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-055-p08.png   (쪽 글: The barber shop was on the corner of Park Street.)
+Picture-book page illustration for "The Barber Shop", page 8. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "The barber shop was on the corner of Park Street." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-055-p09.png   (쪽 글: Outside, there was a red, white and blue pole that turned around and around.)
+Picture-book page illustration for "The Barber Shop", page 9. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "Outside, there was a red, white and blue pole that turned around and around." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-055-p10.png   (쪽 글: Inside, it smelled like soap and fresh towels.)
+Picture-book page illustration for "The Barber Shop", page 10. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "Inside, it smelled like soap and fresh towels." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-055-p11.png   (쪽 글: Men sat in a row of chairs, reading and talking about sports.)
+Picture-book page illustration for "The Barber Shop", page 11. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "Men sat in a row of chairs, reading and talking about sports." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-055-p12.png   (쪽 글: On the walls were old photos of baseball players.)
+Picture-book page illustration for "The Barber Shop", page 12. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "On the walls were old photos of baseball players." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-055-p13.png   (쪽 글: The barber's name was Mr. Burke. He had a big smile and a gray beard.)
+Picture-book page illustration for "The Barber Shop", page 13. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "The barber's name was Mr. Burke. He had a big smile and a gray beard." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-055-p14.png   (쪽 글: "Hop up, young man," he said.)
+Picture-book page illustration for "The Barber Shop", page 14. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: ""Hop up, young man," he said." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-055-p15.png   (쪽 글: He pumped the big chair higher and higher.)
+Picture-book page illustration for "The Barber Shop", page 15. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "He pumped the big chair higher and higher." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-055-p16.png   (쪽 글: Mr. Burke put a black cape around Arnie's neck.)
+Picture-book page illustration for "The Barber Shop", page 16. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "Mr. Burke put a black cape around Arnie's neck." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-055-p17.png   (쪽 글: Then he sprayed Arnie's hair with water from a little bottle.)
+Picture-book page illustration for "The Barber Shop", page 17. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "Then he sprayed Arnie's hair with water from a little bottle." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-055-p18.png   (쪽 글: Snip, snip, snip went the scissors.)
+Picture-book page illustration for "The Barber Shop", page 18. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "Snip, snip, snip went the scissors." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-055-p19.png   (쪽 글: Arnie squeezed his eyes shut.)
+Picture-book page illustration for "The Barber Shop", page 19. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "Arnie squeezed his eyes shut." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-055-p20.png   (쪽 글: Bzzz went the clippers around his ears. It tickled!)
+Picture-book page illustration for "The Barber Shop", page 20. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "Bzzz went the clippers around his ears. It tickled!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-055-p21.png   (쪽 글: Arnie giggled. "That doesn't hurt at all!")
+Picture-book page illustration for "The Barber Shop", page 21. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "Arnie giggled. "That doesn't hurt at all!"" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-055-p22.png   (쪽 글: Mr. Burke told jokes the whole time.)
+Picture-book page illustration for "The Barber Shop", page 22. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "Mr. Burke told jokes the whole time." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-055-p23.png   (쪽 글: He also told Arnie about the old days, when a haircut cost just one dollar.)
+Picture-book page illustration for "The Barber Shop", page 23. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "He also told Arnie about the old days, when a haircut cost just one dollar." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-055-p24.png   (쪽 글: At last, Mr. Burke turned the chair around to face the mirror.)
+Picture-book page illustration for "The Barber Shop", page 24. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "At last, Mr. Burke turned the chair around to face the mirror." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-055-p25.png   (쪽 글: Arnie could see his eyes again! His hair was short and neat.)
+Picture-book page illustration for "The Barber Shop", page 25. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "Arnie could see his eyes again! His hair was short and neat." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-055-p26.png   (쪽 글: Mr. Burke brushed the little hairs off his neck with a soft brush.)
+Picture-book page illustration for "The Barber Shop", page 26. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "Mr. Burke brushed the little hairs off his neck with a soft brush." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-055-p27.png   (쪽 글: Then he gave Arnie a lollipop.)
+Picture-book page illustration for "The Barber Shop", page 27. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: "Then he gave Arnie a lollipop." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[28쪽] 파일 이름: L4-055-p28.png   (쪽 글: "Come back soon," said Mr. Burke.)
+Picture-book page illustration for "The Barber Shop", page 28. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: ""Come back soon," said Mr. Burke." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[29쪽] 파일 이름: L4-055-p29.png   (쪽 글: "I will!" said Arnie. "Can I come every week?")
+Picture-book page illustration for "The Barber Shop", page 29. Characters in this book: Arnie, Dad, Mr. Burke. Setting: the barber shop on Park Street. Illustrate exactly what this page says: ""I will!" said Arnie. "Can I come every week?"" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

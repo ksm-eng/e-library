@@ -1,0 +1,63 @@
+Mark's Art Show (L4-009) 그림 요청문 · 표지 1장 + 내지 18장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-009.png
+Story: "Mark's Art Show". Main characters: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Show this moment from the beginning of the story: Mark thought he was not good at art and did not know what to draw. Match these details from the first page: "Every spring, Park School has a big art show." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-009-p01.png   (쪽 글: Every spring, Park School has a big art show.)
+Picture-book page illustration for "Mark's Art Show", page 1. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: "Every spring, Park School has a big art show." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-009-p02.png   (쪽 글: Each student puts one piece of art on the wall for families to see.)
+Picture-book page illustration for "Mark's Art Show", page 2. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: "Each student puts one piece of art on the wall for families to see." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-009-p03.png   (쪽 글: Mark was worried. "I am not good at art," he said.)
+Picture-book page illustration for "Mark's Art Show", page 3. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: "Mark was worried. "I am not good at art," he said." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-009-p04.png   (쪽 글: He looked at Carla's painting of a farm. It was perfect.)
+Picture-book page illustration for "Mark's Art Show", page 4. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: "He looked at Carla's painting of a farm. It was perfect." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-009-p05.png   (쪽 글: He looked at Bert's clay horse. It had every hair on its tail.)
+Picture-book page illustration for "Mark's Art Show", page 5. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: "He looked at Bert's clay horse. It had every hair on its tail." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-009-p06.png   (쪽 글: Then he looked at his own blank paper and frowned.)
+Picture-book page illustration for "Mark's Art Show", page 6. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: "Then he looked at his own blank paper and frowned." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-009-p07.png   (쪽 글: Ms. Ford sat down beside him.)
+Picture-book page illustration for "Mark's Art Show", page 7. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: "Ms. Ford sat down beside him." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-009-p08.png   (쪽 글: "Art is not about being perfect," she said.)
+Picture-book page illustration for "Mark's Art Show", page 8. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: ""Art is not about being perfect," she said." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-009-p09.png   (쪽 글: "It is about showing what you love. What do you love, Mark?")
+Picture-book page illustration for "Mark's Art Show", page 9. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: ""It is about showing what you love. What do you love, Mark?"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-009-p10.png   (쪽 글: Mark thought hard. "My dog, Scout," he said.)
+Picture-book page illustration for "Mark's Art Show", page 10. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: "Mark thought hard. "My dog, Scout," he said." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-009-p11.png   (쪽 글: "Then draw Scout," said Ms. Ford with a smile.)
+Picture-book page illustration for "Mark's Art Show", page 11. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: ""Then draw Scout," said Ms. Ford with a smile." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-009-p12.png   (쪽 글: So Mark drew Scout with his floppy ears and his curly tail.)
+Picture-book page illustration for "Mark's Art Show", page 12. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: "So Mark drew Scout with his floppy ears and his curly tail." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-009-p13.png   (쪽 글: He drew Scout chasing a ball in the park, his tongue hanging out.)
+Picture-book page illustration for "Mark's Art Show", page 13. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: "He drew Scout chasing a ball in the park, his tongue hanging out." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-009-p14.png   (쪽 글: He used bright orange, purple and green, just for fun.)
+Picture-book page illustration for "Mark's Art Show", page 14. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: "He used bright orange, purple and green, just for fun." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-009-p15.png   (쪽 글: On the night of the art show, the hall was full of people.)
+Picture-book page illustration for "Mark's Art Show", page 15. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: "On the night of the art show, the hall was full of people." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-009-p16.png   (쪽 글: A crowd stood in front of Mark's drawing, laughing and smiling.)
+Picture-book page illustration for "Mark's Art Show", page 16. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: "A crowd stood in front of Mark's drawing, laughing and smiling." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-009-p17.png   (쪽 글: "That dog looks so happy!" said a girl.)
+Picture-book page illustration for "Mark's Art Show", page 17. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: ""That dog looks so happy!" said a girl." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-009-p18.png   (쪽 글: Mark stood a little taller. Maybe he was an artist after all.)
+Picture-book page illustration for "Mark's Art Show", page 18. Characters in this book: Mark, Ms. Ford, Carla, Bert. Setting: at Park School. Illustrate exactly what this page says: "Mark stood a little taller. Maybe he was an artist after all." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

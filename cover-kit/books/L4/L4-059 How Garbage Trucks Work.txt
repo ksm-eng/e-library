@@ -1,0 +1,84 @@
+How Garbage Trucks Work (L4-059) 그림 요청문 · 표지 1장 + 내지 25장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-059.png
+Nonfiction book: "How Garbage Trucks Work". Topic: garbage trucks. Show an inviting scene that explains: Some trucks use a worker, and some use a robot arm to pick up trash. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-059-p01.png   (쪽 글: Every week, you put out your trash can by the curb.)
+Picture-book page illustration for "How Garbage Trucks Work", page 1. Topic: garbage trucks. Illustrate exactly what this page says: "Every week, you put out your trash can by the curb." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-059-p02.png   (쪽 글: Then a big garbage truck comes rumbling down the street.)
+Picture-book page illustration for "How Garbage Trucks Work", page 2. Topic: garbage trucks. Illustrate exactly what this page says: "Then a big garbage truck comes rumbling down the street." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-059-p03.png   (쪽 글: Where does all that trash go? Let's find out!)
+Picture-book page illustration for "How Garbage Trucks Work", page 3. Topic: garbage trucks. Illustrate exactly what this page says: "Where does all that trash go? Let's find out!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-059-p04.png   (쪽 글: Some garbage trucks have a worker who rides on the back.)
+Picture-book page illustration for "How Garbage Trucks Work", page 4. Topic: garbage trucks. Illustrate exactly what this page says: "Some garbage trucks have a worker who rides on the back." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-059-p05.png   (쪽 글: The worker grabs the cans and dumps the trash into the truck.)
+Picture-book page illustration for "How Garbage Trucks Work", page 5. Topic: garbage trucks. Illustrate exactly what this page says: "The worker grabs the cans and dumps the trash into the truck." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-059-p06.png   (쪽 글: Other trucks have a robot arm on the side.)
+Picture-book page illustration for "How Garbage Trucks Work", page 6. Topic: garbage trucks. Illustrate exactly what this page says: "Other trucks have a robot arm on the side." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-059-p07.png   (쪽 글: The driver moves the arm with a joystick, like a video game!)
+Picture-book page illustration for "How Garbage Trucks Work", page 7. Topic: garbage trucks. Illustrate exactly what this page says: "The driver moves the arm with a joystick, like a video game!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-059-p08.png   (쪽 글: The arm grabs the can, lifts it up and flips it over.)
+Picture-book page illustration for "How Garbage Trucks Work", page 8. Topic: garbage trucks. Illustrate exactly what this page says: "The arm grabs the can, lifts it up and flips it over." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-059-p09.png   (쪽 글: Then it puts the empty can back down on the curb.)
+Picture-book page illustration for "How Garbage Trucks Work", page 9. Topic: garbage trucks. Illustrate exactly what this page says: "Then it puts the empty can back down on the curb." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-059-p10.png   (쪽 글: The driver never has to get out of the truck!)
+Picture-book page illustration for "How Garbage Trucks Work", page 10. Topic: garbage trucks. Illustrate exactly what this page says: "The driver never has to get out of the truck!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-059-p11.png   (쪽 글: Inside the truck, there is a strong metal wall.)
+Picture-book page illustration for "How Garbage Trucks Work", page 11. Topic: garbage trucks. Illustrate exactly what this page says: "Inside the truck, there is a strong metal wall." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-059-p12.png   (쪽 글: It pushes and squishes the trash to make room for more.)
+Picture-book page illustration for "How Garbage Trucks Work", page 12. Topic: garbage trucks. Illustrate exactly what this page says: "It pushes and squishes the trash to make room for more." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-059-p13.png   (쪽 글: The trash gets packed in very tight.)
+Picture-book page illustration for "How Garbage Trucks Work", page 13. Topic: garbage trucks. Illustrate exactly what this page says: "The trash gets packed in very tight." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-059-p14.png   (쪽 글: One truck can carry the trash from about eight hundred homes!)
+Picture-book page illustration for "How Garbage Trucks Work", page 14. Topic: garbage trucks. Illustrate exactly what this page says: "One truck can carry the trash from about eight hundred homes!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-059-p15.png   (쪽 글: When the truck is full, it drives to a landfill.)
+Picture-book page illustration for "How Garbage Trucks Work", page 15. Topic: garbage trucks. Illustrate exactly what this page says: "When the truck is full, it drives to a landfill." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-059-p16.png   (쪽 글: A landfill is a huge hole in the ground for trash.)
+Picture-book page illustration for "How Garbage Trucks Work", page 16. Topic: garbage trucks. Illustrate exactly what this page says: "A landfill is a huge hole in the ground for trash." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-059-p17.png   (쪽 글: The back of the truck lifts up, and the wall pushes all the trash out.)
+Picture-book page illustration for "How Garbage Trucks Work", page 17. Topic: garbage trucks. Illustrate exactly what this page says: "The back of the truck lifts up, and the wall pushes all the trash out." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-059-p18.png   (쪽 글: Then big bulldozers spread it out and cover it with dirt.)
+Picture-book page illustration for "How Garbage Trucks Work", page 18. Topic: garbage trucks. Illustrate exactly what this page says: "Then big bulldozers spread it out and cover it with dirt." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-059-p19.png   (쪽 글: Some garbage trucks pick up only recycling.)
+Picture-book page illustration for "How Garbage Trucks Work", page 19. Topic: garbage trucks. Illustrate exactly what this page says: "Some garbage trucks pick up only recycling." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-059-p20.png   (쪽 글: They take cans, bottles and paper to a recycling center.)
+Picture-book page illustration for "How Garbage Trucks Work", page 20. Topic: garbage trucks. Illustrate exactly what this page says: "They take cans, bottles and paper to a recycling center." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-059-p21.png   (쪽 글: There, the cans and paper are sorted and made into new things.)
+Picture-book page illustration for "How Garbage Trucks Work", page 21. Topic: garbage trucks. Illustrate exactly what this page says: "There, the cans and paper are sorted and made into new things." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-059-p22.png   (쪽 글: Garbage truck workers start very early in the morning.)
+Picture-book page illustration for "How Garbage Trucks Work", page 22. Topic: garbage trucks. Illustrate exactly what this page says: "Garbage truck workers start very early in the morning." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-059-p23.png   (쪽 글: They work in rain, snow and summer heat.)
+Picture-book page illustration for "How Garbage Trucks Work", page 23. Topic: garbage trucks. Illustrate exactly what this page says: "They work in rain, snow and summer heat." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-059-p24.png   (쪽 글: They help keep our streets clean and healthy.)
+Picture-book page illustration for "How Garbage Trucks Work", page 24. Topic: garbage trucks. Illustrate exactly what this page says: "They help keep our streets clean and healthy." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-059-p25.png   (쪽 글: Next time you hear a garbage truck, wave and say thank you!)
+Picture-book page illustration for "How Garbage Trucks Work", page 25. Topic: garbage trucks. Illustrate exactly what this page says: "Next time you hear a garbage truck, wave and say thank you!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

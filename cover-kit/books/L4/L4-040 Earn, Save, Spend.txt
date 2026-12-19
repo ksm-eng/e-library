@@ -1,0 +1,75 @@
+Earn, Save, Spend (L4-040) 그림 요청문 · 표지 1장 + 내지 22장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-040.png
+Nonfiction book: "Earn, Save, Spend". Topic: money. Show an inviting scene that explains: People earn money by working, and kids can earn money by doing chores. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-040-p01.png   (쪽 글: Money is something people use to buy the things they need and want.)
+Picture-book page illustration for "Earn, Save, Spend", page 1. Topic: money. Illustrate exactly what this page says: "Money is something people use to buy the things they need and want." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-040-p02.png   (쪽 글: We use coins and bills.)
+Picture-book page illustration for "Earn, Save, Spend", page 2. Topic: money. Illustrate exactly what this page says: "We use coins and bills." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-040-p03.png   (쪽 글: Grown-ups earn money by working at their jobs.)
+Picture-book page illustration for "Earn, Save, Spend", page 3. Topic: money. Illustrate exactly what this page says: "Grown-ups earn money by working at their jobs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-040-p04.png   (쪽 글: A farmer earns money by selling crops.)
+Picture-book page illustration for "Earn, Save, Spend", page 4. Topic: money. Illustrate exactly what this page says: "A farmer earns money by selling crops." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-040-p05.png   (쪽 글: A nurse earns money by taking care of sick people.)
+Picture-book page illustration for "Earn, Save, Spend", page 5. Topic: money. Illustrate exactly what this page says: "A nurse earns money by taking care of sick people." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-040-p06.png   (쪽 글: Kids can earn money, too.)
+Picture-book page illustration for "Earn, Save, Spend", page 6. Topic: money. Illustrate exactly what this page says: "Kids can earn money, too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-040-p07.png   (쪽 글: Some kids get an allowance for doing chores at home.)
+Picture-book page illustration for "Earn, Save, Spend", page 7. Topic: money. Illustrate exactly what this page says: "Some kids get an allowance for doing chores at home." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-040-p08.png   (쪽 글: Some kids earn money by selling lemonade or walking dogs.)
+Picture-book page illustration for "Earn, Save, Spend", page 8. Topic: money. Illustrate exactly what this page says: "Some kids earn money by selling lemonade or walking dogs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-040-p09.png   (쪽 글: Once you have money, you have three choices.)
+Picture-book page illustration for "Earn, Save, Spend", page 9. Topic: money. Illustrate exactly what this page says: "Once you have money, you have three choices." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-040-p10.png   (쪽 글: You can spend it, you can save it, or you can share it.)
+Picture-book page illustration for "Earn, Save, Spend", page 10. Topic: money. Illustrate exactly what this page says: "You can spend it, you can save it, or you can share it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-040-p11.png   (쪽 글: When you spend money, you trade it for something.)
+Picture-book page illustration for "Earn, Save, Spend", page 11. Topic: money. Illustrate exactly what this page says: "When you spend money, you trade it for something." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-040-p12.png   (쪽 글: It is smart to think before you spend.)
+Picture-book page illustration for "Earn, Save, Spend", page 12. Topic: money. Illustrate exactly what this page says: "It is smart to think before you spend." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-040-p13.png   (쪽 글: Ask yourself, "Is this a need or a want?")
+Picture-book page illustration for "Earn, Save, Spend", page 13. Topic: money. Illustrate exactly what this page says: "Ask yourself, "Is this a need or a want?"" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-040-p14.png   (쪽 글: A need is something you must have, like food, a coat or shoes.)
+Picture-book page illustration for "Earn, Save, Spend", page 14. Topic: money. Illustrate exactly what this page says: "A need is something you must have, like food, a coat or shoes." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-040-p15.png   (쪽 글: A want is something that is nice to have, like a toy or a candy bar.)
+Picture-book page illustration for "Earn, Save, Spend", page 15. Topic: money. Illustrate exactly what this page says: "A want is something that is nice to have, like a toy or a candy bar." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-040-p16.png   (쪽 글: When you save money, you keep it for later.)
+Picture-book page illustration for "Earn, Save, Spend", page 16. Topic: money. Illustrate exactly what this page says: "When you save money, you keep it for later." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-040-p17.png   (쪽 글: You can put it in a piggy bank or in a bank account.)
+Picture-book page illustration for "Earn, Save, Spend", page 17. Topic: money. Illustrate exactly what this page says: "You can put it in a piggy bank or in a bank account." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-040-p18.png   (쪽 글: A bank keeps your money safe, and it can even pay you a little extra for saving!)
+Picture-book page illustration for "Earn, Save, Spend", page 18. Topic: money. Illustrate exactly what this page says: "A bank keeps your money safe, and it can even pay you a little extra for saving!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-040-p19.png   (쪽 글: Saving helps you buy big things that cost a lot, like a bike.)
+Picture-book page illustration for "Earn, Save, Spend", page 19. Topic: money. Illustrate exactly what this page says: "Saving helps you buy big things that cost a lot, like a bike." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-040-p20.png   (쪽 글: Many people also share some of their money to help others.)
+Picture-book page illustration for "Earn, Save, Spend", page 20. Topic: money. Illustrate exactly what this page says: "Many people also share some of their money to help others." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-040-p21.png   (쪽 글: They give to food banks, animal shelters or people who need help.)
+Picture-book page illustration for "Earn, Save, Spend", page 21. Topic: money. Illustrate exactly what this page says: "They give to food banks, animal shelters or people who need help." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-040-p22.png   (쪽 글: Earn, save, spend and share. That is how to be smart with money!)
+Picture-book page illustration for "Earn, Save, Spend", page 22. Topic: money. Illustrate exactly what this page says: "Earn, save, spend and share. That is how to be smart with money!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

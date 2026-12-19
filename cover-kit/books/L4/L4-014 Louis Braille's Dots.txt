@@ -1,0 +1,72 @@
+Louis Braille's Dots (L4-014) 그림 요청문 · 표지 1장 + 내지 21장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-014.png
+Nonfiction book: "Louis Braille's Dots". Topic: Louis Braille. Show an inviting scene that explains: Louis lost his sight after an accident when he was three. Show the person respectfully as an illustration, not a photo. Book cover image in this style: painterly realistic illustration with warm historical tones. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-014-p01.png   (쪽 글: Louis Braille was born in France in 1809.)
+Picture-book page illustration for "Louis Braille's Dots", page 1. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Louis Braille was born in France in 1809." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-014-p02.png   (쪽 글: His dad made things out of leather in his workshop.)
+Picture-book page illustration for "Louis Braille's Dots", page 2. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "His dad made things out of leather in his workshop." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-014-p03.png   (쪽 글: One day, three-year-old Louis was playing there.)
+Picture-book page illustration for "Louis Braille's Dots", page 3. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "One day, three-year-old Louis was playing there." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-014-p04.png   (쪽 글: He picked up a sharp tool, and it hurt his eye.)
+Picture-book page illustration for "Louis Braille's Dots", page 4. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He picked up a sharp tool, and it hurt his eye." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-014-p05.png   (쪽 글: Soon he could not see at all.)
+Picture-book page illustration for "Louis Braille's Dots", page 5. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Soon he could not see at all." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-014-p06.png   (쪽 글: Louis was smart, and he wanted to learn.)
+Picture-book page illustration for "Louis Braille's Dots", page 6. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Louis was smart, and he wanted to learn." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-014-p07.png   (쪽 글: When he was ten, he went to a school for blind children.)
+Picture-book page illustration for "Louis Braille's Dots", page 7. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "When he was ten, he went to a school for blind children." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-014-p08.png   (쪽 글: The school had just a few books for kids like him.)
+Picture-book page illustration for "Louis Braille's Dots", page 8. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "The school had just a few books for kids like him." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-014-p09.png   (쪽 글: The letters stood up from the page, so the kids could feel them with their fingers.)
+Picture-book page illustration for "Louis Braille's Dots", page 9. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "The letters stood up from the page, so the kids could feel them with their fingers." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-014-p10.png   (쪽 글: But the books were big and heavy.)
+Picture-book page illustration for "Louis Braille's Dots", page 10. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "But the books were big and heavy." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-014-p11.png   (쪽 글: It took a long time to read just one page.)
+Picture-book page illustration for "Louis Braille's Dots", page 11. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "It took a long time to read just one page." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-014-p12.png   (쪽 글: Then Louis heard about a code that soldiers used.)
+Picture-book page illustration for "Louis Braille's Dots", page 12. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Then Louis heard about a code that soldiers used." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-014-p13.png   (쪽 글: It was made of bumps on paper.)
+Picture-book page illustration for "Louis Braille's Dots", page 13. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "It was made of bumps on paper." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-014-p14.png   (쪽 글: They could read it in the dark with no light and no sound.)
+Picture-book page illustration for "Louis Braille's Dots", page 14. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "They could read it in the dark with no light and no sound." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-014-p15.png   (쪽 글: Louis thought, "I can make this better!")
+Picture-book page illustration for "Louis Braille's Dots", page 15. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Louis thought, "I can make this better!"" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-014-p16.png   (쪽 글: He worked on it for years, even in the summer.)
+Picture-book page illustration for "Louis Braille's Dots", page 16. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "He worked on it for years, even in the summer." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-014-p17.png   (쪽 글: When he was fifteen, he had a new way to read.)
+Picture-book page illustration for "Louis Braille's Dots", page 17. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "When he was fifteen, he had a new way to read." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-014-p18.png   (쪽 글: It used just six dots for each letter.)
+Picture-book page illustration for "Louis Braille's Dots", page 18. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "It used just six dots for each letter." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-014-p19.png   (쪽 글: A reader could feel a whole letter with one finger.)
+Picture-book page illustration for "Louis Braille's Dots", page 19. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "A reader could feel a whole letter with one finger." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-014-p20.png   (쪽 글: Today, it is called braille.)
+Picture-book page illustration for "Louis Braille's Dots", page 20. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Today, it is called braille." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-014-p21.png   (쪽 글: Blind people all over the world use it to read books, signs and buttons.)
+Picture-book page illustration for "Louis Braille's Dots", page 21. Topic: Louis Braille. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Blind people all over the world use it to read books, signs and buttons." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

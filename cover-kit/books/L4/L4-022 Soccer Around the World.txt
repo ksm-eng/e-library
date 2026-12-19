@@ -1,0 +1,69 @@
+Soccer Around the World (L4-022) 그림 요청문 · 표지 1장 + 내지 20장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-022.png
+Nonfiction book: "Soccer Around the World". Topic: soccer around the world. Show an inviting scene that explains: Soccer is the most popular sport, and players cannot use their hands. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-022-p01.png   (쪽 글: Soccer is the most loved sport in the world.)
+Picture-book page illustration for "Soccer Around the World", page 1. Topic: soccer around the world. Illustrate exactly what this page says: "Soccer is the most loved sport in the world." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-022-p02.png   (쪽 글: Millions of people play it in every part of the world.)
+Picture-book page illustration for "Soccer Around the World", page 2. Topic: soccer around the world. Illustrate exactly what this page says: "Millions of people play it in every part of the world." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-022-p03.png   (쪽 글: In most countries, it is called football.)
+Picture-book page illustration for "Soccer Around the World", page 3. Topic: soccer around the world. Illustrate exactly what this page says: "In most countries, it is called football." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-022-p04.png   (쪽 글: The rules are simple.)
+Picture-book page illustration for "Soccer Around the World", page 4. Topic: soccer around the world. Illustrate exactly what this page says: "The rules are simple." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-022-p05.png   (쪽 글: Two teams try to kick the ball into the other team's goal.)
+Picture-book page illustration for "Soccer Around the World", page 5. Topic: soccer around the world. Illustrate exactly what this page says: "Two teams try to kick the ball into the other team's goal." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-022-p06.png   (쪽 글: Players can use their feet, legs, chest and head.)
+Picture-book page illustration for "Soccer Around the World", page 6. Topic: soccer around the world. Illustrate exactly what this page says: "Players can use their feet, legs, chest and head." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-022-p07.png   (쪽 글: But they can not use their hands.)
+Picture-book page illustration for "Soccer Around the World", page 7. Topic: soccer around the world. Illustrate exactly what this page says: "But they can not use their hands." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-022-p08.png   (쪽 글: Only the goalkeeper can catch the ball with their hands.)
+Picture-book page illustration for "Soccer Around the World", page 8. Topic: soccer around the world. Illustrate exactly what this page says: "Only the goalkeeper can catch the ball with their hands." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-022-p09.png   (쪽 글: One reason soccer is so loved is that you need very little to play.)
+Picture-book page illustration for "Soccer Around the World", page 9. Topic: soccer around the world. Illustrate exactly what this page says: "One reason soccer is so loved is that you need very little to play." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-022-p10.png   (쪽 글: All you need is a ball and some open space.)
+Picture-book page illustration for "Soccer Around the World", page 10. Topic: soccer around the world. Illustrate exactly what this page says: "All you need is a ball and some open space." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-022-p11.png   (쪽 글: In Brazil, kids play barefoot on the sandy beaches.)
+Picture-book page illustration for "Soccer Around the World", page 11. Topic: soccer around the world. Illustrate exactly what this page says: "In Brazil, kids play barefoot on the sandy beaches." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-022-p12.png   (쪽 글: In England, families play in city parks on Sunday mornings.)
+Picture-book page illustration for "Soccer Around the World", page 12. Topic: soccer around the world. Illustrate exactly what this page says: "In England, families play in city parks on Sunday mornings." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-022-p13.png   (쪽 글: In parts of Africa, some children make their own balls out of plastic bags and string.)
+Picture-book page illustration for "Soccer Around the World", page 13. Topic: soccer around the world. Illustrate exactly what this page says: "In parts of Africa, some children make their own balls out of plastic bags and string." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-022-p14.png   (쪽 글: In Korea, kids play on school fields after class.)
+Picture-book page illustration for "Soccer Around the World", page 14. Topic: soccer around the world. Illustrate exactly what this page says: "In Korea, kids play on school fields after class." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-022-p15.png   (쪽 글: Every four years, teams from around the world play in the World Cup.)
+Picture-book page illustration for "Soccer Around the World", page 15. Topic: soccer around the world. Illustrate exactly what this page says: "Every four years, teams from around the world play in the World Cup." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-022-p16.png   (쪽 글: So many people watch the games on TV.)
+Picture-book page illustration for "Soccer Around the World", page 16. Topic: soccer around the world. Illustrate exactly what this page says: "So many people watch the games on TV." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-022-p17.png   (쪽 글: Fans paint their faces, wave flags and sing songs for their teams.)
+Picture-book page illustration for "Soccer Around the World", page 17. Topic: soccer around the world. Illustrate exactly what this page says: "Fans paint their faces, wave flags and sing songs for their teams." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-022-p18.png   (쪽 글: When a team scores, whole cities cheer at once!)
+Picture-book page illustration for "Soccer Around the World", page 18. Topic: soccer around the world. Illustrate exactly what this page says: "When a team scores, whole cities cheer at once!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-022-p19.png   (쪽 글: Soccer brings people together, even if they do not speak the same words.)
+Picture-book page illustration for "Soccer Around the World", page 19. Topic: soccer around the world. Illustrate exactly what this page says: "Soccer brings people together, even if they do not speak the same words." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-022-p20.png   (쪽 글: A smile and a kick of the ball can start a new friendship.)
+Picture-book page illustration for "Soccer Around the World", page 20. Topic: soccer around the world. Illustrate exactly what this page says: "A smile and a kick of the ball can start a new friendship." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

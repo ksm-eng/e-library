@@ -1,0 +1,63 @@
+The Porch Swing (L4-004) 그림 요청문 · 표지 1장 + 내지 18장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-004.png
+Story: "The Porch Swing". Main characters: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Show this moment from the beginning of the story: The old porch swing was rusty and creaky, and Grandma wanted to throw it out. Match these details from the first page: "On Grandma's front porch, there was an old wooden swing." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-004-p01.png   (쪽 글: On Grandma's front porch, there was an old wooden swing.)
+Picture-book page illustration for "The Porch Swing", page 1. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: "On Grandma's front porch, there was an old wooden swing." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-004-p02.png   (쪽 글: When Jordan was little, he and Grandma sat on it every summer night.)
+Picture-book page illustration for "The Porch Swing", page 2. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: "When Jordan was little, he and Grandma sat on it every summer night." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-004-p03.png   (쪽 글: They watched the stars and listened to the crickets.)
+Picture-book page illustration for "The Porch Swing", page 3. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: "They watched the stars and listened to the crickets." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-004-p04.png   (쪽 글: But now the swing was very old.)
+Picture-book page illustration for "The Porch Swing", page 4. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: "But now the swing was very old." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-004-p05.png   (쪽 글: Its paint was peeling, and one chain was rusty.)
+Picture-book page illustration for "The Porch Swing", page 5. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: "Its paint was peeling, and one chain was rusty." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-004-p06.png   (쪽 글: When you sat on it, it creaked and groaned.)
+Picture-book page illustration for "The Porch Swing", page 6. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: "When you sat on it, it creaked and groaned." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-004-p07.png   (쪽 글: "I think it is time to throw out that old swing," Grandma sighed.)
+Picture-book page illustration for "The Porch Swing", page 7. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: ""I think it is time to throw out that old swing," Grandma sighed." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-004-p08.png   (쪽 글: Jordan's heart sank. "No, Grandma! Dad and I can fix it.")
+Picture-book page illustration for "The Porch Swing", page 8. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: "Jordan's heart sank. "No, Grandma! Dad and I can fix it."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-004-p09.png   (쪽 글: That Saturday, Jordan and Dad went to work.)
+Picture-book page illustration for "The Porch Swing", page 9. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: "That Saturday, Jordan and Dad went to work." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-004-p10.png   (쪽 글: They took the swing down and set it on the grass.)
+Picture-book page illustration for "The Porch Swing", page 10. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: "They took the swing down and set it on the grass." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-004-p11.png   (쪽 글: Dad showed Jordan how to sand the rough boards until they were smooth.)
+Picture-book page illustration for "The Porch Swing", page 11. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: "Dad showed Jordan how to sand the rough boards until they were smooth." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-004-p12.png   (쪽 글: They put on new chains and tightened every bolt.)
+Picture-book page illustration for "The Porch Swing", page 12. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: "They put on new chains and tightened every bolt." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-004-p13.png   (쪽 글: Then Jordan painted the swing bright blue, Grandma's favorite color.)
+Picture-book page illustration for "The Porch Swing", page 13. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: "Then Jordan painted the swing bright blue, Grandma's favorite color." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-004-p14.png   (쪽 글: When the paint was dry, they hung it back on the porch.)
+Picture-book page illustration for "The Porch Swing", page 14. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: "When the paint was dry, they hung it back on the porch." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-004-p15.png   (쪽 글: That night, Grandma and Jordan sat on the swing together.)
+Picture-book page illustration for "The Porch Swing", page 15. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: "That night, Grandma and Jordan sat on the swing together." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-004-p16.png   (쪽 글: It did not creak at all.)
+Picture-book page illustration for "The Porch Swing", page 16. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: "It did not creak at all." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-004-p17.png   (쪽 글: The crickets sang, and the first star came out.)
+Picture-book page illustration for "The Porch Swing", page 17. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: "The crickets sang, and the first star came out." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-004-p18.png   (쪽 글: "This is the best seat in the world," said Grandma, and she gave Jordan a hug.)
+Picture-book page illustration for "The Porch Swing", page 18. Characters in this book: Jordan, Grandma, Dad. Setting: on Grandma's front porch. Illustrate exactly what this page says: ""This is the best seat in the world," said Grandma, and she gave Jordan a hug." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

@@ -1,0 +1,99 @@
+Life in the Desert (L4-083) 그림 요청문 · 표지 1장 + 내지 30장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-083.png
+Nonfiction book: "Life in the Desert". Topic: deserts. Show an inviting scene that explains: A desert gets very little rain and can be hot by day and cold at night. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-083-p01.png   (쪽 글: A desert is a place that gets very little rain.)
+Picture-book page illustration for "Life in the Desert", page 1. Topic: deserts. Illustrate exactly what this page says: "A desert is a place that gets very little rain." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-083-p02.png   (쪽 글: Some deserts get no rain at all for years!)
+Picture-book page illustration for "Life in the Desert", page 2. Topic: deserts. Illustrate exactly what this page says: "Some deserts get no rain at all for years!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-083-p03.png   (쪽 글: Many deserts are hot.)
+Picture-book page illustration for "Life in the Desert", page 3. Topic: deserts. Illustrate exactly what this page says: "Many deserts are hot." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-083-p04.png   (쪽 글: In the daytime, the sun beats down on the sand and rocks.)
+Picture-book page illustration for "Life in the Desert", page 4. Topic: deserts. Illustrate exactly what this page says: "In the daytime, the sun beats down on the sand and rocks." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-083-p05.png   (쪽 글: But at night, deserts can get very cold.)
+Picture-book page illustration for "Life in the Desert", page 5. Topic: deserts. Illustrate exactly what this page says: "But at night, deserts can get very cold." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-083-p06.png   (쪽 글: There are no clouds to hold in the heat, so it escapes into the sky.)
+Picture-book page illustration for "Life in the Desert", page 6. Topic: deserts. Illustrate exactly what this page says: "There are no clouds to hold in the heat, so it escapes into the sky." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-083-p07.png   (쪽 글: Not all deserts are sandy. Some are rocky, and some have tall mountains.)
+Picture-book page illustration for "Life in the Desert", page 7. Topic: deserts. Illustrate exactly what this page says: "Not all deserts are sandy. Some are rocky, and some have tall mountains." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-083-p08.png   (쪽 글: There are even cold deserts covered with ice and snow!)
+Picture-book page illustration for "Life in the Desert", page 8. Topic: deserts. Illustrate exactly what this page says: "There are even cold deserts covered with ice and snow!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-083-p09.png   (쪽 글: It is hard to live in the desert.)
+Picture-book page illustration for "Life in the Desert", page 9. Topic: deserts. Illustrate exactly what this page says: "It is hard to live in the desert." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-083-p10.png   (쪽 글: But many plants and animals have found a way.)
+Picture-book page illustration for "Life in the Desert", page 10. Topic: deserts. Illustrate exactly what this page says: "But many plants and animals have found a way." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-083-p11.png   (쪽 글: A cactus is a desert plant. It stores water inside its thick stem.)
+Picture-book page illustration for "Life in the Desert", page 11. Topic: deserts. Illustrate exactly what this page says: "A cactus is a desert plant. It stores water inside its thick stem." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-083-p12.png   (쪽 글: Its sharp spines keep thirsty animals from eating it.)
+Picture-book page illustration for "Life in the Desert", page 12. Topic: deserts. Illustrate exactly what this page says: "Its sharp spines keep thirsty animals from eating it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-083-p13.png   (쪽 글: Some cactuses can live for two hundred years!)
+Picture-book page illustration for "Life in the Desert", page 13. Topic: deserts. Illustrate exactly what this page says: "Some cactuses can live for two hundred years!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-083-p14.png   (쪽 글: After a rare rain, the desert can burst into bloom.)
+Picture-book page illustration for "Life in the Desert", page 14. Topic: deserts. Illustrate exactly what this page says: "After a rare rain, the desert can burst into bloom." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-083-p15.png   (쪽 글: Seeds that waited in the sand for years sprout and flower in just a few days.)
+Picture-book page illustration for "Life in the Desert", page 15. Topic: deserts. Illustrate exactly what this page says: "Seeds that waited in the sand for years sprout and flower in just a few days." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-083-p16.png   (쪽 글: Many desert animals sleep in the day.)
+Picture-book page illustration for "Life in the Desert", page 16. Topic: deserts. Illustrate exactly what this page says: "Many desert animals sleep in the day." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-083-p17.png   (쪽 글: They come out at night when it is cool.)
+Picture-book page illustration for "Life in the Desert", page 17. Topic: deserts. Illustrate exactly what this page says: "They come out at night when it is cool." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-083-p18.png   (쪽 글: Foxes, owls and snakes hunt in the dark.)
+Picture-book page illustration for "Life in the Desert", page 18. Topic: deserts. Illustrate exactly what this page says: "Foxes, owls and snakes hunt in the dark." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-083-p19.png   (쪽 글: Some animals dig burrows under the ground to stay out of the heat.)
+Picture-book page illustration for "Life in the Desert", page 19. Topic: deserts. Illustrate exactly what this page says: "Some animals dig burrows under the ground to stay out of the heat." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-083-p20.png   (쪽 글: The camel is called the ship of the desert.)
+Picture-book page illustration for "Life in the Desert", page 20. Topic: deserts. Illustrate exactly what this page says: "The camel is called the ship of the desert." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-083-p21.png   (쪽 글: It can walk for days without a drink of water.)
+Picture-book page illustration for "Life in the Desert", page 21. Topic: deserts. Illustrate exactly what this page says: "It can walk for days without a drink of water." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-083-p22.png   (쪽 글: Its hump is full of fat. The fat gives it energy when there is no food.)
+Picture-book page illustration for "Life in the Desert", page 22. Topic: deserts. Illustrate exactly what this page says: "Its hump is full of fat. The fat gives it energy when there is no food." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-083-p23.png   (쪽 글: Its long eyelashes keep the sand out of its eyes.)
+Picture-book page illustration for "Life in the Desert", page 23. Topic: deserts. Illustrate exactly what this page says: "Its long eyelashes keep the sand out of its eyes." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-083-p24.png   (쪽 글: Its wide feet keep it from sinking into the sand.)
+Picture-book page illustration for "Life in the Desert", page 24. Topic: deserts. Illustrate exactly what this page says: "Its wide feet keep it from sinking into the sand." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-083-p25.png   (쪽 글: People live in deserts, too.)
+Picture-book page illustration for "Life in the Desert", page 25. Topic: deserts. Illustrate exactly what this page says: "People live in deserts, too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-083-p26.png   (쪽 글: They wear loose, light clothes that cover their skin from the hot sun.)
+Picture-book page illustration for "Life in the Desert", page 26. Topic: deserts. Illustrate exactly what this page says: "They wear loose, light clothes that cover their skin from the hot sun." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-083-p27.png   (쪽 글: Long ago, people crossed deserts in long lines of camels.)
+Picture-book page illustration for "Life in the Desert", page 27. Topic: deserts. Illustrate exactly what this page says: "Long ago, people crossed deserts in long lines of camels." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[28쪽] 파일 이름: L4-083-p28.png   (쪽 글: They looked for green spots with water and palm trees.)
+Picture-book page illustration for "Life in the Desert", page 28. Topic: deserts. Illustrate exactly what this page says: "They looked for green spots with water and palm trees." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[29쪽] 파일 이름: L4-083-p29.png   (쪽 글: Deserts may look empty, but they are full of life.)
+Picture-book page illustration for "Life in the Desert", page 29. Topic: deserts. Illustrate exactly what this page says: "Deserts may look empty, but they are full of life." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[30쪽] 파일 이름: L4-083-p30.png   (쪽 글: You just have to know where to look!)
+Picture-book page illustration for "Life in the Desert", page 30. Topic: deserts. Illustrate exactly what this page says: "You just have to know where to look!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

@@ -1,0 +1,69 @@
+The Three Little Pigs (L4-035) 그림 요청문 · 표지 1장 + 내지 20장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-035.png
+Story: "The Three Little Pigs". Main characters: three little pigs, a wolf. Setting: the pigs' three houses. Show this moment from the beginning of the story: A hungry wolf blew down the straw and stick houses. Match these details from the first page: "Once upon a time, three little pigs left home to build houses of their own." Do not show the ending. Book cover image in this style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-035-p01.png   (쪽 글: Once upon a time, three little pigs left home to build houses of their own.)
+Picture-book page illustration for "The Three Little Pigs", page 1. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: "Once upon a time, three little pigs left home to build houses of their own." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-035-p02.png   (쪽 글: The first pig was in a hurry. He built a house of straw in one short morning.)
+Picture-book page illustration for "The Three Little Pigs", page 2. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: "The first pig was in a hurry. He built a house of straw in one short morning." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-035-p03.png   (쪽 글: The second pig built a house of sticks. It took him one day.)
+Picture-book page illustration for "The Three Little Pigs", page 3. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: "The second pig built a house of sticks. It took him one day." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-035-p04.png   (쪽 글: The third pig worked hard for many days. He built a house of strong bricks.)
+Picture-book page illustration for "The Three Little Pigs", page 4. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: "The third pig worked hard for many days. He built a house of strong bricks." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-035-p05.png   (쪽 글: His brothers laughed. "Why work so hard? Come and play with us!")
+Picture-book page illustration for "The Three Little Pigs", page 5. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: "His brothers laughed. "Why work so hard? Come and play with us!"" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-035-p06.png   (쪽 글: "A good house takes time," said the third pig, and he kept on working.)
+Picture-book page illustration for "The Three Little Pigs", page 6. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: ""A good house takes time," said the third pig, and he kept on working." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-035-p07.png   (쪽 글: One night, a hungry wolf came to the straw house.)
+Picture-book page illustration for "The Three Little Pigs", page 7. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: "One night, a hungry wolf came to the straw house." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-035-p08.png   (쪽 글: "Little pig, little pig, let me come in!" he growled.)
+Picture-book page illustration for "The Three Little Pigs", page 8. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: ""Little pig, little pig, let me come in!" he growled." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-035-p09.png   (쪽 글: "Not by the hair on my chinny chin chin!" said the first pig.)
+Picture-book page illustration for "The Three Little Pigs", page 9. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: ""Not by the hair on my chinny chin chin!" said the first pig." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-035-p10.png   (쪽 글: "Then I'll huff, and I'll puff, and I'll blow your house down!")
+Picture-book page illustration for "The Three Little Pigs", page 10. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: ""Then I'll huff, and I'll puff, and I'll blow your house down!"" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-035-p11.png   (쪽 글: So the wolf huffed and puffed, and the straw house fell down.)
+Picture-book page illustration for "The Three Little Pigs", page 11. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: "So the wolf huffed and puffed, and the straw house fell down." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-035-p12.png   (쪽 글: The first pig ran to his brother's house of sticks.)
+Picture-book page illustration for "The Three Little Pigs", page 12. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: "The first pig ran to his brother's house of sticks." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-035-p13.png   (쪽 글: The wolf followed and huffed and puffed again. Down came the house of sticks!)
+Picture-book page illustration for "The Three Little Pigs", page 13. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: "The wolf followed and huffed and puffed again. Down came the house of sticks!" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-035-p14.png   (쪽 글: The two pigs ran to the brick house.)
+Picture-book page illustration for "The Three Little Pigs", page 14. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: "The two pigs ran to the brick house." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-035-p15.png   (쪽 글: The wolf huffed and puffed with all his might.)
+Picture-book page illustration for "The Three Little Pigs", page 15. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: "The wolf huffed and puffed with all his might." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-035-p16.png   (쪽 글: But the brick house did not fall down.)
+Picture-book page illustration for "The Three Little Pigs", page 16. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: "But the brick house did not fall down." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-035-p17.png   (쪽 글: So the wolf climbed onto the roof to come down the chimney.)
+Picture-book page illustration for "The Three Little Pigs", page 17. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: "So the wolf climbed onto the roof to come down the chimney." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-035-p18.png   (쪽 글: The third pig put a big pot of hot water under the chimney.)
+Picture-book page illustration for "The Three Little Pigs", page 18. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: "The third pig put a big pot of hot water under the chimney." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-035-p19.png   (쪽 글: Splash! The wolf fell in and ran far away.)
+Picture-book page illustration for "The Three Little Pigs", page 19. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: "Splash! The wolf fell in and ran far away." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-035-p20.png   (쪽 글: The three pigs lived safely in the brick house from then on.)
+Picture-book page illustration for "The Three Little Pigs", page 20. Characters in this book: three little pigs, a wolf. Setting: the pigs' three houses. Illustrate exactly what this page says: "The three pigs lived safely in the brick house from then on." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

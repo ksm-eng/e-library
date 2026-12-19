@@ -1,0 +1,102 @@
+Ruby Bridges Goes to School (L4-066) 그림 요청문 · 표지 1장 + 내지 31장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-066.png
+Nonfiction book: "Ruby Bridges Goes to School". Topic: Ruby Bridges. Show an inviting scene that explains: At six, Ruby was the first Black student at an all-white school in New Orleans. Show the person respectfully as an illustration, not a photo. Book cover image in this style: painterly realistic illustration with warm historical tones. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-066-p01.png   (쪽 글: Ruby Bridges was born in 1954.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 1. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Ruby Bridges was born in 1954." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-066-p02.png   (쪽 글: When she was four, her family moved to a big city.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 2. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "When she was four, her family moved to a big city." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-066-p03.png   (쪽 글: Back then, there were unfair rules in many places.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 3. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Back then, there were unfair rules in many places." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-066-p04.png   (쪽 글: Black children and white children had to go to different schools.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 4. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Black children and white children had to go to different schools." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-066-p05.png   (쪽 글: In 1960, a judge said this had to change.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 5. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "In 1960, a judge said this had to change." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-066-p06.png   (쪽 글: Ruby was chosen to start first grade at a school for white children.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 6. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Ruby was chosen to start first grade at a school for white children." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-066-p07.png   (쪽 글: She was just six years old.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 7. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She was just six years old." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-066-p08.png   (쪽 글: On her first day, four men walked with her to keep her safe.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 8. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "On her first day, four men walked with her to keep her safe." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-066-p09.png   (쪽 글: A crowd stood outside the school, shouting angry words.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 9. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "A crowd stood outside the school, shouting angry words." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-066-p10.png   (쪽 글: Ruby was scared, but she held her head high and kept walking.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 10. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Ruby was scared, but she held her head high and kept walking." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-066-p11.png   (쪽 글: She did not cry, and she did not turn back.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 11. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She did not cry, and she did not turn back." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-066-p12.png   (쪽 글: Inside, many parents took their children out of the school.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 12. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Inside, many parents took their children out of the school." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-066-p13.png   (쪽 글: Ruby was the only student in her class.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 13. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Ruby was the only student in her class." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-066-p14.png   (쪽 글: All year long, it was just Ruby and her teacher.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 14. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "All year long, it was just Ruby and her teacher." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-066-p15.png   (쪽 글: Her teacher was Mrs. Barbara Henry.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 15. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Her teacher was Mrs. Barbara Henry." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-066-p16.png   (쪽 글: Mrs. Henry was kind.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 16. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Mrs. Henry was kind." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-066-p17.png   (쪽 글: She taught Ruby every day.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 17. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She taught Ruby every day." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-066-p18.png   (쪽 글: They read books, did math and played games at recess together.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 18. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "They read books, did math and played games at recess together." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-066-p19.png   (쪽 글: Every morning, Ruby walked past the angry crowd.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 19. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Every morning, Ruby walked past the angry crowd." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-066-p20.png   (쪽 글: Every morning, she said a little prayer for the people shouting at her.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 20. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Every morning, she said a little prayer for the people shouting at her." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-066-p21.png   (쪽 글: Slowly, things began to change.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 21. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Slowly, things began to change." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-066-p22.png   (쪽 글: Some people sent Ruby kind letters.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 22. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Some people sent Ruby kind letters." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-066-p23.png   (쪽 글: Others sent her toys and gifts.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 23. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Others sent her toys and gifts." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-066-p24.png   (쪽 글: The crowd got smaller and smaller.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 24. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "The crowd got smaller and smaller." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-066-p25.png   (쪽 글: More children came back to the school.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 25. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "More children came back to the school." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-066-p26.png   (쪽 글: By second grade, Ruby had many classmates.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 26. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "By second grade, Ruby had many classmates." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-066-p27.png   (쪽 글: Black children and white children learned and played side by side.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 27. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Black children and white children learned and played side by side." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[28쪽] 파일 이름: L4-066-p28.png   (쪽 글: Ruby showed great courage.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 28. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Ruby showed great courage." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[29쪽] 파일 이름: L4-066-p29.png   (쪽 글: She was just a little girl!)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 29. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She was just a little girl!" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[30쪽] 파일 이름: L4-066-p30.png   (쪽 글: She helped open the door for all children to learn together.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 30. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She helped open the door for all children to learn together." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[31쪽] 파일 이름: L4-066-p31.png   (쪽 글: Today, she visits schools and talks about being kind to everyone.)
+Picture-book page illustration for "Ruby Bridges Goes to School", page 31. Topic: Ruby Bridges. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Today, she visits schools and talks about being kind to everyone." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

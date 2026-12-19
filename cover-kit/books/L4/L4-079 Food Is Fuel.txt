@@ -1,0 +1,102 @@
+Food Is Fuel (L4-079) 그림 요청문 · 표지 1장 + 내지 31장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-079.png
+Nonfiction book: "Food Is Fuel". Topic: food as fuel. Show an inviting scene that explains: Food gives your body energy, so eat many kinds every day. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-079-p01.png   (쪽 글: A car needs gas to go. Your body needs food!)
+Picture-book page illustration for "Food Is Fuel", page 1. Topic: food as fuel. Illustrate exactly what this page says: "A car needs gas to go. Your body needs food!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-079-p02.png   (쪽 글: Food is fuel for your body.)
+Picture-book page illustration for "Food Is Fuel", page 2. Topic: food as fuel. Illustrate exactly what this page says: "Food is fuel for your body." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-079-p03.png   (쪽 글: It gives you the energy to run, think, grow and play.)
+Picture-book page illustration for "Food Is Fuel", page 3. Topic: food as fuel. Illustrate exactly what this page says: "It gives you the energy to run, think, grow and play." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-079-p04.png   (쪽 글: No one food has everything your body needs.)
+Picture-book page illustration for "Food Is Fuel", page 4. Topic: food as fuel. Illustrate exactly what this page says: "No one food has everything your body needs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-079-p05.png   (쪽 글: That is why it is good to eat many kinds of foods every day.)
+Picture-book page illustration for "Food Is Fuel", page 5. Topic: food as fuel. Illustrate exactly what this page says: "That is why it is good to eat many kinds of foods every day." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-079-p06.png   (쪽 글: Fruits and vegetables are full of vitamins.)
+Picture-book page illustration for "Food Is Fuel", page 6. Topic: food as fuel. Illustrate exactly what this page says: "Fruits and vegetables are full of vitamins." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-079-p07.png   (쪽 글: Vitamins help your eyes see, your skin heal and your body fight germs.)
+Picture-book page illustration for "Food Is Fuel", page 7. Topic: food as fuel. Illustrate exactly what this page says: "Vitamins help your eyes see, your skin heal and your body fight germs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-079-p08.png   (쪽 글: Try to eat lots of colors, like red tomatoes, orange carrots and green peas.)
+Picture-book page illustration for "Food Is Fuel", page 8. Topic: food as fuel. Illustrate exactly what this page says: "Try to eat lots of colors, like red tomatoes, orange carrots and green peas." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-079-p09.png   (쪽 글: Grains give you energy that lasts a long time.)
+Picture-book page illustration for "Food Is Fuel", page 9. Topic: food as fuel. Illustrate exactly what this page says: "Grains give you energy that lasts a long time." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-079-p10.png   (쪽 글: Bread, rice, pasta and oatmeal are all grains.)
+Picture-book page illustration for "Food Is Fuel", page 10. Topic: food as fuel. Illustrate exactly what this page says: "Bread, rice, pasta and oatmeal are all grains." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-079-p11.png   (쪽 글: Whole grains, like brown rice and whole wheat bread, are the best.)
+Picture-book page illustration for "Food Is Fuel", page 11. Topic: food as fuel. Illustrate exactly what this page says: "Whole grains, like brown rice and whole wheat bread, are the best." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-079-p12.png   (쪽 글: Protein helps build strong muscles.)
+Picture-book page illustration for "Food Is Fuel", page 12. Topic: food as fuel. Illustrate exactly what this page says: "Protein helps build strong muscles." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-079-p13.png   (쪽 글: You can get protein from meat, fish, eggs, beans and nuts.)
+Picture-book page illustration for "Food Is Fuel", page 13. Topic: food as fuel. Illustrate exactly what this page says: "You can get protein from meat, fish, eggs, beans and nuts." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-079-p14.png   (쪽 글: Milk, cheese and yogurt help build strong bones and teeth.)
+Picture-book page illustration for "Food Is Fuel", page 14. Topic: food as fuel. Illustrate exactly what this page says: "Milk, cheese and yogurt help build strong bones and teeth." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-079-p15.png   (쪽 글: Your body needs water, too.)
+Picture-book page illustration for "Food Is Fuel", page 15. Topic: food as fuel. Illustrate exactly what this page says: "Your body needs water, too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-079-p16.png   (쪽 글: Try to drink water every day, not just when you are thirsty.)
+Picture-book page illustration for "Food Is Fuel", page 16. Topic: food as fuel. Illustrate exactly what this page says: "Try to drink water every day, not just when you are thirsty." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-079-p17.png   (쪽 글: Water helps carry food all around your body.)
+Picture-book page illustration for "Food Is Fuel", page 17. Topic: food as fuel. Illustrate exactly what this page says: "Water helps carry food all around your body." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-079-p18.png   (쪽 글: It also keeps you cool when you are hot.)
+Picture-book page illustration for "Food Is Fuel", page 18. Topic: food as fuel. Illustrate exactly what this page says: "It also keeps you cool when you are hot." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-079-p19.png   (쪽 글: What about cookies, candy and soda?)
+Picture-book page illustration for "Food Is Fuel", page 19. Topic: food as fuel. Illustrate exactly what this page says: "What about cookies, candy and soda?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-079-p20.png   (쪽 글: These foods taste good, but they have lots of sugar.)
+Picture-book page illustration for "Food Is Fuel", page 20. Topic: food as fuel. Illustrate exactly what this page says: "These foods taste good, but they have lots of sugar." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-079-p21.png   (쪽 글: Sugar gives you a quick burst of energy.)
+Picture-book page illustration for "Food Is Fuel", page 21. Topic: food as fuel. Illustrate exactly what this page says: "Sugar gives you a quick burst of energy." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-079-p22.png   (쪽 글: But then the energy runs out fast, and you feel tired.)
+Picture-book page illustration for "Food Is Fuel", page 22. Topic: food as fuel. Illustrate exactly what this page says: "But then the energy runs out fast, and you feel tired." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-079-p23.png   (쪽 글: That's why sweets are best as a treat once in a while.)
+Picture-book page illustration for "Food Is Fuel", page 23. Topic: food as fuel. Illustrate exactly what this page says: "That's why sweets are best as a treat once in a while." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-079-p24.png   (쪽 글: Breakfast is a very big part of the day.)
+Picture-book page illustration for "Food Is Fuel", page 24. Topic: food as fuel. Illustrate exactly what this page says: "Breakfast is a very big part of the day." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-079-p25.png   (쪽 글: It gives you fuel after a long night of sleep.)
+Picture-book page illustration for "Food Is Fuel", page 25. Topic: food as fuel. Illustrate exactly what this page says: "It gives you fuel after a long night of sleep." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-079-p26.png   (쪽 글: Kids who eat breakfast can think better at school.)
+Picture-book page illustration for "Food Is Fuel", page 26. Topic: food as fuel. Illustrate exactly what this page says: "Kids who eat breakfast can think better at school." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-079-p27.png   (쪽 글: A good breakfast might be oatmeal with fruit, or eggs and toast.)
+Picture-book page illustration for "Food Is Fuel", page 27. Topic: food as fuel. Illustrate exactly what this page says: "A good breakfast might be oatmeal with fruit, or eggs and toast." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[28쪽] 파일 이름: L4-079-p28.png   (쪽 글: Listen to your body, too.)
+Picture-book page illustration for "Food Is Fuel", page 28. Topic: food as fuel. Illustrate exactly what this page says: "Listen to your body, too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[29쪽] 파일 이름: L4-079-p29.png   (쪽 글: Eat when you are hungry, and stop when you are full.)
+Picture-book page illustration for "Food Is Fuel", page 29. Topic: food as fuel. Illustrate exactly what this page says: "Eat when you are hungry, and stop when you are full." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[30쪽] 파일 이름: L4-079-p30.png   (쪽 글: Food that is good for you can taste great, too!)
+Picture-book page illustration for "Food Is Fuel", page 30. Topic: food as fuel. Illustrate exactly what this page says: "Food that is good for you can taste great, too!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[31쪽] 파일 이름: L4-079-p31.png   (쪽 글: Fill your tank with good food, and you'll be ready to go!)
+Picture-book page illustration for "Food Is Fuel", page 31. Topic: food as fuel. Illustrate exactly what this page says: "Fill your tank with good food, and you'll be ready to go!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

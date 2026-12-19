@@ -1,0 +1,99 @@
+A Letter from Uncle Arthur (L4-048) 그림 요청문 · 표지 1장 + 내지 30장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-048.png
+Story: "A Letter from Uncle Arthur". Main characters: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Show this moment from the beginning of the story: Nora missed Uncle Arthur while he sailed around the world. Match these details from the first page: "Nora's Uncle Arthur worked on a big ship." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-048-p01.png   (쪽 글: Nora's Uncle Arthur worked on a big ship.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 1. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "Nora's Uncle Arthur worked on a big ship." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-048-p02.png   (쪽 글: He sailed all over the world.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 2. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "He sailed all over the world." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-048-p03.png   (쪽 글: He was gone for months at a time.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 3. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "He was gone for months at a time." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-048-p04.png   (쪽 글: Nora missed him a lot.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 4. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "Nora missed him a lot." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-048-p05.png   (쪽 글: One day, a thick letter came in the mail.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 5. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "One day, a thick letter came in the mail." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-048-p06.png   (쪽 글: It had Nora's name on it.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 6. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "It had Nora's name on it." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-048-p07.png   (쪽 글: Inside was a note and a postcard of tall white mountains.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 7. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "Inside was a note and a postcard of tall white mountains." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-048-p08.png   (쪽 글: "Dear Nora," the letter said. "Greetings from Norway!")
+Picture-book page illustration for "A Letter from Uncle Arthur", page 8. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: ""Dear Nora," the letter said. "Greetings from Norway!"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-048-p09.png   (쪽 글: "Here the sun shines all night in summer.")
+Picture-book page illustration for "A Letter from Uncle Arthur", page 9. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: ""Here the sun shines all night in summer."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-048-p10.png   (쪽 글: "I saw a whale today!")
+Picture-book page illustration for "A Letter from Uncle Arthur", page 10. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: ""I saw a whale today!"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-048-p11.png   (쪽 글: Nora ran to get the big world map from the hall.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 11. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "Nora ran to get the big world map from the hall." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-048-p12.png   (쪽 글: She found Norway and stuck a red pin on it.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 12. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "She found Norway and stuck a red pin on it." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-048-p13.png   (쪽 글: It was far up in the north.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 13. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "It was far up in the north." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-048-p14.png   (쪽 글: A few weeks later, another postcard came.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 14. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "A few weeks later, another postcard came." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-048-p15.png   (쪽 글: It showed a busy market.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 15. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "It showed a busy market." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-048-p16.png   (쪽 글: "Hello from India!" Uncle Arthur wrote. "I ate the spiciest curry of my life.")
+Picture-book page illustration for "A Letter from Uncle Arthur", page 16. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: ""Hello from India!" Uncle Arthur wrote. "I ate the spiciest curry of my life."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-048-p17.png   (쪽 글: Nora put another pin on the map.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 17. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "Nora put another pin on the map." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-048-p18.png   (쪽 글: The postcards kept coming from Egypt, Brazil, Japan and Australia.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 18. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "The postcards kept coming from Egypt, Brazil, Japan and Australia." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-048-p19.png   (쪽 글: For each one, Nora read about the country.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 19. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "For each one, Nora read about the country." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-048-p20.png   (쪽 글: She got books from the library.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 20. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "She got books from the library." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-048-p21.png   (쪽 글: She learned that Egypt has pyramids.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 21. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "She learned that Egypt has pyramids." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-048-p22.png   (쪽 글: She learned that kangaroos live in Australia.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 22. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "She learned that kangaroos live in Australia." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-048-p23.png   (쪽 글: She wrote back to Uncle Arthur about everything she learned.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 23. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "She wrote back to Uncle Arthur about everything she learned." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-048-p24.png   (쪽 글: Soon her map was full of red pins.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 24. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "Soon her map was full of red pins." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-048-p25.png   (쪽 글: At last, Uncle Arthur came home for the holidays.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 25. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "At last, Uncle Arthur came home for the holidays." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-048-p26.png   (쪽 글: Nora gave him a present wrapped in brown paper.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 26. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "Nora gave him a present wrapped in brown paper." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-048-p27.png   (쪽 글: It was the map!)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 27. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "It was the map!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[28쪽] 파일 이름: L4-048-p28.png   (쪽 글: It showed his whole trip around the world.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 28. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "It showed his whole trip around the world." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[29쪽] 파일 이름: L4-048-p29.png   (쪽 글: Uncle Arthur's eyes filled with tears.)
+Picture-book page illustration for "A Letter from Uncle Arthur", page 29. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: "Uncle Arthur's eyes filled with tears." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[30쪽] 파일 이름: L4-048-p30.png   (쪽 글: "This is the best gift I have ever gotten.")
+Picture-book page illustration for "A Letter from Uncle Arthur", page 30. Characters in this book: Nora, Uncle Arthur. Setting: at Nora's home, with letters from around the world. Illustrate exactly what this page says: ""This is the best gift I have ever gotten."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

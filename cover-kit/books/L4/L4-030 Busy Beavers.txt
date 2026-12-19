@@ -1,0 +1,69 @@
+Busy Beavers (L4-030) 그림 요청문 · 표지 1장 + 내지 20장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-030.png
+Nonfiction book: "Busy Beavers". Topic: beavers. Show an inviting scene that explains: Beavers chew down trees with strong front teeth that never stop growing. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-030-p01.png   (쪽 글: Beavers are some of the best builders in the animal world.)
+Picture-book page illustration for "Busy Beavers", page 1. Topic: beavers. Illustrate exactly what this page says: "Beavers are some of the best builders in the animal world." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-030-p02.png   (쪽 글: A beaver has thick brown fur and a flat tail shaped like a paddle.)
+Picture-book page illustration for "Busy Beavers", page 2. Topic: beavers. Illustrate exactly what this page says: "A beaver has thick brown fur and a flat tail shaped like a paddle." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-030-p03.png   (쪽 글: Its front teeth are orange and very strong.)
+Picture-book page illustration for "Busy Beavers", page 3. Topic: beavers. Illustrate exactly what this page says: "Its front teeth are orange and very strong." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-030-p04.png   (쪽 글: They never stop growing, so beavers must chew all the time to keep them short.)
+Picture-book page illustration for "Busy Beavers", page 4. Topic: beavers. Illustrate exactly what this page says: "They never stop growing, so beavers must chew all the time to keep them short." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-030-p05.png   (쪽 글: Beavers can cut down a tree by chewing all the way around the trunk.)
+Picture-book page illustration for "Busy Beavers", page 5. Topic: beavers. Illustrate exactly what this page says: "Beavers can cut down a tree by chewing all the way around the trunk." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-030-p06.png   (쪽 글: Then they drag the branches to a stream.)
+Picture-book page illustration for "Busy Beavers", page 6. Topic: beavers. Illustrate exactly what this page says: "Then they drag the branches to a stream." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-030-p07.png   (쪽 글: They pile up sticks, stones and mud to make a wall across the water.)
+Picture-book page illustration for "Busy Beavers", page 7. Topic: beavers. Illustrate exactly what this page says: "They pile up sticks, stones and mud to make a wall across the water." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-030-p08.png   (쪽 글: This wall is called a dam.)
+Picture-book page illustration for "Busy Beavers", page 8. Topic: beavers. Illustrate exactly what this page says: "This wall is called a dam." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-030-p09.png   (쪽 글: The dam holds back the water, and a deep pond forms behind it.)
+Picture-book page illustration for "Busy Beavers", page 9. Topic: beavers. Illustrate exactly what this page says: "The dam holds back the water, and a deep pond forms behind it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-030-p10.png   (쪽 글: In the middle of the pond, beavers build their home.)
+Picture-book page illustration for "Busy Beavers", page 10. Topic: beavers. Illustrate exactly what this page says: "In the middle of the pond, beavers build their home." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-030-p11.png   (쪽 글: A beaver home is called a lodge.)
+Picture-book page illustration for "Busy Beavers", page 11. Topic: beavers. Illustrate exactly what this page says: "A beaver home is called a lodge." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-030-p12.png   (쪽 글: It looks like a big pile of sticks, but inside there is a dry room.)
+Picture-book page illustration for "Busy Beavers", page 12. Topic: beavers. Illustrate exactly what this page says: "It looks like a big pile of sticks, but inside there is a dry room." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-030-p13.png   (쪽 글: The doors are under the water, so foxes and wolves cannot get in.)
+Picture-book page illustration for "Busy Beavers", page 13. Topic: beavers. Illustrate exactly what this page says: "The doors are under the water, so foxes and wolves cannot get in." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-030-p14.png   (쪽 글: Beavers are great swimmers.)
+Picture-book page illustration for "Busy Beavers", page 14. Topic: beavers. Illustrate exactly what this page says: "Beavers are great swimmers." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-030-p15.png   (쪽 글: They use their webbed back feet to paddle and their tails to steer.)
+Picture-book page illustration for "Busy Beavers", page 15. Topic: beavers. Illustrate exactly what this page says: "They use their webbed back feet to paddle and their tails to steer." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-030-p16.png   (쪽 글: They can stay under water for about fifteen minutes!)
+Picture-book page illustration for "Busy Beavers", page 16. Topic: beavers. Illustrate exactly what this page says: "They can stay under water for about fifteen minutes!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-030-p17.png   (쪽 글: When danger comes, a beaver slaps its tail on the water with a loud smack.)
+Picture-book page illustration for "Busy Beavers", page 17. Topic: beavers. Illustrate exactly what this page says: "When danger comes, a beaver slaps its tail on the water with a loud smack." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-030-p18.png   (쪽 글: That tells the rest of the family to dive and hide.)
+Picture-book page illustration for "Busy Beavers", page 18. Topic: beavers. Illustrate exactly what this page says: "That tells the rest of the family to dive and hide." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-030-p19.png   (쪽 글: Beaver ponds are good for other animals, too.)
+Picture-book page illustration for "Busy Beavers", page 19. Topic: beavers. Illustrate exactly what this page says: "Beaver ponds are good for other animals, too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-030-p20.png   (쪽 글: Frogs, fish, ducks and birds all make their homes there.)
+Picture-book page illustration for "Busy Beavers", page 20. Topic: beavers. Illustrate exactly what this page says: "Frogs, fish, ducks and birds all make their homes there." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

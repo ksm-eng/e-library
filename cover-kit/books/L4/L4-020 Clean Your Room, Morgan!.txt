@@ -1,0 +1,75 @@
+Clean Your Room, Morgan! (L4-020) 그림 요청문 · 표지 1장 + 내지 22장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-020.png
+Story: "Clean Your Room, Morgan!". Main characters: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Show this moment from the beginning of the story: Morgan's room was so messy she could not find her lucky cap. Match these details from the first page: "Morgan's room was a disaster." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-020-p01.png   (쪽 글: Morgan's room was a disaster.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 1. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "Morgan's room was a disaster." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-020-p02.png   (쪽 글: There were shirts on the floor and socks under the bed.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 2. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "There were shirts on the floor and socks under the bed." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-020-p03.png   (쪽 글: Books, blocks and puzzle pieces were everywhere.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 3. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "Books, blocks and puzzle pieces were everywhere." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-020-p04.png   (쪽 글: "Morgan, please clean your room," said Dad.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 4. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: ""Morgan, please clean your room," said Dad." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-020-p05.png   (쪽 글: "I'll do it later," Morgan said, and she went to play.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 5. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: ""I'll do it later," Morgan said, and she went to play." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-020-p06.png   (쪽 글: The next day, Dad asked again. "Later!" said Morgan.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 6. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "The next day, Dad asked again. "Later!" said Morgan." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-020-p07.png   (쪽 글: On Saturday morning, Morgan had a big baseball game.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 7. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "On Saturday morning, Morgan had a big baseball game." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-020-p08.png   (쪽 글: She pulled on her uniform and looked for her lucky cap.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 8. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "She pulled on her uniform and looked for her lucky cap." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-020-p09.png   (쪽 글: It was not on her hook. It was not on her desk.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 9. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "It was not on her hook. It was not on her desk." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-020-p10.png   (쪽 글: She dug through piles of clothes and toys.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 10. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "She dug through piles of clothes and toys." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-020-p11.png   (쪽 글: She found a lost sock, an old cookie and a marker with no cap.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 11. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "She found a lost sock, an old cookie and a marker with no cap." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-020-p12.png   (쪽 글: But she could not find her baseball cap!)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 12. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "But she could not find her baseball cap!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-020-p13.png   (쪽 글: "We have to leave in five minutes," called Dad.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 13. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: ""We have to leave in five minutes," called Dad." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-020-p14.png   (쪽 글: Morgan was almost in tears.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 14. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "Morgan was almost in tears." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-020-p15.png   (쪽 글: At last, she found the cap squashed under a pile of comics.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 15. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "At last, she found the cap squashed under a pile of comics." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-020-p16.png   (쪽 글: She made it to the game just in time.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 16. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "She made it to the game just in time." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-020-p17.png   (쪽 글: That afternoon, Morgan looked at her room and sighed.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 17. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "That afternoon, Morgan looked at her room and sighed." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-020-p18.png   (쪽 글: "Can you help me clean it, Dad?")
+Picture-book page illustration for "Clean Your Room, Morgan!", page 18. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: ""Can you help me clean it, Dad?"" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-020-p19.png   (쪽 글: They sorted everything into boxes: toys, books, art supplies and clothes.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 19. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "They sorted everything into boxes: toys, books, art supplies and clothes." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-020-p20.png   (쪽 글: Morgan put labels on each box.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 20. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "Morgan put labels on each box." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-020-p21.png   (쪽 글: Now every night, she spends five minutes putting things back where they belong.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 21. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "Now every night, she spends five minutes putting things back where they belong." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-020-p22.png   (쪽 글: And her lucky cap always hangs on its hook.)
+Picture-book page illustration for "Clean Your Room, Morgan!", page 22. Characters in this book: Morgan, Dad. Setting: in Morgan's messy room and at a baseball game. Illustrate exactly what this page says: "And her lucky cap always hangs on its hook." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

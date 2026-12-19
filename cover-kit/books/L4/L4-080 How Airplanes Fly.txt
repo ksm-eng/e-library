@@ -1,0 +1,93 @@
+How Airplanes Fly (L4-080) 그림 요청문 · 표지 1장 + 내지 28장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-080.png
+Nonfiction book: "How Airplanes Fly". Topic: how airplanes fly. Show an inviting scene that explains: Wings push air down, and the air pushes the wings up with lift. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-080-p01.png   (쪽 글: A big airplane can weigh as much as fifty elephants.)
+Picture-book page illustration for "How Airplanes Fly", page 1. Topic: how airplanes fly. Illustrate exactly what this page says: "A big airplane can weigh as much as fifty elephants." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-080-p02.png   (쪽 글: So how does it stay up in the sky?)
+Picture-book page illustration for "How Airplanes Fly", page 2. Topic: how airplanes fly. Illustrate exactly what this page says: "So how does it stay up in the sky?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-080-p03.png   (쪽 글: It all has to do with its wings, its engines and the air.)
+Picture-book page illustration for "How Airplanes Fly", page 3. Topic: how airplanes fly. Illustrate exactly what this page says: "It all has to do with its wings, its engines and the air." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-080-p04.png   (쪽 글: An airplane's wings have a special shape.)
+Picture-book page illustration for "How Airplanes Fly", page 4. Topic: how airplanes fly. Illustrate exactly what this page says: "An airplane's wings have a special shape." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-080-p05.png   (쪽 글: The top of the wing is curved, and the bottom is flatter.)
+Picture-book page illustration for "How Airplanes Fly", page 5. Topic: how airplanes fly. Illustrate exactly what this page says: "The top of the wing is curved, and the bottom is flatter." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-080-p06.png   (쪽 글: The wing is also tipped up a little at the front.)
+Picture-book page illustration for "How Airplanes Fly", page 6. Topic: how airplanes fly. Illustrate exactly what this page says: "The wing is also tipped up a little at the front." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-080-p07.png   (쪽 글: As the plane zooms forward, air rushes over and under the wings.)
+Picture-book page illustration for "How Airplanes Fly", page 7. Topic: how airplanes fly. Illustrate exactly what this page says: "As the plane zooms forward, air rushes over and under the wings." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-080-p08.png   (쪽 글: The wings push the air down.)
+Picture-book page illustration for "How Airplanes Fly", page 8. Topic: how airplanes fly. Illustrate exactly what this page says: "The wings push the air down." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-080-p09.png   (쪽 글: When the air is pushed down, the wings are pushed up!)
+Picture-book page illustration for "How Airplanes Fly", page 9. Topic: how airplanes fly. Illustrate exactly what this page says: "When the air is pushed down, the wings are pushed up!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-080-p10.png   (쪽 글: This push is called lift.)
+Picture-book page illustration for "How Airplanes Fly", page 10. Topic: how airplanes fly. Illustrate exactly what this page says: "This push is called lift." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-080-p11.png   (쪽 글: The faster the plane goes, the more lift it gets.)
+Picture-book page illustration for "How Airplanes Fly", page 11. Topic: how airplanes fly. Illustrate exactly what this page says: "The faster the plane goes, the more lift it gets." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-080-p12.png   (쪽 글: But to go fast, a plane needs power. That is the job of the engines.)
+Picture-book page illustration for "How Airplanes Fly", page 12. Topic: how airplanes fly. Illustrate exactly what this page says: "But to go fast, a plane needs power. That is the job of the engines." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-080-p13.png   (쪽 글: The engines suck in air and blast it out the back very hard.)
+Picture-book page illustration for "How Airplanes Fly", page 13. Topic: how airplanes fly. Illustrate exactly what this page says: "The engines suck in air and blast it out the back very hard." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-080-p14.png   (쪽 글: This pushes the plane forward. This push is called thrust.)
+Picture-book page illustration for "How Airplanes Fly", page 14. Topic: how airplanes fly. Illustrate exactly what this page says: "This pushes the plane forward. This push is called thrust." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-080-p15.png   (쪽 글: At the airport, the plane races down a long runway.)
+Picture-book page illustration for "How Airplanes Fly", page 15. Topic: how airplanes fly. Illustrate exactly what this page says: "At the airport, the plane races down a long runway." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-080-p16.png   (쪽 글: Faster and faster it goes, until the lift is strong enough.)
+Picture-book page illustration for "How Airplanes Fly", page 16. Topic: how airplanes fly. Illustrate exactly what this page says: "Faster and faster it goes, until the lift is strong enough." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-080-p17.png   (쪽 글: Then the nose tips up, and the plane lifts off the ground!)
+Picture-book page illustration for "How Airplanes Fly", page 17. Topic: how airplanes fly. Illustrate exactly what this page says: "Then the nose tips up, and the plane lifts off the ground!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-080-p18.png   (쪽 글: Pilots steer the plane with parts on the wings and the tail that move.)
+Picture-book page illustration for "How Airplanes Fly", page 18. Topic: how airplanes fly. Illustrate exactly what this page says: "Pilots steer the plane with parts on the wings and the tail that move." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-080-p19.png   (쪽 글: Flaps on the wings help the plane go up and come down.)
+Picture-book page illustration for "How Airplanes Fly", page 19. Topic: how airplanes fly. Illustrate exactly what this page says: "Flaps on the wings help the plane go up and come down." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-080-p20.png   (쪽 글: The rudder on the tail turns the plane left and right.)
+Picture-book page illustration for "How Airplanes Fly", page 20. Topic: how airplanes fly. Illustrate exactly what this page says: "The rudder on the tail turns the plane left and right." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-080-p21.png   (쪽 글: Up high, the plane flies above the clouds.)
+Picture-book page illustration for "How Airplanes Fly", page 21. Topic: how airplanes fly. Illustrate exactly what this page says: "Up high, the plane flies above the clouds." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-080-p22.png   (쪽 글: The air there is thin and very cold.)
+Picture-book page illustration for "How Airplanes Fly", page 22. Topic: how airplanes fly. Illustrate exactly what this page says: "The air there is thin and very cold." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-080-p23.png   (쪽 글: Inside, the plane is kept warm, and air is pumped in so people can breathe.)
+Picture-book page illustration for "How Airplanes Fly", page 23. Topic: how airplanes fly. Illustrate exactly what this page says: "Inside, the plane is kept warm, and air is pumped in so people can breathe." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-080-p24.png   (쪽 글: To land, the pilot slows down the engines.)
+Picture-book page illustration for "How Airplanes Fly", page 24. Topic: how airplanes fly. Illustrate exactly what this page says: "To land, the pilot slows down the engines." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-080-p25.png   (쪽 글: The plane glides down toward the runway.)
+Picture-book page illustration for "How Airplanes Fly", page 25. Topic: how airplanes fly. Illustrate exactly what this page says: "The plane glides down toward the runway." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-080-p26.png   (쪽 글: The wheels touch the ground with a bump, and the brakes slow the plane down.)
+Picture-book page illustration for "How Airplanes Fly", page 26. Topic: how airplanes fly. Illustrate exactly what this page says: "The wheels touch the ground with a bump, and the brakes slow the plane down." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-080-p27.png   (쪽 글: Next time you fly, look out the window at the wings.)
+Picture-book page illustration for "How Airplanes Fly", page 27. Topic: how airplanes fly. Illustrate exactly what this page says: "Next time you fly, look out the window at the wings." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[28쪽] 파일 이름: L4-080-p28.png   (쪽 글: Now you know how they help you soar through the sky!)
+Picture-book page illustration for "How Airplanes Fly", page 28. Topic: how airplanes fly. Illustrate exactly what this page says: "Now you know how they help you soar through the sky!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

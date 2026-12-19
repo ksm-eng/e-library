@@ -1,0 +1,99 @@
+Take a Deep Breath (L4-064) 그림 요청문 · 표지 1장 + 내지 30장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-064.png
+Nonfiction book: "Take a Deep Breath". Topic: your lungs. Show an inviting scene that explains: Your two lungs fill with air when you breathe in. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-064-p01.png   (쪽 글: Take a deep breath in. Now let it out.)
+Picture-book page illustration for "Take a Deep Breath", page 1. Topic: your lungs. Illustrate exactly what this page says: "Take a deep breath in. Now let it out." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-064-p02.png   (쪽 글: You just used your lungs!)
+Picture-book page illustration for "Take a Deep Breath", page 2. Topic: your lungs. Illustrate exactly what this page says: "You just used your lungs!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-064-p03.png   (쪽 글: You breathe about twenty thousand times every day.)
+Picture-book page illustration for "Take a Deep Breath", page 3. Topic: your lungs. Illustrate exactly what this page says: "You breathe about twenty thousand times every day." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-064-p04.png   (쪽 글: You have two lungs inside your chest.)
+Picture-book page illustration for "Take a Deep Breath", page 4. Topic: your lungs. Illustrate exactly what this page says: "You have two lungs inside your chest." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-064-p05.png   (쪽 글: They are soft and spongy, a bit like pink sponges.)
+Picture-book page illustration for "Take a Deep Breath", page 5. Topic: your lungs. Illustrate exactly what this page says: "They are soft and spongy, a bit like pink sponges." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-064-p06.png   (쪽 글: Your ribs wrap around them like a cage to keep them safe.)
+Picture-book page illustration for "Take a Deep Breath", page 6. Topic: your lungs. Illustrate exactly what this page says: "Your ribs wrap around them like a cage to keep them safe." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-064-p07.png   (쪽 글: When you breathe in, air goes in through your nose or mouth.)
+Picture-book page illustration for "Take a Deep Breath", page 7. Topic: your lungs. Illustrate exactly what this page says: "When you breathe in, air goes in through your nose or mouth." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-064-p08.png   (쪽 글: It travels down a tube in your throat called the windpipe.)
+Picture-book page illustration for "Take a Deep Breath", page 8. Topic: your lungs. Illustrate exactly what this page says: "It travels down a tube in your throat called the windpipe." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-064-p09.png   (쪽 글: Then the air fills up your lungs, like two balloons.)
+Picture-book page illustration for "Take a Deep Breath", page 9. Topic: your lungs. Illustrate exactly what this page says: "Then the air fills up your lungs, like two balloons." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-064-p10.png   (쪽 글: Air has a gas called oxygen in it.)
+Picture-book page illustration for "Take a Deep Breath", page 10. Topic: your lungs. Illustrate exactly what this page says: "Air has a gas called oxygen in it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-064-p11.png   (쪽 글: Your body needs oxygen to live and to have energy.)
+Picture-book page illustration for "Take a Deep Breath", page 11. Topic: your lungs. Illustrate exactly what this page says: "Your body needs oxygen to live and to have energy." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-064-p12.png   (쪽 글: Your lungs pass the oxygen into your blood.)
+Picture-book page illustration for "Take a Deep Breath", page 12. Topic: your lungs. Illustrate exactly what this page says: "Your lungs pass the oxygen into your blood." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-064-p13.png   (쪽 글: This happens every time you breathe in.)
+Picture-book page illustration for "Take a Deep Breath", page 13. Topic: your lungs. Illustrate exactly what this page says: "This happens every time you breathe in." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-064-p14.png   (쪽 글: Then your heart pumps the blood all around your body.)
+Picture-book page illustration for "Take a Deep Breath", page 14. Topic: your lungs. Illustrate exactly what this page says: "Then your heart pumps the blood all around your body." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-064-p15.png   (쪽 글: When you breathe out, your body gets rid of a gas it does not need.)
+Picture-book page illustration for "Take a Deep Breath", page 15. Topic: your lungs. Illustrate exactly what this page says: "When you breathe out, your body gets rid of a gas it does not need." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-064-p16.png   (쪽 글: Most of the time, you breathe without thinking about it.)
+Picture-book page illustration for "Take a Deep Breath", page 16. Topic: your lungs. Illustrate exactly what this page says: "Most of the time, you breathe without thinking about it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-064-p17.png   (쪽 글: You even breathe while you are asleep!)
+Picture-book page illustration for "Take a Deep Breath", page 17. Topic: your lungs. Illustrate exactly what this page says: "You even breathe while you are asleep!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-064-p18.png   (쪽 글: When you run or play hard, you breathe faster.)
+Picture-book page illustration for "Take a Deep Breath", page 18. Topic: your lungs. Illustrate exactly what this page says: "When you run or play hard, you breathe faster." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-064-p19.png   (쪽 글: Your heart beats faster, too.)
+Picture-book page illustration for "Take a Deep Breath", page 19. Topic: your lungs. Illustrate exactly what this page says: "Your heart beats faster, too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-064-p20.png   (쪽 글: That is because your muscles need more oxygen.)
+Picture-book page illustration for "Take a Deep Breath", page 20. Topic: your lungs. Illustrate exactly what this page says: "That is because your muscles need more oxygen." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-064-p21.png   (쪽 글: Here are some ways to keep your lungs healthy.)
+Picture-book page illustration for "Take a Deep Breath", page 21. Topic: your lungs. Illustrate exactly what this page says: "Here are some ways to keep your lungs healthy." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-064-p22.png   (쪽 글: Play outside and move your body every day.)
+Picture-book page illustration for "Take a Deep Breath", page 22. Topic: your lungs. Illustrate exactly what this page says: "Play outside and move your body every day." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-064-p23.png   (쪽 글: Stay away from smoke. It hurts your lungs.)
+Picture-book page illustration for "Take a Deep Breath", page 23. Topic: your lungs. Illustrate exactly what this page says: "Stay away from smoke. It hurts your lungs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-064-p24.png   (쪽 글: Dust and dirty air can hurt them, too.)
+Picture-book page illustration for "Take a Deep Breath", page 24. Topic: your lungs. Illustrate exactly what this page says: "Dust and dirty air can hurt them, too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-064-p25.png   (쪽 글: Cover your mouth when you cough.)
+Picture-book page illustration for "Take a Deep Breath", page 25. Topic: your lungs. Illustrate exactly what this page says: "Cover your mouth when you cough." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-064-p26.png   (쪽 글: Wash your hands to keep away germs that can make you sick.)
+Picture-book page illustration for "Take a Deep Breath", page 26. Topic: your lungs. Illustrate exactly what this page says: "Wash your hands to keep away germs that can make you sick." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-064-p27.png   (쪽 글: Feeling upset? Try this trick.)
+Picture-book page illustration for "Take a Deep Breath", page 27. Topic: your lungs. Illustrate exactly what this page says: "Feeling upset? Try this trick." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[28쪽] 파일 이름: L4-064-p28.png   (쪽 글: Breathe in slowly while you count to four.)
+Picture-book page illustration for "Take a Deep Breath", page 28. Topic: your lungs. Illustrate exactly what this page says: "Breathe in slowly while you count to four." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[29쪽] 파일 이름: L4-064-p29.png   (쪽 글: Then breathe out slowly while you count to four.)
+Picture-book page illustration for "Take a Deep Breath", page 29. Topic: your lungs. Illustrate exactly what this page says: "Then breathe out slowly while you count to four." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[30쪽] 파일 이름: L4-064-p30.png   (쪽 글: Deep breaths can help you feel calm.)
+Picture-book page illustration for "Take a Deep Breath", page 30. Topic: your lungs. Illustrate exactly what this page says: "Deep breaths can help you feel calm." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

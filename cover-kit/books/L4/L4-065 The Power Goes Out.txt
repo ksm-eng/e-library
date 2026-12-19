@@ -1,0 +1,93 @@
+The Power Goes Out (L4-065) 그림 요청문 · 표지 1장 + 내지 28장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-065.png
+Story: "The Power Goes Out". Main characters: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Show this moment from the beginning of the story: The power went out, and Howard thought there was nothing to do. Match these details from the first page: "It was a dark and windy evening." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-065-p01.png   (쪽 글: It was a dark and windy evening.)
+Picture-book page illustration for "The Power Goes Out", page 1. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "It was a dark and windy evening." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-065-p02.png   (쪽 글: Howard was in the middle of his favorite TV show.)
+Picture-book page illustration for "The Power Goes Out", page 2. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "Howard was in the middle of his favorite TV show." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-065-p03.png   (쪽 글: Mom was cooking spaghetti, and Dad was working on the computer.)
+Picture-book page illustration for "The Power Goes Out", page 3. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "Mom was cooking spaghetti, and Dad was working on the computer." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-065-p04.png   (쪽 글: Suddenly, there was a loud pop. Everything went black!)
+Picture-book page illustration for "The Power Goes Out", page 4. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "Suddenly, there was a loud pop. Everything went black!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-065-p05.png   (쪽 글: The TV turned off. The kitchen lights went out.)
+Picture-book page illustration for "The Power Goes Out", page 5. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "The TV turned off. The kitchen lights went out." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-065-p06.png   (쪽 글: "Hey!" shouted Howard. "My show!")
+Picture-book page illustration for "The Power Goes Out", page 6. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: ""Hey!" shouted Howard. "My show!"" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-065-p07.png   (쪽 글: "The power is out," said Dad. "The wind must have knocked down a power line.")
+Picture-book page illustration for "The Power Goes Out", page 7. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: ""The power is out," said Dad. "The wind must have knocked down a power line."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-065-p08.png   (쪽 글: Mom found the flashlight in the kitchen drawer.)
+Picture-book page illustration for "The Power Goes Out", page 8. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "Mom found the flashlight in the kitchen drawer." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-065-p09.png   (쪽 글: She lit some candles and put them on the table.)
+Picture-book page illustration for "The Power Goes Out", page 9. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "She lit some candles and put them on the table." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-065-p10.png   (쪽 글: The room glowed with a soft, warm light.)
+Picture-book page illustration for "The Power Goes Out", page 10. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "The room glowed with a soft, warm light." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-065-p11.png   (쪽 글: "Now what?" Howard groaned. "There's nothing to do.")
+Picture-book page illustration for "The Power Goes Out", page 11. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: ""Now what?" Howard groaned. "There's nothing to do."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-065-p12.png   (쪽 글: "No TV, no computer, no video games.")
+Picture-book page illustration for "The Power Goes Out", page 12. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: ""No TV, no computer, no video games."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-065-p13.png   (쪽 글: Dad smiled. "That's what you think!")
+Picture-book page illustration for "The Power Goes Out", page 13. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "Dad smiled. "That's what you think!"" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-065-p14.png   (쪽 글: He got out an old board game from the closet.)
+Picture-book page illustration for "The Power Goes Out", page 14. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "He got out an old board game from the closet." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-065-p15.png   (쪽 글: They played by candlelight, and Howard won twice.)
+Picture-book page illustration for "The Power Goes Out", page 15. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "They played by candlelight, and Howard won twice." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-065-p16.png   (쪽 글: Then Mom showed Howard how to make shadow puppets on the wall.)
+Picture-book page illustration for "The Power Goes Out", page 16. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "Then Mom showed Howard how to make shadow puppets on the wall." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-065-p17.png   (쪽 글: She made a bird that flapped its wings.)
+Picture-book page illustration for "The Power Goes Out", page 17. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "She made a bird that flapped its wings." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-065-p18.png   (쪽 글: Howard made a dog that barked, and Dad made a howling wolf.)
+Picture-book page illustration for "The Power Goes Out", page 18. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "Howard made a dog that barked, and Dad made a howling wolf." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-065-p19.png   (쪽 글: They laughed so hard that Howard's stomach hurt.)
+Picture-book page illustration for "The Power Goes Out", page 19. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "They laughed so hard that Howard's stomach hurt." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-065-p20.png   (쪽 글: The spaghetti was only half cooked, so they ate peanut butter sandwiches.)
+Picture-book page illustration for "The Power Goes Out", page 20. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "The spaghetti was only half cooked, so they ate peanut butter sandwiches." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-065-p21.png   (쪽 글: After that, Dad told a story about when he was a boy.)
+Picture-book page illustration for "The Power Goes Out", page 21. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "After that, Dad told a story about when he was a boy." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-065-p22.png   (쪽 글: He told how he got lost in a snowstorm and found his way home.)
+Picture-book page illustration for "The Power Goes Out", page 22. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "He told how he got lost in a snowstorm and found his way home." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-065-p23.png   (쪽 글: Howard listened to every word.)
+Picture-book page illustration for "The Power Goes Out", page 23. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "Howard listened to every word." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-065-p24.png   (쪽 글: He had never heard that story before.)
+Picture-book page illustration for "The Power Goes Out", page 24. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "He had never heard that story before." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-065-p25.png   (쪽 글: At nine o'clock, the lights blinked back on.)
+Picture-book page illustration for "The Power Goes Out", page 25. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "At nine o'clock, the lights blinked back on." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-065-p26.png   (쪽 글: The TV started to buzz again.)
+Picture-book page illustration for "The Power Goes Out", page 26. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "The TV started to buzz again." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-065-p27.png   (쪽 글: Howard looked at the TV. Then he looked at his mom and dad.)
+Picture-book page illustration for "The Power Goes Out", page 27. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: "Howard looked at the TV. Then he looked at his mom and dad." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[28쪽] 파일 이름: L4-065-p28.png   (쪽 글: "Can we leave it off?" he asked. "I want to hear another story.")
+Picture-book page illustration for "The Power Goes Out", page 28. Characters in this book: Howard, Mom, Dad. Setting: Howard's house on a windy evening. Illustrate exactly what this page says: ""Can we leave it off?" he asked. "I want to hear another story."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

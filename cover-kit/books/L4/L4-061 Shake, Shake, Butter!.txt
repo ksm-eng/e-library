@@ -1,0 +1,99 @@
+Shake, Shake, Butter! (L4-061) 그림 요청문 · 표지 1장 + 내지 30장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-061.png
+Story: "Shake, Shake, Butter!". Main characters: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Show this moment from the beginning of the story: Herb and Lori wanted to know how to make butter. Match these details from the first page: "Herb and his cousin Lori were visiting Grandma Dora's farm." Do not show the ending. Book cover image in this style: warm, rich oil-pastel style illustration that makes the food look delicious. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-061-p01.png   (쪽 글: Herb and his cousin Lori were visiting Grandma Dora's farm.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 1. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "Herb and his cousin Lori were visiting Grandma Dora's farm." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-061-p02.png   (쪽 글: "Who wants to make butter?" Grandma asked.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 2. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: ""Who wants to make butter?" Grandma asked." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-061-p03.png   (쪽 글: "We can make butter?" said Lori. "I thought it came from the store!")
+Picture-book page illustration for "Shake, Shake, Butter!", page 3. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: ""We can make butter?" said Lori. "I thought it came from the store!"" Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-061-p04.png   (쪽 글: Grandma laughed. "Long ago, everyone made their own butter.")
+Picture-book page illustration for "Shake, Shake, Butter!", page 4. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "Grandma laughed. "Long ago, everyone made their own butter."" Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-061-p05.png   (쪽 글: "All you need is cream and a lot of shaking.")
+Picture-book page illustration for "Shake, Shake, Butter!", page 5. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: ""All you need is cream and a lot of shaking."" Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-061-p06.png   (쪽 글: Cream is the thick, fatty part of milk.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 6. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "Cream is the thick, fatty part of milk." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-061-p07.png   (쪽 글: It rises to the top when fresh milk sits for a while.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 7. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "It rises to the top when fresh milk sits for a while." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-061-p08.png   (쪽 글: Grandma poured cold cream into a big glass jar.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 8. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "Grandma poured cold cream into a big glass jar." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-061-p09.png   (쪽 글: She put a marble inside and screwed the lid on tight.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 9. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "She put a marble inside and screwed the lid on tight." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-061-p10.png   (쪽 글: "Now shake it!" she said.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 10. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: ""Now shake it!" she said." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-061-p11.png   (쪽 글: Herb shook the jar up and down. Slosh, slosh, slosh.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 11. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "Herb shook the jar up and down. Slosh, slosh, slosh." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-061-p12.png   (쪽 글: The marble went clink, clink, clink.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 12. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "The marble went clink, clink, clink." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-061-p13.png   (쪽 글: After a few minutes, his arms got tired.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 13. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "After a few minutes, his arms got tired." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-061-p14.png   (쪽 글: "This is hard work!" he said.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 14. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: ""This is hard work!" he said." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-061-p15.png   (쪽 글: He passed the jar to Lori. She shook it hard.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 15. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "He passed the jar to Lori. She shook it hard." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-061-p16.png   (쪽 글: "Nothing is happening," Lori said.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 16. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: ""Nothing is happening," Lori said." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-061-p17.png   (쪽 글: "Keep going," said Grandma. "Don't stop now.")
+Picture-book page illustration for "Shake, Shake, Butter!", page 17. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: ""Keep going," said Grandma. "Don't stop now."" Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-061-p18.png   (쪽 글: Soon, the cream got thick and fluffy, like whipped cream.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 18. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "Soon, the cream got thick and fluffy, like whipped cream." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-061-p19.png   (쪽 글: The marble stopped making noise.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 19. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "The marble stopped making noise." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-061-p20.png   (쪽 글: "Keep shaking!" said Grandma.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 20. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: ""Keep shaking!" said Grandma." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-061-p21.png   (쪽 글: Suddenly, there was a big thump inside the jar.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 21. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "Suddenly, there was a big thump inside the jar." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-061-p22.png   (쪽 글: A lump of yellow butter had formed!)
+Picture-book page illustration for "Shake, Shake, Butter!", page 22. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "A lump of yellow butter had formed!" Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-061-p23.png   (쪽 글: Around it was a thin, white liquid called buttermilk.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 23. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "Around it was a thin, white liquid called buttermilk." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-061-p24.png   (쪽 글: Grandma poured out the buttermilk into a cup.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 24. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "Grandma poured out the buttermilk into a cup." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-061-p25.png   (쪽 글: She rinsed the butter with cold water and added a pinch of salt.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 25. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "She rinsed the butter with cold water and added a pinch of salt." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-061-p26.png   (쪽 글: Then she pressed it into a little dish.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 26. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "Then she pressed it into a little dish." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-061-p27.png   (쪽 글: Herb spread the fresh butter on a warm slice of corn bread.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 27. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "Herb spread the fresh butter on a warm slice of corn bread." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[28쪽] 파일 이름: L4-061-p28.png   (쪽 글: It was soft, creamy and so good.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 28. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: "It was soft, creamy and so good." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[29쪽] 파일 이름: L4-061-p29.png   (쪽 글: "This is the best butter I've ever had," said Lori.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 29. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: ""This is the best butter I've ever had," said Lori." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[30쪽] 파일 이름: L4-061-p30.png   (쪽 글: "That's because you made it yourself," said Grandma with a wink.)
+Picture-book page illustration for "Shake, Shake, Butter!", page 30. Characters in this book: Herb, Lori, Grandma Dora. Setting: Grandma Dora's farm. Illustrate exactly what this page says: ""That's because you made it yourself," said Grandma with a wink." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

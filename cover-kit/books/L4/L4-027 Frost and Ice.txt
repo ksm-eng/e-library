@@ -1,0 +1,75 @@
+Frost and Ice (L4-027) 그림 요청문 · 표지 1장 + 내지 22장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-027.png
+Nonfiction book: "Frost and Ice". Topic: frost and ice. Show an inviting scene that explains: Frost forms when water in the air touches cold grass and turns into ice. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-027-p01.png   (쪽 글: On a cold winter morning, look out your window.)
+Picture-book page illustration for "Frost and Ice", page 1. Topic: frost and ice. Illustrate exactly what this page says: "On a cold winter morning, look out your window." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-027-p02.png   (쪽 글: You might see tiny white crystals on the grass and the car.)
+Picture-book page illustration for "Frost and Ice", page 2. Topic: frost and ice. Illustrate exactly what this page says: "You might see tiny white crystals on the grass and the car." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-027-p03.png   (쪽 글: That is frost!)
+Picture-book page illustration for "Frost and Ice", page 3. Topic: frost and ice. Illustrate exactly what this page says: "That is frost!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-027-p04.png   (쪽 글: Water turns into ice when it gets very cold.)
+Picture-book page illustration for "Frost and Ice", page 4. Topic: frost and ice. Illustrate exactly what this page says: "Water turns into ice when it gets very cold." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-027-p05.png   (쪽 글: Water freezes at zero degrees Celsius.)
+Picture-book page illustration for "Frost and Ice", page 5. Topic: frost and ice. Illustrate exactly what this page says: "Water freezes at zero degrees Celsius." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-027-p06.png   (쪽 글: The air around us has water in it that we cannot see.)
+Picture-book page illustration for "Frost and Ice", page 6. Topic: frost and ice. Illustrate exactly what this page says: "The air around us has water in it that we cannot see." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-027-p07.png   (쪽 글: On a cold, clear night, the ground cools down fast.)
+Picture-book page illustration for "Frost and Ice", page 7. Topic: frost and ice. Illustrate exactly what this page says: "On a cold, clear night, the ground cools down fast." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-027-p08.png   (쪽 글: The water in the air touches the cold grass and turns right into ice.)
+Picture-book page illustration for "Frost and Ice", page 8. Topic: frost and ice. Illustrate exactly what this page says: "The water in the air touches the cold grass and turns right into ice." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-027-p09.png   (쪽 글: This makes frost.)
+Picture-book page illustration for "Frost and Ice", page 9. Topic: frost and ice. Illustrate exactly what this page says: "This makes frost." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-027-p10.png   (쪽 글: Frost can make pretty feather shapes on glass windows.)
+Picture-book page illustration for "Frost and Ice", page 10. Topic: frost and ice. Illustrate exactly what this page says: "Frost can make pretty feather shapes on glass windows." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-027-p11.png   (쪽 글: Icicles form in a different way.)
+Picture-book page illustration for "Frost and Ice", page 11. Topic: frost and ice. Illustrate exactly what this page says: "Icicles form in a different way." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-027-p12.png   (쪽 글: When the sun melts snow on a roof, the water drips off the edge.)
+Picture-book page illustration for "Frost and Ice", page 12. Topic: frost and ice. Illustrate exactly what this page says: "When the sun melts snow on a roof, the water drips off the edge." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-027-p13.png   (쪽 글: If the air is cold, each drip freezes a little before it falls.)
+Picture-book page illustration for "Frost and Ice", page 13. Topic: frost and ice. Illustrate exactly what this page says: "If the air is cold, each drip freezes a little before it falls." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-027-p14.png   (쪽 글: Drip by drip, a long, pointed icicle grows.)
+Picture-book page illustration for "Frost and Ice", page 14. Topic: frost and ice. Illustrate exactly what this page says: "Drip by drip, a long, pointed icicle grows." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-027-p15.png   (쪽 글: In very cold places, lakes and ponds freeze, too.)
+Picture-book page illustration for "Frost and Ice", page 15. Topic: frost and ice. Illustrate exactly what this page says: "In very cold places, lakes and ponds freeze, too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-027-p16.png   (쪽 글: Ice floats, so it freezes on the top first.)
+Picture-book page illustration for "Frost and Ice", page 16. Topic: frost and ice. Illustrate exactly what this page says: "Ice floats, so it freezes on the top first." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-027-p17.png   (쪽 글: Under the ice, the water stays cold but does not freeze.)
+Picture-book page illustration for "Frost and Ice", page 17. Topic: frost and ice. Illustrate exactly what this page says: "Under the ice, the water stays cold but does not freeze." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-027-p18.png   (쪽 글: Fish can keep swimming there all winter long.)
+Picture-book page illustration for "Frost and Ice", page 18. Topic: frost and ice. Illustrate exactly what this page says: "Fish can keep swimming there all winter long." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-027-p19.png   (쪽 글: Ice can be fun for skating, but it can also be dangerous.)
+Picture-book page illustration for "Frost and Ice", page 19. Topic: frost and ice. Illustrate exactly what this page says: "Ice can be fun for skating, but it can also be dangerous." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-027-p20.png   (쪽 글: Never walk on a frozen pond unless a grown-up says the ice is thick enough.)
+Picture-book page illustration for "Frost and Ice", page 20. Topic: frost and ice. Illustrate exactly what this page says: "Never walk on a frozen pond unless a grown-up says the ice is thick enough." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-027-p21.png   (쪽 글: If you see thin ice or cracks, stay off and stay safe.)
+Picture-book page illustration for "Frost and Ice", page 21. Topic: frost and ice. Illustrate exactly what this page says: "If you see thin ice or cracks, stay off and stay safe." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-027-p22.png   (쪽 글: Then go home and warm up with a cup of hot cocoa!)
+Picture-book page illustration for "Frost and Ice", page 22. Topic: frost and ice. Illustrate exactly what this page says: "Then go home and warm up with a cup of hot cocoa!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

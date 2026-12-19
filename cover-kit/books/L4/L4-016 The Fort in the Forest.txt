@@ -1,0 +1,63 @@
+The Fort in the Forest (L4-016) 그림 요청문 · 표지 1장 + 내지 18장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-016.png
+Story: "The Fort in the Forest". Main characters: Carter, Norm, Ivy. Setting: in a forest clearing. Show this moment from the beginning of the story: A storm knocked down the fort the kids built. Match these details from the first page: "Carter and his friends, Norm and Ivy, found the perfect spot in the forest." Do not show the ending. Book cover image in this style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-016-p01.png   (쪽 글: Carter and his friends, Norm and Ivy, found the perfect spot in the forest.)
+Picture-book page illustration for "The Fort in the Forest", page 1. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: "Carter and his friends, Norm and Ivy, found the perfect spot in the forest." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-016-p02.png   (쪽 글: It was a flat clearing between three tall birch trees.)
+Picture-book page illustration for "The Fort in the Forest", page 2. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: "It was a flat clearing between three tall birch trees." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-016-p03.png   (쪽 글: "Let's build a fort!" said Carter.)
+Picture-book page illustration for "The Fort in the Forest", page 3. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: ""Let's build a fort!" said Carter." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-016-p04.png   (쪽 글: They worked all morning, dragging long branches from the forest floor.)
+Picture-book page illustration for "The Fort in the Forest", page 4. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: "They worked all morning, dragging long branches from the forest floor." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-016-p05.png   (쪽 글: They leaned the branches against a fallen log to make walls.)
+Picture-book page illustration for "The Fort in the Forest", page 5. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: "They leaned the branches against a fallen log to make walls." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-016-p06.png   (쪽 글: Ivy wove ferns and leaves between the branches for a roof.)
+Picture-book page illustration for "The Fort in the Forest", page 6. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: "Ivy wove ferns and leaves between the branches for a roof." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-016-p07.png   (쪽 글: Norm made a doorway and rolled in a stump for a stool.)
+Picture-book page illustration for "The Fort in the Forest", page 7. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: "Norm made a doorway and rolled in a stump for a stool." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-016-p08.png   (쪽 글: By the end of the day, the fort was done. It was dark and cozy inside.)
+Picture-book page illustration for "The Fort in the Forest", page 8. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: "By the end of the day, the fort was done. It was dark and cozy inside." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-016-p09.png   (쪽 글: That night, a big storm roared through the forest.)
+Picture-book page illustration for "The Fort in the Forest", page 9. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: "That night, a big storm roared through the forest." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-016-p10.png   (쪽 글: Thunder boomed, and the wind howled for hours.)
+Picture-book page illustration for "The Fort in the Forest", page 10. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: "Thunder boomed, and the wind howled for hours." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-016-p11.png   (쪽 글: In the morning, the kids ran to check on their fort.)
+Picture-book page illustration for "The Fort in the Forest", page 11. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: "In the morning, the kids ran to check on their fort." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-016-p12.png   (쪽 글: It was flat! The branches were scattered all over the ground.)
+Picture-book page illustration for "The Fort in the Forest", page 12. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: "It was flat! The branches were scattered all over the ground." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-016-p13.png   (쪽 글: Ivy's lip shook. "All our hard work is gone.")
+Picture-book page illustration for "The Fort in the Forest", page 13. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: "Ivy's lip shook. "All our hard work is gone."" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-016-p14.png   (쪽 글: Carter looked at the pile. "Then let's build it again, but stronger," he said.)
+Picture-book page illustration for "The Fort in the Forest", page 14. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: "Carter looked at the pile. "Then let's build it again, but stronger," he said." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-016-p15.png   (쪽 글: This time, they tied the branches with rope and dug the ends into the dirt.)
+Picture-book page illustration for "The Fort in the Forest", page 15. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: "This time, they tied the branches with rope and dug the ends into the dirt." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-016-p16.png   (쪽 글: They piled stones around the bottom to hold the walls in place.)
+Picture-book page illustration for "The Fort in the Forest", page 16. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: "They piled stones around the bottom to hold the walls in place." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-016-p17.png   (쪽 글: When they finished, Norm stuck a flag made of a red shirt on top.)
+Picture-book page illustration for "The Fort in the Forest", page 17. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: "When they finished, Norm stuck a flag made of a red shirt on top." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-016-p18.png   (쪽 글: The next storm came and went, and the fort stood tall.)
+Picture-book page illustration for "The Fort in the Forest", page 18. Characters in this book: Carter, Norm, Ivy. Setting: in a forest clearing. Illustrate exactly what this page says: "The next storm came and went, and the fort stood tall." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

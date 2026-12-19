@@ -1,0 +1,102 @@
+Wangari Plants Trees (L4-057) 그림 요청문 · 표지 1장 + 내지 31장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-057.png
+Nonfiction book: "Wangari Plants Trees". Topic: Wangari Maathai. Show an inviting scene that explains: Wangari saw that cutting down trees hurt the land in Kenya. Show the person respectfully as an illustration, not a photo. Book cover image in this style: painterly realistic illustration with warm historical tones. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-057-p01.png   (쪽 글: Wangari Maathai grew up in Kenya, in Africa.)
+Picture-book page illustration for "Wangari Plants Trees", page 1. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Wangari Maathai grew up in Kenya, in Africa." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-057-p02.png   (쪽 글: As a girl, she loved the green hills and clear streams near her home.)
+Picture-book page illustration for "Wangari Plants Trees", page 2. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "As a girl, she loved the green hills and clear streams near her home." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-057-p03.png   (쪽 글: Big fig trees grew there.)
+Picture-book page illustration for "Wangari Plants Trees", page 3. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Big fig trees grew there." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-057-p04.png   (쪽 글: Their roots held the soil in place.)
+Picture-book page illustration for "Wangari Plants Trees", page 4. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Their roots held the soil in place." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-057-p05.png   (쪽 글: The streams were full of clean water.)
+Picture-book page illustration for "Wangari Plants Trees", page 5. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "The streams were full of clean water." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-057-p06.png   (쪽 글: Wangari and her friends drank from them and played in them.)
+Picture-book page illustration for "Wangari Plants Trees", page 6. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Wangari and her friends drank from them and played in them." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-057-p07.png   (쪽 글: Wangari was a good student.)
+Picture-book page illustration for "Wangari Plants Trees", page 7. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Wangari was a good student." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-057-p08.png   (쪽 글: She went far from home to study science.)
+Picture-book page illustration for "Wangari Plants Trees", page 8. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She went far from home to study science." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-057-p09.png   (쪽 글: Years later, she came back to Kenya.)
+Picture-book page illustration for "Wangari Plants Trees", page 9. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Years later, she came back to Kenya." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-057-p10.png   (쪽 글: She was shocked by what she saw.)
+Picture-book page illustration for "Wangari Plants Trees", page 10. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She was shocked by what she saw." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-057-p11.png   (쪽 글: Many trees had been cut down.)
+Picture-book page illustration for "Wangari Plants Trees", page 11. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Many trees had been cut down." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-057-p12.png   (쪽 글: The streams had dried up, and the soil was washing away.)
+Picture-book page illustration for "Wangari Plants Trees", page 12. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "The streams had dried up, and the soil was washing away." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-057-p13.png   (쪽 글: Women had to walk for hours to find firewood.)
+Picture-book page illustration for "Wangari Plants Trees", page 13. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Women had to walk for hours to find firewood." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-057-p14.png   (쪽 글: Families did not have enough food to eat.)
+Picture-book page illustration for "Wangari Plants Trees", page 14. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Families did not have enough food to eat." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-057-p15.png   (쪽 글: Wangari knew the land was in trouble.)
+Picture-book page illustration for "Wangari Plants Trees", page 15. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Wangari knew the land was in trouble." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-057-p16.png   (쪽 글: Wangari had an idea. "We can plant trees!")
+Picture-book page illustration for "Wangari Plants Trees", page 16. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Wangari had an idea. "We can plant trees!"" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-057-p17.png   (쪽 글: She started a group of women to plant seeds and grow little trees.)
+Picture-book page illustration for "Wangari Plants Trees", page 17. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She started a group of women to plant seeds and grow little trees." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-057-p18.png   (쪽 글: They called it the Green Belt Movement.)
+Picture-book page illustration for "Wangari Plants Trees", page 18. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "They called it the Green Belt Movement." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-057-p19.png   (쪽 글: At first, some people laughed at the idea.)
+Picture-book page illustration for "Wangari Plants Trees", page 19. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "At first, some people laughed at the idea." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-057-p20.png   (쪽 글: "Women cannot change anything," they said.)
+Picture-book page illustration for "Wangari Plants Trees", page 20. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: ""Women cannot change anything," they said." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-057-p21.png   (쪽 글: But the women kept planting, one tree at a time.)
+Picture-book page illustration for "Wangari Plants Trees", page 21. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "But the women kept planting, one tree at a time." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-057-p22.png   (쪽 글: The trees grew tall. The streams began to flow again.)
+Picture-book page illustration for "Wangari Plants Trees", page 22. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "The trees grew tall. The streams began to flow again." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-057-p23.png   (쪽 글: Now there was firewood, fruit and shade.)
+Picture-book page illustration for "Wangari Plants Trees", page 23. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Now there was firewood, fruit and shade." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-057-p24.png   (쪽 글: Birds and animals came back, too.)
+Picture-book page illustration for "Wangari Plants Trees", page 24. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Birds and animals came back, too." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-057-p25.png   (쪽 글: The women earned a little money for each tree that lived.)
+Picture-book page illustration for "Wangari Plants Trees", page 25. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "The women earned a little money for each tree that lived." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-057-p26.png   (쪽 글: Soon, people all over Kenya were planting trees.)
+Picture-book page illustration for "Wangari Plants Trees", page 26. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Soon, people all over Kenya were planting trees." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-057-p27.png   (쪽 글: Over the years, they planted more than thirty million trees!)
+Picture-book page illustration for "Wangari Plants Trees", page 27. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Over the years, they planted more than thirty million trees!" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[28쪽] 파일 이름: L4-057-p28.png   (쪽 글: In 2004, Wangari won the Nobel Peace Prize.)
+Picture-book page illustration for "Wangari Plants Trees", page 28. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "In 2004, Wangari won the Nobel Peace Prize." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[29쪽] 파일 이름: L4-057-p29.png   (쪽 글: She was the first African woman to win it.)
+Picture-book page illustration for "Wangari Plants Trees", page 29. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "She was the first African woman to win it." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[30쪽] 파일 이름: L4-057-p30.png   (쪽 글: Wangari said, "Each of us can make a difference.")
+Picture-book page illustration for "Wangari Plants Trees", page 30. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Wangari said, "Each of us can make a difference."" Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[31쪽] 파일 이름: L4-057-p31.png   (쪽 글: Even one small tree is a good start.)
+Picture-book page illustration for "Wangari Plants Trees", page 31. Topic: Wangari Maathai. Show the person respectfully as an illustration, not a photo. Illustrate exactly what this page says: "Even one small tree is a good start." Style: painterly realistic illustration with warm historical tones. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

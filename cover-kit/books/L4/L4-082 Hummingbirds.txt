@@ -1,0 +1,102 @@
+Hummingbirds (L4-082) 그림 요청문 · 표지 1장 + 내지 31장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-082.png
+Nonfiction book: "Hummingbirds". Topic: hummingbirds. Show an inviting scene that explains: Hummingbirds are tiny birds whose wings beat so fast they hum. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-082-p01.png   (쪽 글: Hummingbirds are the smallest birds in the world.)
+Picture-book page illustration for "Hummingbirds", page 1. Topic: hummingbirds. Illustrate exactly what this page says: "Hummingbirds are the smallest birds in the world." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-082-p02.png   (쪽 글: Some are not much bigger than a bee!)
+Picture-book page illustration for "Hummingbirds", page 2. Topic: hummingbirds. Illustrate exactly what this page says: "Some are not much bigger than a bee!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-082-p03.png   (쪽 글: The smallest one weighs less than a penny.)
+Picture-book page illustration for "Hummingbirds", page 3. Topic: hummingbirds. Illustrate exactly what this page says: "The smallest one weighs less than a penny." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-082-p04.png   (쪽 글: Hummingbirds get their name from the sound their wings make.)
+Picture-book page illustration for "Hummingbirds", page 4. Topic: hummingbirds. Illustrate exactly what this page says: "Hummingbirds get their name from the sound their wings make." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-082-p05.png   (쪽 글: Their wings beat so fast that they hum, like a little motor.)
+Picture-book page illustration for "Hummingbirds", page 5. Topic: hummingbirds. Illustrate exactly what this page says: "Their wings beat so fast that they hum, like a little motor." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-082-p06.png   (쪽 글: Most hummingbirds flap their wings more than fifty times a second.)
+Picture-book page illustration for "Hummingbirds", page 6. Topic: hummingbirds. Illustrate exactly what this page says: "Most hummingbirds flap their wings more than fifty times a second." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-082-p07.png   (쪽 글: That is too fast for our eyes to see. The wings just look like a blur.)
+Picture-book page illustration for "Hummingbirds", page 7. Topic: hummingbirds. Illustrate exactly what this page says: "That is too fast for our eyes to see. The wings just look like a blur." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-082-p08.png   (쪽 글: Hummingbirds can do tricks that other birds cannot.)
+Picture-book page illustration for "Hummingbirds", page 8. Topic: hummingbirds. Illustrate exactly what this page says: "Hummingbirds can do tricks that other birds cannot." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-082-p09.png   (쪽 글: They can hover in one spot in the air, like a tiny helicopter.)
+Picture-book page illustration for "Hummingbirds", page 9. Topic: hummingbirds. Illustrate exactly what this page says: "They can hover in one spot in the air, like a tiny helicopter." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-082-p10.png   (쪽 글: They can fly up, down and sideways. They can even fly backward!)
+Picture-book page illustration for "Hummingbirds", page 10. Topic: hummingbirds. Illustrate exactly what this page says: "They can fly up, down and sideways. They can even fly backward!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-082-p11.png   (쪽 글: Hummingbirds have long, thin beaks.)
+Picture-book page illustration for "Hummingbirds", page 11. Topic: hummingbirds. Illustrate exactly what this page says: "Hummingbirds have long, thin beaks." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-082-p12.png   (쪽 글: Inside the beak is a long tongue.)
+Picture-book page illustration for "Hummingbirds", page 12. Topic: hummingbirds. Illustrate exactly what this page says: "Inside the beak is a long tongue." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-082-p13.png   (쪽 글: They use it to drink a sweet juice called nectar from flowers.)
+Picture-book page illustration for "Hummingbirds", page 13. Topic: hummingbirds. Illustrate exactly what this page says: "They use it to drink a sweet juice called nectar from flowers." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-082-p14.png   (쪽 글: Hummingbirds love bright red and orange flowers best.)
+Picture-book page illustration for "Hummingbirds", page 14. Topic: hummingbirds. Illustrate exactly what this page says: "Hummingbirds love bright red and orange flowers best." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-082-p15.png   (쪽 글: They also eat tiny bugs and spiders.)
+Picture-book page illustration for "Hummingbirds", page 15. Topic: hummingbirds. Illustrate exactly what this page says: "They also eat tiny bugs and spiders." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-082-p16.png   (쪽 글: A hummingbird uses up energy very fast.)
+Picture-book page illustration for "Hummingbirds", page 16. Topic: hummingbirds. Illustrate exactly what this page says: "A hummingbird uses up energy very fast." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-082-p17.png   (쪽 글: Its heart can beat more than one thousand times a minute!)
+Picture-book page illustration for "Hummingbirds", page 17. Topic: hummingbirds. Illustrate exactly what this page says: "Its heart can beat more than one thousand times a minute!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-082-p18.png   (쪽 글: So it must eat all day long, every ten or fifteen minutes.)
+Picture-book page illustration for "Hummingbirds", page 18. Topic: hummingbirds. Illustrate exactly what this page says: "So it must eat all day long, every ten or fifteen minutes." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-082-p19.png   (쪽 글: It visits hundreds of flowers each day.)
+Picture-book page illustration for "Hummingbirds", page 19. Topic: hummingbirds. Illustrate exactly what this page says: "It visits hundreds of flowers each day." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-082-p20.png   (쪽 글: At night, it rests and gets very still to save energy.)
+Picture-book page illustration for "Hummingbirds", page 20. Topic: hummingbirds. Illustrate exactly what this page says: "At night, it rests and gets very still to save energy." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-082-p21.png   (쪽 글: A mother hummingbird builds a nest the size of a walnut shell.)
+Picture-book page illustration for "Hummingbirds", page 21. Topic: hummingbirds. Illustrate exactly what this page says: "A mother hummingbird builds a nest the size of a walnut shell." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-082-p22.png   (쪽 글: She makes it from soft bits of plants and sticky spider webs.)
+Picture-book page illustration for "Hummingbirds", page 22. Topic: hummingbirds. Illustrate exactly what this page says: "She makes it from soft bits of plants and sticky spider webs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-082-p23.png   (쪽 글: The webs stretch as the babies grow.)
+Picture-book page illustration for "Hummingbirds", page 23. Topic: hummingbirds. Illustrate exactly what this page says: "The webs stretch as the babies grow." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L4-082-p24.png   (쪽 글: She lays two eggs that are as small as jelly beans.)
+Picture-book page illustration for "Hummingbirds", page 24. Topic: hummingbirds. Illustrate exactly what this page says: "She lays two eggs that are as small as jelly beans." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L4-082-p25.png   (쪽 글: Some hummingbirds travel very far each year.)
+Picture-book page illustration for "Hummingbirds", page 25. Topic: hummingbirds. Illustrate exactly what this page says: "Some hummingbirds travel very far each year." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L4-082-p26.png   (쪽 글: In the fall, they fly south to warm places where flowers still bloom.)
+Picture-book page illustration for "Hummingbirds", page 26. Topic: hummingbirds. Illustrate exactly what this page says: "In the fall, they fly south to warm places where flowers still bloom." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[27쪽] 파일 이름: L4-082-p27.png   (쪽 글: In the spring, they fly back north.)
+Picture-book page illustration for "Hummingbirds", page 27. Topic: hummingbirds. Illustrate exactly what this page says: "In the spring, they fly back north." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[28쪽] 파일 이름: L4-082-p28.png   (쪽 글: You can help hummingbirds by planting flowers in your yard.)
+Picture-book page illustration for "Hummingbirds", page 28. Topic: hummingbirds. Illustrate exactly what this page says: "You can help hummingbirds by planting flowers in your yard." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[29쪽] 파일 이름: L4-082-p29.png   (쪽 글: You can also hang a feeder full of sugar water.)
+Picture-book page illustration for "Hummingbirds", page 29. Topic: hummingbirds. Illustrate exactly what this page says: "You can also hang a feeder full of sugar water." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[30쪽] 파일 이름: L4-082-p30.png   (쪽 글: Then sit very still and watch for a flash of green or red.)
+Picture-book page illustration for "Hummingbirds", page 30. Topic: hummingbirds. Illustrate exactly what this page says: "Then sit very still and watch for a flash of green or red." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[31쪽] 파일 이름: L4-082-p31.png   (쪽 글: Listen closely. You might hear the hum!)
+Picture-book page illustration for "Hummingbirds", page 31. Topic: hummingbirds. Illustrate exactly what this page says: "Listen closely. You might hear the hum!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

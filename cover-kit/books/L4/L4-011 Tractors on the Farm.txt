@@ -1,0 +1,60 @@
+Tractors on the Farm (L4-011) 그림 요청문 · 표지 1장 + 내지 17장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-011.png
+Nonfiction book: "Tractors on the Farm". Topic: tractors. Show an inviting scene that explains: Tractors have big engines and huge tires with deep grooves. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-011-p01.png   (쪽 글: On a farm, there is a lot of hard work to do.)
+Picture-book page illustration for "Tractors on the Farm", page 1. Topic: tractors. Illustrate exactly what this page says: "On a farm, there is a lot of hard work to do." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-011-p02.png   (쪽 글: The tractor is the farmer's strongest helper.)
+Picture-book page illustration for "Tractors on the Farm", page 2. Topic: tractors. Illustrate exactly what this page says: "The tractor is the farmer's strongest helper." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-011-p03.png   (쪽 글: A tractor has a big engine and a seat for the driver up high.)
+Picture-book page illustration for "Tractors on the Farm", page 3. Topic: tractors. Illustrate exactly what this page says: "A tractor has a big engine and a seat for the driver up high." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-011-p04.png   (쪽 글: Its back tires are huge, with deep grooves.)
+Picture-book page illustration for "Tractors on the Farm", page 4. Topic: tractors. Illustrate exactly what this page says: "Its back tires are huge, with deep grooves." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-011-p05.png   (쪽 글: The grooves grip the dirt so the tractor does not get stuck in the mud.)
+Picture-book page illustration for "Tractors on the Farm", page 5. Topic: tractors. Illustrate exactly what this page says: "The grooves grip the dirt so the tractor does not get stuck in the mud." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-011-p06.png   (쪽 글: Tractors are not very fast, but they are very powerful.)
+Picture-book page illustration for "Tractors on the Farm", page 6. Topic: tractors. Illustrate exactly what this page says: "Tractors are not very fast, but they are very powerful." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-011-p07.png   (쪽 글: They can pull heavy loads that a car never could.)
+Picture-book page illustration for "Tractors on the Farm", page 7. Topic: tractors. Illustrate exactly what this page says: "They can pull heavy loads that a car never could." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-011-p08.png   (쪽 글: The best part is that farmers can hook up different tools to the back.)
+Picture-book page illustration for "Tractors on the Farm", page 8. Topic: tractors. Illustrate exactly what this page says: "The best part is that farmers can hook up different tools to the back." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-011-p09.png   (쪽 글: A plow digs into the hard ground and turns the soil over.)
+Picture-book page illustration for "Tractors on the Farm", page 9. Topic: tractors. Illustrate exactly what this page says: "A plow digs into the hard ground and turns the soil over." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-011-p10.png   (쪽 글: A planter drops seeds into neat rows.)
+Picture-book page illustration for "Tractors on the Farm", page 10. Topic: tractors. Illustrate exactly what this page says: "A planter drops seeds into neat rows." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-011-p11.png   (쪽 글: A sprayer gives the young plants water and food.)
+Picture-book page illustration for "Tractors on the Farm", page 11. Topic: tractors. Illustrate exactly what this page says: "A sprayer gives the young plants water and food." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-011-p12.png   (쪽 글: At harvest time, a tractor can pull a wagon full of corn or hay.)
+Picture-book page illustration for "Tractors on the Farm", page 12. Topic: tractors. Illustrate exactly what this page says: "At harvest time, a tractor can pull a wagon full of corn or hay." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-011-p13.png   (쪽 글: Long ago, farmers used horses or oxen to do all this work.)
+Picture-book page illustration for "Tractors on the Farm", page 13. Topic: tractors. Illustrate exactly what this page says: "Long ago, farmers used horses or oxen to do all this work." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-011-p14.png   (쪽 글: It took many days to plow just one field.)
+Picture-book page illustration for "Tractors on the Farm", page 14. Topic: tractors. Illustrate exactly what this page says: "It took many days to plow just one field." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-011-p15.png   (쪽 글: Now a tractor can do it in a few hours.)
+Picture-book page illustration for "Tractors on the Farm", page 15. Topic: tractors. Illustrate exactly what this page says: "Now a tractor can do it in a few hours." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-011-p16.png   (쪽 글: Some new tractors can even drive themselves using computers and maps from space!)
+Picture-book page illustration for "Tractors on the Farm", page 16. Topic: tractors. Illustrate exactly what this page says: "Some new tractors can even drive themselves using computers and maps from space!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-011-p17.png   (쪽 글: Next time you see a tractor on a farm road, give the farmer a wave.)
+Picture-book page illustration for "Tractors on the Farm", page 17. Topic: tractors. Illustrate exactly what this page says: "Next time you see a tractor on a farm road, give the farmer a wave." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

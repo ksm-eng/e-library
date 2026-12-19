@@ -1,0 +1,78 @@
+How Trains Move (L4-029) 그림 요청문 · 표지 1장 + 내지 23장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L4-029.png
+Nonfiction book: "How Trains Move". Topic: trains. Show an inviting scene that explains: Trains roll on steel rails, and wheel lips keep them on the track. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L4-029-p01.png   (쪽 글: Trains carry people and heavy loads across the land.)
+Picture-book page illustration for "How Trains Move", page 1. Topic: trains. Illustrate exactly what this page says: "Trains carry people and heavy loads across the land." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L4-029-p02.png   (쪽 글: They roll on two steel rails called a track.)
+Picture-book page illustration for "How Trains Move", page 2. Topic: trains. Illustrate exactly what this page says: "They roll on two steel rails called a track." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L4-029-p03.png   (쪽 글: The wheels have a lip on the inside edge.)
+Picture-book page illustration for "How Trains Move", page 3. Topic: trains. Illustrate exactly what this page says: "The wheels have a lip on the inside edge." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L4-029-p04.png   (쪽 글: The lip keeps the train from sliding off the track.)
+Picture-book page illustration for "How Trains Move", page 4. Topic: trains. Illustrate exactly what this page says: "The lip keeps the train from sliding off the track." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L4-029-p05.png   (쪽 글: The front car that pulls the train is called the engine.)
+Picture-book page illustration for "How Trains Move", page 5. Topic: trains. Illustrate exactly what this page says: "The front car that pulls the train is called the engine." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L4-029-p06.png   (쪽 글: The first trains were steam trains.)
+Picture-book page illustration for "How Trains Move", page 6. Topic: trains. Illustrate exactly what this page says: "The first trains were steam trains." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L4-029-p07.png   (쪽 글: A worker shoveled coal into a fire inside the engine.)
+Picture-book page illustration for "How Trains Move", page 7. Topic: trains. Illustrate exactly what this page says: "A worker shoveled coal into a fire inside the engine." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L4-029-p08.png   (쪽 글: The fire boiled water and made steam.)
+Picture-book page illustration for "How Trains Move", page 8. Topic: trains. Illustrate exactly what this page says: "The fire boiled water and made steam." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L4-029-p09.png   (쪽 글: The steam pushed parts that turned the big wheels.)
+Picture-book page illustration for "How Trains Move", page 9. Topic: trains. Illustrate exactly what this page says: "The steam pushed parts that turned the big wheels." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L4-029-p10.png   (쪽 글: Steam trains puffed clouds of smoke and blew loud whistles. Toot, toot!)
+Picture-book page illustration for "How Trains Move", page 10. Topic: trains. Illustrate exactly what this page says: "Steam trains puffed clouds of smoke and blew loud whistles. Toot, toot!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L4-029-p11.png   (쪽 글: Later, people made diesel trains.)
+Picture-book page illustration for "How Trains Move", page 11. Topic: trains. Illustrate exactly what this page says: "Later, people made diesel trains." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L4-029-p12.png   (쪽 글: They burn fuel in an engine, like a big truck.)
+Picture-book page illustration for "How Trains Move", page 12. Topic: trains. Illustrate exactly what this page says: "They burn fuel in an engine, like a big truck." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L4-029-p13.png   (쪽 글: Today, many trains run on electric power.)
+Picture-book page illustration for "How Trains Move", page 13. Topic: trains. Illustrate exactly what this page says: "Today, many trains run on electric power." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L4-029-p14.png   (쪽 글: They get it from wires above the track or from a special rail on the ground.)
+Picture-book page illustration for "How Trains Move", page 14. Topic: trains. Illustrate exactly what this page says: "They get it from wires above the track or from a special rail on the ground." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L4-029-p15.png   (쪽 글: Electric trains are quiet and do not make smoke.)
+Picture-book page illustration for "How Trains Move", page 15. Topic: trains. Illustrate exactly what this page says: "Electric trains are quiet and do not make smoke." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L4-029-p16.png   (쪽 글: Some trains are very fast.)
+Picture-book page illustration for "How Trains Move", page 16. Topic: trains. Illustrate exactly what this page says: "Some trains are very fast." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L4-029-p17.png   (쪽 글: In Korea and Japan, high-speed trains zoom along at about three hundred kilometers an hour!)
+Picture-book page illustration for "How Trains Move", page 17. Topic: trains. Illustrate exactly what this page says: "In Korea and Japan, high-speed trains zoom along at about three hundred kilometers an hour!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L4-029-p18.png   (쪽 글: Long freight trains carry coal, cars, grain and boxes from town to town.)
+Picture-book page illustration for "How Trains Move", page 18. Topic: trains. Illustrate exactly what this page says: "Long freight trains carry coal, cars, grain and boxes from town to town." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L4-029-p19.png   (쪽 글: Some freight trains are so long that they have more than one hundred cars!)
+Picture-book page illustration for "How Trains Move", page 19. Topic: trains. Illustrate exactly what this page says: "Some freight trains are so long that they have more than one hundred cars!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L4-029-p20.png   (쪽 글: Subway trains carry people under the city streets.)
+Picture-book page illustration for "How Trains Move", page 20. Topic: trains. Illustrate exactly what this page says: "Subway trains carry people under the city streets." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L4-029-p21.png   (쪽 글: Next time you see a train go by, wave to the driver.)
+Picture-book page illustration for "How Trains Move", page 21. Topic: trains. Illustrate exactly what this page says: "Next time you see a train go by, wave to the driver." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L4-029-p22.png   (쪽 글: Maybe the driver will blow the horn for you!)
+Picture-book page illustration for "How Trains Move", page 22. Topic: trains. Illustrate exactly what this page says: "Maybe the driver will blow the horn for you!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L4-029-p23.png   (쪽 글: All aboard!)
+Picture-book page illustration for "How Trains Move", page 23. Topic: trains. Illustrate exactly what this page says: "All aboard!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
