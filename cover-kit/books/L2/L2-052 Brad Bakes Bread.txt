@@ -1,0 +1,40 @@
+Brad Bakes Bread (L2-052) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-052.png
+Story: "Brad Bakes Bread". Main characters: Brad, Dad. Setting: in the kitchen. Show this moment from the beginning of the story: Brad and Dad wanted to make bread. Match these details from the first page: "On Saturday, Brad and Dad made bread." Do not show the ending. Book cover image in this style: warm, rich oil-pastel style illustration that makes the food look delicious. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-052-p01.png   (쪽 글: On Saturday, Brad and Dad made bread.)
+Picture-book page illustration for "Brad Bakes Bread", page 1. Characters in this book: Brad, Dad. Setting: in the kitchen. Illustrate exactly what this page says: "On Saturday, Brad and Dad made bread." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-052-p02.png   (쪽 글: They mixed flour, water and a little salt.)
+Picture-book page illustration for "Brad Bakes Bread", page 2. Characters in this book: Brad, Dad. Setting: in the kitchen. Illustrate exactly what this page says: "They mixed flour, water and a little salt." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-052-p03.png   (쪽 글: Brad pressed and pushed the dough.)
+Picture-book page illustration for "Brad Bakes Bread", page 3. Characters in this book: Brad, Dad. Setting: in the kitchen. Illustrate exactly what this page says: "Brad pressed and pushed the dough." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-052-p04.png   (쪽 글: "Now we wait," said Dad.)
+Picture-book page illustration for "Brad Bakes Bread", page 4. Characters in this book: Brad, Dad. Setting: in the kitchen. Illustrate exactly what this page says: ""Now we wait," said Dad." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-052-p05.png   (쪽 글: The dough grew big and puffy.)
+Picture-book page illustration for "Brad Bakes Bread", page 5. Characters in this book: Brad, Dad. Setting: in the kitchen. Illustrate exactly what this page says: "The dough grew big and puffy." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-052-p06.png   (쪽 글: Dad put it in the hot oven.)
+Picture-book page illustration for "Brad Bakes Bread", page 6. Characters in this book: Brad, Dad. Setting: in the kitchen. Illustrate exactly what this page says: "Dad put it in the hot oven." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-052-p07.png   (쪽 글: Soon the kitchen smelled great.)
+Picture-book page illustration for "Brad Bakes Bread", page 7. Characters in this book: Brad, Dad. Setting: in the kitchen. Illustrate exactly what this page says: "Soon the kitchen smelled great." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-052-p08.png   (쪽 글: The bread came out brown with a crisp crust.)
+Picture-book page illustration for "Brad Bakes Bread", page 8. Characters in this book: Brad, Dad. Setting: in the kitchen. Illustrate exactly what this page says: "The bread came out brown with a crisp crust." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-052-p09.png   (쪽 글: Brad and Dad ate warm bread with jam.)
+Picture-book page illustration for "Brad Bakes Bread", page 9. Characters in this book: Brad, Dad. Setting: in the kitchen. Illustrate exactly what this page says: "Brad and Dad ate warm bread with jam." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-052-p10.png   (쪽 글: "Let's make it again next week!" said Brad.)
+Picture-book page illustration for "Brad Bakes Bread", page 10. Characters in this book: Brad, Dad. Setting: in the kitchen. Illustrate exactly what this page says: ""Let's make it again next week!" said Brad." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

@@ -1,0 +1,28 @@
+The Whale (L2-002) 그림 요청문 · 표지 1장 + 내지 6장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-002.png
+Nonfiction book: "The Whale". Topic: whales. Show an inviting scene that explains: A whale lives in the sea and is very big. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-002-p01.png   (쪽 글: A whale lives in the sea.)
+Picture-book page illustration for "The Whale", page 1. Topic: whales. Illustrate exactly what this page says: "A whale lives in the sea." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-002-p02.png   (쪽 글: A whale is very big.)
+Picture-book page illustration for "The Whale", page 2. Topic: whales. Illustrate exactly what this page says: "A whale is very big." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-002-p03.png   (쪽 글: A whale is not a fish.)
+Picture-book page illustration for "The Whale", page 3. Topic: whales. Illustrate exactly what this page says: "A whale is not a fish." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-002-p04.png   (쪽 글: A whale breathes air.)
+Picture-book page illustration for "The Whale", page 4. Topic: whales. Illustrate exactly what this page says: "A whale breathes air." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-002-p05.png   (쪽 글: Whoosh! Water shoots up.)
+Picture-book page illustration for "The Whale", page 5. Topic: whales. Illustrate exactly what this page says: "Whoosh! Water shoots up." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-002-p06.png   (쪽 글: A whale sings to other whales.)
+Picture-book page illustration for "The Whale", page 6. Topic: whales. Illustrate exactly what this page says: "A whale sings to other whales." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

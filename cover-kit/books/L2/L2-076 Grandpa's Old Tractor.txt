@@ -1,0 +1,49 @@
+Grandpa's Old Tractor (L2-076) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-076.png
+Story: "Grandpa's Old Tractor". Main characters: Grandpa, Kris, Uncle Brad. Setting: on Grandpa's farm. Show this moment from the beginning of the story: Grandpa's old tractor stopped working. Match these details from the first page: "Grandpa's old red tractor stopped working." Do not show the ending. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-076-p01.png   (쪽 글: Grandpa's old red tractor stopped working.)
+Picture-book page illustration for "Grandpa's Old Tractor", page 1. Characters in this book: Grandpa, Kris, Uncle Brad. Setting: on Grandpa's farm. Illustrate exactly what this page says: "Grandpa's old red tractor stopped working." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-076-p02.png   (쪽 글: "Let's sell it and buy a new one," said Uncle Brad.)
+Picture-book page illustration for "Grandpa's Old Tractor", page 2. Characters in this book: Grandpa, Kris, Uncle Brad. Setting: on Grandpa's farm. Illustrate exactly what this page says: ""Let's sell it and buy a new one," said Uncle Brad." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-076-p03.png   (쪽 글: But Grandpa shook his head. "It just needs some care.")
+Picture-book page illustration for "Grandpa's Old Tractor", page 3. Characters in this book: Grandpa, Kris, Uncle Brad. Setting: on Grandpa's farm. Illustrate exactly what this page says: "But Grandpa shook his head. "It just needs some care."" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-076-p04.png   (쪽 글: Kris helped Grandpa open the engine.)
+Picture-book page illustration for "Grandpa's Old Tractor", page 4. Characters in this book: Grandpa, Kris, Uncle Brad. Setting: on Grandpa's farm. Illustrate exactly what this page says: "Kris helped Grandpa open the engine." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-076-p05.png   (쪽 글: They cleaned out the dirt and grease.)
+Picture-book page illustration for "Grandpa's Old Tractor", page 5. Characters in this book: Grandpa, Kris, Uncle Brad. Setting: on Grandpa's farm. Illustrate exactly what this page says: "They cleaned out the dirt and grease." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-076-p06.png   (쪽 글: They put in a new belt and fresh oil.)
+Picture-book page illustration for "Grandpa's Old Tractor", page 6. Characters in this book: Grandpa, Kris, Uncle Brad. Setting: on Grandpa's farm. Illustrate exactly what this page says: "They put in a new belt and fresh oil." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-076-p07.png   (쪽 글: Kris pumped up the flat tires.)
+Picture-book page illustration for "Grandpa's Old Tractor", page 7. Characters in this book: Grandpa, Kris, Uncle Brad. Setting: on Grandpa's farm. Illustrate exactly what this page says: "Kris pumped up the flat tires." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-076-p08.png   (쪽 글: Then Grandpa turned the key.)
+Picture-book page illustration for "Grandpa's Old Tractor", page 8. Characters in this book: Grandpa, Kris, Uncle Brad. Setting: on Grandpa's farm. Illustrate exactly what this page says: "Then Grandpa turned the key." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-076-p09.png   (쪽 글: Chug, chug, VROOM! The tractor started!)
+Picture-book page illustration for "Grandpa's Old Tractor", page 9. Characters in this book: Grandpa, Kris, Uncle Brad. Setting: on Grandpa's farm. Illustrate exactly what this page says: "Chug, chug, VROOM! The tractor started!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-076-p10.png   (쪽 글: Grandpa and Kris drove it around the whole farm.)
+Picture-book page illustration for "Grandpa's Old Tractor", page 10. Characters in this book: Grandpa, Kris, Uncle Brad. Setting: on Grandpa's farm. Illustrate exactly what this page says: "Grandpa and Kris drove it around the whole farm." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-076-p11.png   (쪽 글: Every morning, Kris and Grandpa use it to feed the cows.)
+Picture-book page illustration for "Grandpa's Old Tractor", page 11. Characters in this book: Grandpa, Kris, Uncle Brad. Setting: on Grandpa's farm. Illustrate exactly what this page says: "Every morning, Kris and Grandpa use it to feed the cows." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L2-076-p12.png   (쪽 글: The cows moo loudly when they hear it coming.)
+Picture-book page illustration for "Grandpa's Old Tractor", page 12. Characters in this book: Grandpa, Kris, Uncle Brad. Setting: on Grandpa's farm. Illustrate exactly what this page says: "The cows moo loudly when they hear it coming." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L2-076-p13.png   (쪽 글: "Old things can still work well," Grandpa said with a wink.)
+Picture-book page illustration for "Grandpa's Old Tractor", page 13. Characters in this book: Grandpa, Kris, Uncle Brad. Setting: on Grandpa's farm. Illustrate exactly what this page says: ""Old things can still work well," Grandpa said with a wink." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

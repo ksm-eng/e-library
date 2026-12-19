@@ -1,0 +1,40 @@
+Trish Rides Her Bike (L2-054) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-054.png
+Story: "Trish Rides Her Bike". Main characters: Trish, Dad. Setting: on Trish's street. Show this moment from the beginning of the story: Trish did not know how to ride her new bike. Match these details from the first page: "Trish got a new bike for her birthday." Do not show the ending. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-054-p01.png   (쪽 글: Trish got a new bike for her birthday.)
+Picture-book page illustration for "Trish Rides Her Bike", page 1. Characters in this book: Trish, Dad. Setting: on Trish's street. Illustrate exactly what this page says: "Trish got a new bike for her birthday." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-054-p02.png   (쪽 글: It was bright green with a silver bell.)
+Picture-book page illustration for "Trish Rides Her Bike", page 2. Characters in this book: Trish, Dad. Setting: on Trish's street. Illustrate exactly what this page says: "It was bright green with a silver bell." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-054-p03.png   (쪽 글: But Trish did not know how to ride.)
+Picture-book page illustration for "Trish Rides Her Bike", page 3. Characters in this book: Trish, Dad. Setting: on Trish's street. Illustrate exactly what this page says: "But Trish did not know how to ride." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-054-p04.png   (쪽 글: Dad held the back of the seat.)
+Picture-book page illustration for "Trish Rides Her Bike", page 4. Characters in this book: Trish, Dad. Setting: on Trish's street. Illustrate exactly what this page says: "Dad held the back of the seat." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-054-p05.png   (쪽 글: Trish pushed the pedals. The bike wobbled.)
+Picture-book page illustration for "Trish Rides Her Bike", page 5. Characters in this book: Trish, Dad. Setting: on Trish's street. Illustrate exactly what this page says: "Trish pushed the pedals. The bike wobbled." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-054-p06.png   (쪽 글: Crash! She fell on the grass.)
+Picture-book page illustration for "Trish Rides Her Bike", page 6. Characters in this book: Trish, Dad. Setting: on Trish's street. Illustrate exactly what this page says: "Crash! She fell on the grass." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-054-p07.png   (쪽 글: Trish brushed off her knees and tried again.)
+Picture-book page illustration for "Trish Rides Her Bike", page 7. Characters in this book: Trish, Dad. Setting: on Trish's street. Illustrate exactly what this page says: "Trish brushed off her knees and tried again." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-054-p08.png   (쪽 글: This time, Dad let go.)
+Picture-book page illustration for "Trish Rides Her Bike", page 8. Characters in this book: Trish, Dad. Setting: on Trish's street. Illustrate exactly what this page says: "This time, Dad let go." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-054-p09.png   (쪽 글: Trish rode all the way down the street!)
+Picture-book page illustration for "Trish Rides Her Bike", page 9. Characters in this book: Trish, Dad. Setting: on Trish's street. Illustrate exactly what this page says: "Trish rode all the way down the street!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-054-p10.png   (쪽 글: Ring, ring! She was so proud.)
+Picture-book page illustration for "Trish Rides Her Bike", page 10. Characters in this book: Trish, Dad. Setting: on Trish's street. Illustrate exactly what this page says: "Ring, ring! She was so proud." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

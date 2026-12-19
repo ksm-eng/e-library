@@ -1,0 +1,40 @@
+Chuseok at Grandma's (L2-060) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-060.png
+Story: "Chuseok at Grandma's". Main characters: Jiho, his family, Grandma. Setting: at Grandma's house in the country. Show this moment from the beginning of the story: Jiho's family went to Grandma's house for Chuseok. Match these details from the first page: "Chuseok is a big holiday in Korea." Do not show the ending. Book cover image in this style: layered paper-cut collage with rich patterns and textures from the culture shown. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-060-p01.png   (쪽 글: Chuseok is a big holiday in Korea.)
+Picture-book page illustration for "Chuseok at Grandma's", page 1. Characters in this book: Jiho, his family, Grandma. Setting: at Grandma's house in the country. Illustrate exactly what this page says: "Chuseok is a big holiday in Korea." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-060-p02.png   (쪽 글: It comes in the fall when the moon is full.)
+Picture-book page illustration for "Chuseok at Grandma's", page 2. Characters in this book: Jiho, his family, Grandma. Setting: at Grandma's house in the country. Illustrate exactly what this page says: "It comes in the fall when the moon is full." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-060-p03.png   (쪽 글: Jiho and his family drove to Grandma's house in the country.)
+Picture-book page illustration for "Chuseok at Grandma's", page 3. Characters in this book: Jiho, his family, Grandma. Setting: at Grandma's house in the country. Illustrate exactly what this page says: "Jiho and his family drove to Grandma's house in the country." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-060-p04.png   (쪽 글: The roads were crowded, but Jiho did not mind.)
+Picture-book page illustration for "Chuseok at Grandma's", page 4. Characters in this book: Jiho, his family, Grandma. Setting: at Grandma's house in the country. Illustrate exactly what this page says: "The roads were crowded, but Jiho did not mind." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-060-p05.png   (쪽 글: At Grandma's house, everyone helped make songpyeon.)
+Picture-book page illustration for "Chuseok at Grandma's", page 5. Characters in this book: Jiho, his family, Grandma. Setting: at Grandma's house in the country. Illustrate exactly what this page says: "At Grandma's house, everyone helped make songpyeon." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-060-p06.png   (쪽 글: Jiho pressed sweet beans into little balls of rice dough.)
+Picture-book page illustration for "Chuseok at Grandma's", page 6. Characters in this book: Jiho, his family, Grandma. Setting: at Grandma's house in the country. Illustrate exactly what this page says: "Jiho pressed sweet beans into little balls of rice dough." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-060-p07.png   (쪽 글: Grandma steamed them on pine needles.)
+Picture-book page illustration for "Chuseok at Grandma's", page 7. Characters in this book: Jiho, his family, Grandma. Setting: at Grandma's house in the country. Illustrate exactly what this page says: "Grandma steamed them on pine needles." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-060-p08.png   (쪽 글: The next morning, the family gave thanks to their ancestors.)
+Picture-book page illustration for "Chuseok at Grandma's", page 8. Characters in this book: Jiho, his family, Grandma. Setting: at Grandma's house in the country. Illustrate exactly what this page says: "The next morning, the family gave thanks to their ancestors." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-060-p09.png   (쪽 글: That night, Jiho looked up at the big round moon.)
+Picture-book page illustration for "Chuseok at Grandma's", page 9. Characters in this book: Jiho, his family, Grandma. Setting: at Grandma's house in the country. Illustrate exactly what this page says: "That night, Jiho looked up at the big round moon." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-060-p10.png   (쪽 글: He made a wish for his family to stay healthy.)
+Picture-book page illustration for "Chuseok at Grandma's", page 10. Characters in this book: Jiho, his family, Grandma. Setting: at Grandma's house in the country. Illustrate exactly what this page says: "He made a wish for his family to stay healthy." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

@@ -1,0 +1,40 @@
+No School Today! (L2-065) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-065.png
+Story: "No School Today!". Main characters: Nina, her brother Luke, Mom. Setting: at home and in the snowy yard. Show this moment from the beginning of the story: Snow fell all night, so there was no school. Match these details from the first page: "Brr! When Nina woke up, her window was white." Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-065-p01.png   (쪽 글: Brr! When Nina woke up, her window was white.)
+Picture-book page illustration for "No School Today!", page 1. Characters in this book: Nina, her brother Luke, Mom. Setting: at home and in the snowy yard. Illustrate exactly what this page says: "Brr! When Nina woke up, her window was white." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-065-p02.png   (쪽 글: Snow had fallen all night long.)
+Picture-book page illustration for "No School Today!", page 2. Characters in this book: Nina, her brother Luke, Mom. Setting: at home and in the snowy yard. Illustrate exactly what this page says: "Snow had fallen all night long." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-065-p03.png   (쪽 글: The radio said, "No school today!")
+Picture-book page illustration for "No School Today!", page 3. Characters in this book: Nina, her brother Luke, Mom. Setting: at home and in the snowy yard. Illustrate exactly what this page says: "The radio said, "No school today!"" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-065-p04.png   (쪽 글: Nina and her brother Luke pulled on snow pants, boots and mittens.)
+Picture-book page illustration for "No School Today!", page 4. Characters in this book: Nina, her brother Luke, Mom. Setting: at home and in the snowy yard. Illustrate exactly what this page says: "Nina and her brother Luke pulled on snow pants, boots and mittens." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-065-p05.png   (쪽 글: They ran outside and made a snowman as tall as Dad.)
+Picture-book page illustration for "No School Today!", page 5. Characters in this book: Nina, her brother Luke, Mom. Setting: at home and in the snowy yard. Illustrate exactly what this page says: "They ran outside and made a snowman as tall as Dad." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-065-p06.png   (쪽 글: Then they built a snow fort and had a snowball fight.)
+Picture-book page illustration for "No School Today!", page 6. Characters in this book: Nina, her brother Luke, Mom. Setting: at home and in the snowy yard. Illustrate exactly what this page says: "Then they built a snow fort and had a snowball fight." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-065-p07.png   (쪽 글: Their cheeks got pink and their noses got cold.)
+Picture-book page illustration for "No School Today!", page 7. Characters in this book: Nina, her brother Luke, Mom. Setting: at home and in the snowy yard. Illustrate exactly what this page says: "Their cheeks got pink and their noses got cold." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-065-p08.png   (쪽 글: Mom called them in for hot cocoa with marshmallows.)
+Picture-book page illustration for "No School Today!", page 8. Characters in this book: Nina, her brother Luke, Mom. Setting: at home and in the snowy yard. Illustrate exactly what this page says: "Mom called them in for hot cocoa with marshmallows." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-065-p09.png   (쪽 글: As the sun went down, Nina looked out at the sparkly snow.)
+Picture-book page illustration for "No School Today!", page 9. Characters in this book: Nina, her brother Luke, Mom. Setting: at home and in the snowy yard. Illustrate exactly what this page says: "As the sun went down, Nina looked out at the sparkly snow." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-065-p10.png   (쪽 글: "I hope it snows again tomorrow," she said.)
+Picture-book page illustration for "No School Today!", page 10. Characters in this book: Nina, her brother Luke, Mom. Setting: at home and in the snowy yard. Illustrate exactly what this page says: ""I hope it snows again tomorrow," she said." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

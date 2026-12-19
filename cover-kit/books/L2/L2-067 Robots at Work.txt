@@ -1,0 +1,43 @@
+Robots at Work (L2-067) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-067.png
+Nonfiction book: "Robots at Work". Topic: robots. Show an inviting scene that explains: Robots are machines that do jobs for people. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-067-p01.png   (쪽 글: Robots are machines that can do jobs for people.)
+Picture-book page illustration for "Robots at Work", page 1. Topic: robots. Illustrate exactly what this page says: "Robots are machines that can do jobs for people." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-067-p02.png   (쪽 글: A person writes a program that tells the robot what to do.)
+Picture-book page illustration for "Robots at Work", page 2. Topic: robots. Illustrate exactly what this page says: "A person writes a program that tells the robot what to do." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-067-p03.png   (쪽 글: Some robots build cars in big factories.)
+Picture-book page illustration for "Robots at Work", page 3. Topic: robots. Illustrate exactly what this page says: "Some robots build cars in big factories." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-067-p04.png   (쪽 글: They lift heavy parts and never get tired.)
+Picture-book page illustration for "Robots at Work", page 4. Topic: robots. Illustrate exactly what this page says: "They lift heavy parts and never get tired." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-067-p05.png   (쪽 글: Some robots clean floors at home.)
+Picture-book page illustration for "Robots at Work", page 5. Topic: robots. Illustrate exactly what this page says: "Some robots clean floors at home." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-067-p06.png   (쪽 글: They bump into a wall, turn and keep going.)
+Picture-book page illustration for "Robots at Work", page 6. Topic: robots. Illustrate exactly what this page says: "They bump into a wall, turn and keep going." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-067-p07.png   (쪽 글: Some robots go where people cannot go.)
+Picture-book page illustration for "Robots at Work", page 7. Topic: robots. Illustrate exactly what this page says: "Some robots go where people cannot go." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-067-p08.png   (쪽 글: They explore deep under the sea or far away on Mars.)
+Picture-book page illustration for "Robots at Work", page 8. Topic: robots. Illustrate exactly what this page says: "They explore deep under the sea or far away on Mars." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-067-p09.png   (쪽 글: Robots can help doctors, too.)
+Picture-book page illustration for "Robots at Work", page 9. Topic: robots. Illustrate exactly what this page says: "Robots can help doctors, too." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-067-p10.png   (쪽 글: But robots cannot think and feel like people.)
+Picture-book page illustration for "Robots at Work", page 10. Topic: robots. Illustrate exactly what this page says: "But robots cannot think and feel like people." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-067-p11.png   (쪽 글: In the future, what jobs do you think robots will do?)
+Picture-book page illustration for "Robots at Work", page 11. Topic: robots. Illustrate exactly what this page says: "In the future, what jobs do you think robots will do?" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
