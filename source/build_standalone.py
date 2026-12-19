@@ -22,6 +22,6 @@ assert '</script' not in js and '</style' not in css
 html = html.replace(f'<link rel="stylesheet" href="./assets/app-v{v}.css">', '<style>' + css + '</style>\n' + shim)
 html = html.replace(f'<script type="module" src="./assets/app-v{v}.js"></script>', '<script type="module">' + js + '</script>')
 assert f'app-v{v}' not in html
-for out in ['/home/user/english-reader/standalone/english-reader.html', '/home/user/e-library/index.html']:
+for out in ['/home/user/english-reader/standalone/english-reader.html', '/home/user/the-books/index.html']:
     open(out, 'w').write(html)
 print('built', v)
