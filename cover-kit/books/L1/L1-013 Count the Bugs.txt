@@ -1,0 +1,28 @@
+Count the Bugs (L1-013) 그림 요청문 · 표지 1장 + 내지 6장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-013.png
+Nonfiction book: "Count the Bugs". Topic: bugs in a garden. Show an inviting scene that explains: I see one ladybug and two ants. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-013-p01.png   (쪽 글: I see one ladybug.)
+Picture-book page illustration for "Count the Bugs", page 1. Topic: bugs in a garden. Illustrate exactly what this page says: "I see one ladybug." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-013-p02.png   (쪽 글: I see two ants.)
+Picture-book page illustration for "Count the Bugs", page 2. Topic: bugs in a garden. Illustrate exactly what this page says: "I see two ants." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-013-p03.png   (쪽 글: I see three bees.)
+Picture-book page illustration for "Count the Bugs", page 3. Topic: bugs in a garden. Illustrate exactly what this page says: "I see three bees." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-013-p04.png   (쪽 글: I see four worms.)
+Picture-book page illustration for "Count the Bugs", page 4. Topic: bugs in a garden. Illustrate exactly what this page says: "I see four worms." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-013-p05.png   (쪽 글: I see five butterflies.)
+Picture-book page illustration for "Count the Bugs", page 5. Topic: bugs in a garden. Illustrate exactly what this page says: "I see five butterflies." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-013-p06.png   (쪽 글: That is a lot of bugs!)
+Picture-book page illustration for "Count the Bugs", page 6. Topic: bugs in a garden. Illustrate exactly what this page says: "That is a lot of bugs!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

@@ -1,0 +1,34 @@
+What Does Wind Do? (L1-052) 그림 요청문 · 표지 1장 + 내지 8장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-052.png
+Nonfiction book: "What Does Wind Do?". Topic: what wind does. Show an inviting scene that explains: The wind can lift a kite. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-052-p01.png   (쪽 글: We cannot see the wind.)
+Picture-book page illustration for "What Does Wind Do?", page 1. Topic: what wind does. Illustrate exactly what this page says: "We cannot see the wind." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-052-p02.png   (쪽 글: But the wind can lift a kite.)
+Picture-book page illustration for "What Does Wind Do?", page 2. Topic: what wind does. Illustrate exactly what this page says: "But the wind can lift a kite." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-052-p03.png   (쪽 글: The wind can blow the leaves.)
+Picture-book page illustration for "What Does Wind Do?", page 3. Topic: what wind does. Illustrate exactly what this page says: "The wind can blow the leaves." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-052-p04.png   (쪽 글: The wind can push a boat.)
+Picture-book page illustration for "What Does Wind Do?", page 4. Topic: what wind does. Illustrate exactly what this page says: "The wind can push a boat." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-052-p05.png   (쪽 글: The wind can carry seeds.)
+Picture-book page illustration for "What Does Wind Do?", page 5. Topic: what wind does. Illustrate exactly what this page says: "The wind can carry seeds." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-052-p06.png   (쪽 글: The wind can dry the clothes.)
+Picture-book page illustration for "What Does Wind Do?", page 6. Topic: what wind does. Illustrate exactly what this page says: "The wind can dry the clothes." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-052-p07.png   (쪽 글: The wind can turn a windmill.)
+Picture-book page illustration for "What Does Wind Do?", page 7. Topic: what wind does. Illustrate exactly what this page says: "The wind can turn a windmill." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-052-p08.png   (쪽 글: What can the wind do for you?)
+Picture-book page illustration for "What Does Wind Do?", page 8. Topic: what wind does. Illustrate exactly what this page says: "What can the wind do for you?" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

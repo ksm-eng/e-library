@@ -1,0 +1,31 @@
+Big and Small (L1-017) 그림 요청문 · 표지 1장 + 내지 7장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-017.png
+Nonfiction book: "Big and Small". Topic: big things and small things. Show an inviting scene that explains: A whale is big, but a fish is small. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-017-p01.png   (쪽 글: A whale is big.)
+Picture-book page illustration for "Big and Small", page 1. Topic: big things and small things. Illustrate exactly what this page says: "A whale is big." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-017-p02.png   (쪽 글: A fish is small.)
+Picture-book page illustration for "Big and Small", page 2. Topic: big things and small things. Illustrate exactly what this page says: "A fish is small." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-017-p03.png   (쪽 글: An elephant is big.)
+Picture-book page illustration for "Big and Small", page 3. Topic: big things and small things. Illustrate exactly what this page says: "An elephant is big." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-017-p04.png   (쪽 글: A mouse is small.)
+Picture-book page illustration for "Big and Small", page 4. Topic: big things and small things. Illustrate exactly what this page says: "A mouse is small." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-017-p05.png   (쪽 글: A tree is big.)
+Picture-book page illustration for "Big and Small", page 5. Topic: big things and small things. Illustrate exactly what this page says: "A tree is big." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-017-p06.png   (쪽 글: A bug is small.)
+Picture-book page illustration for "Big and Small", page 6. Topic: big things and small things. Illustrate exactly what this page says: "A bug is small." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-017-p07.png   (쪽 글: Dad is big. I am small.)
+Picture-book page illustration for "Big and Small", page 7. Topic: big things and small things. Illustrate exactly what this page says: "Dad is big. I am small." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

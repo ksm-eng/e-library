@@ -1,0 +1,34 @@
+The Fire Truck (L1-039) 그림 요청문 · 표지 1장 + 내지 8장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-039.png
+Nonfiction book: "The Fire Truck". Topic: the fire truck. Show an inviting scene that explains: A fire truck is big and red. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-039-p01.png   (쪽 글: This is a fire truck.)
+Picture-book page illustration for "The Fire Truck", page 1. Topic: the fire truck. Illustrate exactly what this page says: "This is a fire truck." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-039-p02.png   (쪽 글: It is big and red.)
+Picture-book page illustration for "The Fire Truck", page 2. Topic: the fire truck. Illustrate exactly what this page says: "It is big and red." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-039-p03.png   (쪽 글: It has a long ladder.)
+Picture-book page illustration for "The Fire Truck", page 3. Topic: the fire truck. Illustrate exactly what this page says: "It has a long ladder." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-039-p04.png   (쪽 글: It has a big hose.)
+Picture-book page illustration for "The Fire Truck", page 4. Topic: the fire truck. Illustrate exactly what this page says: "It has a big hose." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-039-p05.png   (쪽 글: The siren goes wee-oo, wee-oo!)
+Picture-book page illustration for "The Fire Truck", page 5. Topic: the fire truck. Illustrate exactly what this page says: "The siren goes wee-oo, wee-oo!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-039-p06.png   (쪽 글: Cars move out of the way.)
+Picture-book page illustration for "The Fire Truck", page 6. Topic: the fire truck. Illustrate exactly what this page says: "Cars move out of the way." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-039-p07.png   (쪽 글: Firefighters ride in the truck.)
+Picture-book page illustration for "The Fire Truck", page 7. Topic: the fire truck. Illustrate exactly what this page says: "Firefighters ride in the truck." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-039-p08.png   (쪽 글: They help keep us safe.)
+Picture-book page illustration for "The Fire Truck", page 8. Topic: the fire truck. Illustrate exactly what this page says: "They help keep us safe." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

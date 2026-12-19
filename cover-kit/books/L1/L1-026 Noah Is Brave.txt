@@ -1,0 +1,34 @@
+Noah Is Brave (L1-026) 그림 요청문 · 표지 1장 + 내지 8장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L1-026.png
+Story: "Noah Is Brave". Main characters: Noah, Dad, the doctor. Setting: at the doctor's office. Show this moment from the beginning of the story: Noah was scared to get a shot. Match these details from the first page: "Noah has to get a shot." Do not show the ending. Book cover image in this style: clean, friendly flat vector illustration with simple shapes and clear colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L1-026-p01.png   (쪽 글: Noah has to get a shot.)
+Picture-book page illustration for "Noah Is Brave", page 1. Characters in this book: Noah, Dad, the doctor. Setting: at the doctor's office. Illustrate exactly what this page says: "Noah has to get a shot." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L1-026-p02.png   (쪽 글: Noah is scared.)
+Picture-book page illustration for "Noah Is Brave", page 2. Characters in this book: Noah, Dad, the doctor. Setting: at the doctor's office. Illustrate exactly what this page says: "Noah is scared." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L1-026-p03.png   (쪽 글: Dad holds his hand.)
+Picture-book page illustration for "Noah Is Brave", page 3. Characters in this book: Noah, Dad, the doctor. Setting: at the doctor's office. Illustrate exactly what this page says: "Dad holds his hand." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L1-026-p04.png   (쪽 글: "Take a big breath," says Dad.)
+Picture-book page illustration for "Noah Is Brave", page 4. Characters in this book: Noah, Dad, the doctor. Setting: at the doctor's office. Illustrate exactly what this page says: ""Take a big breath," says Dad." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L1-026-p05.png   (쪽 글: One, two, three!)
+Picture-book page illustration for "Noah Is Brave", page 5. Characters in this book: Noah, Dad, the doctor. Setting: at the doctor's office. Illustrate exactly what this page says: "One, two, three!" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L1-026-p06.png   (쪽 글: It is over!)
+Picture-book page illustration for "Noah Is Brave", page 6. Characters in this book: Noah, Dad, the doctor. Setting: at the doctor's office. Illustrate exactly what this page says: "It is over!" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L1-026-p07.png   (쪽 글: The doctor gives Noah a sticker.)
+Picture-book page illustration for "Noah Is Brave", page 7. Characters in this book: Noah, Dad, the doctor. Setting: at the doctor's office. Illustrate exactly what this page says: "The doctor gives Noah a sticker." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L1-026-p08.png   (쪽 글: "You are brave!")
+Picture-book page illustration for "Noah Is Brave", page 8. Characters in this book: Noah, Dad, the doctor. Setting: at the doctor's office. Illustrate exactly what this page says: ""You are brave!"" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
