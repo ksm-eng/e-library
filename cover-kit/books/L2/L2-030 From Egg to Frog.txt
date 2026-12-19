@@ -1,0 +1,37 @@
+From Egg to Frog (L2-030) 그림 요청문 · 표지 1장 + 내지 9장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-030.png
+Nonfiction book: "From Egg to Frog". Topic: how a frog grows. Show an inviting scene that explains: A frog starts as a tiny egg in a pond. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-030-p01.png   (쪽 글: A frog starts as a tiny egg.)
+Picture-book page illustration for "From Egg to Frog", page 1. Topic: how a frog grows. Illustrate exactly what this page says: "A frog starts as a tiny egg." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-030-p02.png   (쪽 글: The egg is in a pond.)
+Picture-book page illustration for "From Egg to Frog", page 2. Topic: how a frog grows. Illustrate exactly what this page says: "The egg is in a pond." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-030-p03.png   (쪽 글: A tadpole comes out of the egg.)
+Picture-book page illustration for "From Egg to Frog", page 3. Topic: how a frog grows. Illustrate exactly what this page says: "A tadpole comes out of the egg." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-030-p04.png   (쪽 글: It has a long tail.)
+Picture-book page illustration for "From Egg to Frog", page 4. Topic: how a frog grows. Illustrate exactly what this page says: "It has a long tail." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-030-p05.png   (쪽 글: It swims and grows.)
+Picture-book page illustration for "From Egg to Frog", page 5. Topic: how a frog grows. Illustrate exactly what this page says: "It swims and grows." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-030-p06.png   (쪽 글: Then it grows back legs.)
+Picture-book page illustration for "From Egg to Frog", page 6. Topic: how a frog grows. Illustrate exactly what this page says: "Then it grows back legs." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-030-p07.png   (쪽 글: Next, it grows front legs.)
+Picture-book page illustration for "From Egg to Frog", page 7. Topic: how a frog grows. Illustrate exactly what this page says: "Next, it grows front legs." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-030-p08.png   (쪽 글: The tail gets small.)
+Picture-book page illustration for "From Egg to Frog", page 8. Topic: how a frog grows. Illustrate exactly what this page says: "The tail gets small." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-030-p09.png   (쪽 글: Now it is a frog! Ribbit!)
+Picture-book page illustration for "From Egg to Frog", page 9. Topic: how a frog grows. Illustrate exactly what this page says: "Now it is a frog! Ribbit!" Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

@@ -1,0 +1,37 @@
+The Glow by the Tent (L2-032) 그림 요청문 · 표지 1장 + 내지 9장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-032.png
+Story: "The Glow by the Tent". Main characters: Ling, Dad. Setting: at a campsite at night. Show this moment from the beginning of the story: Ling saw a strange glow in the dark. Match these details from the first page: "Dad and Ling went camping." Do not show the ending. Book cover image in this style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-032-p01.png   (쪽 글: Dad and Ling went camping.)
+Picture-book page illustration for "The Glow by the Tent", page 1. Characters in this book: Ling, Dad. Setting: at a campsite at night. Illustrate exactly what this page says: "Dad and Ling went camping." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-032-p02.png   (쪽 글: They set up a tent.)
+Picture-book page illustration for "The Glow by the Tent", page 2. Characters in this book: Ling, Dad. Setting: at a campsite at night. Illustrate exactly what this page says: "They set up a tent." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-032-p03.png   (쪽 글: At night, it was very dark.)
+Picture-book page illustration for "The Glow by the Tent", page 3. Characters in this book: Ling, Dad. Setting: at a campsite at night. Illustrate exactly what this page says: "At night, it was very dark." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-032-p04.png   (쪽 글: Ling saw a glow by the tent.)
+Picture-book page illustration for "The Glow by the Tent", page 4. Characters in this book: Ling, Dad. Setting: at a campsite at night. Illustrate exactly what this page says: "Ling saw a glow by the tent." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-032-p05.png   (쪽 글: "What is that?" she whispered.)
+Picture-book page illustration for "The Glow by the Tent", page 5. Characters in this book: Ling, Dad. Setting: at a campsite at night. Illustrate exactly what this page says: ""What is that?" she whispered." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-032-p06.png   (쪽 글: Blink, blink! More glows came.)
+Picture-book page illustration for "The Glow by the Tent", page 6. Characters in this book: Ling, Dad. Setting: at a campsite at night. Illustrate exactly what this page says: "Blink, blink! More glows came." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-032-p07.png   (쪽 글: "They are fireflies," said Dad.)
+Picture-book page illustration for "The Glow by the Tent", page 7. Characters in this book: Ling, Dad. Setting: at a campsite at night. Illustrate exactly what this page says: ""They are fireflies," said Dad." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-032-p08.png   (쪽 글: Ling and Dad watched the fireflies glow.)
+Picture-book page illustration for "The Glow by the Tent", page 8. Characters in this book: Ling, Dad. Setting: at a campsite at night. Illustrate exactly what this page says: "Ling and Dad watched the fireflies glow." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-032-p09.png   (쪽 글: It was the best night!)
+Picture-book page illustration for "The Glow by the Tent", page 9. Characters in this book: Ling, Dad. Setting: at a campsite at night. Illustrate exactly what this page says: "It was the best night!" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

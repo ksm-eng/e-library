@@ -1,0 +1,34 @@
+Breakfast Around the World (L2-049) 그림 요청문 · 표지 1장 + 내지 8장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-049.png
+Nonfiction book: "Breakfast Around the World". Topic: breakfast around the world. Show an inviting scene that explains: In Korea, many people eat rice and soup. Book cover image in this style: layered paper-cut collage with rich patterns and textures from the culture shown. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-049-p01.png   (쪽 글: People eat different breakfasts around the world.)
+Picture-book page illustration for "Breakfast Around the World", page 1. Topic: breakfast around the world. Illustrate exactly what this page says: "People eat different breakfasts around the world." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-049-p02.png   (쪽 글: In Korea, many people eat rice and soup.)
+Picture-book page illustration for "Breakfast Around the World", page 2. Topic: breakfast around the world. Illustrate exactly what this page says: "In Korea, many people eat rice and soup." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-049-p03.png   (쪽 글: In France, people may eat bread with butter.)
+Picture-book page illustration for "Breakfast Around the World", page 3. Topic: breakfast around the world. Illustrate exactly what this page says: "In France, people may eat bread with butter." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-049-p04.png   (쪽 글: In Mexico, some people eat eggs with beans.)
+Picture-book page illustration for "Breakfast Around the World", page 4. Topic: breakfast around the world. Illustrate exactly what this page says: "In Mexico, some people eat eggs with beans." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-049-p05.png   (쪽 글: In Japan, breakfast can be rice, fish and miso soup.)
+Picture-book page illustration for "Breakfast Around the World", page 5. Topic: breakfast around the world. Illustrate exactly what this page says: "In Japan, breakfast can be rice, fish and miso soup." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-049-p06.png   (쪽 글: In India, people may eat flat bread called roti.)
+Picture-book page illustration for "Breakfast Around the World", page 6. Topic: breakfast around the world. Illustrate exactly what this page says: "In India, people may eat flat bread called roti." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-049-p07.png   (쪽 글: In the United States, kids may eat cereal with milk.)
+Picture-book page illustration for "Breakfast Around the World", page 7. Topic: breakfast around the world. Illustrate exactly what this page says: "In the United States, kids may eat cereal with milk." Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-049-p08.png   (쪽 글: What do you eat for breakfast?)
+Picture-book page illustration for "Breakfast Around the World", page 8. Topic: breakfast around the world. Illustrate exactly what this page says: "What do you eat for breakfast?" Style: layered paper-cut collage with rich patterns and textures from the culture shown. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

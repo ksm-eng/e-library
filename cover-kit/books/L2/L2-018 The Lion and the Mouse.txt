@@ -1,0 +1,34 @@
+The Lion and the Mouse (L2-018) 그림 요청문 · 표지 1장 + 내지 8장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-018.png
+Story: "The Lion and the Mouse". Main characters: a lion, a mouse. Setting: in the forest. Show this moment from the beginning of the story: The lion grabs the mouse, and later the lion is stuck in a net. Match these details from the first page: "A lion naps." Do not show the ending. Book cover image in this style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-018-p01.png   (쪽 글: A lion naps.)
+Picture-book page illustration for "The Lion and the Mouse", page 1. Characters in this book: a lion, a mouse. Setting: in the forest. Illustrate exactly what this page says: "A lion naps." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-018-p02.png   (쪽 글: A mouse runs on the lion.)
+Picture-book page illustration for "The Lion and the Mouse", page 2. Characters in this book: a lion, a mouse. Setting: in the forest. Illustrate exactly what this page says: "A mouse runs on the lion." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-018-p03.png   (쪽 글: The lion grabs the mouse.)
+Picture-book page illustration for "The Lion and the Mouse", page 3. Characters in this book: a lion, a mouse. Setting: in the forest. Illustrate exactly what this page says: "The lion grabs the mouse." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-018-p04.png   (쪽 글: "Let me go!" says the mouse.)
+Picture-book page illustration for "The Lion and the Mouse", page 4. Characters in this book: a lion, a mouse. Setting: in the forest. Illustrate exactly what this page says: ""Let me go!" says the mouse." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-018-p05.png   (쪽 글: The lion lets the mouse go.)
+Picture-book page illustration for "The Lion and the Mouse", page 5. Characters in this book: a lion, a mouse. Setting: in the forest. Illustrate exactly what this page says: "The lion lets the mouse go." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-018-p06.png   (쪽 글: Then the lion is in a net.)
+Picture-book page illustration for "The Lion and the Mouse", page 6. Characters in this book: a lion, a mouse. Setting: in the forest. Illustrate exactly what this page says: "Then the lion is in a net." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-018-p07.png   (쪽 글: The mouse chews the net.)
+Picture-book page illustration for "The Lion and the Mouse", page 7. Characters in this book: a lion, a mouse. Setting: in the forest. Illustrate exactly what this page says: "The mouse chews the net." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-018-p08.png   (쪽 글: The lion is free!)
+Picture-book page illustration for "The Lion and the Mouse", page 8. Characters in this book: a lion, a mouse. Setting: in the forest. Illustrate exactly what this page says: "The lion is free!" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

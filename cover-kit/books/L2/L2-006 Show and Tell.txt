@@ -1,0 +1,31 @@
+Show and Tell (L2-006) 그림 요청문 · 표지 1장 + 내지 7장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-006.png
+Story: "Show and Tell". Main characters: Tom, Ana, Ben, Mia, me. Setting: in the classroom. Show this moment from the beginning of the story: Everyone shows something, and I need to choose what to show. Match these details from the first page: "It is show and tell." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-006-p01.png   (쪽 글: It is show and tell.)
+Picture-book page illustration for "Show and Tell", page 1. Characters in this book: Tom, Ana, Ben, Mia, me. Setting: in the classroom. Illustrate exactly what this page says: "It is show and tell." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-006-p02.png   (쪽 글: Tom shows a shell.)
+Picture-book page illustration for "Show and Tell", page 2. Characters in this book: Tom, Ana, Ben, Mia, me. Setting: in the classroom. Illustrate exactly what this page says: "Tom shows a shell." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-006-p03.png   (쪽 글: Ana shows a toy truck.)
+Picture-book page illustration for "Show and Tell", page 3. Characters in this book: Tom, Ana, Ben, Mia, me. Setting: in the classroom. Illustrate exactly what this page says: "Ana shows a toy truck." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-006-p04.png   (쪽 글: Ben shows a big book.)
+Picture-book page illustration for "Show and Tell", page 4. Characters in this book: Tom, Ana, Ben, Mia, me. Setting: in the classroom. Illustrate exactly what this page says: "Ben shows a big book." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-006-p05.png   (쪽 글: Mia shows her pet fish.)
+Picture-book page illustration for "Show and Tell", page 5. Characters in this book: Tom, Ana, Ben, Mia, me. Setting: in the classroom. Illustrate exactly what this page says: "Mia shows her pet fish." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-006-p06.png   (쪽 글: What will I show?)
+Picture-book page illustration for "Show and Tell", page 6. Characters in this book: Tom, Ana, Ben, Mia, me. Setting: in the classroom. Illustrate exactly what this page says: "What will I show?" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-006-p07.png   (쪽 글: I show my new tooth!)
+Picture-book page illustration for "Show and Tell", page 7. Characters in this book: Tom, Ana, Ben, Mia, me. Setting: in the classroom. Illustrate exactly what this page says: "I show my new tooth!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

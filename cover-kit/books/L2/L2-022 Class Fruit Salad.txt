@@ -1,0 +1,37 @@
+Class Fruit Salad (L2-022) 그림 요청문 · 표지 1장 + 내지 9장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-022.png
+Story: "Class Fruit Salad". Main characters: our class, Flo, Greg, Jen, me. Setting: in the classroom. Show this moment from the beginning of the story: Everyone brought fruit to make a salad. Match these details from the first page: "Our class made fruit salad." Do not show the ending. Book cover image in this style: warm, rich oil-pastel style illustration that makes the food look delicious. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-022-p01.png   (쪽 글: Our class made fruit salad.)
+Picture-book page illustration for "Class Fruit Salad", page 1. Characters in this book: our class, Flo, Greg, Jen, me. Setting: in the classroom. Illustrate exactly what this page says: "Our class made fruit salad." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-022-p02.png   (쪽 글: Flo brought plums.)
+Picture-book page illustration for "Class Fruit Salad", page 2. Characters in this book: our class, Flo, Greg, Jen, me. Setting: in the classroom. Illustrate exactly what this page says: "Flo brought plums." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-022-p03.png   (쪽 글: Greg brought grapes.)
+Picture-book page illustration for "Class Fruit Salad", page 3. Characters in this book: our class, Flo, Greg, Jen, me. Setting: in the classroom. Illustrate exactly what this page says: "Greg brought grapes." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-022-p04.png   (쪽 글: Jen brought a big melon.)
+Picture-book page illustration for "Class Fruit Salad", page 4. Characters in this book: our class, Flo, Greg, Jen, me. Setting: in the classroom. Illustrate exactly what this page says: "Jen brought a big melon." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-022-p05.png   (쪽 글: I brought bananas.)
+Picture-book page illustration for "Class Fruit Salad", page 5. Characters in this book: our class, Flo, Greg, Jen, me. Setting: in the classroom. Illustrate exactly what this page says: "I brought bananas." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-022-p06.png   (쪽 글: We cut the fruit into small bits.)
+Picture-book page illustration for "Class Fruit Salad", page 6. Characters in this book: our class, Flo, Greg, Jen, me. Setting: in the classroom. Illustrate exactly what this page says: "We cut the fruit into small bits." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-022-p07.png   (쪽 글: We put it all in a bowl.)
+Picture-book page illustration for "Class Fruit Salad", page 7. Characters in this book: our class, Flo, Greg, Jen, me. Setting: in the classroom. Illustrate exactly what this page says: "We put it all in a bowl." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-022-p08.png   (쪽 글: We mixed it up.)
+Picture-book page illustration for "Class Fruit Salad", page 8. Characters in this book: our class, Flo, Greg, Jen, me. Setting: in the classroom. Illustrate exactly what this page says: "We mixed it up." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-022-p09.png   (쪽 글: Then we ate it. Yum!)
+Picture-book page illustration for "Class Fruit Salad", page 9. Characters in this book: our class, Flo, Greg, Jen, me. Setting: in the classroom. Illustrate exactly what this page says: "Then we ate it. Yum!" Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

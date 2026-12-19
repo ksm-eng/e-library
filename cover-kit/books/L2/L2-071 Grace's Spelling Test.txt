@@ -1,0 +1,43 @@
+Grace's Spelling Test (L2-071) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-071.png
+Story: "Grace's Spelling Test". Main characters: Grace, Mrs. Trent, Grace's brother. Setting: at school and at home. Show this moment from the beginning of the story: Grace had a spelling test, but the words were tricky. Match these details from the first page: "On Monday, Mrs. Trent gave the class a list of spelling words." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-071-p01.png   (쪽 글: On Monday, Mrs. Trent gave the class a list of spelling words.)
+Picture-book page illustration for "Grace's Spelling Test", page 1. Characters in this book: Grace, Mrs. Trent, Grace's brother. Setting: at school and at home. Illustrate exactly what this page says: "On Monday, Mrs. Trent gave the class a list of spelling words." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-071-p02.png   (쪽 글: The test was on Friday.)
+Picture-book page illustration for "Grace's Spelling Test", page 2. Characters in this book: Grace, Mrs. Trent, Grace's brother. Setting: at school and at home. Illustrate exactly what this page says: "The test was on Friday." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-071-p03.png   (쪽 글: Grace did not like spelling. The words were tricky.)
+Picture-book page illustration for "Grace's Spelling Test", page 3. Characters in this book: Grace, Mrs. Trent, Grace's brother. Setting: at school and at home. Illustrate exactly what this page says: "Grace did not like spelling. The words were tricky." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-071-p04.png   (쪽 글: On Tuesday, she wrote each word three times.)
+Picture-book page illustration for "Grace's Spelling Test", page 4. Characters in this book: Grace, Mrs. Trent, Grace's brother. Setting: at school and at home. Illustrate exactly what this page says: "On Tuesday, she wrote each word three times." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-071-p05.png   (쪽 글: On Wednesday, her big brother quizzed her at dinner.)
+Picture-book page illustration for "Grace's Spelling Test", page 5. Characters in this book: Grace, Mrs. Trent, Grace's brother. Setting: at school and at home. Illustrate exactly what this page says: "On Wednesday, her big brother quizzed her at dinner." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-071-p06.png   (쪽 글: On Thursday, she made silly songs to help her remember.)
+Picture-book page illustration for "Grace's Spelling Test", page 6. Characters in this book: Grace, Mrs. Trent, Grace's brother. Setting: at school and at home. Illustrate exactly what this page says: "On Thursday, she made silly songs to help her remember." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-071-p07.png   (쪽 글: "S-P-L-A-S-H, splash!" she sang in the bath.)
+Picture-book page illustration for "Grace's Spelling Test", page 7. Characters in this book: Grace, Mrs. Trent, Grace's brother. Setting: at school and at home. Illustrate exactly what this page says: ""S-P-L-A-S-H, splash!" she sang in the bath." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-071-p08.png   (쪽 글: On Friday, Grace felt a little nervous.)
+Picture-book page illustration for "Grace's Spelling Test", page 8. Characters in this book: Grace, Mrs. Trent, Grace's brother. Setting: at school and at home. Illustrate exactly what this page says: "On Friday, Grace felt a little nervous." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-071-p09.png   (쪽 글: But when Mrs. Trent said each word, Grace knew how to spell it.)
+Picture-book page illustration for "Grace's Spelling Test", page 9. Characters in this book: Grace, Mrs. Trent, Grace's brother. Setting: at school and at home. Illustrate exactly what this page says: "But when Mrs. Trent said each word, Grace knew how to spell it." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-071-p10.png   (쪽 글: She got all ten words right!)
+Picture-book page illustration for "Grace's Spelling Test", page 10. Characters in this book: Grace, Mrs. Trent, Grace's brother. Setting: at school and at home. Illustrate exactly what this page says: "She got all ten words right!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-071-p11.png   (쪽 글: "Practice really works," Grace said with a big smile.)
+Picture-book page illustration for "Grace's Spelling Test", page 11. Characters in this book: Grace, Mrs. Trent, Grace's brother. Setting: at school and at home. Illustrate exactly what this page says: ""Practice really works," Grace said with a big smile." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

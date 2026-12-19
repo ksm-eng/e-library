@@ -1,0 +1,31 @@
+Shay's Toy Ship (L2-003) 그림 요청문 · 표지 1장 + 내지 7장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-003.png
+Story: "Shay's Toy Ship". Main characters: Shay. Setting: in the bathtub. Show this moment from the beginning of the story: A wave hits the toy ship and it tips. Match these details from the first page: "Shay has a toy ship." Do not show the ending. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-003-p01.png   (쪽 글: Shay has a toy ship.)
+Picture-book page illustration for "Shay's Toy Ship", page 1. Characters in this book: Shay. Setting: in the bathtub. Illustrate exactly what this page says: "Shay has a toy ship." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-003-p02.png   (쪽 글: She puts it in the tub.)
+Picture-book page illustration for "Shay's Toy Ship", page 2. Characters in this book: Shay. Setting: in the bathtub. Illustrate exactly what this page says: "She puts it in the tub." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-003-p03.png   (쪽 글: Push! The ship goes.)
+Picture-book page illustration for "Shay's Toy Ship", page 3. Characters in this book: Shay. Setting: in the bathtub. Illustrate exactly what this page says: "Push! The ship goes." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-003-p04.png   (쪽 글: Splash! A wave hits the ship.)
+Picture-book page illustration for "Shay's Toy Ship", page 4. Characters in this book: Shay. Setting: in the bathtub. Illustrate exactly what this page says: "Splash! A wave hits the ship." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-003-p05.png   (쪽 글: The ship tips.)
+Picture-book page illustration for "Shay's Toy Ship", page 5. Characters in this book: Shay. Setting: in the bathtub. Illustrate exactly what this page says: "The ship tips." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-003-p06.png   (쪽 글: Shay helps the ship up.)
+Picture-book page illustration for "Shay's Toy Ship", page 6. Characters in this book: Shay. Setting: in the bathtub. Illustrate exactly what this page says: "Shay helps the ship up." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-003-p07.png   (쪽 글: Go, ship, go!)
+Picture-book page illustration for "Shay's Toy Ship", page 7. Characters in this book: Shay. Setting: in the bathtub. Illustrate exactly what this page says: "Go, ship, go!" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

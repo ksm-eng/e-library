@@ -1,0 +1,49 @@
+Pizza Night (L2-073) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-073.png
+Story: "Pizza Night". Main characters: Kenji, Pam, Dad. Setting: in the kitchen on Friday. Show this moment from the beginning of the story: Pam does not want pineapple on the pizza. Match these details from the first page: "Every Friday is pizza night at the Blake house." Do not show the ending. Book cover image in this style: warm, rich oil-pastel style illustration that makes the food look delicious. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-073-p01.png   (쪽 글: Every Friday is pizza night at the Blake house.)
+Picture-book page illustration for "Pizza Night", page 1. Characters in this book: Kenji, Pam, Dad. Setting: in the kitchen on Friday. Illustrate exactly what this page says: "Every Friday is pizza night at the Blake house." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-073-p02.png   (쪽 글: Dad rolls out the dough into a big circle.)
+Picture-book page illustration for "Pizza Night", page 2. Characters in this book: Kenji, Pam, Dad. Setting: in the kitchen on Friday. Illustrate exactly what this page says: "Dad rolls out the dough into a big circle." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-073-p03.png   (쪽 글: Kenji spreads red tomato sauce on top.)
+Picture-book page illustration for "Pizza Night", page 3. Characters in this book: Kenji, Pam, Dad. Setting: in the kitchen on Friday. Illustrate exactly what this page says: "Kenji spreads red tomato sauce on top." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-073-p04.png   (쪽 글: His sister Pam sprinkles lots of cheese.)
+Picture-book page illustration for "Pizza Night", page 4. Characters in this book: Kenji, Pam, Dad. Setting: in the kitchen on Friday. Illustrate exactly what this page says: "His sister Pam sprinkles lots of cheese." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-073-p05.png   (쪽 글: Then everyone picks a topping.)
+Picture-book page illustration for "Pizza Night", page 5. Characters in this book: Kenji, Pam, Dad. Setting: in the kitchen on Friday. Illustrate exactly what this page says: "Then everyone picks a topping." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-073-p06.png   (쪽 글: Dad picks mushrooms. Pam picks peppers.)
+Picture-book page illustration for "Pizza Night", page 6. Characters in this book: Kenji, Pam, Dad. Setting: in the kitchen on Friday. Illustrate exactly what this page says: "Dad picks mushrooms. Pam picks peppers." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-073-p07.png   (쪽 글: Kenji picks pineapple, and Pam makes a face.)
+Picture-book page illustration for "Pizza Night", page 7. Characters in this book: Kenji, Pam, Dad. Setting: in the kitchen on Friday. Illustrate exactly what this page says: "Kenji picks pineapple, and Pam makes a face." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-073-p08.png   (쪽 글: "Pineapple on pizza? Yuck!" she says.)
+Picture-book page illustration for "Pizza Night", page 8. Characters in this book: Kenji, Pam, Dad. Setting: in the kitchen on Friday. Illustrate exactly what this page says: ""Pineapple on pizza? Yuck!" she says." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-073-p09.png   (쪽 글: Everyone sets the table while they wait.)
+Picture-book page illustration for "Pizza Night", page 9. Characters in this book: Kenji, Pam, Dad. Setting: in the kitchen on Friday. Illustrate exactly what this page says: "Everyone sets the table while they wait." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-073-p10.png   (쪽 글: The pizza bakes in the oven until the cheese bubbles.)
+Picture-book page illustration for "Pizza Night", page 10. Characters in this book: Kenji, Pam, Dad. Setting: in the kitchen on Friday. Illustrate exactly what this page says: "The pizza bakes in the oven until the cheese bubbles." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-073-p11.png   (쪽 글: The kitchen smells so good that the dog sits by the oven and waits.)
+Picture-book page illustration for "Pizza Night", page 11. Characters in this book: Kenji, Pam, Dad. Setting: in the kitchen on Friday. Illustrate exactly what this page says: "The kitchen smells so good that the dog sits by the oven and waits." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L2-073-p12.png   (쪽 글: Pam tries a bite of the pineapple part.)
+Picture-book page illustration for "Pizza Night", page 12. Characters in this book: Kenji, Pam, Dad. Setting: in the kitchen on Friday. Illustrate exactly what this page says: "Pam tries a bite of the pineapple part." Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[13쪽] 파일 이름: L2-073-p13.png   (쪽 글: "Hmm," she says. "Maybe it is not so bad!")
+Picture-book page illustration for "Pizza Night", page 13. Characters in this book: Kenji, Pam, Dad. Setting: in the kitchen on Friday. Illustrate exactly what this page says: ""Hmm," she says. "Maybe it is not so bad!"" Style: warm, rich oil-pastel style illustration that makes the food look delicious. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

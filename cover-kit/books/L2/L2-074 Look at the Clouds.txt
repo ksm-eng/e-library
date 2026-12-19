@@ -1,0 +1,46 @@
+Look at the Clouds (L2-074) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-074.png
+Nonfiction book: "Look at the Clouds". Topic: clouds. Show an inviting scene that explains: Clouds are made of tiny drops of water. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-074-p01.png   (쪽 글: Look up! Clouds come in many shapes and sizes.)
+Picture-book page illustration for "Look at the Clouds", page 1. Topic: clouds. Illustrate exactly what this page says: "Look up! Clouds come in many shapes and sizes." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-074-p02.png   (쪽 글: Clouds are made of tiny drops of water.)
+Picture-book page illustration for "Look at the Clouds", page 2. Topic: clouds. Illustrate exactly what this page says: "Clouds are made of tiny drops of water." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-074-p03.png   (쪽 글: Big, puffy white clouds float by on sunny days.)
+Picture-book page illustration for "Look at the Clouds", page 3. Topic: clouds. Illustrate exactly what this page says: "Big, puffy white clouds float by on sunny days." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-074-p04.png   (쪽 글: Thin, wispy clouds are very high in the sky.)
+Picture-book page illustration for "Look at the Clouds", page 4. Topic: clouds. Illustrate exactly what this page says: "Thin, wispy clouds are very high in the sky." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-074-p05.png   (쪽 글: Flat gray clouds can cover the whole sky.)
+Picture-book page illustration for "Look at the Clouds", page 5. Topic: clouds. Illustrate exactly what this page says: "Flat gray clouds can cover the whole sky." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-074-p06.png   (쪽 글: Tall, dark clouds can bring thunderstorms.)
+Picture-book page illustration for "Look at the Clouds", page 6. Topic: clouds. Illustrate exactly what this page says: "Tall, dark clouds can bring thunderstorms." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-074-p07.png   (쪽 글: When the tiny drops join together, they get heavy.)
+Picture-book page illustration for "Look at the Clouds", page 7. Topic: clouds. Illustrate exactly what this page says: "When the tiny drops join together, they get heavy." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-074-p08.png   (쪽 글: Then they fall as rain or snow.)
+Picture-book page illustration for "Look at the Clouds", page 8. Topic: clouds. Illustrate exactly what this page says: "Then they fall as rain or snow." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-074-p09.png   (쪽 글: A cloud on the ground is called fog.)
+Picture-book page illustration for "Look at the Clouds", page 9. Topic: clouds. Illustrate exactly what this page says: "A cloud on the ground is called fog." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-074-p10.png   (쪽 글: Clouds can be white, gray or even pink at sunset.)
+Picture-book page illustration for "Look at the Clouds", page 10. Topic: clouds. Illustrate exactly what this page says: "Clouds can be white, gray or even pink at sunset." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-074-p11.png   (쪽 글: Some clouds even look like animals!)
+Picture-book page illustration for "Look at the Clouds", page 11. Topic: clouds. Illustrate exactly what this page says: "Some clouds even look like animals!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L2-074-p12.png   (쪽 글: Next time you are outside, look at the clouds. Can you tell what the weather will be?)
+Picture-book page illustration for "Look at the Clouds", page 12. Topic: clouds. Illustrate exactly what this page says: "Next time you are outside, look at the clouds. Can you tell what the weather will be?" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

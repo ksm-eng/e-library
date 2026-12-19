@@ -1,0 +1,34 @@
+Crabs at the Shore (L2-050) 그림 요청문 · 표지 1장 + 내지 8장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-050.png
+Nonfiction book: "Crabs at the Shore". Topic: crabs. Show an inviting scene that explains: A crab has a hard shell and ten legs. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-050-p01.png   (쪽 글: Crabs live by the sea.)
+Picture-book page illustration for "Crabs at the Shore", page 1. Topic: crabs. Illustrate exactly what this page says: "Crabs live by the sea." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-050-p02.png   (쪽 글: A crab has a hard shell to keep it safe.)
+Picture-book page illustration for "Crabs at the Shore", page 2. Topic: crabs. Illustrate exactly what this page says: "A crab has a hard shell to keep it safe." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-050-p03.png   (쪽 글: It has ten legs. Two of them are big claws.)
+Picture-book page illustration for "Crabs at the Shore", page 3. Topic: crabs. Illustrate exactly what this page says: "It has ten legs. Two of them are big claws." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-050-p04.png   (쪽 글: Crabs use their claws to grab food.)
+Picture-book page illustration for "Crabs at the Shore", page 4. Topic: crabs. Illustrate exactly what this page says: "Crabs use their claws to grab food." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-050-p05.png   (쪽 글: Most crabs walk sideways.)
+Picture-book page illustration for "Crabs at the Shore", page 5. Topic: crabs. Illustrate exactly what this page says: "Most crabs walk sideways." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-050-p06.png   (쪽 글: When a crab grows, it gets too big for its shell.)
+Picture-book page illustration for "Crabs at the Shore", page 6. Topic: crabs. Illustrate exactly what this page says: "When a crab grows, it gets too big for its shell." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-050-p07.png   (쪽 글: It crawls out and grows a new, bigger shell.)
+Picture-book page illustration for "Crabs at the Shore", page 7. Topic: crabs. Illustrate exactly what this page says: "It crawls out and grows a new, bigger shell." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-050-p08.png   (쪽 글: Some crabs live in empty snail shells. They are hermit crabs.)
+Picture-book page illustration for "Crabs at the Shore", page 8. Topic: crabs. Illustrate exactly what this page says: "Some crabs live in empty snail shells. They are hermit crabs." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

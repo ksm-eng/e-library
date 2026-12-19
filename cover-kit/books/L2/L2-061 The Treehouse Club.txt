@@ -1,0 +1,40 @@
+The Treehouse Club (L2-061) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-061.png
+Story: "The Treehouse Club". Main characters: Frankie, her friends, Dad. Setting: in the backyard treehouse. Show this moment from the beginning of the story: On a rainy day, the treehouse roof had a leak. Match these details from the first page: "Frankie and her friends built a treehouse in the backyard." Do not show the ending. Book cover image in this style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-061-p01.png   (쪽 글: Frankie and her friends built a treehouse in the backyard.)
+Picture-book page illustration for "The Treehouse Club", page 1. Characters in this book: Frankie, her friends, Dad. Setting: in the backyard treehouse. Illustrate exactly what this page says: "Frankie and her friends built a treehouse in the backyard." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-061-p02.png   (쪽 글: They used old planks, nails and a long rope.)
+Picture-book page illustration for "The Treehouse Club", page 2. Characters in this book: Frankie, her friends, Dad. Setting: in the backyard treehouse. Illustrate exactly what this page says: "They used old planks, nails and a long rope." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-061-p03.png   (쪽 글: Dad helped them hammer the floor.)
+Picture-book page illustration for "The Treehouse Club", page 3. Characters in this book: Frankie, her friends, Dad. Setting: in the backyard treehouse. Illustrate exactly what this page says: "Dad helped them hammer the floor." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-061-p04.png   (쪽 글: They painted the walls blue and hung a flag on top.)
+Picture-book page illustration for "The Treehouse Club", page 4. Characters in this book: Frankie, her friends, Dad. Setting: in the backyard treehouse. Illustrate exactly what this page says: "They painted the walls blue and hung a flag on top." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-061-p05.png   (쪽 글: They called it the Treehouse Club.)
+Picture-book page illustration for "The Treehouse Club", page 5. Characters in this book: Frankie, her friends, Dad. Setting: in the backyard treehouse. Illustrate exactly what this page says: "They called it the Treehouse Club." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-061-p06.png   (쪽 글: But one rainy day, there was a drip, drip, drip.)
+Picture-book page illustration for "The Treehouse Club", page 6. Characters in this book: Frankie, her friends, Dad. Setting: in the backyard treehouse. Illustrate exactly what this page says: "But one rainy day, there was a drip, drip, drip." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-061-p07.png   (쪽 글: The roof had a leak!)
+Picture-book page illustration for "The Treehouse Club", page 7. Characters in this book: Frankie, her friends, Dad. Setting: in the backyard treehouse. Illustrate exactly what this page says: "The roof had a leak!" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-061-p08.png   (쪽 글: Frankie had an idea. She grabbed a big plastic sheet.)
+Picture-book page illustration for "The Treehouse Club", page 8. Characters in this book: Frankie, her friends, Dad. Setting: in the backyard treehouse. Illustrate exactly what this page says: "Frankie had an idea. She grabbed a big plastic sheet." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-061-p09.png   (쪽 글: The friends stretched it over the roof and tied it down.)
+Picture-book page illustration for "The Treehouse Club", page 9. Characters in this book: Frankie, her friends, Dad. Setting: in the backyard treehouse. Illustrate exactly what this page says: "The friends stretched it over the roof and tied it down." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-061-p10.png   (쪽 글: No more drips! They sat inside and played cards while the rain fell.)
+Picture-book page illustration for "The Treehouse Club", page 10. Characters in this book: Frankie, her friends, Dad. Setting: in the backyard treehouse. Illustrate exactly what this page says: "No more drips! They sat inside and played cards while the rain fell." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

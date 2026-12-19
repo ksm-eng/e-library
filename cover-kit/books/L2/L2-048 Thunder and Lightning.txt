@@ -1,0 +1,37 @@
+Thunder and Lightning (L2-048) 그림 요청문 · 표지 1장 + 내지 9장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-048.png
+Nonfiction book: "Thunder and Lightning". Topic: thunder and lightning. Show an inviting scene that explains: Lightning is a big, bright spark and very hot. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-048-p01.png   (쪽 글: A storm can bring strong wind and rain.)
+Picture-book page illustration for "Thunder and Lightning", page 1. Topic: thunder and lightning. Illustrate exactly what this page says: "A storm can bring strong wind and rain." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-048-p02.png   (쪽 글: Sometimes there is lightning in the sky.)
+Picture-book page illustration for "Thunder and Lightning", page 2. Topic: thunder and lightning. Illustrate exactly what this page says: "Sometimes there is lightning in the sky." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-048-p03.png   (쪽 글: Lightning is a big, bright spark.)
+Picture-book page illustration for "Thunder and Lightning", page 3. Topic: thunder and lightning. Illustrate exactly what this page says: "Lightning is a big, bright spark." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-048-p04.png   (쪽 글: Then we hear thunder. Crack, boom!)
+Picture-book page illustration for "Thunder and Lightning", page 4. Topic: thunder and lightning. Illustrate exactly what this page says: "Then we hear thunder. Crack, boom!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-048-p05.png   (쪽 글: Lightning is very hot and can be dangerous.)
+Picture-book page illustration for "Thunder and Lightning", page 5. Topic: thunder and lightning. Illustrate exactly what this page says: "Lightning is very hot and can be dangerous." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-048-p06.png   (쪽 글: During a storm, stay inside.)
+Picture-book page illustration for "Thunder and Lightning", page 6. Topic: thunder and lightning. Illustrate exactly what this page says: "During a storm, stay inside." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-048-p07.png   (쪽 글: Stay away from tall trees and water.)
+Picture-book page illustration for "Thunder and Lightning", page 7. Topic: thunder and lightning. Illustrate exactly what this page says: "Stay away from tall trees and water." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-048-p08.png   (쪽 글: Count the seconds between the flash and the boom.)
+Picture-book page illustration for "Thunder and Lightning", page 8. Topic: thunder and lightning. Illustrate exactly what this page says: "Count the seconds between the flash and the boom." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-048-p09.png   (쪽 글: If the number gets bigger, the storm is going away.)
+Picture-book page illustration for "Thunder and Lightning", page 9. Topic: thunder and lightning. Illustrate exactly what this page says: "If the number gets bigger, the storm is going away." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

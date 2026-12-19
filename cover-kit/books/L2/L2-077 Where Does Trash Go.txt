@@ -1,0 +1,46 @@
+Where Does Trash Go? (L2-077) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-077.png
+Nonfiction book: "Where Does Trash Go?". Topic: trash and recycling. Show an inviting scene that explains: Most trash goes to a landfill and stays for a long time. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-077-p01.png   (쪽 글: Every week, a big truck picks up our trash.)
+Picture-book page illustration for "Where Does Trash Go?", page 1. Topic: trash and recycling. Illustrate exactly what this page says: "Every week, a big truck picks up our trash." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-077-p02.png   (쪽 글: But where does it all go?)
+Picture-book page illustration for "Where Does Trash Go?", page 2. Topic: trash and recycling. Illustrate exactly what this page says: "But where does it all go?" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-077-p03.png   (쪽 글: Most trash goes to a landfill. It is a huge hole in the ground.)
+Picture-book page illustration for "Where Does Trash Go?", page 3. Topic: trash and recycling. Illustrate exactly what this page says: "Most trash goes to a landfill. It is a huge hole in the ground." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-077-p04.png   (쪽 글: Trash can stay in a landfill for hundreds of years.)
+Picture-book page illustration for "Where Does Trash Go?", page 4. Topic: trash and recycling. Illustrate exactly what this page says: "Trash can stay in a landfill for hundreds of years." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-077-p05.png   (쪽 글: Some things can be recycled instead.)
+Picture-book page illustration for "Where Does Trash Go?", page 5. Topic: trash and recycling. Illustrate exactly what this page says: "Some things can be recycled instead." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-077-p06.png   (쪽 글: Paper, cans, glass and some plastic can be made into new things.)
+Picture-book page illustration for "Where Does Trash Go?", page 6. Topic: trash and recycling. Illustrate exactly what this page says: "Paper, cans, glass and some plastic can be made into new things." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-077-p07.png   (쪽 글: Old bottles can become new bottles or even jackets!)
+Picture-book page illustration for "Where Does Trash Go?", page 7. Topic: trash and recycling. Illustrate exactly what this page says: "Old bottles can become new bottles or even jackets!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-077-p08.png   (쪽 글: Food scraps can be turned into compost for gardens.)
+Picture-book page illustration for "Where Does Trash Go?", page 8. Topic: trash and recycling. Illustrate exactly what this page says: "Food scraps can be turned into compost for gardens." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[9쪽] 파일 이름: L2-077-p09.png   (쪽 글: We can also make less trash.)
+Picture-book page illustration for "Where Does Trash Go?", page 9. Topic: trash and recycling. Illustrate exactly what this page says: "We can also make less trash." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[10쪽] 파일 이름: L2-077-p10.png   (쪽 글: Bring your own bag to the store and use a lunch box.)
+Picture-book page illustration for "Where Does Trash Go?", page 10. Topic: trash and recycling. Illustrate exactly what this page says: "Bring your own bag to the store and use a lunch box." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[11쪽] 파일 이름: L2-077-p11.png   (쪽 글: Glass jars can be washed and used again at home.)
+Picture-book page illustration for "Where Does Trash Go?", page 11. Topic: trash and recycling. Illustrate exactly what this page says: "Glass jars can be washed and used again at home." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[12쪽] 파일 이름: L2-077-p12.png   (쪽 글: Every little bit helps our planet.)
+Picture-book page illustration for "Where Does Trash Go?", page 12. Topic: trash and recycling. Illustrate exactly what this page says: "Every little bit helps our planet." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+

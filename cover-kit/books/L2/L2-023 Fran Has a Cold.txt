@@ -1,0 +1,34 @@
+Fran Has a Cold (L2-023) 그림 요청문 · 표지 1장 + 내지 8장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L2-023.png
+Story: "Fran Has a Cold". Main characters: Fran, Mom. Setting: at home in bed. Show this moment from the beginning of the story: Fran had a cold. Match these details from the first page: "Fran woke up with a cold." Do not show the ending. Book cover image in this style: clean, friendly flat vector illustration with simple shapes and clear colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[1쪽] 파일 이름: L2-023-p01.png   (쪽 글: Fran woke up with a cold.)
+Picture-book page illustration for "Fran Has a Cold", page 1. Characters in this book: Fran, Mom. Setting: at home in bed. Illustrate exactly what this page says: "Fran woke up with a cold." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[2쪽] 파일 이름: L2-023-p02.png   (쪽 글: Her nose was red. Sniff, sniff!)
+Picture-book page illustration for "Fran Has a Cold", page 2. Characters in this book: Fran, Mom. Setting: at home in bed. Illustrate exactly what this page says: "Her nose was red. Sniff, sniff!" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[3쪽] 파일 이름: L2-023-p03.png   (쪽 글: "Stay in bed," said Mom.)
+Picture-book page illustration for "Fran Has a Cold", page 3. Characters in this book: Fran, Mom. Setting: at home in bed. Illustrate exactly what this page says: ""Stay in bed," said Mom." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[4쪽] 파일 이름: L2-023-p04.png   (쪽 글: Mom brought her hot soup.)
+Picture-book page illustration for "Fran Has a Cold", page 4. Characters in this book: Fran, Mom. Setting: at home in bed. Illustrate exactly what this page says: "Mom brought her hot soup." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[5쪽] 파일 이름: L2-023-p05.png   (쪽 글: Fran drank lots of water.)
+Picture-book page illustration for "Fran Has a Cold", page 5. Characters in this book: Fran, Mom. Setting: at home in bed. Illustrate exactly what this page says: "Fran drank lots of water." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[6쪽] 파일 이름: L2-023-p06.png   (쪽 글: She slept and slept.)
+Picture-book page illustration for "Fran Has a Cold", page 6. Characters in this book: Fran, Mom. Setting: at home in bed. Illustrate exactly what this page says: "She slept and slept." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[7쪽] 파일 이름: L2-023-p07.png   (쪽 글: The next day, Fran felt better.)
+Picture-book page illustration for "Fran Has a Cold", page 7. Characters in this book: Fran, Mom. Setting: at home in bed. Illustrate exactly what this page says: "The next day, Fran felt better." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
+[8쪽] 파일 이름: L2-023-p08.png   (쪽 글: She was ready to go to school!)
+Picture-book page illustration for "Fran Has a Cold", page 8. Characters in this book: Fran, Mom. Setting: at home in bed. Illustrate exactly what this page says: "She was ready to go to school!" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+
