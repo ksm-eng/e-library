@@ -1,0 +1,42 @@
+The Wiggly Tooth Plan (L5-010) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-010.png
+Story: "The Wiggly Tooth Plan". Main characters: Ben, Mom. Setting: at Ben's house. Show this moment from the beginning of the story: Ben's wiggly tooth would not come out. Match these details from the first page: "Ben had a wiggly tooth." Do not show the ending. Book cover image in this style: clean, friendly flat vector illustration with simple shapes and clear colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-010-p01.png   (쪽 글: Ben had a wiggly tooth.)
+Picture-book page illustration for "The Wiggly Tooth Plan", page 1. Characters in this book: Ben, Mom. Setting: at Ben's house. Illustrate exactly what this page says: "Ben had a wiggly tooth." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-010-p02.png   (쪽 글: It went back and forth, but it did not come out.)
+Picture-book page illustration for "The Wiggly Tooth Plan", page 2. Characters in this book: Ben, Mom. Setting: at Ben's house. Illustrate exactly what this page says: "It went back and forth, but it did not come out." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-010-p03.png   (쪽 글: "I have a plan," said Ben. "I will eat an apple.")
+Picture-book page illustration for "The Wiggly Tooth Plan", page 3. Characters in this book: Ben, Mom. Setting: at Ben's house. Illustrate exactly what this page says: ""I have a plan," said Ben. "I will eat an apple."" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-010-p04.png   (쪽 글: He took a big bite. The tooth was still in.)
+Picture-book page illustration for "The Wiggly Tooth Plan", page 4. Characters in this book: Ben, Mom. Setting: at Ben's house. Illustrate exactly what this page says: "He took a big bite. The tooth was still in." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-010-p05.png   (쪽 글: "New plan! I will jump up and down.")
+Picture-book page illustration for "The Wiggly Tooth Plan", page 5. Characters in this book: Ben, Mom. Setting: at Ben's house. Illustrate exactly what this page says: ""New plan! I will jump up and down."" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-010-p06.png   (쪽 글: Ben jumped ten times. The tooth was still in.)
+Picture-book page illustration for "The Wiggly Tooth Plan", page 6. Characters in this book: Ben, Mom. Setting: at Ben's house. Illustrate exactly what this page says: "Ben jumped ten times. The tooth was still in." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-010-p07.png   (쪽 글: "New plan! I will tie a string to it.")
+Picture-book page illustration for "The Wiggly Tooth Plan", page 7. Characters in this book: Ben, Mom. Setting: at Ben's house. Illustrate exactly what this page says: ""New plan! I will tie a string to it."" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-010-p08.png   (쪽 글: But the string looked scary, so Ben stopped.)
+Picture-book page illustration for "The Wiggly Tooth Plan", page 8. Characters in this book: Ben, Mom. Setting: at Ben's house. Illustrate exactly what this page says: "But the string looked scary, so Ben stopped." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-010-p09.png   (쪽 글: That night, Mom made corn on the cob.)
+Picture-book page illustration for "The Wiggly Tooth Plan", page 9. Characters in this book: Ben, Mom. Setting: at Ben's house. Illustrate exactly what this page says: "That night, Mom made corn on the cob." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-010-p10.png   (쪽 글: Ben took one bite, and out came the tooth!)
+Picture-book page illustration for "The Wiggly Tooth Plan", page 10. Characters in this book: Ben, Mom. Setting: at Ben's house. Illustrate exactly what this page says: "Ben took one bite, and out came the tooth!" Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-010-p11.png   (쪽 글: "Best plan ever," said Ben with a big, gappy smile.)
+Picture-book page illustration for "The Wiggly Tooth Plan", page 11. Characters in this book: Ben, Mom. Setting: at Ben's house. Illustrate exactly what this page says: ""Best plan ever," said Ben with a big, gappy smile." Style: clean, friendly flat vector illustration with simple shapes and clear colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

@@ -1,0 +1,39 @@
+Sea Otters Hold Hands (L5-028) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-028.png
+Nonfiction book: "Sea Otters Hold Hands". Topic: sea otters. Show an inviting scene that explains: Sea otters float on their backs and have very thick fur. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-028-p01.png   (쪽 글: Sea otters are furry animals that live in the cold sea. They spend most of their lives floating on their backs.)
+Picture-book page illustration for "Sea Otters Hold Hands", page 1. Topic: sea otters. Illustrate exactly what this page says: "Sea otters are furry animals that live in the cold sea. They spend most of their lives floating on their backs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-028-p02.png   (쪽 글: A sea otter's fur is the thickest of any animal. It keeps the otter warm and dry, even in icy water.)
+Picture-book page illustration for "Sea Otters Hold Hands", page 2. Topic: sea otters. Illustrate exactly what this page says: "A sea otter's fur is the thickest of any animal. It keeps the otter warm and dry, even in icy water." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-028-p03.png   (쪽 글: Otters spend a lot of time cleaning and fluffing their fur. When it is time to sleep, otters have a problem.)
+Picture-book page illustration for "Sea Otters Hold Hands", page 3. Topic: sea otters. Illustrate exactly what this page says: "Otters spend a lot of time cleaning and fluffing their fur. When it is time to sleep, otters have a problem." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-028-p04.png   (쪽 글: The waves could carry them away! So sea otters do something sweet. They hold hands.)
+Picture-book page illustration for "Sea Otters Hold Hands", page 4. Topic: sea otters. Illustrate exactly what this page says: "The waves could carry them away! So sea otters do something sweet. They hold hands." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-028-p05.png   (쪽 글: A group of otters holding hands is called a raft. Some otters also wrap themselves in long seaweed, like a blanket.)
+Picture-book page illustration for "Sea Otters Hold Hands", page 5. Topic: sea otters. Illustrate exactly what this page says: "A group of otters holding hands is called a raft. Some otters also wrap themselves in long seaweed, like a blanket." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-028-p06.png   (쪽 글: Sea otters are also clever eaters. An otter dives down and brings up a clam and a flat rock.)
+Picture-book page illustration for "Sea Otters Hold Hands", page 6. Topic: sea otters. Illustrate exactly what this page says: "Sea otters are also clever eaters. An otter dives down and brings up a clam and a flat rock." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-028-p07.png   (쪽 글: It puts the rock on its belly and bangs the clam on it.)
+Picture-book page illustration for "Sea Otters Hold Hands", page 7. Topic: sea otters. Illustrate exactly what this page says: "It puts the rock on its belly and bangs the clam on it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-028-p08.png   (쪽 글: Crack! The shell breaks, and the otter eats its snack. Otters also eat sea urchins, which are spiky balls that eat seaweed.)
+Picture-book page illustration for "Sea Otters Hold Hands", page 8. Topic: sea otters. Illustrate exactly what this page says: "Crack! The shell breaks, and the otter eats its snack. Otters also eat sea urchins, which are spiky balls that eat seaweed." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-028-p09.png   (쪽 글: Without otters, there would be too many urchins, and the seaweed forests would disappear.)
+Picture-book page illustration for "Sea Otters Hold Hands", page 9. Topic: sea otters. Illustrate exactly what this page says: "Without otters, there would be too many urchins, and the seaweed forests would disappear." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-028-p10.png   (쪽 글: So these furry floaters help keep the sea healthy.)
+Picture-book page illustration for "Sea Otters Hold Hands", page 10. Topic: sea otters. Illustrate exactly what this page says: "So these furry floaters help keep the sea healthy." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

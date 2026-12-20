@@ -1,0 +1,48 @@
+The Grumpy Cloud (L5-014) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-014.png
+Story: "The Grumpy Cloud". Main characters: Gus the cloud, the farmer, flowers and frogs. Setting: in the sky and over a dry farm. Show this moment from the beginning of the story: Gus thought no one liked him. Match these details from the first page: "Gus was a small gray cloud, and he was grumpy." Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-014-p01.png   (쪽 글: Gus was a small gray cloud, and he was grumpy.)
+Picture-book page illustration for "The Grumpy Cloud", page 1. Characters in this book: Gus the cloud, the farmer, flowers and frogs. Setting: in the sky and over a dry farm. Illustrate exactly what this page says: "Gus was a small gray cloud, and he was grumpy." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-014-p02.png   (쪽 글: "Everyone loves the sun," he grumbled. "No one loves me.")
+Picture-book page illustration for "The Grumpy Cloud", page 2. Characters in this book: Gus the cloud, the farmer, flowers and frogs. Setting: in the sky and over a dry farm. Illustrate exactly what this page says: ""Everyone loves the sun," he grumbled. "No one loves me."" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-014-p03.png   (쪽 글: When Gus came by, kids went inside.)
+Picture-book page illustration for "The Grumpy Cloud", page 3. Characters in this book: Gus the cloud, the farmer, flowers and frogs. Setting: in the sky and over a dry farm. Illustrate exactly what this page says: "When Gus came by, kids went inside." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-014-p04.png   (쪽 글: Picnics ended, and people opened their umbrellas.)
+Picture-book page illustration for "The Grumpy Cloud", page 4. Characters in this book: Gus the cloud, the farmer, flowers and frogs. Setting: in the sky and over a dry farm. Illustrate exactly what this page says: "Picnics ended, and people opened their umbrellas." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-014-p05.png   (쪽 글: "See?" said Gus. "They don't want me.")
+Picture-book page illustration for "The Grumpy Cloud", page 5. Characters in this book: Gus the cloud, the farmer, flowers and frogs. Setting: in the sky and over a dry farm. Illustrate exactly what this page says: ""See?" said Gus. "They don't want me."" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-014-p06.png   (쪽 글: One day, Gus floated over a dry farm.)
+Picture-book page illustration for "The Grumpy Cloud", page 6. Characters in this book: Gus the cloud, the farmer, flowers and frogs. Setting: in the sky and over a dry farm. Illustrate exactly what this page says: "One day, Gus floated over a dry farm." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-014-p07.png   (쪽 글: The flowers were droopy and brown. The pond was almost empty.)
+Picture-book page illustration for "The Grumpy Cloud", page 7. Characters in this book: Gus the cloud, the farmer, flowers and frogs. Setting: in the sky and over a dry farm. Illustrate exactly what this page says: "The flowers were droopy and brown. The pond was almost empty." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-014-p08.png   (쪽 글: The farmer looked up at Gus. "Please," she said. "Please rain!")
+Picture-book page illustration for "The Grumpy Cloud", page 8. Characters in this book: Gus the cloud, the farmer, flowers and frogs. Setting: in the sky and over a dry farm. Illustrate exactly what this page says: "The farmer looked up at Gus. "Please," she said. "Please rain!"" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-014-p09.png   (쪽 글: Gus was surprised. Someone wanted him!)
+Picture-book page illustration for "The Grumpy Cloud", page 9. Characters in this book: Gus the cloud, the farmer, flowers and frogs. Setting: in the sky and over a dry farm. Illustrate exactly what this page says: "Gus was surprised. Someone wanted him!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-014-p10.png   (쪽 글: So he rained and rained.)
+Picture-book page illustration for "The Grumpy Cloud", page 10. Characters in this book: Gus the cloud, the farmer, flowers and frogs. Setting: in the sky and over a dry farm. Illustrate exactly what this page says: "So he rained and rained." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-014-p11.png   (쪽 글: The flowers stood up tall. The frogs sang in the full pond.)
+Picture-book page illustration for "The Grumpy Cloud", page 11. Characters in this book: Gus the cloud, the farmer, flowers and frogs. Setting: in the sky and over a dry farm. Illustrate exactly what this page says: "The flowers stood up tall. The frogs sang in the full pond." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-014-p12.png   (쪽 글: The farmer danced in the mud.)
+Picture-book page illustration for "The Grumpy Cloud", page 12. Characters in this book: Gus the cloud, the farmer, flowers and frogs. Setting: in the sky and over a dry farm. Illustrate exactly what this page says: "The farmer danced in the mud." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-014-p13.png   (쪽 글: Gus felt light and happy. He was not grumpy anymore.)
+Picture-book page illustration for "The Grumpy Cloud", page 13. Characters in this book: Gus the cloud, the farmer, flowers and frogs. Setting: in the sky and over a dry farm. Illustrate exactly what this page says: "Gus felt light and happy. He was not grumpy anymore." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

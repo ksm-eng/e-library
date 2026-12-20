@@ -1,0 +1,42 @@
+Why Do We Yawn? (L5-029) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-029.png
+Nonfiction book: "Why Do We Yawn?". Topic: yawning. Show an inviting scene that explains: We yawn when we are tired or bored. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-029-p01.png   (쪽 글: Open your mouth wide and take a big, deep breath. Ahhh. That is a yawn!)
+Picture-book page illustration for "Why Do We Yawn?", page 1. Topic: yawning. Illustrate exactly what this page says: "Open your mouth wide and take a big, deep breath. Ahhh. That is a yawn!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-029-p02.png   (쪽 글: Everyone yawns, even babies before they are born. We often yawn when we are tired or sleepy.)
+Picture-book page illustration for "Why Do We Yawn?", page 2. Topic: yawning. Illustrate exactly what this page says: "Everyone yawns, even babies before they are born. We often yawn when we are tired or sleepy." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-029-p03.png   (쪽 글: We also yawn when we are bored, like when a car ride is very long.)
+Picture-book page illustration for "Why Do We Yawn?", page 3. Topic: yawning. Illustrate exactly what this page says: "We also yawn when we are bored, like when a car ride is very long." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-029-p04.png   (쪽 글: But why do we yawn at all? Scientists are still trying to find out.)
+Picture-book page illustration for "Why Do We Yawn?", page 4. Topic: yawning. Illustrate exactly what this page says: "But why do we yawn at all? Scientists are still trying to find out." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-029-p05.png   (쪽 글: One idea is that yawning cools down the brain. When you yawn, you pull in a big gulp of cool air.)
+Picture-book page illustration for "Why Do We Yawn?", page 5. Topic: yawning. Illustrate exactly what this page says: "One idea is that yawning cools down the brain. When you yawn, you pull in a big gulp of cool air." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-029-p06.png   (쪽 글: The muscles in your face stretch, and more blood moves to your head.)
+Picture-book page illustration for "Why Do We Yawn?", page 6. Topic: yawning. Illustrate exactly what this page says: "The muscles in your face stretch, and more blood moves to your head." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-029-p07.png   (쪽 글: This may help your brain wake up and work better. Here is a funny thing about yawns. They are catching!)
+Picture-book page illustration for "Why Do We Yawn?", page 7. Topic: yawning. Illustrate exactly what this page says: "This may help your brain wake up and work better. Here is a funny thing about yawns. They are catching!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-029-p08.png   (쪽 글: If you see someone yawn, you will probably yawn, too. Even reading about yawns can make people yawn. Are you yawning now?)
+Picture-book page illustration for "Why Do We Yawn?", page 8. Topic: yawning. Illustrate exactly what this page says: "If you see someone yawn, you will probably yawn, too. Even reading about yawns can make people yawn. Are you yawning now?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-029-p09.png   (쪽 글: People are not the only ones who yawn. Dogs, cats, lions and even fish yawn.)
+Picture-book page illustration for "Why Do We Yawn?", page 9. Topic: yawning. Illustrate exactly what this page says: "People are not the only ones who yawn. Dogs, cats, lions and even fish yawn." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-029-p10.png   (쪽 글: A dog may yawn when it sees its owner yawn!)
+Picture-book page illustration for "Why Do We Yawn?", page 10. Topic: yawning. Illustrate exactly what this page says: "A dog may yawn when it sees its owner yawn!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-029-p11.png   (쪽 글: So the next time you yawn, remember that your body is just taking care of your brain.)
+Picture-book page illustration for "Why Do We Yawn?", page 11. Topic: yawning. Illustrate exactly what this page says: "So the next time you yawn, remember that your body is just taking care of your brain." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

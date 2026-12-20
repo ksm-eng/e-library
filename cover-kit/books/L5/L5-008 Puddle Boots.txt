@@ -1,0 +1,42 @@
+Puddle Boots (L5-008) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-008.png
+Story: "Puddle Boots". Main characters: Lily, Dad. Setting: at home and outside in the rain. Show this moment from the beginning of the story: Lily had new boots, but it did not rain. Match these details from the first page: "Lily got new boots for her birthday." Do not show the ending. Book cover image in this style: airy watercolor painting with soft washes that capture the season, light and weather. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-008-p01.png   (쪽 글: Lily got new boots for her birthday.)
+Picture-book page illustration for "Puddle Boots", page 1. Characters in this book: Lily, Dad. Setting: at home and outside in the rain. Illustrate exactly what this page says: "Lily got new boots for her birthday." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-008-p02.png   (쪽 글: They were yellow, with green frogs on the sides.)
+Picture-book page illustration for "Puddle Boots", page 2. Characters in this book: Lily, Dad. Setting: at home and outside in the rain. Illustrate exactly what this page says: "They were yellow, with green frogs on the sides." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-008-p03.png   (쪽 글: "I need rain!" said Lily.)
+Picture-book page illustration for "Puddle Boots", page 3. Characters in this book: Lily, Dad. Setting: at home and outside in the rain. Illustrate exactly what this page says: ""I need rain!" said Lily." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-008-p04.png   (쪽 글: But the sun came out on Monday, and it came out on Tuesday, too.)
+Picture-book page illustration for "Puddle Boots", page 4. Characters in this book: Lily, Dad. Setting: at home and outside in the rain. Illustrate exactly what this page says: "But the sun came out on Monday, and it came out on Tuesday, too." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-008-p05.png   (쪽 글: Lily looked at the sky every day.)
+Picture-book page illustration for "Puddle Boots", page 5. Characters in this book: Lily, Dad. Setting: at home and outside in the rain. Illustrate exactly what this page says: "Lily looked at the sky every day." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-008-p06.png   (쪽 글: On Friday, she heard a tap, tap, tap on the window.)
+Picture-book page illustration for "Puddle Boots", page 6. Characters in this book: Lily, Dad. Setting: at home and outside in the rain. Illustrate exactly what this page says: "On Friday, she heard a tap, tap, tap on the window." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-008-p07.png   (쪽 글: "Rain!" Lily pulled on her boots and ran outside.)
+Picture-book page illustration for "Puddle Boots", page 7. Characters in this book: Lily, Dad. Setting: at home and outside in the rain. Illustrate exactly what this page says: ""Rain!" Lily pulled on her boots and ran outside." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-008-p08.png   (쪽 글: She found a big puddle and jumped. Splash!)
+Picture-book page illustration for "Puddle Boots", page 8. Characters in this book: Lily, Dad. Setting: at home and outside in the rain. Illustrate exactly what this page says: "She found a big puddle and jumped. Splash!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-008-p09.png   (쪽 글: She found a bigger one. SPLASH!)
+Picture-book page illustration for "Puddle Boots", page 9. Characters in this book: Lily, Dad. Setting: at home and outside in the rain. Illustrate exactly what this page says: "She found a bigger one. SPLASH!" Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-008-p10.png   (쪽 글: Dad came out in his old boots.)
+Picture-book page illustration for "Puddle Boots", page 10. Characters in this book: Lily, Dad. Setting: at home and outside in the rain. Illustrate exactly what this page says: "Dad came out in his old boots." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-008-p11.png   (쪽 글: "My turn!" he said, and the biggest splash of all went up.)
+Picture-book page illustration for "Puddle Boots", page 11. Characters in this book: Lily, Dad. Setting: at home and outside in the rain. Illustrate exactly what this page says: ""My turn!" he said, and the biggest splash of all went up." Style: airy watercolor painting with soft washes that capture the season, light and weather. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

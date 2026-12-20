@@ -1,0 +1,51 @@
+Sugar Bugs and Toothbrushes (L5-039) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-039.png
+Nonfiction book: "Sugar Bugs and Toothbrushes". Topic: sugar bugs and teeth. Show an inviting scene that explains: Bacteria in your mouth eat sugar and make acid. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-039-p01.png   (쪽 글: Did you know that tiny living things are in your mouth right now?)
+Picture-book page illustration for "Sugar Bugs and Toothbrushes", page 1. Topic: sugar bugs and teeth. Illustrate exactly what this page says: "Did you know that tiny living things are in your mouth right now?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-039-p02.png   (쪽 글: They are called bacteria. They are so small that you cannot see them.)
+Picture-book page illustration for "Sugar Bugs and Toothbrushes", page 2. Topic: sugar bugs and teeth. Illustrate exactly what this page says: "They are called bacteria. They are so small that you cannot see them." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-039-p03.png   (쪽 글: Some bacteria are helpful, but some can hurt your teeth. These bacteria love sugar. Some people call them sugar bugs.)
+Picture-book page illustration for "Sugar Bugs and Toothbrushes", page 3. Topic: sugar bugs and teeth. Illustrate exactly what this page says: "Some bacteria are helpful, but some can hurt your teeth. These bacteria love sugar. Some people call them sugar bugs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-039-p04.png   (쪽 글: When you eat candy, cookies or sweet drinks, the sugar bugs have a party.)
+Picture-book page illustration for "Sugar Bugs and Toothbrushes", page 4. Topic: sugar bugs and teeth. Illustrate exactly what this page says: "When you eat candy, cookies or sweet drinks, the sugar bugs have a party." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-039-p05.png   (쪽 글: They gobble up the sugar that is left on your teeth.)
+Picture-book page illustration for "Sugar Bugs and Toothbrushes", page 5. Topic: sugar bugs and teeth. Illustrate exactly what this page says: "They gobble up the sugar that is left on your teeth." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-039-p06.png   (쪽 글: Then they make acid. Acid is a sour liquid that can slowly melt things.)
+Picture-book page illustration for "Sugar Bugs and Toothbrushes", page 6. Topic: sugar bugs and teeth. Illustrate exactly what this page says: "Then they make acid. Acid is a sour liquid that can slowly melt things." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-039-p07.png   (쪽 글: Little by little, the acid makes tiny holes in your teeth. These holes are called cavities.)
+Picture-book page illustration for "Sugar Bugs and Toothbrushes", page 7. Topic: sugar bugs and teeth. Illustrate exactly what this page says: "Little by little, the acid makes tiny holes in your teeth. These holes are called cavities." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-039-p08.png   (쪽 글: Cavities can hurt, and a dentist has to fix them. The good news is that you can stop the sugar bugs!)
+Picture-book page illustration for "Sugar Bugs and Toothbrushes", page 8. Topic: sugar bugs and teeth. Illustrate exactly what this page says: "Cavities can hurt, and a dentist has to fix them. The good news is that you can stop the sugar bugs!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-039-p09.png   (쪽 글: Brush your teeth two times a day, in the morning and before bed.)
+Picture-book page illustration for "Sugar Bugs and Toothbrushes", page 9. Topic: sugar bugs and teeth. Illustrate exactly what this page says: "Brush your teeth two times a day, in the morning and before bed." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-039-p10.png   (쪽 글: Brush for two whole minutes. That is about as long as singing a song three times.)
+Picture-book page illustration for "Sugar Bugs and Toothbrushes", page 10. Topic: sugar bugs and teeth. Illustrate exactly what this page says: "Brush for two whole minutes. That is about as long as singing a song three times." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-039-p11.png   (쪽 글: Brush the front, the back and the tops of every tooth. Don't forget your tongue! Sugar bugs hide there, too.)
+Picture-book page illustration for "Sugar Bugs and Toothbrushes", page 11. Topic: sugar bugs and teeth. Illustrate exactly what this page says: "Brush the front, the back and the tops of every tooth. Don't forget your tongue! Sugar bugs hide there, too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-039-p12.png   (쪽 글: Floss once a day to clean between your teeth, where a toothbrush cannot reach.)
+Picture-book page illustration for "Sugar Bugs and Toothbrushes", page 12. Topic: sugar bugs and teeth. Illustrate exactly what this page says: "Floss once a day to clean between your teeth, where a toothbrush cannot reach." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-039-p13.png   (쪽 글: Drink water instead of sweet drinks, and eat crunchy fruits and vegetables. Visit the dentist for a checkup two times a year.)
+Picture-book page illustration for "Sugar Bugs and Toothbrushes", page 13. Topic: sugar bugs and teeth. Illustrate exactly what this page says: "Drink water instead of sweet drinks, and eat crunchy fruits and vegetables. Visit the dentist for a checkup two times a year." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L5-039-p14.png   (쪽 글: Your teeth have to last a long, long time, so take good care of them.)
+Picture-book page illustration for "Sugar Bugs and Toothbrushes", page 14. Topic: sugar bugs and teeth. Illustrate exactly what this page says: "Your teeth have to last a long, long time, so take good care of them." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

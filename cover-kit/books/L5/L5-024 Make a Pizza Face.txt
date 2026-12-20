@@ -1,0 +1,48 @@
+Make a Pizza Face (L5-024) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-024.png
+Nonfiction book: "Make a Pizza Face". Topic: making a pizza face. Show an inviting scene that explains: You need flat bread, sauce, cheese and toppings. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-024-p01.png   (쪽 글: Do you want to make a pizza that smiles at you? Let's make a pizza face!)
+Picture-book page illustration for "Make a Pizza Face", page 1. Topic: making a pizza face. Illustrate exactly what this page says: "Do you want to make a pizza that smiles at you? Let's make a pizza face!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-024-p02.png   (쪽 글: You will need a round flat bread, tomato sauce and cheese.)
+Picture-book page illustration for "Make a Pizza Face", page 2. Topic: making a pizza face. Illustrate exactly what this page says: "You will need a round flat bread, tomato sauce and cheese." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-024-p03.png   (쪽 글: You will also need some fun toppings, like olives, peppers and mushrooms.)
+Picture-book page illustration for "Make a Pizza Face", page 3. Topic: making a pizza face. Illustrate exactly what this page says: "You will also need some fun toppings, like olives, peppers and mushrooms." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-024-p04.png   (쪽 글: Ask a grown-up to help you with the oven.)
+Picture-book page illustration for "Make a Pizza Face", page 4. Topic: making a pizza face. Illustrate exactly what this page says: "Ask a grown-up to help you with the oven." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-024-p05.png   (쪽 글: First, spread the tomato sauce on the bread with a spoon.)
+Picture-book page illustration for "Make a Pizza Face", page 5. Topic: making a pizza face. Illustrate exactly what this page says: "First, spread the tomato sauce on the bread with a spoon." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-024-p06.png   (쪽 글: Next, sprinkle the cheese all over the sauce.)
+Picture-book page illustration for "Make a Pizza Face", page 6. Topic: making a pizza face. Illustrate exactly what this page says: "Next, sprinkle the cheese all over the sauce." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-024-p07.png   (쪽 글: Now comes the fun part! Make a face.)
+Picture-book page illustration for "Make a Pizza Face", page 7. Topic: making a pizza face. Illustrate exactly what this page says: "Now comes the fun part! Make a face." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-024-p08.png   (쪽 글: Put two olives on top for eyes.)
+Picture-book page illustration for "Make a Pizza Face", page 8. Topic: making a pizza face. Illustrate exactly what this page says: "Put two olives on top for eyes." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-024-p09.png   (쪽 글: Use a long strip of red pepper for a big smile.)
+Picture-book page illustration for "Make a Pizza Face", page 9. Topic: making a pizza face. Illustrate exactly what this page says: "Use a long strip of red pepper for a big smile." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-024-p10.png   (쪽 글: Add mushrooms for ears, and a cherry tomato for a nose.)
+Picture-book page illustration for "Make a Pizza Face", page 10. Topic: making a pizza face. Illustrate exactly what this page says: "Add mushrooms for ears, and a cherry tomato for a nose." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-024-p11.png   (쪽 글: You can make a happy face, a silly face or even a monster face!)
+Picture-book page illustration for "Make a Pizza Face", page 11. Topic: making a pizza face. Illustrate exactly what this page says: "You can make a happy face, a silly face or even a monster face!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-024-p12.png   (쪽 글: Bake the pizza until the cheese melts and bubbles.)
+Picture-book page illustration for "Make a Pizza Face", page 12. Topic: making a pizza face. Illustrate exactly what this page says: "Bake the pizza until the cheese melts and bubbles." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-024-p13.png   (쪽 글: Let it cool for a few minutes. Then take a bite of your pizza face!)
+Picture-book page illustration for "Make a Pizza Face", page 13. Topic: making a pizza face. Illustrate exactly what this page says: "Let it cool for a few minutes. Then take a bite of your pizza face!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

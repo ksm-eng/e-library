@@ -1,0 +1,48 @@
+A Spider Spins a Web (L5-026) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-026.png
+Nonfiction book: "A Spider Spins a Web". Topic: spider webs. Show an inviting scene that explains: A spider makes silk inside its body. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-026-p01.png   (쪽 글: Have you ever seen a web shining with drops of dew?)
+Picture-book page illustration for "A Spider Spins a Web", page 1. Topic: spider webs. Illustrate exactly what this page says: "Have you ever seen a web shining with drops of dew?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-026-p02.png   (쪽 글: A spider made it with silk from its own body.)
+Picture-book page illustration for "A Spider Spins a Web", page 2. Topic: spider webs. Illustrate exactly what this page says: "A spider made it with silk from its own body." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-026-p03.png   (쪽 글: Spider silk is thin, but it is very strong.)
+Picture-book page illustration for "A Spider Spins a Web", page 3. Topic: spider webs. Illustrate exactly what this page says: "Spider silk is thin, but it is very strong." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-026-p04.png   (쪽 글: To start a web, the spider lets out a long thread.)
+Picture-book page illustration for "A Spider Spins a Web", page 4. Topic: spider webs. Illustrate exactly what this page says: "To start a web, the spider lets out a long thread." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-026-p05.png   (쪽 글: The wind carries the thread to a branch or a fence.)
+Picture-book page illustration for "A Spider Spins a Web", page 5. Topic: spider webs. Illustrate exactly what this page says: "The wind carries the thread to a branch or a fence." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-026-p06.png   (쪽 글: When it sticks, the spider has a bridge.)
+Picture-book page illustration for "A Spider Spins a Web", page 6. Topic: spider webs. Illustrate exactly what this page says: "When it sticks, the spider has a bridge." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-026-p07.png   (쪽 글: Next, the spider makes lines that go out from the middle, like the spokes of a bike wheel.)
+Picture-book page illustration for "A Spider Spins a Web", page 7. Topic: spider webs. Illustrate exactly what this page says: "Next, the spider makes lines that go out from the middle, like the spokes of a bike wheel." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-026-p08.png   (쪽 글: Then it walks round and round, adding sticky silk in a spiral.)
+Picture-book page illustration for "A Spider Spins a Web", page 8. Topic: spider webs. Illustrate exactly what this page says: "Then it walks round and round, adding sticky silk in a spiral." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-026-p09.png   (쪽 글: It takes about one hour to make the whole web.)
+Picture-book page illustration for "A Spider Spins a Web", page 9. Topic: spider webs. Illustrate exactly what this page says: "It takes about one hour to make the whole web." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-026-p10.png   (쪽 글: Now the spider waits in the middle or hides nearby.)
+Picture-book page illustration for "A Spider Spins a Web", page 10. Topic: spider webs. Illustrate exactly what this page says: "Now the spider waits in the middle or hides nearby." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-026-p11.png   (쪽 글: When a bug flies into the web, it gets stuck.)
+Picture-book page illustration for "A Spider Spins a Web", page 11. Topic: spider webs. Illustrate exactly what this page says: "When a bug flies into the web, it gets stuck." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-026-p12.png   (쪽 글: The spider feels the web shake and rushes over to catch its dinner.)
+Picture-book page illustration for "A Spider Spins a Web", page 12. Topic: spider webs. Illustrate exactly what this page says: "The spider feels the web shake and rushes over to catch its dinner." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-026-p13.png   (쪽 글: Many spiders make a new web every single day!)
+Picture-book page illustration for "A Spider Spins a Web", page 13. Topic: spider webs. Illustrate exactly what this page says: "Many spiders make a new web every single day!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

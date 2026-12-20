@@ -1,0 +1,45 @@
+The Worst Haircut Ever (L5-034) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-034.png
+Story: "The Worst Haircut Ever". Main characters: Sam, Dad, Mom. Setting: at home before Picture Day. Show this moment from the beginning of the story: Sam cut his own bangs and made them tiny and crooked. Match these details from the first page: "Picture Day was tomorrow, and Sam's bangs were too long. They hung right over his eyes." Do not show the ending. Book cover image in this style: soft pastel crayon drawing with warm, tender colors. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-034-p01.png   (쪽 글: Picture Day was tomorrow, and Sam's bangs were too long. They hung right over his eyes.)
+Picture-book page illustration for "The Worst Haircut Ever", page 1. Characters in this book: Sam, Dad, Mom. Setting: at home before Picture Day. Illustrate exactly what this page says: "Picture Day was tomorrow, and Sam's bangs were too long. They hung right over his eyes." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-034-p02.png   (쪽 글: "I can fix this myself," he said, and he found Mom's scissors. Snip! He cut a little off the left side.)
+Picture-book page illustration for "The Worst Haircut Ever", page 2. Characters in this book: Sam, Dad, Mom. Setting: at home before Picture Day. Illustrate exactly what this page says: ""I can fix this myself," he said, and he found Mom's scissors. Snip! He cut a little off the left side." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-034-p03.png   (쪽 글: He looked in the mirror. Now the left side was shorter than the right.)
+Picture-book page illustration for "The Worst Haircut Ever", page 3. Characters in this book: Sam, Dad, Mom. Setting: at home before Picture Day. Illustrate exactly what this page says: "He looked in the mirror. Now the left side was shorter than the right." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-034-p04.png   (쪽 글: Snip! He cut the right side. Now the right side was shorter.)
+Picture-book page illustration for "The Worst Haircut Ever", page 4. Characters in this book: Sam, Dad, Mom. Setting: at home before Picture Day. Illustrate exactly what this page says: "Snip! He cut the right side. Now the right side was shorter." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-034-p05.png   (쪽 글: Snip, snip, snip! Left, right, left, right. When Sam finally stopped, his bangs were tiny and very crooked.)
+Picture-book page illustration for "The Worst Haircut Ever", page 5. Characters in this book: Sam, Dad, Mom. Setting: at home before Picture Day. Illustrate exactly what this page says: "Snip, snip, snip! Left, right, left, right. When Sam finally stopped, his bangs were tiny and very crooked." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-034-p06.png   (쪽 글: They looked like a little row of sharp teeth. "Oh no," Sam whispered. "This is the worst haircut ever.")
+Picture-book page illustration for "The Worst Haircut Ever", page 6. Characters in this book: Sam, Dad, Mom. Setting: at home before Picture Day. Illustrate exactly what this page says: "They looked like a little row of sharp teeth. "Oh no," Sam whispered. "This is the worst haircut ever."" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-034-p07.png   (쪽 글: Just then, Dad walked in. His eyes got wide.)
+Picture-book page illustration for "The Worst Haircut Ever", page 7. Characters in this book: Sam, Dad, Mom. Setting: at home before Picture Day. Illustrate exactly what this page says: "Just then, Dad walked in. His eyes got wide." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-034-p08.png   (쪽 글: Sam's lip shook. "Everyone will laugh at me on Picture Day!")
+Picture-book page illustration for "The Worst Haircut Ever", page 8. Characters in this book: Sam, Dad, Mom. Setting: at home before Picture Day. Illustrate exactly what this page says: "Sam's lip shook. "Everyone will laugh at me on Picture Day!"" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-034-p09.png   (쪽 글: Dad thought for a moment. Then he picked up the scissors. "Hand me those," he said, and he snipped his own bangs!)
+Picture-book page illustration for "The Worst Haircut Ever", page 9. Characters in this book: Sam, Dad, Mom. Setting: at home before Picture Day. Illustrate exactly what this page says: "Dad thought for a moment. Then he picked up the scissors. "Hand me those," he said, and he snipped his own bangs!" Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-034-p10.png   (쪽 글: Now Dad had tiny, crooked bangs, too. Sam stared at him, and then he burst out laughing.)
+Picture-book page illustration for "The Worst Haircut Ever", page 10. Characters in this book: Sam, Dad, Mom. Setting: at home before Picture Day. Illustrate exactly what this page says: "Now Dad had tiny, crooked bangs, too. Sam stared at him, and then he burst out laughing." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-034-p11.png   (쪽 글: The next day, Dad and Sam took a picture together. They had matching haircuts and matching grins.)
+Picture-book page illustration for "The Worst Haircut Ever", page 11. Characters in this book: Sam, Dad, Mom. Setting: at home before Picture Day. Illustrate exactly what this page says: "The next day, Dad and Sam took a picture together. They had matching haircuts and matching grins." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-034-p12.png   (쪽 글: Mom hung the picture on the fridge, and she says it is her favorite.)
+Picture-book page illustration for "The Worst Haircut Ever", page 12. Characters in this book: Sam, Dad, Mom. Setting: at home before Picture Day. Illustrate exactly what this page says: "Mom hung the picture on the fridge, and she says it is her favorite." Style: soft pastel crayon drawing with warm, tender colors. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

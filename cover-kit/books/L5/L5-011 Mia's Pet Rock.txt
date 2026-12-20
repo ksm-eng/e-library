@@ -1,0 +1,45 @@
+Mia's Pet Rock (L5-011) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-011.png
+Story: "Mia's Pet Rock". Main characters: Mia, Jake, Zoe, the class. Setting: at school on Pet Day. Show this moment from the beginning of the story: Mia did not have a pet for Pet Day, and Jake laughed. Match these details from the first page: "It was Pet Day at school. Everyone could bring a pet." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-011-p01.png   (쪽 글: It was Pet Day at school. Everyone could bring a pet.)
+Picture-book page illustration for "Mia's Pet Rock", page 1. Characters in this book: Mia, Jake, Zoe, the class. Setting: at school on Pet Day. Illustrate exactly what this page says: "It was Pet Day at school. Everyone could bring a pet." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-011-p02.png   (쪽 글: Jake brought his hamster. Zoe brought her goldfish.)
+Picture-book page illustration for "Mia's Pet Rock", page 2. Characters in this book: Mia, Jake, Zoe, the class. Setting: at school on Pet Day. Illustrate exactly what this page says: "Jake brought his hamster. Zoe brought her goldfish." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-011-p03.png   (쪽 글: Mia did not have a pet, so she brought a rock.)
+Picture-book page illustration for "Mia's Pet Rock", page 3. Characters in this book: Mia, Jake, Zoe, the class. Setting: at school on Pet Day. Illustrate exactly what this page says: "Mia did not have a pet, so she brought a rock." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-011-p04.png   (쪽 글: She had painted two big eyes and a smile on it.)
+Picture-book page illustration for "Mia's Pet Rock", page 4. Characters in this book: Mia, Jake, Zoe, the class. Setting: at school on Pet Day. Illustrate exactly what this page says: "She had painted two big eyes and a smile on it." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-011-p05.png   (쪽 글: "That's not a pet," Jake laughed.)
+Picture-book page illustration for "Mia's Pet Rock", page 5. Characters in this book: Mia, Jake, Zoe, the class. Setting: at school on Pet Day. Illustrate exactly what this page says: ""That's not a pet," Jake laughed." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-011-p06.png   (쪽 글: "This is Rocky," said Mia. "He is the best pet ever.")
+Picture-book page illustration for "Mia's Pet Rock", page 6. Characters in this book: Mia, Jake, Zoe, the class. Setting: at school on Pet Day. Illustrate exactly what this page says: ""This is Rocky," said Mia. "He is the best pet ever."" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-011-p07.png   (쪽 글: "He never needs food. He never runs away.")
+Picture-book page illustration for "Mia's Pet Rock", page 7. Characters in this book: Mia, Jake, Zoe, the class. Setting: at school on Pet Day. Illustrate exactly what this page says: ""He never needs food. He never runs away."" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-011-p08.png   (쪽 글: "He is a great listener, and he never bites!")
+Picture-book page illustration for "Mia's Pet Rock", page 8. Characters in this book: Mia, Jake, Zoe, the class. Setting: at school on Pet Day. Illustrate exactly what this page says: ""He is a great listener, and he never bites!"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-011-p09.png   (쪽 글: "And he is very, very good at sitting still.")
+Picture-book page illustration for "Mia's Pet Rock", page 9. Characters in this book: Mia, Jake, Zoe, the class. Setting: at school on Pet Day. Illustrate exactly what this page says: ""And he is very, very good at sitting still."" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-011-p10.png   (쪽 글: The whole class giggled.)
+Picture-book page illustration for "Mia's Pet Rock", page 10. Characters in this book: Mia, Jake, Zoe, the class. Setting: at school on Pet Day. Illustrate exactly what this page says: "The whole class giggled." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-011-p11.png   (쪽 글: At recess, everyone looked for rocks on the playground.)
+Picture-book page illustration for "Mia's Pet Rock", page 11. Characters in this book: Mia, Jake, Zoe, the class. Setting: at school on Pet Day. Illustrate exactly what this page says: "At recess, everyone looked for rocks on the playground." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-011-p12.png   (쪽 글: The next day, the class had twenty-two new pets!)
+Picture-book page illustration for "Mia's Pet Rock", page 12. Characters in this book: Mia, Jake, Zoe, the class. Setting: at school on Pet Day. Illustrate exactly what this page says: "The next day, the class had twenty-two new pets!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
