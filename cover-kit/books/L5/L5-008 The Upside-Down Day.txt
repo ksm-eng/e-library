@@ -1,0 +1,54 @@
+The Upside-Down Day (L5-008) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-008.png
+Story: "The Upside-Down Day". Main characters: Lucy, Mom, Dad, the dog, the cat. Setting: Lucy's house and school. Show this moment from the beginning of the story: Everything in Lucy's day was upside down. Match these details from the first page: "When Lucy woke up, something was very wrong." Do not show the ending. Book cover image in this style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-008-p01.png   (쪽 글: When Lucy woke up, something was very wrong.)
+Picture-book page illustration for "The Upside-Down Day", page 1. Characters in this book: Lucy, Mom, Dad, the dog, the cat. Setting: Lucy's house and school. Illustrate exactly what this page says: "When Lucy woke up, something was very wrong." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-008-p02.png   (쪽 글: Her clock was ticking backward.)
+Picture-book page illustration for "The Upside-Down Day", page 2. Characters in this book: Lucy, Mom, Dad, the dog, the cat. Setting: Lucy's house and school. Illustrate exactly what this page says: "Her clock was ticking backward." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-008-p03.png   (쪽 글: Her bed was on the ceiling, and her lamp was on the floor.)
+Picture-book page illustration for "The Upside-Down Day", page 3. Characters in this book: Lucy, Mom, Dad, the dog, the cat. Setting: Lucy's house and school. Illustrate exactly what this page says: "Her bed was on the ceiling, and her lamp was on the floor." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-008-p04.png   (쪽 글: She went down to the kitchen. Dad was walking on the ceiling!)
+Picture-book page illustration for "The Upside-Down Day", page 4. Characters in this book: Lucy, Mom, Dad, the dog, the cat. Setting: Lucy's house and school. Illustrate exactly what this page says: "She went down to the kitchen. Dad was walking on the ceiling!" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-008-p05.png   (쪽 글: "Good night!" he said with a big yawn.)
+Picture-book page illustration for "The Upside-Down Day", page 5. Characters in this book: Lucy, Mom, Dad, the dog, the cat. Setting: Lucy's house and school. Illustrate exactly what this page says: ""Good night!" he said with a big yawn." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-008-p06.png   (쪽 글: "Dad, it is morning," said Lucy.)
+Picture-book page illustration for "The Upside-Down Day", page 6. Characters in this book: Lucy, Mom, Dad, the dog, the cat. Setting: Lucy's house and school. Illustrate exactly what this page says: ""Dad, it is morning," said Lucy." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-008-p07.png   (쪽 글: Mom poured orange juice into a bowl and ate cereal with a fork.)
+Picture-book page illustration for "The Upside-Down Day", page 7. Characters in this book: Lucy, Mom, Dad, the dog, the cat. Setting: Lucy's house and school. Illustrate exactly what this page says: "Mom poured orange juice into a bowl and ate cereal with a fork." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-008-p08.png   (쪽 글: The dog said, "Meow." The cat said, "Woof!")
+Picture-book page illustration for "The Upside-Down Day", page 8. Characters in this book: Lucy, Mom, Dad, the dog, the cat. Setting: Lucy's house and school. Illustrate exactly what this page says: "The dog said, "Meow." The cat said, "Woof!"" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-008-p09.png   (쪽 글: Outside, the rain was falling up into the clouds.)
+Picture-book page illustration for "The Upside-Down Day", page 9. Characters in this book: Lucy, Mom, Dad, the dog, the cat. Setting: Lucy's house and school. Illustrate exactly what this page says: "Outside, the rain was falling up into the clouds." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-008-p10.png   (쪽 글: At school, the teacher said, "Please talk as loudly as you can.")
+Picture-book page illustration for "The Upside-Down Day", page 10. Characters in this book: Lucy, Mom, Dad, the dog, the cat. Setting: Lucy's house and school. Illustrate exactly what this page says: "At school, the teacher said, "Please talk as loudly as you can."" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-008-p11.png   (쪽 글: Lucy's head was spinning. "This is an upside-down day!" she shouted.)
+Picture-book page illustration for "The Upside-Down Day", page 11. Characters in this book: Lucy, Mom, Dad, the dog, the cat. Setting: Lucy's house and school. Illustrate exactly what this page says: "Lucy's head was spinning. "This is an upside-down day!" she shouted." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-008-p12.png   (쪽 글: Suddenly, she heard a ringing sound. Brrring!)
+Picture-book page illustration for "The Upside-Down Day", page 12. Characters in this book: Lucy, Mom, Dad, the dog, the cat. Setting: Lucy's house and school. Illustrate exactly what this page says: "Suddenly, she heard a ringing sound. Brrring!" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-008-p13.png   (쪽 글: Lucy opened her eyes. She was in her bed, and her bed was on the floor.)
+Picture-book page illustration for "The Upside-Down Day", page 13. Characters in this book: Lucy, Mom, Dad, the dog, the cat. Setting: Lucy's house and school. Illustrate exactly what this page says: "Lucy opened her eyes. She was in her bed, and her bed was on the floor." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L5-008-p14.png   (쪽 글: Her clock was ticking forward. Her dog barked. "Woof!")
+Picture-book page illustration for "The Upside-Down Day", page 14. Characters in this book: Lucy, Mom, Dad, the dog, the cat. Setting: Lucy's house and school. Illustrate exactly what this page says: "Her clock was ticking forward. Her dog barked. "Woof!"" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L5-008-p15.png   (쪽 글: Lucy laughed. "Just a dream," she said. Then she checked the ceiling, just in case.)
+Picture-book page illustration for "The Upside-Down Day", page 15. Characters in this book: Lucy, Mom, Dad, the dog, the cat. Setting: Lucy's house and school. Illustrate exactly what this page says: "Lucy laughed. "Just a dream," she said. Then she checked the ceiling, just in case." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

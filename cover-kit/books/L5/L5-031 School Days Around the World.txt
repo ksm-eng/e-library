@@ -1,0 +1,66 @@
+School Days Around the World (L5-031) 그림 요청문 · 표지 1장 + 내지 19장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-031.png
+Nonfiction book: "School Days Around the World". Topic: school days around the world. Show an inviting scene that explains: Students in Japan clean their own classrooms. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-031-p01.png   (쪽 글: Every school day, millions of children all over the world go to school.)
+Picture-book page illustration for "School Days Around the World", page 1. Topic: school days around the world. Illustrate exactly what this page says: "Every school day, millions of children all over the world go to school." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-031-p02.png   (쪽 글: But school is not the same everywhere.)
+Picture-book page illustration for "School Days Around the World", page 2. Topic: school days around the world. Illustrate exactly what this page says: "But school is not the same everywhere." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-031-p03.png   (쪽 글: In Japan, students clean their own classrooms every day.)
+Picture-book page illustration for "School Days Around the World", page 3. Topic: school days around the world. Illustrate exactly what this page says: "In Japan, students clean their own classrooms every day." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-031-p04.png   (쪽 글: There are no cleaners, so the kids do the job themselves.)
+Picture-book page illustration for "School Days Around the World", page 4. Topic: school days around the world. Illustrate exactly what this page says: "There are no cleaners, so the kids do the job themselves." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-031-p05.png   (쪽 글: After lunch, they sweep the floors, wipe the desks and even clean the bathrooms.)
+Picture-book page illustration for "School Days Around the World", page 5. Topic: school days around the world. Illustrate exactly what this page says: "After lunch, they sweep the floors, wipe the desks and even clean the bathrooms." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-031-p06.png   (쪽 글: They say it teaches them to take care of their school.)
+Picture-book page illustration for "School Days Around the World", page 6. Topic: school days around the world. Illustrate exactly what this page says: "They say it teaches them to take care of their school." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-031-p07.png   (쪽 글: In Finland, kids start school when they are seven.)
+Picture-book page illustration for "School Days Around the World", page 7. Topic: school days around the world. Illustrate exactly what this page says: "In Finland, kids start school when they are seven." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-031-p08.png   (쪽 글: They have short lessons and go outside to play after almost every class, even in the snow.)
+Picture-book page illustration for "School Days Around the World", page 8. Topic: school days around the world. Illustrate exactly what this page says: "They have short lessons and go outside to play after almost every class, even in the snow." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-031-p09.png   (쪽 글: They also do very little homework, so they have time to play and rest at home.)
+Picture-book page illustration for "School Days Around the World", page 9. Topic: school days around the world. Illustrate exactly what this page says: "They also do very little homework, so they have time to play and rest at home." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-031-p10.png   (쪽 글: In Kenya, some children walk a long way to school every morning.)
+Picture-book page illustration for "School Days Around the World", page 10. Topic: school days around the world. Illustrate exactly what this page says: "In Kenya, some children walk a long way to school every morning." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-031-p11.png   (쪽 글: They might walk for an hour or more on dusty roads.)
+Picture-book page illustration for "School Days Around the World", page 11. Topic: school days around the world. Illustrate exactly what this page says: "They might walk for an hour or more on dusty roads." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-031-p12.png   (쪽 글: Many wear neat uniforms and carry their books in cloth bags.)
+Picture-book page illustration for "School Days Around the World", page 12. Topic: school days around the world. Illustrate exactly what this page says: "Many wear neat uniforms and carry their books in cloth bags." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-031-p13.png   (쪽 글: In Brazil, many kids go to school for only half the day.)
+Picture-book page illustration for "School Days Around the World", page 13. Topic: school days around the world. Illustrate exactly what this page says: "In Brazil, many kids go to school for only half the day." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L5-031-p14.png   (쪽 글: Some go in the morning, and others go in the afternoon.)
+Picture-book page illustration for "School Days Around the World", page 14. Topic: school days around the world. Illustrate exactly what this page says: "Some go in the morning, and others go in the afternoon." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L5-031-p15.png   (쪽 글: In Korea, students often bow to their teacher at the start of class.)
+Picture-book page illustration for "School Days Around the World", page 15. Topic: school days around the world. Illustrate exactly what this page says: "In Korea, students often bow to their teacher at the start of class." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L5-031-p16.png   (쪽 글: After school, many go to extra classes to learn music, art or English.)
+Picture-book page illustration for "School Days Around the World", page 16. Topic: school days around the world. Illustrate exactly what this page says: "After school, many go to extra classes to learn music, art or English." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L5-031-p17.png   (쪽 글: Schools may look different, but kids everywhere learn to read, write and count.)
+Picture-book page illustration for "School Days Around the World", page 17. Topic: school days around the world. Illustrate exactly what this page says: "Schools may look different, but kids everywhere learn to read, write and count." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L5-031-p18.png   (쪽 글: And kids everywhere love recess!)
+Picture-book page illustration for "School Days Around the World", page 18. Topic: school days around the world. Illustrate exactly what this page says: "And kids everywhere love recess!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L5-031-p19.png   (쪽 글: What do you like best about your school?)
+Picture-book page illustration for "School Days Around the World", page 19. Topic: school days around the world. Illustrate exactly what this page says: "What do you like best about your school?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

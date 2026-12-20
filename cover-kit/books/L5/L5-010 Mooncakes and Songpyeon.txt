@@ -1,0 +1,54 @@
+Mooncakes and Songpyeon (L5-010) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-010.png
+Nonfiction book: "Mooncakes and Songpyeon". Topic: moon festivals in Korea and China. Show an inviting scene that explains: In Korea, families gather for Chuseok and make songpyeon. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-010-p01.png   (쪽 글: In the fall, the full moon is big, round and bright.)
+Picture-book page illustration for "Mooncakes and Songpyeon", page 1. Topic: moon festivals in Korea and China. Illustrate exactly what this page says: "In the fall, the full moon is big, round and bright." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-010-p02.png   (쪽 글: In Korea and China, people have a big holiday for this moon.)
+Picture-book page illustration for "Mooncakes and Songpyeon", page 2. Topic: moon festivals in Korea and China. Illustrate exactly what this page says: "In Korea and China, people have a big holiday for this moon." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-010-p03.png   (쪽 글: In Korea, it is called Chuseok.)
+Picture-book page illustration for "Mooncakes and Songpyeon", page 3. Topic: moon festivals in Korea and China. Illustrate exactly what this page says: "In Korea, it is called Chuseok." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-010-p04.png   (쪽 글: Families go back to the towns where they grew up, so they can be together.)
+Picture-book page illustration for "Mooncakes and Songpyeon", page 4. Topic: moon festivals in Korea and China. Illustrate exactly what this page says: "Families go back to the towns where they grew up, so they can be together." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-010-p05.png   (쪽 글: They thank their grandparents and share food from the fields.)
+Picture-book page illustration for "Mooncakes and Songpyeon", page 5. Topic: moon festivals in Korea and China. Illustrate exactly what this page says: "They thank their grandparents and share food from the fields." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-010-p06.png   (쪽 글: The most famous Chuseok food is songpyeon.)
+Picture-book page illustration for "Mooncakes and Songpyeon", page 6. Topic: moon festivals in Korea and China. Illustrate exactly what this page says: "The most famous Chuseok food is songpyeon." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-010-p07.png   (쪽 글: These are small rice cakes, and each one is shaped like a half moon.)
+Picture-book page illustration for "Mooncakes and Songpyeon", page 7. Topic: moon festivals in Korea and China. Illustrate exactly what this page says: "These are small rice cakes, and each one is shaped like a half moon." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-010-p08.png   (쪽 글: Families make them together and steam them on pine needles.)
+Picture-book page illustration for "Mooncakes and Songpyeon", page 8. Topic: moon festivals in Korea and China. Illustrate exactly what this page says: "Families make them together and steam them on pine needles." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-010-p09.png   (쪽 글: In China, the holiday is called the Moon Festival.)
+Picture-book page illustration for "Mooncakes and Songpyeon", page 9. Topic: moon festivals in Korea and China. Illustrate exactly what this page says: "In China, the holiday is called the Moon Festival." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-010-p10.png   (쪽 글: People eat round mooncakes with sweet bean paste or nuts inside.)
+Picture-book page illustration for "Mooncakes and Songpyeon", page 10. Topic: moon festivals in Korea and China. Illustrate exactly what this page says: "People eat round mooncakes with sweet bean paste or nuts inside." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-010-p11.png   (쪽 글: Some mooncakes have an egg yolk in the middle, like a tiny moon.)
+Picture-book page illustration for "Mooncakes and Songpyeon", page 11. Topic: moon festivals in Korea and China. Illustrate exactly what this page says: "Some mooncakes have an egg yolk in the middle, like a tiny moon." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-010-p12.png   (쪽 글: At night, children walk around with paper lanterns that glow.)
+Picture-book page illustration for "Mooncakes and Songpyeon", page 12. Topic: moon festivals in Korea and China. Illustrate exactly what this page says: "At night, children walk around with paper lanterns that glow." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-010-p13.png   (쪽 글: In both countries, families go outside to look at the moon.)
+Picture-book page illustration for "Mooncakes and Songpyeon", page 13. Topic: moon festivals in Korea and China. Illustrate exactly what this page says: "In both countries, families go outside to look at the moon." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L5-010-p14.png   (쪽 글: Many people make a wish when they see it.)
+Picture-book page illustration for "Mooncakes and Songpyeon", page 14. Topic: moon festivals in Korea and China. Illustrate exactly what this page says: "Many people make a wish when they see it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L5-010-p15.png   (쪽 글: What would you wish for under the full moon?)
+Picture-book page illustration for "Mooncakes and Songpyeon", page 15. Topic: moon festivals in Korea and China. Illustrate exactly what this page says: "What would you wish for under the full moon?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

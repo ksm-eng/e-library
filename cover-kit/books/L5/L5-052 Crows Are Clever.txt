@@ -1,0 +1,87 @@
+Crows Are Clever (L5-052) 그림 요청문 · 표지 1장 + 내지 26장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-052.png
+Nonfiction book: "Crows Are Clever". Topic: crows. Show an inviting scene that explains: Crows have large brains and use tools like hooks made from twigs. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-052-p01.png   (쪽 글: Many people think crows are just noisy black birds. But scientists say crows are some of the smartest animals on the planet.)
+Picture-book page illustration for "Crows Are Clever", page 1. Topic: crows. Illustrate exactly what this page says: "Many people think crows are just noisy black birds. But scientists say crows are some of the smartest animals on the planet." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-052-p02.png   (쪽 글: For their body size, crows have very large brains.)
+Picture-book page illustration for "Crows Are Clever", page 2. Topic: crows. Illustrate exactly what this page says: "For their body size, crows have very large brains." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-052-p03.png   (쪽 글: They can learn new things fast, and they can plan ahead.)
+Picture-book page illustration for "Crows Are Clever", page 3. Topic: crows. Illustrate exactly what this page says: "They can learn new things fast, and they can plan ahead." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-052-p04.png   (쪽 글: In some tests, they solve puzzles as well as a seven-year-old child!)
+Picture-book page illustration for "Crows Are Clever", page 4. Topic: crows. Illustrate exactly what this page says: "In some tests, they solve puzzles as well as a seven-year-old child!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-052-p05.png   (쪽 글: Crows are expert tool users.)
+Picture-book page illustration for "Crows Are Clever", page 5. Topic: crows. Illustrate exactly what this page says: "Crows are expert tool users." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-052-p06.png   (쪽 글: On an island called New Caledonia, crows bend twigs into hooks.)
+Picture-book page illustration for "Crows Are Clever", page 6. Topic: crows. Illustrate exactly what this page says: "On an island called New Caledonia, crows bend twigs into hooks." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-052-p07.png   (쪽 글: They use the hooks to pull tasty grubs out of holes in trees.)
+Picture-book page illustration for "Crows Are Clever", page 7. Topic: crows. Illustrate exactly what this page says: "They use the hooks to pull tasty grubs out of holes in trees." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-052-p08.png   (쪽 글: They even save their best tools and carry them from place to place.)
+Picture-book page illustration for "Crows Are Clever", page 8. Topic: crows. Illustrate exactly what this page says: "They even save their best tools and carry them from place to place." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-052-p09.png   (쪽 글: If a tool breaks, a crow will make a new one, sometimes a better one.)
+Picture-book page illustration for "Crows Are Clever", page 9. Topic: crows. Illustrate exactly what this page says: "If a tool breaks, a crow will make a new one, sometimes a better one." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-052-p10.png   (쪽 글: In Japan, some crows have figured out a clever way to crack hard walnuts.)
+Picture-book page illustration for "Crows Are Clever", page 10. Topic: crows. Illustrate exactly what this page says: "In Japan, some crows have figured out a clever way to crack hard walnuts." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-052-p11.png   (쪽 글: They wait at traffic lights and drop the nuts onto the road when the light is red.)
+Picture-book page illustration for "Crows Are Clever", page 11. Topic: crows. Illustrate exactly what this page says: "They wait at traffic lights and drop the nuts onto the road when the light is red." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-052-p12.png   (쪽 글: Cars drive over the nuts and crack them open.)
+Picture-book page illustration for "Crows Are Clever", page 12. Topic: crows. Illustrate exactly what this page says: "Cars drive over the nuts and crack them open." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-052-p13.png   (쪽 글: When the light turns red again, the crows hop down and eat the nuts safely.)
+Picture-book page illustration for "Crows Are Clever", page 13. Topic: crows. Illustrate exactly what this page says: "When the light turns red again, the crows hop down and eat the nuts safely." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L5-052-p14.png   (쪽 글: Crows also have amazing memories, especially for faces.)
+Picture-book page illustration for "Crows Are Clever", page 14. Topic: crows. Illustrate exactly what this page says: "Crows also have amazing memories, especially for faces." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L5-052-p15.png   (쪽 글: In one study, scientists wore scary masks and caught a few crows, then let them go.)
+Picture-book page illustration for "Crows Are Clever", page 15. Topic: crows. Illustrate exactly what this page says: "In one study, scientists wore scary masks and caught a few crows, then let them go." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L5-052-p16.png   (쪽 글: Years later, whenever a person wore that same mask, crows dived and scolded them loudly.)
+Picture-book page illustration for "Crows Are Clever", page 16. Topic: crows. Illustrate exactly what this page says: "Years later, whenever a person wore that same mask, crows dived and scolded them loudly." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L5-052-p17.png   (쪽 글: Even young crows that had never been caught joined in.)
+Picture-book page illustration for "Crows Are Clever", page 17. Topic: crows. Illustrate exactly what this page says: "Even young crows that had never been caught joined in." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L5-052-p18.png   (쪽 글: The older crows had taught them that the mask meant danger!)
+Picture-book page illustration for "Crows Are Clever", page 18. Topic: crows. Illustrate exactly what this page says: "The older crows had taught them that the mask meant danger!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L5-052-p19.png   (쪽 글: Crows talk to each other with many different calls, and they live in big family groups.)
+Picture-book page illustration for "Crows Are Clever", page 19. Topic: crows. Illustrate exactly what this page says: "Crows talk to each other with many different calls, and they live in big family groups." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L5-052-p20.png   (쪽 글: Young crows stay with their parents for a long time and learn from them.)
+Picture-book page illustration for "Crows Are Clever", page 20. Topic: crows. Illustrate exactly what this page says: "Young crows stay with their parents for a long time and learn from them." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L5-052-p21.png   (쪽 글: Some calls mean food is nearby. Others warn of hawks, cats or people.)
+Picture-book page illustration for "Crows Are Clever", page 21. Topic: crows. Illustrate exactly what this page says: "Some calls mean food is nearby. Others warn of hawks, cats or people." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L5-052-p22.png   (쪽 글: Crows can even remember people who are kind to them.)
+Picture-book page illustration for "Crows Are Clever", page 22. Topic: crows. Illustrate exactly what this page says: "Crows can even remember people who are kind to them." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L5-052-p23.png   (쪽 글: There are stories of crows leaving small gifts, like shiny buttons or beads, for people who feed them.)
+Picture-book page illustration for "Crows Are Clever", page 23. Topic: crows. Illustrate exactly what this page says: "There are stories of crows leaving small gifts, like shiny buttons or beads, for people who feed them." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L5-052-p24.png   (쪽 글: Crows can even play. Some have been seen sliding down snowy roofs again and again, just for fun.)
+Picture-book page illustration for "Crows Are Clever", page 24. Topic: crows. Illustrate exactly what this page says: "Crows can even play. Some have been seen sliding down snowy roofs again and again, just for fun." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[25쪽] 파일 이름: L5-052-p25.png   (쪽 글: So the next time you hear a crow cawing from a rooftop, look closely.)
+Picture-book page illustration for "Crows Are Clever", page 25. Topic: crows. Illustrate exactly what this page says: "So the next time you hear a crow cawing from a rooftop, look closely." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[26쪽] 파일 이름: L5-052-p26.png   (쪽 글: It might be watching you, and it might remember you too.)
+Picture-book page illustration for "Crows Are Clever", page 26. Topic: crows. Illustrate exactly what this page says: "It might be watching you, and it might remember you too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

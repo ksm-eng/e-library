@@ -1,0 +1,54 @@
+The Chirp in the Library (L5-013) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-013.png
+Story: "The Chirp in the Library". Main characters: Ms. Bell, Hana, Class 2B, a cricket. Setting: the school library. Show this moment from the beginning of the story: A mysterious chirping sound filled the quiet library. Match these details from the first page: "The library at Oak Street School was the quietest room in the building." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-013-p01.png   (쪽 글: The library at Oak Street School was the quietest room in the building.)
+Picture-book page illustration for "The Chirp in the Library", page 1. Characters in this book: Ms. Bell, Hana, Class 2B, a cricket. Setting: the school library. Illustrate exactly what this page says: "The library at Oak Street School was the quietest room in the building." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-013-p02.png   (쪽 글: Ms. Bell, the librarian, liked it that way.)
+Picture-book page illustration for "The Chirp in the Library", page 2. Characters in this book: Ms. Bell, Hana, Class 2B, a cricket. Setting: the school library. Illustrate exactly what this page says: "Ms. Bell, the librarian, liked it that way." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-013-p03.png   (쪽 글: One Tuesday, Class 2B came in to choose new books.)
+Picture-book page illustration for "The Chirp in the Library", page 3. Characters in this book: Ms. Bell, Hana, Class 2B, a cricket. Setting: the school library. Illustrate exactly what this page says: "One Tuesday, Class 2B came in to choose new books." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-013-p04.png   (쪽 글: Everyone was reading quietly. Then they heard a sound. Chirp!)
+Picture-book page illustration for "The Chirp in the Library", page 4. Characters in this book: Ms. Bell, Hana, Class 2B, a cricket. Setting: the school library. Illustrate exactly what this page says: "Everyone was reading quietly. Then they heard a sound. Chirp!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-013-p05.png   (쪽 글: Ms. Bell looked up. "Who is making that noise?")
+Picture-book page illustration for "The Chirp in the Library", page 5. Characters in this book: Ms. Bell, Hana, Class 2B, a cricket. Setting: the school library. Illustrate exactly what this page says: "Ms. Bell looked up. "Who is making that noise?"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-013-p06.png   (쪽 글: Nobody answered. Chirp! Chirp!)
+Picture-book page illustration for "The Chirp in the Library", page 6. Characters in this book: Ms. Bell, Hana, Class 2B, a cricket. Setting: the school library. Illustrate exactly what this page says: "Nobody answered. Chirp! Chirp!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-013-p07.png   (쪽 글: The kids began to search. They looked under the tables and behind the computers.)
+Picture-book page illustration for "The Chirp in the Library", page 7. Characters in this book: Ms. Bell, Hana, Class 2B, a cricket. Setting: the school library. Illustrate exactly what this page says: "The kids began to search. They looked under the tables and behind the computers." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-013-p08.png   (쪽 글: Chirp! The sound was coming from the shelf of animal books.)
+Picture-book page illustration for "The Chirp in the Library", page 8. Characters in this book: Ms. Bell, Hana, Class 2B, a cricket. Setting: the school library. Illustrate exactly what this page says: "Chirp! The sound was coming from the shelf of animal books." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-013-p09.png   (쪽 글: Hana pulled out a big book about bugs, and something jumped onto her arm.)
+Picture-book page illustration for "The Chirp in the Library", page 9. Characters in this book: Ms. Bell, Hana, Class 2B, a cricket. Setting: the school library. Illustrate exactly what this page says: "Hana pulled out a big book about bugs, and something jumped onto her arm." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-013-p10.png   (쪽 글: It was a small brown cricket!)
+Picture-book page illustration for "The Chirp in the Library", page 10. Characters in this book: Ms. Bell, Hana, Class 2B, a cricket. Setting: the school library. Illustrate exactly what this page says: "It was a small brown cricket!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-013-p11.png   (쪽 글: "It must have hopped in from the garden," said Ms. Bell.)
+Picture-book page illustration for "The Chirp in the Library", page 11. Characters in this book: Ms. Bell, Hana, Class 2B, a cricket. Setting: the school library. Illustrate exactly what this page says: ""It must have hopped in from the garden," said Ms. Bell." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-013-p12.png   (쪽 글: The kids opened the bug book to learn about crickets.)
+Picture-book page illustration for "The Chirp in the Library", page 12. Characters in this book: Ms. Bell, Hana, Class 2B, a cricket. Setting: the school library. Illustrate exactly what this page says: "The kids opened the bug book to learn about crickets." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-013-p13.png   (쪽 글: They learned that only boy crickets chirp, by rubbing their wings together.)
+Picture-book page illustration for "The Chirp in the Library", page 13. Characters in this book: Ms. Bell, Hana, Class 2B, a cricket. Setting: the school library. Illustrate exactly what this page says: "They learned that only boy crickets chirp, by rubbing their wings together." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L5-013-p14.png   (쪽 글: Then they carried the cricket outside and let it go in the grass.)
+Picture-book page illustration for "The Chirp in the Library", page 14. Characters in this book: Ms. Bell, Hana, Class 2B, a cricket. Setting: the school library. Illustrate exactly what this page says: "Then they carried the cricket outside and let it go in the grass." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L5-013-p15.png   (쪽 글: Ms. Bell smiled. "That was the best noise we ever had in the library.")
+Picture-book page illustration for "The Chirp in the Library", page 15. Characters in this book: Ms. Bell, Hana, Class 2B, a cricket. Setting: the school library. Illustrate exactly what this page says: "Ms. Bell smiled. "That was the best noise we ever had in the library."" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

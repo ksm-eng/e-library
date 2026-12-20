@@ -1,0 +1,51 @@
+Wheels Everywhere (L5-006) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-006.png
+Nonfiction book: "Wheels Everywhere". Topic: wheels. Show an inviting scene that explains: Wheels are on bikes, cars, clocks and even chairs. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-006-p01.png   (쪽 글: Look around you. How many wheels can you find?)
+Picture-book page illustration for "Wheels Everywhere", page 1. Topic: wheels. Illustrate exactly what this page says: "Look around you. How many wheels can you find?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-006-p02.png   (쪽 글: There are wheels on bikes, cars, buses and trains.)
+Picture-book page illustration for "Wheels Everywhere", page 2. Topic: wheels. Illustrate exactly what this page says: "There are wheels on bikes, cars, buses and trains." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-006-p03.png   (쪽 글: There are tiny wheels in clocks and toy cars.)
+Picture-book page illustration for "Wheels Everywhere", page 3. Topic: wheels. Illustrate exactly what this page says: "There are tiny wheels in clocks and toy cars." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-006-p04.png   (쪽 글: Even some chairs and suitcases have wheels!)
+Picture-book page illustration for "Wheels Everywhere", page 4. Topic: wheels. Illustrate exactly what this page says: "Even some chairs and suitcases have wheels!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-006-p05.png   (쪽 글: The wheel was invented about five thousand years ago.)
+Picture-book page illustration for "Wheels Everywhere", page 5. Topic: wheels. Illustrate exactly what this page says: "The wheel was invented about five thousand years ago." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-006-p06.png   (쪽 글: The first wheels were heavy, solid disks cut from wood.)
+Picture-book page illustration for "Wheels Everywhere", page 6. Topic: wheels. Illustrate exactly what this page says: "The first wheels were heavy, solid disks cut from wood." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-006-p07.png   (쪽 글: People used them on carts pulled by oxen.)
+Picture-book page illustration for "Wheels Everywhere", page 7. Topic: wheels. Illustrate exactly what this page says: "People used them on carts pulled by oxen." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-006-p08.png   (쪽 글: Later, people made wheels with spokes, like the ones on a bike.)
+Picture-book page illustration for "Wheels Everywhere", page 8. Topic: wheels. Illustrate exactly what this page says: "Later, people made wheels with spokes, like the ones on a bike." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-006-p09.png   (쪽 글: Spokes made wheels lighter and faster.)
+Picture-book page illustration for "Wheels Everywhere", page 9. Topic: wheels. Illustrate exactly what this page says: "Spokes made wheels lighter and faster." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-006-p10.png   (쪽 글: Much later, people added rubber tires filled with air.)
+Picture-book page illustration for "Wheels Everywhere", page 10. Topic: wheels. Illustrate exactly what this page says: "Much later, people added rubber tires filled with air." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-006-p11.png   (쪽 글: These tires made rides smoother and less bumpy.)
+Picture-book page illustration for "Wheels Everywhere", page 11. Topic: wheels. Illustrate exactly what this page says: "These tires made rides smoother and less bumpy." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-006-p12.png   (쪽 글: Why are wheels so useful? It is much easier to roll a heavy thing than to drag it.)
+Picture-book page illustration for "Wheels Everywhere", page 12. Topic: wheels. Illustrate exactly what this page says: "Why are wheels so useful? It is much easier to roll a heavy thing than to drag it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-006-p13.png   (쪽 글: Try pushing a full box across the floor, and then try a box on wheels.)
+Picture-book page illustration for "Wheels Everywhere", page 13. Topic: wheels. Illustrate exactly what this page says: "Try pushing a full box across the floor, and then try a box on wheels." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L5-006-p14.png   (쪽 글: The wheel is one of the most important tools people ever made.)
+Picture-book page illustration for "Wheels Everywhere", page 14. Topic: wheels. Illustrate exactly what this page says: "The wheel is one of the most important tools people ever made." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
