@@ -1,0 +1,115 @@
+Trains That Float  (L6-062)
+============================================================
+Level 6 · DRA 34 · nonfiction · Machines & Tools · 869 words · 29 pages
+학습 초점: 설명문 : 중심 생각과 뒷받침 내용 · 원인과 결과 · 숫자·연도 읽기
+
+[줄거리]
+자기부상열차는 바퀴 없이 자석의 힘으로 선로 위에 떠서 달려요. 같은 극끼리 밀어내고 다른 극끼리 끌어당기는 자석의 성질을 이용해 떠오르고 앞으로 나아가며, 마찰이 없어 아주 빠르고 조용해요. 중국 상하이와 일본, 한국에서도 이 열차를 볼 수 있어요.
+
+[본문]
+(1) Imagine riding on a train that doesn't touch the track. There are no wheels clacking. There is no bumping or rumbling. The train floats just above the track and glides along, smooth and quiet, faster than a race car.
+
+(2) It sounds like science fiction. But trains like this are real! They are called maglev trains.
+
+(3) Maglev is short for magnetic levitation. Levitation means floating in the air. So a maglev train is a train that floats using magnets.
+
+(4) To understand how maglev trains work, we first need to know about magnets. You have probably played with magnets before. Maybe you have some on your refrigerator.
+
+(5) Every magnet has two ends, called poles. One is the north pole, and the other is the south pole. When you put two magnets close together, something fun happens.
+
+(6) If you put a north pole next to a south pole, they snap together. Opposite poles attract, or pull toward each other.
+
+(7) But if you put a north pole next to another north pole, they push each other away. You can feel it when you try to push them together.
+
+(8) It's like an invisible force is fighting back. The same thing happens with two south poles. Poles that are the same repel, or push each other away. Maglev trains use both pulling and pushing to float and to move.
+
+(9) Some magnets are made of metal, like the ones on your fridge. But there is another kind of magnet. It is called an electromagnet. It is made by sending electricity through a coil of wire.
+
+(10) When the power is on, the coil is a magnet. When the power is off, it stops being a magnet. Engineers can also flip its north and south ends. That makes electromagnets very useful.
+
+(11) A maglev train has powerful magnets on the bottom. The track, called a guideway, has magnets too. To make the train float, the magnets push against each other, or the magnets pull the train up toward the guideway.
+
+(12) Either way, the train lifts up off the track. Most maglev trains float about one to ten centimeters above the guideway. That's about the width of your hand.
+
+(13) But floating is not enough. The train also needs to move forward. Here is where the guideway does something clever.
+
+(14) Along its sides, there are many electromagnets in a row. Computers switch them on and off very fast. They keep flipping their poles.
+
+(15) The magnets just ahead of the train pull it forward. At the same time, the magnets just behind the train push it forward. The magnets keep switching as the train moves, so there is always a pull in front and a push behind.
+
+(16) It's like a giant game of tag, where the train is always being chased forward! To slow down, the computers change the magnets so that they push against the front of the train instead. The train slows down without using any brakes that rub.
+
+(17) Why are maglev trains so fast? On a normal train, the steel wheels roll on steel tracks. The wheels rub against the track.
+
+(18) This rubbing is called friction. Friction slows things down and makes them wear out. It also makes a lot of noise.
+
+(19) But a maglev train doesn't touch the track at all. There is no friction from wheels. The only thing that slows it down is the air rushing past.
+
+(20) That's why maglev trains have smooth, pointed noses, like a bullet or a bird's beak. The shape helps the air slide around the train.
+
+(21) Maglev trains can travel more than four hundred kilometers per hour. That's about three times faster than cars on a highway! In 2015, a test maglev train in Japan went more than six hundred kilometers per hour. That set a world record for the fastest train ever.
+
+(22) Maglev trains have other good points too. They are very quiet, so they don't bother people who live near the tracks. They give a smooth ride. You could hold a full cup of water and not spill it!
+
+(23) With no wheels rubbing, the trains don't wear out as fast. And they run on electricity instead of gas or diesel, so the air stays cleaner.
+
+(24) So why aren't there maglev trains everywhere? The biggest reason is cost. Building a maglev guideway costs a lot. Maglev trains can't use normal train tracks.
+
+(25) Every bit of the guideway must be built new and with great care. It must be almost perfectly straight and smooth.
+
+(26) Still, you can ride maglev trains in a few places today. In Shanghai, China, a maglev train takes people from the airport to the city. It goes thirty kilometers in about eight minutes!
+
+(27) In Incheon, South Korea, a maglev train once carried people near the airport. Japan is building a new, super-fast maglev line. It will link two big cities in about forty minutes.
+
+(28) Engineers are still working to make maglev trains cheaper and better. Maybe someday, floating trains will be as common as buses. You might even ride one to school!
+
+(29) The next time you play with magnets on your fridge, think about the push and pull you feel. That same force can lift a whole train full of people and send it flying down the track.
+
+[낱말]
+- magnetic: 자석의
+- levitation: 공중 부양
+- magnets: 자석들
+- poles: 극들
+- attract: 끌어당기다
+- invisible: 보이지 않는
+- repel: 밀어내다
+- electromagnet: 전자석
+- coil: 코일, 감긴 철사
+- guideway: 유도 선로
+- friction: 마찰
+- diesel: 디젤 연료
+
+[퀴즈]
+1. (O/X) But trains like this are not real!  → 정답 X
+2. (O/X) When you put two magnets close together, something fun happens.  → 정답 O
+3. (빈칸 채우기) If you put a north pole next to a south pole, they snap together. ( ______ )
+   ① Opposite poles melt into each other. / ② Opposite poles attract, or pull toward each other. / ③ Opposite poles have no power at all.  → 정답 Opposite poles attract, or pull toward each other.
+4. (빈칸 채우기) The magnets keep switching as the train moves, so ( ______ ).
+   ① there is always a pull in front and a push behind / ② there is never any pull or push / ③ there is a pull behind and a stop in front  → 정답 there is always a pull in front and a push behind
+5. (빈칸 채우기) But a maglev train doesn't touch the track at all. ( ______ )
+   ① There are giant wheels that rub hard. / ② There is a big engine that burns wood. / ③ There is no friction from wheels.  → 정답 There is no friction from wheels.
+6. (어법) One ( ___ ) the north pole, and the other is the south pole.
+   ① are / ② is  → 정답 is
+7. (어법) It goes thirty kilometers in about eight ( ___ )!
+   ① minutes / ② minute  → 정답 minutes
+8. (내용 이해) What happens when two north poles are put together?
+   ① They push each other away. / ② They snap together. / ③ They turn into one magnet.  → 정답 They push each other away.
+9. (내용 이해) Why are maglev trains so fast?
+   ① They have very big wheels. / ② They burn a lot of gas. / ③ There is no friction from wheels.  → 정답 There is no friction from wheels.
+10. (내용 이해) What is the biggest reason maglev trains aren't everywhere?
+   ① They are very expensive to build. / ② They are too slow. / ③ They are too noisy.  → 정답 They are very expensive to build.
+
+[생각해 보기]
+- 자기부상열차가 떠서 앞으로 나아가는 원리를 자석의 성질로 설명해 보세요.
+- 자기부상열차의 좋은 점과 아쉬운 점은 무엇인가요?
+
+[독후 활동 예시 답]
+- maglev trains
+- magnets push or pull to make the train float
+- electromagnets in the guideway pull and push the train forward
+- with no friction, maglev trains are fast and quiet but expensive
+- Trains That Float
+- maglev trains float using magnets
+- magnets attract and repel to lift and move the train
+- maglev trains are fast and quiet, and some cities use them
+- maglev trains use the power of magnets to float and fly down the track

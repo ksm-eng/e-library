@@ -49,11 +49,11 @@ def sentences(b):
         out += [(pi, s) for s in ps if re.search('[A-Za-z]', s)]
     return out
 
-def build(b):
+def build(b, avoid=()):
     lv = b['level']; S = sentences(b); ALL = ' ' + norm(' '.join(b['pages'])) + ' '
     voc = [v['word'].lower() for v in b['vocab'] if ' ' not in v['word']]
     fits = lambda s: (' ' + norm(s) + ' ') in ALL
-    used = set(); qz = {}
+    used = set(avoid); qz = {}
     def toks(s): return [(m.group(), m.start()) for m in TOK.finditer(s)]
     names = {t for _, s in S for t, at in toks(s) if at > 0 and t[0].isupper() and t not in ('I', 'Mr', 'Mrs', 'Ms', 'Dr')}
     chars = set(TOK.findall(b['answer'][0])) if b.get('genre') == 'fiction' and b.get('answer') else set()
@@ -101,6 +101,12 @@ def build(b):
                 if l in ('fall', 'spring') and pw not in ('the', 'in', 'this', 'next', 'last', 'every', 'that'): continue  # only the season, not the verb
                 if l in ('left', 'right', 'top', 'bottom', 'front', 'back') and pw not in ('the', 'his', 'her', 'its', 'their', 'my', 'your', 'our'): continue  # only the noun use
                 if t in ('Black', 'White'): continue  # people, not colors
+                nx1 = s[at + len(t):].split()[0].lower().strip('.,!?') if s[at + len(t):].split() else ''
+                if l == 'long' and nx1 == 'ago': continue  # 'long ago' has no opposite
+                if l in ('full', 'empty') and nx1 == 'of': continue  # 'full of' is not an adjective swap
+                if l in ('open', 'closed') and (at == 0 or pw in ('to', 'will', 'can', 'could', 'would', 'please', 'did', "didn't", "don't")): continue  # verb, not adjective
+                if (l, nx1) in (('happy', 'birthday'), ('empty', 'lot')) or (pw, l) in (('traffic', 'light'),): continue  # fixed phrases
+                if l == 'fish' or (l == 'can' and pw in DET): continue  # plural 'fish' / the noun 'can'
                 if l in GENDER and re.search(r"\b(he|him|his|she|her|hers|himself|herself)\b", s.lower()): continue  # would clash with a pronoun
                 for a in ANT.get(l, []):
                     ns = s[:at] + cap(t, a) + s[at + len(t):]
@@ -183,6 +189,7 @@ def build(b):
         cands = []
         for pi, s in S:
             ts = toks(s)
+            if len(ts) < 4: continue  # too little context
             for i, (t, at) in enumerate(ts):
                 l = t.lower(); prev = ts[i - 1][0] if i else ''; nxt = ts[i + 1][0] if i + 1 < len(ts) else ''
                 alt = kind = None

@@ -1,0 +1,99 @@
+Ruby the Weather Reporter  (L6-026)
+============================================================
+Level 6 · DRA 28 · fiction · Seasons & Weather · 553 words · 21 pages
+학습 초점: 이야기 : 문제 → 해결 구조 · 인물의 마음 변화 · 대화문 16곳
+
+[줄거리]
+날씨를 좋아하는 루비는 학교 아침 방송에서 날씨 예보를 맡아요. 하늘의 구름과 바람을 관찰해 '맑음'이라고 예보했다가 소풍날 비가 쏟아져 친구들의 놀림을 받아요. 루비는 실수를 인정하고 구름을 더 공부해 다음 예보를 정확히 맞혀요.
+
+[본문]
+(1) Ruby loved weather. She loved thunderstorms that made the windows rattle. She loved fluffy snow and foggy mornings. She even loved the smell of the air right before it rained.
+
+(2) On her bedroom wall, Ruby had a chart of different clouds. In her backpack, she kept a little notebook. Every day, she wrote down the temperature and drew a picture of the sky.
+
+(3) One Monday, Mr. Hill, the principal, made an announcement. "We need a weather reporter for our morning show," he said. "Who would like to try?" Ruby's hand shot up so fast that she almost fell out of her chair.
+
+(4) Every morning after that, Ruby stood in front of the camera in the school office. She wore a yellow raincoat for good luck. She pointed at a big map and told the whole school what the weather would be.
+
+(5) "Today will be sunny and warm," she said one day. It was sunny and warm.
+
+(6) "Today will be windy, so hold on to your hats," she said another day. That afternoon, the wind blew Mr. Hill's hat right off his head. Everyone started calling her Ruby the Weather Wizard.
+
+(7) Then came the day of the big class picnic. The night before, Ruby looked out her window. She saw thin, wispy clouds high in the sky.
+
+(8) They looked like feathers. "Those clouds don't mean rain," she said to herself.
+
+(9) The next morning, she smiled at the camera. "Great news! Today will be sunny. It's a perfect day for a picnic!" At noon, the whole third grade walked to the park with their lunches. They spread out blankets on the grass.
+
+(10) Then the sky grew dark. A cold wind blew. And suddenly, rain came pouring down!
+
+(11) Everyone grabbed their sandwiches and ran for the shelter. Their blankets were soaked. Their chips were soggy.
+
+(12) "Some weather wizard," grumbled a boy named Kevin. A few kids laughed. Ruby's face turned as red as her name. She wanted to hide under the soggy blankets.
+
+(13) That night, she sat at her desk with her cloud chart and her notebook. She looked at the drawing she had made the night before. The thin, feathery clouds. Then she read her cloud book again.
+
+(14) "Oh," she said. The book said that feathery clouds high in the sky can mean that a storm is coming in a day or so. She had read it wrong.
+
+(15) The next morning, Ruby stood in front of the camera. Her voice was a little shaky. "Yesterday I made a mistake," she said.
+
+(16) "I said it would be sunny, but it rained. I'm sorry everyone's lunch got wet."
+
+(17) Then she held up her notebook. "But I learned something. Those high, feathery clouds can mean rain is on the way. Now I know to look for them."
+
+(18) She took a breath. "And today, I see big, puffy, white clouds with flat bottoms. Those mean fair weather. So today will be sunny. I'm almost sure."
+
+(19) Everyone in the office laughed. Even Mr. Hill smiled. That afternoon was sunny and bright, just like Ruby said.
+
+(20) At recess, Kevin walked up to her. "Hey," he said. "Sorry I called you names. Can you teach me about the feather clouds?"
+
+(21) Ruby grinned and opened her notebook. "Sure," she said. "Every good weather reporter makes mistakes. The trick is to learn from them."
+
+[낱말]
+- thunderstorms: 뇌우들
+- foggy: 안개 낀
+- chart: 도표
+- temperature: 기온, 온도
+- announcement: 안내 방송
+- reporter: 기자, 리포터
+- wizard: 마법사
+- wispy: 가느다란
+- shelter: 대피소, 쉼터
+- soaked: 흠뻑 젖은
+- grumbled: 투덜거렸다
+- fair: 맑은
+
+[퀴즈]
+1. (O/X) On her bedroom wall, Mia had a chart of different clouds.  → 정답 X
+2. (O/X) It was sunny and warm.  → 정답 O
+3. (빈칸 채우기) "( ______ )," she said to herself.
+   ① Those clouds don't mean rain / ② Those clouds mean snow / ③ Those clouds mean a big wind  → 정답 Those clouds don't mean rain
+4. (빈칸 채우기) "( ______ )," she said.
+   ① Yesterday I was right again / ② Yesterday it was sunny all day / ③ Yesterday I made a mistake  → 정답 Yesterday I made a mistake
+5. (빈칸 채우기) Every good weather reporter makes mistakes. ( ______ )
+   ① The trick is to hide them. / ② The trick is to learn from them. / ③ The trick is to blame other people.  → 정답 The trick is to learn from them.
+6. (어법) She ( ___ ) thunderstorms that made the windows rattle.
+   ① loved / ② love  → 정답 loved
+7. (어법) One Monday, Mr. Hill, the principal, made ( ___ ) announcement.
+   ① a / ② an  → 정답 an
+8. (내용 이해) What did Ruby say about the picnic day?
+   ① It would be sunny. / ② It would rain. / ③ It would snow.  → 정답 It would be sunny.
+9. (내용 이해) What did Ruby do the next morning?
+   ① She quit the show. / ② She blamed Kevin. / ③ She said sorry and explained what she learned.  → 정답 She said sorry and explained what she learned.
+10. (내용 이해) What did Kevin ask Ruby to do?
+   ① teach him about the feather clouds / ② stop being the reporter / ③ give him her raincoat  → 정답 teach him about the feather clouds
+
+[생각해 보기]
+- 루비가 실수를 한 뒤 한 행동 중 가장 훌륭한 점은 무엇인가요?
+- 실수를 통해 무언가를 배운 경험이 있나요?
+
+[독후 활동 예시 답]
+- Ruby, Mr. Hill and Kevin
+- Ruby's school and the park
+- Ruby said it would be sunny, but it rained on the class picnic.
+- Ruby said sorry, studied her cloud book and made a better report.
+- Ruby the Weather Reporter
+- Ruby became the school weather reporter
+- she made a wrong report and it rained on the picnic
+- she said sorry, learned about clouds and got it right
+- mistakes help us learn when we are honest about them

@@ -1,0 +1,123 @@
+Gadget Gran  (L6-056)
+============================================================
+Level 6 · DRA 30 · fiction · Machines & Tools · 841 words · 33 pages
+학습 초점: 이야기 : 문제 → 해결 구조 · 인물의 마음 변화 · 대화문 16곳
+
+[줄거리]
+손자 테오의 할머니는 무엇이든 고치고 발명하는 '가젯 할머니'예요. 할머니의 발명품은 늘 조금씩 엉뚱하게 작동해 소동을 일으키지만, 동네 과학 대회 날 테오의 로봇이 고장 나자 할머니와 테오는 함께 문제를 해결하고, 실패도 발명의 일부라는 것을 배워요.
+
+[본문]
+(1) Most grandmas knit sweaters or bake cookies. Theo's grandma built robots.
+
+(2) Her garage was full of wires, gears, springs, and boxes of old computer parts. There were hammers hanging on the walls and screws in hundreds of tiny drawers. In the middle of it all was a big wooden workbench covered with half-finished inventions.
+
+(3) Everyone in the neighborhood called her Gadget Gran.
+
+(4) Some of Gadget Gran's inventions were amazing. She built a mailbox that sent a text message when a letter arrived. She made a bird feeder that played music when a bird landed on it. She even built a robot lawn mower shaped like a turtle.
+
+(5) But many of her inventions didn't work quite right.
+
+(6) There was the Automatic Sock Matcher. It was supposed to find matching socks in the laundry. Instead, it shot socks across the room like rockets. One landed in the fish tank.
+
+(7) There was the Super Pancake Flipper. It flipped pancakes so hard that they stuck to the ceiling. Theo's dad had to scrape them off with a broom.
+
+(8) And there was the Robo-Dog. It was supposed to fetch the newspaper. But it fetched the neighbor's newspaper, the neighbor's shoes, and finally the neighbor's cat. The cat was not happy about it.
+
+(9) Theo loved visiting Gadget Gran. Every Saturday, he put on safety goggles and helped her in the garage. She taught him how to use a screwdriver, how to solder wires, and how to read a circuit diagram.
+
+(10) "Gran," Theo asked one day, "don't you get upset when your inventions don't work?"
+
+(11) Gadget Gran laughed. "Upset? Why would I be upset?" She held up the Automatic Sock Matcher. "Every time something goes wrong, I learn something new. A mistake is just a clue that points to a better idea."
+
+(12) In April, Theo's school announced a science fair. The theme was Machines That Help. Theo knew right away what he wanted to make.
+
+(13) "I want to build a robot that waters plants," he told Gadget Gran. "Mom always forgets to water hers. They get all droopy and brown."
+
+(14) "Wonderful idea!" said Gran. "But you build it. I'll just help."
+
+(15) For three weeks, Theo worked on his robot every day after school. He named it Drip. Drip had a small water tank on its back, a little pump, and a plastic tube for an arm.
+
+(16) It had a sensor that he stuck into the soil. When the soil got too dry, the sensor told the pump to send water through the tube.
+
+(17) Theo tested Drip on Mom's droopiest plant. The sensor beeped, the pump hummed, and water trickled out. A few days later, the plant was green and perky again. Theo was so proud.
+
+(18) On the morning of the science fair, Theo carried Drip into the school gym very carefully. He set up his table with a poster and a plant. Kids crowded around. The judges were coming.
+
+(19) Theo pushed the button to start Drip. Nothing happened.
+
+(20) He pushed it again. Nothing. Then he pressed it hard. Suddenly, the pump roared to life. Water shot out of the tube like a fire hose!
+
+(21) It soaked the poster. It soaked the plant. It soaked a judge's shoes. Kids screamed and jumped back.
+
+(22) Theo yanked out the battery. The gym was silent except for the drip, drip, drip of water falling off the table. His face burned. He wanted to crawl under the table and hide.
+
+(23) Then he felt a hand on his shoulder. It was Gadget Gran. She had come to watch.
+
+(24) She didn't look upset at all. Her eyes were twinkling. "Well," she whispered, "that's a clue. What do you think it's pointing to?"
+
+(25) Theo took a deep breath. He thought about it. The pump had been too strong. It had too much power and nothing to slow it down.
+
+(26) "Maybe the pump needs something to control how much water comes out," he said slowly. "Like what?" asked Gran.
+
+(27) Theo looked around. He saw the plastic straw in his juice box. He had an idea. He cut a short piece of the straw and pinched one end so the hole was smaller.
+
+(28) Then he fit it onto the end of Drip's tube. He put the battery back in. He held his breath and pushed the button.
+
+(29) The pump hummed. This time, a gentle, steady trickle of water flowed out of the straw and soaked into the soil. Just the right amount.
+
+(30) The kids clapped. The judge with the wet shoes walked over. "What happened?" she asked.
+
+(31) Theo told her the whole story. He explained what went wrong, why it went wrong, and how he fixed it. "My grandma says a mistake is just a clue," he said. The judge smiled and wrote something on her clipboard.
+
+(32) Theo didn't win first place. But he won a ribbon for Best Problem Solving. He hung it in Gadget Gran's garage, right above the workbench, next to the Automatic Sock Matcher.
+
+(33) "Our first award," said Gran proudly. She put on her goggles. "Now, how about we fix this sock machine together?"
+
+[낱말]
+- gadget: 기발한 장치
+- garage: 차고
+- gears: 톱니바퀴들
+- workbench: 작업대
+- inventions: 발명품들
+- automatic: 자동의
+- goggles: 보호 안경
+- solder: 납땜하다
+- circuit: 회로
+- sensor: 감지기
+- perky: 생기 있는
+- clipboard: 클립보드
+
+[퀴즈]
+1. (O/X) Theo's grandma built robots.  → 정답 O
+2. (O/X) It was not supposed to find matching socks in the laundry.  → 정답 X
+3. (빈칸 채우기) Every time something goes wrong, I learn something new. ( ______ )
+   ① A mistake means you should give up. / ② A mistake is just a clue that points to a better idea. / ③ A mistake is something to hide.  → 정답 A mistake is just a clue that points to a better idea.
+4. (빈칸 채우기) He thought about it. ( ______ )
+   ① The pump had been too weak. / ② The plant had been too big. / ③ The pump had been too strong.  → 정답 The pump had been too strong.
+5. (빈칸 채우기) This time, ( ______ ) and soaked into the soil.
+   ① a giant wave of water flew across the gym / ② no water came out at all / ③ a gentle, steady trickle of water flowed out of the straw  → 정답 a gentle, steady trickle of water flowed out of the straw
+6. (어법) Her garage ( ___ ) full of wires, gears, springs, and boxes of old computer parts.
+   ① was / ② were  → 정답 was
+7. (어법) She even built a robot lawn mower shaped like ( ___ ) turtle.
+   ① an / ② a  → 정답 a
+8. (내용 이해) What did Gadget Gran say a mistake is?
+   ① a clue that points to a better idea / ② a reason to give up / ③ something to hide  → 정답 a clue that points to a better idea
+9. (내용 이해) What went wrong at the science fair?
+   ① Drip ran away. / ② Drip caught on fire. / ③ Water shot out like a fire hose.  → 정답 Water shot out like a fire hose.
+10. (내용 이해) How did Theo fix Drip?
+   ① He put a pinched straw on the tube. / ② He bought a new pump. / ③ He used a bigger battery.  → 정답 He put a pinched straw on the tube.
+
+[생각해 보기]
+- 가젯 할머니는 실수를 어떻게 생각하나요? 그 생각이 테오에게 어떤 도움이 되었나요?
+- 여러분이 발명가라면 어떤 문제를 해결하는 기계를 만들고 싶나요?
+
+[독후 활동 예시 답]
+- Theo, Gadget Gran and a science fair judge
+- Gadget Gran's garage and the school gym
+- Theo's plant-watering robot sprayed water everywhere at the science fair.
+- Theo thought of the mistake as a clue and fixed the robot with a pinched straw.
+- Gadget Gran
+- Theo's grandma was an inventor whose inventions often went wrong
+- Theo built a robot, but it sprayed water at the science fair
+- he fixed it and won a ribbon for Best Problem Solving
+- mistakes are clues that help us find better ideas

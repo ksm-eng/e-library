@@ -1,0 +1,115 @@
+Grace Hopper and the First Computer Bug  (L6-063)
+============================================================
+Level 6 · DRA 34 · nonfiction · Biography · 879 words · 29 pages
+학습 초점: 설명문 : 중심 생각과 뒷받침 내용 · 원인과 결과 · 숫자·연도 읽기
+
+[줄거리]
+그레이스 호퍼는 어릴 때 시계를 분해할 만큼 호기심이 많았어요. 수학자가 된 그녀는 해군에 들어가 초기 컴퓨터를 다루었고, 컴퓨터 속 진짜 나방을 찾아내 '버그'라는 말을 유명하게 만들었어요. 사람의 말에 가까운 프로그래밍 언어를 만들어 누구나 컴퓨터를 쓸 수 있는 길을 열었어요.
+
+[본문]
+(1) When Grace Hopper was seven years old, she was very curious about the alarm clock in her bedroom. How did it know when to ring? What was making that ticking sound? So one day, she took it apart to find out.
+
+(2) But when she tried to put it back together, she couldn't do it. There were springs and gears everywhere. So she took apart another clock. And another. By the time her mother found out, Grace had taken apart seven alarm clocks!
+
+(3) Her mother wasn't angry. She could see that Grace had a mind that wanted to know how things worked. That curiosity stayed with Grace for her whole life.
+
+(4) Grace was born in New York City in 1906. Back then, many people thought girls didn't need to study math or science. But Grace's parents believed she could learn anything. Her father told her she could be whatever she wanted to be.
+
+(5) Grace loved math. She went to college and then studied more at Yale University. In 1934, she got the highest degree in math. Very few women had done that at Yale.
+
+(6) Then she became a math teacher at a college. Her students loved her classes because she made math fun and useful.
+
+(7) In 1941, World War II began for the United States. Grace wanted to help her country. She tried to join the Navy, but they said no. They said she was too old, too small, and too important as a math teacher.
+
+(8) Grace didn't give up. She asked again and again. Finally, in 1943, the Navy let her join.
+
+(9) The Navy sent her to Harvard University to work on something brand new. It was one of the first computers in the United States. It was called the Mark I.
+
+(10) The Mark I didn't look like the computers we have today. It was enormous! It was about fifteen meters long and as tall as a room.
+
+(11) It weighed as much as five elephants. It was full of wires. When it was working, it made a loud clicking noise, like a room full of people knitting.
+
+(12) Grace was one of the first people to program the Mark I. To program a computer means to give it instructions. Back then, the instructions were holes punched in long strips of paper.
+
+(13) Grace had to write each one in numbers and codes. It was slow, careful work. One mistake could ruin a whole program.
+
+(14) After the war, Grace kept working with computers. In 1947, she and her team were working on a newer computer called the Mark II. One day, it stopped working. The team searched everywhere to find the problem.
+
+(15) Finally, they found it. A moth was stuck inside one of the machine's switches! The moth was blocking the switch so it couldn't close.
+
+(16) The team carefully removed the moth with tweezers. Then they taped it into their notebook. Next to it, someone wrote, First actual case of bug being found.
+
+(17) People had used the word bug to mean a small problem in a machine for many years. But this story made it famous. Grace loved telling the story of the moth. From then on, people around the world talked about computer bugs.
+
+(18) When they fixed the problems, they said they were debugging. You can still see the real moth taped in the notebook at a museum in Washington, D.C.!
+
+(19) Grace had another big idea. She thought computers were too hard to use. Only a few experts could speak the language of numbers and codes. "What if we could give instructions to computers using words, like English?" she asked.
+
+(20) Many people told her it was impossible. They said computers could only understand numbers. But Grace didn't listen. She built a special program called a compiler.
+
+(21) A compiler is like a translator. It takes words and turns them into the numbers a computer knows.
+
+(22) Her work helped make a new computer language. With it, people could write programs with words like ADD and PRINT. Now, banks and stores could use computers more easily. Some programs still use it today!
+
+(23) Grace was famous for her sense of humor. She kept a clock on her office wall that ran backward. When people asked why, she said it was a reminder.
+
+(24) There is more than one way to do things. Her favorite saying was, "The most dangerous phrase is, 'We've always done it this way.'"
+
+(25) She also loved to teach. When she gave talks, she handed out short pieces of wire. She called them nanoseconds. A nanosecond is a very, very tiny bit of time.
+
+(26) In one nanosecond, electricity can go only as far as that piece of wire. The wires helped people see how fast computers really were.
+
+(27) Grace stayed in the Navy for many years. She retired when she was seventy-nine years old, as a rear admiral. She was the oldest officer in the Navy at that time. People called her Amazing Grace.
+
+(28) Grace Hopper died in 1992. In 2016, she was given a medal by the President. It is one of the highest honors in the United States. A Navy ship and a big computer are named after her.
+
+(29) When you use a computer or a phone, you use ideas that Grace helped make. It all started with a curious little girl and seven broken alarm clocks.
+
+[낱말]
+- curious: 호기심 많은
+- degree: 학위
+- navy: 해군
+- enormous: 거대한
+- program: 프로그램을 짜다
+- instructions: 명령, 지시
+- moth: 나방
+- tweezers: 족집게
+- debugging: 오류를 고치는 것
+- compiler: 컴파일러, 번역 프로그램
+- translator: 번역가
+- nanosecond: 나노초
+
+[퀴즈]
+1. (O/X) So one night, she took it apart to find out.  → 정답 X
+2. (O/X) The Navy sent her to Harvard University to work on something brand new.  → 정답 O
+3. (빈칸 채우기) They said she was too old, too small, and too important as a math teacher. ( ______ )
+   ① Grace didn't give up. / ② Grace went home and cried. / ③ Grace forgot about the Navy.  → 정답 Grace didn't give up.
+4. (빈칸 채우기) Finally, they found it. ( ______ )
+   ① A mouse was eating the machine's wires! / ② A moth was stuck inside one of the machine's switches! / ③ A bird was sleeping on top of the machine!  → 정답 A moth was stuck inside one of the machine's switches!
+5. (빈칸 채우기) She built a special program called a compiler. ( ______ )
+   ① A compiler is like a bug. / ② A compiler is like a translator. / ③ A compiler is like an alarm clock.  → 정답 A compiler is like a translator.
+6. (어법) It weighed as much as five ( ___ ).
+   ① elephant / ② elephants  → 정답 elephants
+7. (어법) Grace ( ___ ) in the Navy for many years.
+   ① stayed / ② stay  → 정답 stayed
+8. (내용 이해) What did Grace do when she was seven?
+   ① She took apart seven alarm clocks. / ② She built a computer. / ③ She joined the Navy.  → 정답 She took apart seven alarm clocks.
+9. (내용 이해) What was the first computer bug?
+   ① a spider in the wires / ② a mistake in a book / ③ a moth stuck in a switch  → 정답 a moth stuck in a switch
+10. (내용 이해) Why did Grace keep a clock that ran backward?
+   ① because it was broken / ② to remember that there is more than one way to do things / ③ to tell the time in another country  → 정답 to remember that there is more than one way to do things
+
+[생각해 보기]
+- 그레이스 호퍼의 어떤 성격이 컴퓨터 발전에 도움이 되었나요?
+- '늘 이렇게 해 왔다'는 말이 위험할 수 있는 까닭은 무엇일까요?
+
+[독후 활동 예시 답]
+- Grace Hopper
+- she was one of the first people to program a computer
+- her team found the first real computer bug, a moth
+- she created a way to give computers instructions in words
+- Grace Hopper and the First Computer Bug
+- Grace was a curious girl who loved math
+- she joined the Navy, programmed early computers and found a moth bug
+- she made computers easier to use and is honored today
+- curiosity and new ideas helped Grace Hopper change computers forever
