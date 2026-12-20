@@ -1,0 +1,33 @@
+Why Do We Get Goosebumps? (L6-008) 그림 요청문 · 표지 1장 + 내지 8장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L6-008.png
+Nonfiction book: "Why Do We Get Goosebumps?". Topic: goosebumps. Show an inviting scene that explains: Goosebumps happen when tiny muscles pull our hairs straight up. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L6-008-p01.png   (쪽 글: Have you ever stepped out of a warm bath and felt tiny bumps pop up on your arms? Those little bumps are called goosebumps.)
+Picture-book page illustration for "Why Do We Get Goosebumps?", page 1. Topic: goosebumps. Illustrate exactly what this page says: "Have you ever stepped out of a warm bath and felt tiny bumps pop up on your arms? Those little bumps are called goosebumps." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L6-008-p02.png   (쪽 글: They got their name because they make your skin look like the skin of a goose after its feathers are plucked.)
+Picture-book page illustration for "Why Do We Get Goosebumps?", page 2. Topic: goosebumps. Illustrate exactly what this page says: "They got their name because they make your skin look like the skin of a goose after its feathers are plucked." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L6-008-p03.png   (쪽 글: Your skin is covered with tiny hairs. At the bottom of each hair is a very small muscle.)
+Picture-book page illustration for "Why Do We Get Goosebumps?", page 3. Topic: goosebumps. Illustrate exactly what this page says: "Your skin is covered with tiny hairs. At the bottom of each hair is a very small muscle." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L6-008-p04.png   (쪽 글: When you feel cold, your brain sends a message to these muscles. The muscles squeeze, and the hairs stand straight up. The skin around each hair is pulled into a little bump.)
+Picture-book page illustration for "Why Do We Get Goosebumps?", page 4. Topic: goosebumps. Illustrate exactly what this page says: "When you feel cold, your brain sends a message to these muscles. The muscles squeeze, and the hairs stand straight up. The skin around each hair is pulled into a little bump." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L6-008-p05.png   (쪽 글: Long ago, people had much more hair on their bodies. When the hairs stood up, they trapped a layer of warm air next to the skin, like a fluffy coat.)
+Picture-book page illustration for "Why Do We Get Goosebumps?", page 5. Topic: goosebumps. Illustrate exactly what this page says: "Long ago, people had much more hair on their bodies. When the hairs stood up, they trapped a layer of warm air next to the skin, like a fluffy coat." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L6-008-p06.png   (쪽 글: Animals still use this trick. A cat puffs up its fur in the cold, and a bird fluffs out its feathers on a chilly morning.)
+Picture-book page illustration for "Why Do We Get Goosebumps?", page 6. Topic: goosebumps. Illustrate exactly what this page says: "Animals still use this trick. A cat puffs up its fur in the cold, and a bird fluffs out its feathers on a chilly morning." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L6-008-p07.png   (쪽 글: Goosebumps can also appear when you feel scared or excited. A porcupine raises its sharp quills when it is scared, to look bigger and scarier.)
+Picture-book page illustration for "Why Do We Get Goosebumps?", page 7. Topic: goosebumps. Illustrate exactly what this page says: "Goosebumps can also appear when you feel scared or excited. A porcupine raises its sharp quills when it is scared, to look bigger and scarier." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L6-008-p08.png   (쪽 글: Today, our thin hairs can't keep us warm. But goosebumps remind us that our bodies are always working to protect us.)
+Picture-book page illustration for "Why Do We Get Goosebumps?", page 8. Topic: goosebumps. Illustrate exactly what this page says: "Today, our thin hairs can't keep us warm. But goosebumps remind us that our bodies are always working to protect us." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
