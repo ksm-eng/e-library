@@ -1,0 +1,57 @@
+Tomatoes: Fruit or Vegetable? (L5-044) 그림 요청문 · 표지 1장 + 내지 16장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-044.png
+Nonfiction book: "Tomatoes: Fruit or Vegetable?". Topic: tomatoes. Show an inviting scene that explains: To a scientist, a tomato is a fruit because it holds seeds. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-044-p01.png   (쪽 글: Is a tomato a fruit or a vegetable? People have argued about this for a long time! Here is how scientists decide.)
+Picture-book page illustration for "Tomatoes: Fruit or Vegetable?", page 1. Topic: tomatoes. Illustrate exactly what this page says: "Is a tomato a fruit or a vegetable? People have argued about this for a long time! Here is how scientists decide." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-044-p02.png   (쪽 글: A fruit grows from a flower. It holds the seeds of the plant.)
+Picture-book page illustration for "Tomatoes: Fruit or Vegetable?", page 2. Topic: tomatoes. Illustrate exactly what this page says: "A fruit grows from a flower. It holds the seeds of the plant." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-044-p03.png   (쪽 글: Cut a tomato open, and what do you see? Lots of little seeds! So to a scientist, a tomato is a fruit.)
+Picture-book page illustration for "Tomatoes: Fruit or Vegetable?", page 3. Topic: tomatoes. Illustrate exactly what this page says: "Cut a tomato open, and what do you see? Lots of little seeds! So to a scientist, a tomato is a fruit." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-044-p04.png   (쪽 글: So cucumbers, peppers and pumpkins are fruits, too! But cooks see it in a different way.)
+Picture-book page illustration for "Tomatoes: Fruit or Vegetable?", page 4. Topic: tomatoes. Illustrate exactly what this page says: "So cucumbers, peppers and pumpkins are fruits, too! But cooks see it in a different way." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-044-p05.png   (쪽 글: Most fruits are sweet. We eat them as snacks or desserts.)
+Picture-book page illustration for "Tomatoes: Fruit or Vegetable?", page 5. Topic: tomatoes. Illustrate exactly what this page says: "Most fruits are sweet. We eat them as snacks or desserts." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-044-p06.png   (쪽 글: Tomatoes are not very sweet. We put them in salads, soups and sauces.)
+Picture-book page illustration for "Tomatoes: Fruit or Vegetable?", page 6. Topic: tomatoes. Illustrate exactly what this page says: "Tomatoes are not very sweet. We put them in salads, soups and sauces." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-044-p07.png   (쪽 글: So in the kitchen, a tomato is used like a vegetable. Tomatoes have an interesting history.)
+Picture-book page illustration for "Tomatoes: Fruit or Vegetable?", page 7. Topic: tomatoes. Illustrate exactly what this page says: "So in the kitchen, a tomato is used like a vegetable. Tomatoes have an interesting history." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-044-p08.png   (쪽 글: They first grew wild in South America. Long ago, people there grew them for food.)
+Picture-book page illustration for "Tomatoes: Fruit or Vegetable?", page 8. Topic: tomatoes. Illustrate exactly what this page says: "They first grew wild in South America. Long ago, people there grew them for food." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-044-p09.png   (쪽 글: Later, explorers took tomato seeds across the sea to Europe. At first, many people in Europe were afraid to eat tomatoes!)
+Picture-book page illustration for "Tomatoes: Fruit or Vegetable?", page 9. Topic: tomatoes. Illustrate exactly what this page says: "Later, explorers took tomato seeds across the sea to Europe. At first, many people in Europe were afraid to eat tomatoes!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-044-p10.png   (쪽 글: They thought tomatoes were poison! Some people grew them just as pretty plants.)
+Picture-book page illustration for "Tomatoes: Fruit or Vegetable?", page 10. Topic: tomatoes. Illustrate exactly what this page says: "They thought tomatoes were poison! Some people grew them just as pretty plants." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-044-p11.png   (쪽 글: Slowly, people tried them. They were safe, and they were delicious! Today, people all over the world love tomatoes.)
+Picture-book page illustration for "Tomatoes: Fruit or Vegetable?", page 11. Topic: tomatoes. Illustrate exactly what this page says: "Slowly, people tried them. They were safe, and they were delicious! Today, people all over the world love tomatoes." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-044-p12.png   (쪽 글: We eat them in ketchup and on pizza. We eat them fresh from the garden, too.)
+Picture-book page illustration for "Tomatoes: Fruit or Vegetable?", page 12. Topic: tomatoes. Illustrate exactly what this page says: "We eat them in ketchup and on pizza. We eat them fresh from the garden, too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-044-p13.png   (쪽 글: Tomatoes come in many colors, not just red. There are yellow, orange, green and even purple ones!)
+Picture-book page illustration for "Tomatoes: Fruit or Vegetable?", page 13. Topic: tomatoes. Illustrate exactly what this page says: "Tomatoes come in many colors, not just red. There are yellow, orange, green and even purple ones!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L5-044-p14.png   (쪽 글: They are good for you, too. They have vitamins that help your body.)
+Picture-book page illustration for "Tomatoes: Fruit or Vegetable?", page 14. Topic: tomatoes. Illustrate exactly what this page says: "They are good for you, too. They have vitamins that help your body." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L5-044-p15.png   (쪽 글: So, fruit or vegetable? The answer is both! A tomato is a fruit to a scientist and a vegetable to a cook.)
+Picture-book page illustration for "Tomatoes: Fruit or Vegetable?", page 15. Topic: tomatoes. Illustrate exactly what this page says: "So, fruit or vegetable? The answer is both! A tomato is a fruit to a scientist and a vegetable to a cook." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L5-044-p16.png   (쪽 글: What do you think?)
+Picture-book page illustration for "Tomatoes: Fruit or Vegetable?", page 16. Topic: tomatoes. Illustrate exactly what this page says: "What do you think?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

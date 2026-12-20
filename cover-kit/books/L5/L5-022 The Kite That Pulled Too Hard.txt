@@ -1,0 +1,48 @@
+The Kite That Pulled Too Hard (L5-022) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-022.png
+Story: "The Kite That Pulled Too Hard". Main characters: Theo, Nora, Ben, a big dog, Mom. Setting: at the park on a windy day. Show this moment from the beginning of the story: The wind pulled Theo's kite so hard that his feet left the ground. Match these details from the first page: "Theo had a new dragon kite. It was long and green, with a big red tail." Do not show the ending. Book cover image in this style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-022-p01.png   (쪽 글: Theo had a new dragon kite. It was long and green, with a big red tail.)
+Picture-book page illustration for "The Kite That Pulled Too Hard", page 1. Characters in this book: Theo, Nora, Ben, a big dog, Mom. Setting: at the park on a windy day. Illustrate exactly what this page says: "Theo had a new dragon kite. It was long and green, with a big red tail." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-022-p02.png   (쪽 글: "It is a very windy day," said Mom. "Hold on tight!")
+Picture-book page illustration for "The Kite That Pulled Too Hard", page 2. Characters in this book: Theo, Nora, Ben, a big dog, Mom. Setting: at the park on a windy day. Illustrate exactly what this page says: ""It is a very windy day," said Mom. "Hold on tight!"" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-022-p03.png   (쪽 글: Theo ran across the park, and the kite went up, up, up.)
+Picture-book page illustration for "The Kite That Pulled Too Hard", page 3. Characters in this book: Theo, Nora, Ben, a big dog, Mom. Setting: at the park on a windy day. Illustrate exactly what this page says: "Theo ran across the park, and the kite went up, up, up." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-022-p04.png   (쪽 글: Then a strong gust of wind came. WHOOSH!)
+Picture-book page illustration for "The Kite That Pulled Too Hard", page 4. Characters in this book: Theo, Nora, Ben, a big dog, Mom. Setting: at the park on a windy day. Illustrate exactly what this page says: "Then a strong gust of wind came. WHOOSH!" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-022-p05.png   (쪽 글: The kite pulled so hard that Theo's feet left the ground!)
+Picture-book page illustration for "The Kite That Pulled Too Hard", page 5. Characters in this book: Theo, Nora, Ben, a big dog, Mom. Setting: at the park on a windy day. Illustrate exactly what this page says: "The kite pulled so hard that Theo's feet left the ground!" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-022-p06.png   (쪽 글: "Help!" he yelled, as he bounced over the grass.)
+Picture-book page illustration for "The Kite That Pulled Too Hard", page 6. Characters in this book: Theo, Nora, Ben, a big dog, Mom. Setting: at the park on a windy day. Illustrate exactly what this page says: ""Help!" he yelled, as he bounced over the grass." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-022-p07.png   (쪽 글: His friend Nora grabbed his jacket. Now she was flying, too!)
+Picture-book page illustration for "The Kite That Pulled Too Hard", page 7. Characters in this book: Theo, Nora, Ben, a big dog, Mom. Setting: at the park on a windy day. Illustrate exactly what this page says: "His friend Nora grabbed his jacket. Now she was flying, too!" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-022-p08.png   (쪽 글: Then Ben grabbed Nora's backpack. Then a big dog grabbed Ben's sock!)
+Picture-book page illustration for "The Kite That Pulled Too Hard", page 8. Characters in this book: Theo, Nora, Ben, a big dog, Mom. Setting: at the park on a windy day. Illustrate exactly what this page says: "Then Ben grabbed Nora's backpack. Then a big dog grabbed Ben's sock!" Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-022-p09.png   (쪽 글: They all went zooming across the park like a long train.)
+Picture-book page illustration for "The Kite That Pulled Too Hard", page 9. Characters in this book: Theo, Nora, Ben, a big dog, Mom. Setting: at the park on a windy day. Illustrate exactly what this page says: "They all went zooming across the park like a long train." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-022-p10.png   (쪽 글: At last, the wind stopped.)
+Picture-book page illustration for "The Kite That Pulled Too Hard", page 10. Characters in this book: Theo, Nora, Ben, a big dog, Mom. Setting: at the park on a windy day. Illustrate exactly what this page says: "At last, the wind stopped." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-022-p11.png   (쪽 글: Everyone tumbled onto the soft grass in a big pile.)
+Picture-book page illustration for "The Kite That Pulled Too Hard", page 11. Characters in this book: Theo, Nora, Ben, a big dog, Mom. Setting: at the park on a windy day. Illustrate exactly what this page says: "Everyone tumbled onto the soft grass in a big pile." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-022-p12.png   (쪽 글: The dragon kite floated down and landed right on top of them.)
+Picture-book page illustration for "The Kite That Pulled Too Hard", page 12. Characters in this book: Theo, Nora, Ben, a big dog, Mom. Setting: at the park on a windy day. Illustrate exactly what this page says: "The dragon kite floated down and landed right on top of them." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-022-p13.png   (쪽 글: "Again!" said Theo, and they all laughed.)
+Picture-book page illustration for "The Kite That Pulled Too Hard", page 13. Characters in this book: Theo, Nora, Ben, a big dog, Mom. Setting: at the park on a windy day. Illustrate exactly what this page says: ""Again!" said Theo, and they all laughed." Style: dynamic digital painting with bold colors, dramatic angles and a sense of adventure. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

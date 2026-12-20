@@ -1,0 +1,42 @@
+Too Many Bubbles (L5-002) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-002.png
+Story: "Too Many Bubbles". Main characters: Noah, Mom, Dad, the cat. Setting: at Noah's house. Show this moment from the beginning of the story: Noah poured in the whole bottle of soap. Match these details from the first page: "Noah loved bath time." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-002-p01.png   (쪽 글: Noah loved bath time.)
+Picture-book page illustration for "Too Many Bubbles", page 1. Characters in this book: Noah, Mom, Dad, the cat. Setting: at Noah's house. Illustrate exactly what this page says: "Noah loved bath time." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-002-p02.png   (쪽 글: "Just a little soap," Mom said.)
+Picture-book page illustration for "Too Many Bubbles", page 2. Characters in this book: Noah, Mom, Dad, the cat. Setting: at Noah's house. Illustrate exactly what this page says: ""Just a little soap," Mom said." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-002-p03.png   (쪽 글: But Noah wanted lots of bubbles.)
+Picture-book page illustration for "Too Many Bubbles", page 3. Characters in this book: Noah, Mom, Dad, the cat. Setting: at Noah's house. Illustrate exactly what this page says: "But Noah wanted lots of bubbles." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-002-p04.png   (쪽 글: He poured in the whole bottle.)
+Picture-book page illustration for "Too Many Bubbles", page 4. Characters in this book: Noah, Mom, Dad, the cat. Setting: at Noah's house. Illustrate exactly what this page says: "He poured in the whole bottle." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-002-p05.png   (쪽 글: The bubbles grew and grew.)
+Picture-book page illustration for "Too Many Bubbles", page 5. Characters in this book: Noah, Mom, Dad, the cat. Setting: at Noah's house. Illustrate exactly what this page says: "The bubbles grew and grew." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-002-p06.png   (쪽 글: They came over the top of the tub.)
+Picture-book page illustration for "Too Many Bubbles", page 6. Characters in this book: Noah, Mom, Dad, the cat. Setting: at Noah's house. Illustrate exactly what this page says: "They came over the top of the tub." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-002-p07.png   (쪽 글: They rolled out the door and down the hall.)
+Picture-book page illustration for "Too Many Bubbles", page 7. Characters in this book: Noah, Mom, Dad, the cat. Setting: at Noah's house. Illustrate exactly what this page says: "They rolled out the door and down the hall." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-002-p08.png   (쪽 글: The cat ran away, and Dad slipped and sat down. Plop!)
+Picture-book page illustration for "Too Many Bubbles", page 8. Characters in this book: Noah, Mom, Dad, the cat. Setting: at Noah's house. Illustrate exactly what this page says: "The cat ran away, and Dad slipped and sat down. Plop!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-002-p09.png   (쪽 글: Mom just looked at the bubbles. Then she started to laugh.)
+Picture-book page illustration for "Too Many Bubbles", page 9. Characters in this book: Noah, Mom, Dad, the cat. Setting: at Noah's house. Illustrate exactly what this page says: "Mom just looked at the bubbles. Then she started to laugh." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-002-p10.png   (쪽 글: Everyone helped clean up.)
+Picture-book page illustration for "Too Many Bubbles", page 10. Characters in this book: Noah, Mom, Dad, the cat. Setting: at Noah's house. Illustrate exactly what this page says: "Everyone helped clean up." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-002-p11.png   (쪽 글: "Next time," said Noah, "just a little soap.")
+Picture-book page illustration for "Too Many Bubbles", page 11. Characters in this book: Noah, Mom, Dad, the cat. Setting: at Noah's house. Illustrate exactly what this page says: ""Next time," said Noah, "just a little soap."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

@@ -1,0 +1,42 @@
+Robot Makes Breakfast (L5-005) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-005.png
+Story: "Robot Makes Breakfast". Main characters: Jia, Beep the robot. Setting: in the kitchen at Jia's house. Show this moment from the beginning of the story: Beep made mistakes when it tried to make breakfast. Match these details from the first page: "Beep was the new robot at Jia's house." Do not show the ending. Book cover image in this style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-005-p01.png   (쪽 글: Beep was the new robot at Jia's house.)
+Picture-book page illustration for "Robot Makes Breakfast", page 1. Characters in this book: Jia, Beep the robot. Setting: in the kitchen at Jia's house. Illustrate exactly what this page says: "Beep was the new robot at Jia's house." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-005-p02.png   (쪽 글: "Beep will make breakfast today!" said the robot.)
+Picture-book page illustration for "Robot Makes Breakfast", page 2. Characters in this book: Jia, Beep the robot. Setting: in the kitchen at Jia's house. Illustrate exactly what this page says: ""Beep will make breakfast today!" said the robot." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-005-p03.png   (쪽 글: Beep put cereal in a bowl. Then it poured orange juice on top.)
+Picture-book page illustration for "Robot Makes Breakfast", page 3. Characters in this book: Jia, Beep the robot. Setting: in the kitchen at Jia's house. Illustrate exactly what this page says: "Beep put cereal in a bowl. Then it poured orange juice on top." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-005-p04.png   (쪽 글: "Um, Beep, we put milk on cereal," said Jia.)
+Picture-book page illustration for "Robot Makes Breakfast", page 4. Characters in this book: Jia, Beep the robot. Setting: in the kitchen at Jia's house. Illustrate exactly what this page says: ""Um, Beep, we put milk on cereal," said Jia." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-005-p05.png   (쪽 글: "Beep is sorry," said the robot.)
+Picture-book page illustration for "Robot Makes Breakfast", page 5. Characters in this book: Jia, Beep the robot. Setting: in the kitchen at Jia's house. Illustrate exactly what this page says: ""Beep is sorry," said the robot." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-005-p06.png   (쪽 글: Next, Beep made toast. The toast came out black.)
+Picture-book page illustration for "Robot Makes Breakfast", page 6. Characters in this book: Jia, Beep the robot. Setting: in the kitchen at Jia's house. Illustrate exactly what this page says: "Next, Beep made toast. The toast came out black." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-005-p07.png   (쪽 글: Smoke filled the kitchen. Beep-beep-beep! went the alarm.)
+Picture-book page illustration for "Robot Makes Breakfast", page 7. Characters in this book: Jia, Beep the robot. Setting: in the kitchen at Jia's house. Illustrate exactly what this page says: "Smoke filled the kitchen. Beep-beep-beep! went the alarm." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-005-p08.png   (쪽 글: Jia opened a window and laughed.)
+Picture-book page illustration for "Robot Makes Breakfast", page 8. Characters in this book: Jia, Beep the robot. Setting: in the kitchen at Jia's house. Illustrate exactly what this page says: "Jia opened a window and laughed." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-005-p09.png   (쪽 글: "Let's cook together," she said.)
+Picture-book page illustration for "Robot Makes Breakfast", page 9. Characters in this book: Jia, Beep the robot. Setting: in the kitchen at Jia's house. Illustrate exactly what this page says: ""Let's cook together," she said." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-005-p10.png   (쪽 글: So Jia and Beep made pancakes with happy faces.)
+Picture-book page illustration for "Robot Makes Breakfast", page 10. Characters in this book: Jia, Beep the robot. Setting: in the kitchen at Jia's house. Illustrate exactly what this page says: "So Jia and Beep made pancakes with happy faces." Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-005-p11.png   (쪽 글: "Beep likes this plan," said the robot. "Beep likes YOU.")
+Picture-book page illustration for "Robot Makes Breakfast", page 11. Characters in this book: Jia, Beep the robot. Setting: in the kitchen at Jia's house. Illustrate exactly what this page says: ""Beep likes this plan," said the robot. "Beep likes YOU."" Style: bright 3D clay-toy style render with rounded shapes and soft studio lighting. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

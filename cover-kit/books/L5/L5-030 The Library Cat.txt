@@ -1,0 +1,48 @@
+The Library Cat (L5-030) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-030.png
+Story: "The Library Cat". Main characters: Max, Page the cat, Max's dad. Setting: in the town library. Show this moment from the beginning of the story: Max thought books were boring and did not want to read. Match these details from the first page: "Page was a fluffy orange cat who lived in the town library." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-030-p01.png   (쪽 글: Page was a fluffy orange cat who lived in the town library.)
+Picture-book page illustration for "The Library Cat", page 1. Characters in this book: Max, Page the cat, Max's dad. Setting: in the town library. Illustrate exactly what this page says: "Page was a fluffy orange cat who lived in the town library." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-030-p02.png   (쪽 글: She slept on the warm windowsill and chased dust in the sunbeams. Her favorite thing was sitting with kids while they read.)
+Picture-book page illustration for "The Library Cat", page 2. Characters in this book: Max, Page the cat, Max's dad. Setting: in the town library. Illustrate exactly what this page says: "She slept on the warm windowsill and chased dust in the sunbeams. Her favorite thing was sitting with kids while they read." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-030-p03.png   (쪽 글: One day, a boy named Max stomped in with his dad. "I hate reading," Max grumbled. "Books are boring.")
+Picture-book page illustration for "The Library Cat", page 3. Characters in this book: Max, Page the cat, Max's dad. Setting: in the town library. Illustrate exactly what this page says: "One day, a boy named Max stomped in with his dad. "I hate reading," Max grumbled. "Books are boring."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-030-p04.png   (쪽 글: His dad sighed and sat down to read the newspaper.)
+Picture-book page illustration for "The Library Cat", page 4. Characters in this book: Max, Page the cat, Max's dad. Setting: in the town library. Illustrate exactly what this page says: "His dad sighed and sat down to read the newspaper." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-030-p05.png   (쪽 글: Max flopped onto a beanbag. Page jumped up and curled into his lap.)
+Picture-book page illustration for "The Library Cat", page 5. Characters in this book: Max, Page the cat, Max's dad. Setting: in the town library. Illustrate exactly what this page says: "Max flopped onto a beanbag. Page jumped up and curled into his lap." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-030-p06.png   (쪽 글: She looked at him with her big green eyes. "Mew?")
+Picture-book page illustration for "The Library Cat", page 6. Characters in this book: Max, Page the cat, Max's dad. Setting: in the town library. Illustrate exactly what this page says: "She looked at him with her big green eyes. "Mew?"" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-030-p07.png   (쪽 글: "You want a story?" Max asked. "Fine. Just one.")
+Picture-book page illustration for "The Library Cat", page 7. Characters in this book: Max, Page the cat, Max's dad. Setting: in the town library. Illustrate exactly what this page says: ""You want a story?" Max asked. "Fine. Just one."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-030-p08.png   (쪽 글: He picked up a book about a pirate dog and started to read out loud.)
+Picture-book page illustration for "The Library Cat", page 8. Characters in this book: Max, Page the cat, Max's dad. Setting: in the town library. Illustrate exactly what this page says: "He picked up a book about a pirate dog and started to read out loud." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-030-p09.png   (쪽 글: He read slowly, but Page did not mind. She purred and purred. When Max finished, Page tapped the book with her paw.)
+Picture-book page illustration for "The Library Cat", page 9. Characters in this book: Max, Page the cat, Max's dad. Setting: in the town library. Illustrate exactly what this page says: "He read slowly, but Page did not mind. She purred and purred. When Max finished, Page tapped the book with her paw." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-030-p10.png   (쪽 글: "Again?" Max laughed. "Okay, but let's try a new one.")
+Picture-book page illustration for "The Library Cat", page 10. Characters in this book: Max, Page the cat, Max's dad. Setting: in the town library. Illustrate exactly what this page says: ""Again?" Max laughed. "Okay, but let's try a new one."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-030-p11.png   (쪽 글: He read a book about sharks, and then one about a haunted house. "Time to go," said Dad at last.)
+Picture-book page illustration for "The Library Cat", page 11. Characters in this book: Max, Page the cat, Max's dad. Setting: in the town library. Illustrate exactly what this page says: "He read a book about sharks, and then one about a haunted house. "Time to go," said Dad at last." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-030-p12.png   (쪽 글: Max looked up, surprised. "Already? Can we come back tomorrow?")
+Picture-book page illustration for "The Library Cat", page 12. Characters in this book: Max, Page the cat, Max's dad. Setting: in the town library. Illustrate exactly what this page says: "Max looked up, surprised. "Already? Can we come back tomorrow?"" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-030-p13.png   (쪽 글: Page blinked slowly, as if to say, "I'll be here.")
+Picture-book page illustration for "The Library Cat", page 13. Characters in this book: Max, Page the cat, Max's dad. Setting: in the town library. Illustrate exactly what this page says: "Page blinked slowly, as if to say, "I'll be here."" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

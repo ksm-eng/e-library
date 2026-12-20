@@ -1,8 +1,9 @@
-# Builds the picture quiz ("qz") for Level 2-4 books.
-# L2: word x3 + O/X x3 · L3: word x2 + O/X x2 + phrase blank x3 · L4: word x2 + O/X x2 + phrase blank x2 + grammar x2
+# Builds the picture quiz ("qz") for Level 2-5 books.
+# L2: word x3 + O/X x3 · L3: word x2 + O/X x2 + phrase blank x3 · L4, L5: word x2 + O/X x2 + phrase blank x2 + grammar x2
 import json, re, hashlib, sys
-D = '/home/user/english-reader/artifact-live/data/books/'
-PLAN = {2: [('word', 3), ('ox', 3)], 3: [('word', 2), ('ox', 2), ('chunk', 3)], 4: [('word', 2), ('ox', 2), ('chunk', 2), ('gram', 2)]}
+import os
+D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'artifact-live', 'data', 'books') + '/'
+PLAN = {2: [('word', 3), ('ox', 3)], 3: [('word', 2), ('ox', 2), ('chunk', 3)], 4: [('word', 2), ('ox', 2), ('chunk', 2), ('gram', 2)], 5: [('word', 2), ('ox', 2), ('chunk', 2), ('gram', 2)]}
 H = lambda s: int(hashlib.md5(s.encode()).hexdigest()[:8], 16)
 TOK = re.compile(r"[A-Za-z][A-Za-z'-]*")
 CORPUS = set()
@@ -17,6 +18,7 @@ for a, b in [('big','small'),('hot','cold'),('happy','sad'),('day','night'),('ol
              ('green','yellow'),('pink','purple'),('orange','gray'),('brown','white'),('cow','pig'),('hen','duck'),('fish','bird'),('happy','scared'),('brother','sister'),('grandma','grandpa'),('happy','angry'),('north','south'),('east','west'),
              ('hungry','full'),('clean','dirty'),('high','low'),('rich','poor'),('strong','weak'),('thick','thin'),('spring','fall')]:
     ANT.setdefault(a, []).append(b); ANT.setdefault(b, []).append(a)
+GENDER = {'boy','girl','mom','dad','brother','sister','grandma','grandpa'}
 NUM = ['one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve']
 for i, a in enumerate(NUM):
     if i: ANT.setdefault(a, []).extend([NUM[j] for j in (i - 1, i + 1) if 1 <= j < len(NUM)])
@@ -95,6 +97,11 @@ def build(b):
             for t, at in ts:
                 l = t.lower()
                 if lw.count(l) != 1: continue
+                pw = s[:at].split()[-1].lower() if s[:at].split() else ''
+                if l in ('fall', 'spring') and pw not in ('the', 'in', 'this', 'next', 'last', 'every', 'that'): continue  # only the season, not the verb
+                if l in ('left', 'right', 'top', 'bottom', 'front', 'back') and pw not in ('the', 'his', 'her', 'its', 'their', 'my', 'your', 'our'): continue  # only the noun use
+                if t in ('Black', 'White'): continue  # people, not colors
+                if l in GENDER and re.search(r"\b(he|him|his|she|her|hers|himself|herself)\b", s.lower()): continue  # would clash with a pronoun
                 for a in ANT.get(l, []):
                     ns = s[:at] + cap(t, a) + s[at + len(t):]
                     if a not in lw and not fits(ns): swaps.append((0, ns))

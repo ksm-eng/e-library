@@ -1,0 +1,45 @@
+Traffic Lights Keep Us Safe (L5-037) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-037.png
+Nonfiction book: "Traffic Lights Keep Us Safe". Topic: traffic lights. Show an inviting scene that explains: Before traffic lights, busy streets were dangerous. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-037-p01.png   (쪽 글: Red means stop. Green means go. Yellow means slow down.)
+Picture-book page illustration for "Traffic Lights Keep Us Safe", page 1. Topic: traffic lights. Illustrate exactly what this page says: "Red means stop. Green means go. Yellow means slow down." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-037-p02.png   (쪽 글: Even little kids know what a traffic light says! But long ago, there were no traffic lights at all.)
+Picture-book page illustration for "Traffic Lights Keep Us Safe", page 2. Topic: traffic lights. Illustrate exactly what this page says: "Even little kids know what a traffic light says! But long ago, there were no traffic lights at all." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-037-p03.png   (쪽 글: Streets were full of horses, wagons, bikes and people. Then cars came. The streets got busy and dangerous.)
+Picture-book page illustration for "Traffic Lights Keep Us Safe", page 3. Topic: traffic lights. Illustrate exactly what this page says: "Streets were full of horses, wagons, bikes and people. Then cars came. The streets got busy and dangerous." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-037-p04.png   (쪽 글: Police officers stood in the road. They waved their arms to tell drivers what to do.)
+Picture-book page illustration for "Traffic Lights Keep Us Safe", page 4. Topic: traffic lights. Illustrate exactly what this page says: "Police officers stood in the road. They waved their arms to tell drivers what to do." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-037-p05.png   (쪽 글: In 1914, the first electric traffic light was put up in a city in the United States.)
+Picture-book page illustration for "Traffic Lights Keep Us Safe", page 5. Topic: traffic lights. Illustrate exactly what this page says: "In 1914, the first electric traffic light was put up in a city in the United States." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-037-p06.png   (쪽 글: It had just two colors, red and green. It buzzed before it changed.)
+Picture-book page illustration for "Traffic Lights Keep Us Safe", page 6. Topic: traffic lights. Illustrate exactly what this page says: "It had just two colors, red and green. It buzzed before it changed." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-037-p07.png   (쪽 글: Later, yellow was added. It warns drivers that the light will soon turn red.)
+Picture-book page illustration for "Traffic Lights Keep Us Safe", page 7. Topic: traffic lights. Illustrate exactly what this page says: "Later, yellow was added. It warns drivers that the light will soon turn red." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-037-p08.png   (쪽 글: Today, there are millions of traffic lights all over the world. Many of them are run by computers.)
+Picture-book page illustration for "Traffic Lights Keep Us Safe", page 8. Topic: traffic lights. Illustrate exactly what this page says: "Today, there are millions of traffic lights all over the world. Many of them are run by computers." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-037-p09.png   (쪽 글: Some have sensors in the road. The sensors can tell when a car is waiting. Then the light turns green sooner.)
+Picture-book page illustration for "Traffic Lights Keep Us Safe", page 9. Topic: traffic lights. Illustrate exactly what this page says: "Some have sensors in the road. The sensors can tell when a car is waiting. Then the light turns green sooner." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-037-p10.png   (쪽 글: Traffic lights help people walking, too. At a crosswalk, a little walking man lights up when it is safe to cross.)
+Picture-book page illustration for "Traffic Lights Keep Us Safe", page 10. Topic: traffic lights. Illustrate exactly what this page says: "Traffic lights help people walking, too. At a crosswalk, a little walking man lights up when it is safe to cross." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-037-p11.png   (쪽 글: Some crossings beep or chirp. This helps people who cannot see well. Some even count down the seconds you have left.)
+Picture-book page illustration for "Traffic Lights Keep Us Safe", page 11. Topic: traffic lights. Illustrate exactly what this page says: "Some crossings beep or chirp. This helps people who cannot see well. Some even count down the seconds you have left." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-037-p12.png   (쪽 글: So the next time you wait at a red light, say thank you to this simple machine!)
+Picture-book page illustration for "Traffic Lights Keep Us Safe", page 12. Topic: traffic lights. Illustrate exactly what this page says: "So the next time you wait at a red light, say thank you to this simple machine!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

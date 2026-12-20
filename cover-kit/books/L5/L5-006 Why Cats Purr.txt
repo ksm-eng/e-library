@@ -1,0 +1,42 @@
+Why Cats Purr (L5-006) 그림 요청문 · 표지 1장 + 내지 11장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-006.png
+Nonfiction book: "Why Cats Purr". Topic: cats purring. Show an inviting scene that explains: Cats purr when they are happy. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-006-p01.png   (쪽 글: Purr, purr, purr. Have you ever heard a cat purr?)
+Picture-book page illustration for "Why Cats Purr", page 1. Topic: cats purring. Illustrate exactly what this page says: "Purr, purr, purr. Have you ever heard a cat purr?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-006-p02.png   (쪽 글: It sounds like a tiny motor.)
+Picture-book page illustration for "Why Cats Purr", page 2. Topic: cats purring. Illustrate exactly what this page says: "It sounds like a tiny motor." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-006-p03.png   (쪽 글: A cat purrs when it is happy.)
+Picture-book page illustration for "Why Cats Purr", page 3. Topic: cats purring. Illustrate exactly what this page says: "A cat purrs when it is happy." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-006-p04.png   (쪽 글: It purrs when you pet it on its soft head.)
+Picture-book page illustration for "Why Cats Purr", page 4. Topic: cats purring. Illustrate exactly what this page says: "It purrs when you pet it on its soft head." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-006-p05.png   (쪽 글: But cats purr at other times, too.)
+Picture-book page illustration for "Why Cats Purr", page 5. Topic: cats purring. Illustrate exactly what this page says: "But cats purr at other times, too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-006-p06.png   (쪽 글: Some cats purr when they are hurt or scared.)
+Picture-book page illustration for "Why Cats Purr", page 6. Topic: cats purring. Illustrate exactly what this page says: "Some cats purr when they are hurt or scared." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-006-p07.png   (쪽 글: Mother cats purr to their kittens. The kittens purr back.)
+Picture-book page illustration for "Why Cats Purr", page 7. Topic: cats purring. Illustrate exactly what this page says: "Mother cats purr to their kittens. The kittens purr back." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-006-p08.png   (쪽 글: The purr comes from muscles in the cat's throat.)
+Picture-book page illustration for "Why Cats Purr", page 8. Topic: cats purring. Illustrate exactly what this page says: "The purr comes from muscles in the cat's throat." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-006-p09.png   (쪽 글: They shake very fast as the cat breathes in and out.)
+Picture-book page illustration for "Why Cats Purr", page 9. Topic: cats purring. Illustrate exactly what this page says: "They shake very fast as the cat breathes in and out." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-006-p10.png   (쪽 글: Scientists think purring helps cats feel calm.)
+Picture-book page illustration for "Why Cats Purr", page 10. Topic: cats purring. Illustrate exactly what this page says: "Scientists think purring helps cats feel calm." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-006-p11.png   (쪽 글: It can help people feel calm, too!)
+Picture-book page illustration for "Why Cats Purr", page 11. Topic: cats purring. Illustrate exactly what this page says: "It can help people feel calm, too!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

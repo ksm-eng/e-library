@@ -1,8 +1,8 @@
 """Make ChatGPT/Gemini prompt lists: cover-prompts.csv and page-prompts-L1..L7.csv."""
 import csv, json, re, sys
 from pathlib import Path
-DATA = Path('/home/user/english-reader/artifact-live/data/books')
-OUT = Path(sys.argv[1] if len(sys.argv) > 1 else '/home/user/english-reader/cover-kit')
+DATA = Path(__file__).resolve().parent.parent / 'artifact-live' / 'data' / 'books'
+OUT = Path(sys.argv[1] if len(sys.argv) > 1 else str(Path(__file__).resolve().parent.parent.parent / 'cover-kit'))
 TH = {
  'School & Friends': ('학교와 친구', '밝은 과슈 그림', 'bright gouache painting with cheerful colors and lively, expressive kids'),
  'Everyday Life': ('일상생활', '포근한 색연필 그림', 'cozy colored-pencil drawing with soft textures and gentle everyday details'),

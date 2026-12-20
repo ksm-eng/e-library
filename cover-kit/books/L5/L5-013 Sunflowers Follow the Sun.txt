@@ -1,0 +1,45 @@
+Sunflowers Follow the Sun (L5-013) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-013.png
+Nonfiction book: "Sunflowers Follow the Sun". Topic: sunflowers. Show an inviting scene that explains: Young sunflowers turn to follow the sun across the sky. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-013-p01.png   (쪽 글: Sunflowers are big, bright flowers that grow in summer.)
+Picture-book page illustration for "Sunflowers Follow the Sun", page 1. Topic: sunflowers. Illustrate exactly what this page says: "Sunflowers are big, bright flowers that grow in summer." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-013-p02.png   (쪽 글: Some grow taller than a grown-up!)
+Picture-book page illustration for "Sunflowers Follow the Sun", page 2. Topic: sunflowers. Illustrate exactly what this page says: "Some grow taller than a grown-up!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-013-p03.png   (쪽 글: Young sunflowers do something amazing. They follow the sun.)
+Picture-book page illustration for "Sunflowers Follow the Sun", page 3. Topic: sunflowers. Illustrate exactly what this page says: "Young sunflowers do something amazing. They follow the sun." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-013-p04.png   (쪽 글: In the morning, they face east, where the sun comes up.)
+Picture-book page illustration for "Sunflowers Follow the Sun", page 4. Topic: sunflowers. Illustrate exactly what this page says: "In the morning, they face east, where the sun comes up." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-013-p05.png   (쪽 글: All day, they slowly turn as the sun moves across the sky.)
+Picture-book page illustration for "Sunflowers Follow the Sun", page 5. Topic: sunflowers. Illustrate exactly what this page says: "All day, they slowly turn as the sun moves across the sky." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-013-p06.png   (쪽 글: At night, they turn back to face east again.)
+Picture-book page illustration for "Sunflowers Follow the Sun", page 6. Topic: sunflowers. Illustrate exactly what this page says: "At night, they turn back to face east again." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-013-p07.png   (쪽 글: When a sunflower is fully grown, it stops moving.)
+Picture-book page illustration for "Sunflowers Follow the Sun", page 7. Topic: sunflowers. Illustrate exactly what this page says: "When a sunflower is fully grown, it stops moving." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-013-p08.png   (쪽 글: It faces east all the time.)
+Picture-book page illustration for "Sunflowers Follow the Sun", page 8. Topic: sunflowers. Illustrate exactly what this page says: "It faces east all the time." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-013-p09.png   (쪽 글: The big flower head is full of seeds.)
+Picture-book page illustration for "Sunflowers Follow the Sun", page 9. Topic: sunflowers. Illustrate exactly what this page says: "The big flower head is full of seeds." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-013-p10.png   (쪽 글: One flower can have more than a thousand seeds!)
+Picture-book page illustration for "Sunflowers Follow the Sun", page 10. Topic: sunflowers. Illustrate exactly what this page says: "One flower can have more than a thousand seeds!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-013-p11.png   (쪽 글: Birds love to eat them. People eat them, too.)
+Picture-book page illustration for "Sunflowers Follow the Sun", page 11. Topic: sunflowers. Illustrate exactly what this page says: "Birds love to eat them. People eat them, too." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-013-p12.png   (쪽 글: Some seeds fall to the ground, and next summer, new sunflowers grow.)
+Picture-book page illustration for "Sunflowers Follow the Sun", page 12. Topic: sunflowers. Illustrate exactly what this page says: "Some seeds fall to the ground, and next summer, new sunflowers grow." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

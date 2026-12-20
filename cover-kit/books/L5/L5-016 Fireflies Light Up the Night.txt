@@ -1,0 +1,45 @@
+Fireflies Light Up the Night (L5-016) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-016.png
+Nonfiction book: "Fireflies Light Up the Night". Topic: fireflies. Show an inviting scene that explains: A firefly is a beetle that makes light at the end of its body. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-016-p01.png   (쪽 글: On warm summer nights, little lights blink in the grass.)
+Picture-book page illustration for "Fireflies Light Up the Night", page 1. Topic: fireflies. Illustrate exactly what this page says: "On warm summer nights, little lights blink in the grass." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-016-p02.png   (쪽 글: Blink, blink! These are fireflies.)
+Picture-book page illustration for "Fireflies Light Up the Night", page 2. Topic: fireflies. Illustrate exactly what this page says: "Blink, blink! These are fireflies." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-016-p03.png   (쪽 글: A firefly is not a fly. It is a kind of beetle.)
+Picture-book page illustration for "Fireflies Light Up the Night", page 3. Topic: fireflies. Illustrate exactly what this page says: "A firefly is not a fly. It is a kind of beetle." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-016-p04.png   (쪽 글: Its light comes from the end of its body.)
+Picture-book page illustration for "Fireflies Light Up the Night", page 4. Topic: fireflies. Illustrate exactly what this page says: "Its light comes from the end of its body." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-016-p05.png   (쪽 글: Special stuff inside its body mixes with air to make the light.)
+Picture-book page illustration for "Fireflies Light Up the Night", page 5. Topic: fireflies. Illustrate exactly what this page says: "Special stuff inside its body mixes with air to make the light." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-016-p06.png   (쪽 글: The light is not hot at all. It is cool to the touch.)
+Picture-book page illustration for "Fireflies Light Up the Night", page 6. Topic: fireflies. Illustrate exactly what this page says: "The light is not hot at all. It is cool to the touch." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-016-p07.png   (쪽 글: Fireflies use their lights to talk to each other.)
+Picture-book page illustration for "Fireflies Light Up the Night", page 7. Topic: fireflies. Illustrate exactly what this page says: "Fireflies use their lights to talk to each other." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-016-p08.png   (쪽 글: Each kind of firefly has its own blinking pattern.)
+Picture-book page illustration for "Fireflies Light Up the Night", page 8. Topic: fireflies. Illustrate exactly what this page says: "Each kind of firefly has its own blinking pattern." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-016-p09.png   (쪽 글: Some blink fast. Some blink slow.)
+Picture-book page illustration for "Fireflies Light Up the Night", page 9. Topic: fireflies. Illustrate exactly what this page says: "Some blink fast. Some blink slow." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-016-p10.png   (쪽 글: Fireflies need dark places to see each other's lights.)
+Picture-book page illustration for "Fireflies Light Up the Night", page 10. Topic: fireflies. Illustrate exactly what this page says: "Fireflies need dark places to see each other's lights." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-016-p11.png   (쪽 글: Bright street lights can make it hard for them.)
+Picture-book page illustration for "Fireflies Light Up the Night", page 11. Topic: fireflies. Illustrate exactly what this page says: "Bright street lights can make it hard for them." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-016-p12.png   (쪽 글: Turn off your porch light, and you might see more fireflies!)
+Picture-book page illustration for "Fireflies Light Up the Night", page 12. Topic: fireflies. Illustrate exactly what this page says: "Turn off your porch light, and you might see more fireflies!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

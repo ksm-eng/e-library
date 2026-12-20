@@ -1,0 +1,48 @@
+Dogs Have Super Noses (L5-025) 그림 요청문 · 표지 1장 + 내지 13장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-025.png
+Nonfiction book: "Dogs Have Super Noses". Topic: dogs' noses. Show an inviting scene that explains: A dog's nose has millions of tiny parts that sense smells. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-025-p01.png   (쪽 글: Sniff, sniff! Dogs are always smelling things.)
+Picture-book page illustration for "Dogs Have Super Noses", page 1. Topic: dogs' noses. Illustrate exactly what this page says: "Sniff, sniff! Dogs are always smelling things." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-025-p02.png   (쪽 글: That is because a dog's nose is super strong.)
+Picture-book page illustration for "Dogs Have Super Noses", page 2. Topic: dogs' noses. Illustrate exactly what this page says: "That is because a dog's nose is super strong." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-025-p03.png   (쪽 글: A dog can smell things that people cannot smell at all.)
+Picture-book page illustration for "Dogs Have Super Noses", page 3. Topic: dogs' noses. Illustrate exactly what this page says: "A dog can smell things that people cannot smell at all." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-025-p04.png   (쪽 글: Inside its nose, a dog has millions of tiny parts that sense smells.)
+Picture-book page illustration for "Dogs Have Super Noses", page 4. Topic: dogs' noses. Illustrate exactly what this page says: "Inside its nose, a dog has millions of tiny parts that sense smells." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-025-p05.png   (쪽 글: A person has far fewer of them.)
+Picture-book page illustration for "Dogs Have Super Noses", page 5. Topic: dogs' noses. Illustrate exactly what this page says: "A person has far fewer of them." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-025-p06.png   (쪽 글: A dog's nose is also wet. The wet nose helps catch smells from the air.)
+Picture-book page illustration for "Dogs Have Super Noses", page 6. Topic: dogs' noses. Illustrate exactly what this page says: "A dog's nose is also wet. The wet nose helps catch smells from the air." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-025-p07.png   (쪽 글: Dogs use their noses to learn about the world.)
+Picture-book page illustration for "Dogs Have Super Noses", page 7. Topic: dogs' noses. Illustrate exactly what this page says: "Dogs use their noses to learn about the world." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-025-p08.png   (쪽 글: When a dog sniffs another dog, it learns where that dog has been.)
+Picture-book page illustration for "Dogs Have Super Noses", page 8. Topic: dogs' noses. Illustrate exactly what this page says: "When a dog sniffs another dog, it learns where that dog has been." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-025-p09.png   (쪽 글: Some dogs have very important jobs.)
+Picture-book page illustration for "Dogs Have Super Noses", page 9. Topic: dogs' noses. Illustrate exactly what this page says: "Some dogs have very important jobs." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-025-p10.png   (쪽 글: They help find people who are lost in the snow or in the woods.)
+Picture-book page illustration for "Dogs Have Super Noses", page 10. Topic: dogs' noses. Illustrate exactly what this page says: "They help find people who are lost in the snow or in the woods." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-025-p11.png   (쪽 글: At airports, dogs sniff bags to check for things that are not allowed.)
+Picture-book page illustration for "Dogs Have Super Noses", page 11. Topic: dogs' noses. Illustrate exactly what this page says: "At airports, dogs sniff bags to check for things that are not allowed." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-025-p12.png   (쪽 글: Some dogs can even smell when a person is sick!)
+Picture-book page illustration for "Dogs Have Super Noses", page 12. Topic: dogs' noses. Illustrate exactly what this page says: "Some dogs can even smell when a person is sick!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-025-p13.png   (쪽 글: So the next time a dog sniffs you, it is saying, "Hello! Who are you?")
+Picture-book page illustration for "Dogs Have Super Noses", page 13. Topic: dogs' noses. Illustrate exactly what this page says: "So the next time a dog sniffs you, it is saying, "Hello! Who are you?"" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

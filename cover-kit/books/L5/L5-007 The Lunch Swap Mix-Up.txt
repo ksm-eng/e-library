@@ -1,0 +1,39 @@
+The Lunch Swap Mix-Up (L5-007) 그림 요청문 · 표지 1장 + 내지 10장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-007.png
+Story: "The Lunch Swap Mix-Up". Main characters: Ava, Owen. Setting: at school at lunchtime. Show this moment from the beginning of the story: Ava and Owen got each other's lunch by mistake. Match these details from the first page: "Ava and Owen had the same blue lunch bag." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-007-p01.png   (쪽 글: Ava and Owen had the same blue lunch bag.)
+Picture-book page illustration for "The Lunch Swap Mix-Up", page 1. Characters in this book: Ava, Owen. Setting: at school at lunchtime. Illustrate exactly what this page says: "Ava and Owen had the same blue lunch bag." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-007-p02.png   (쪽 글: At lunch, Ava opened her bag. "This is not my lunch!")
+Picture-book page illustration for "The Lunch Swap Mix-Up", page 2. Characters in this book: Ava, Owen. Setting: at school at lunchtime. Illustrate exactly what this page says: "At lunch, Ava opened her bag. "This is not my lunch!"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-007-p03.png   (쪽 글: She had kimchi fried rice in a little round box.)
+Picture-book page illustration for "The Lunch Swap Mix-Up", page 3. Characters in this book: Ava, Owen. Setting: at school at lunchtime. Illustrate exactly what this page says: "She had kimchi fried rice in a little round box." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-007-p04.png   (쪽 글: Owen opened his bag. He had a peanut butter sandwich.)
+Picture-book page illustration for "The Lunch Swap Mix-Up", page 4. Characters in this book: Ava, Owen. Setting: at school at lunchtime. Illustrate exactly what this page says: "Owen opened his bag. He had a peanut butter sandwich." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-007-p05.png   (쪽 글: "Hey, I think we have each other's lunch," said Owen.)
+Picture-book page illustration for "The Lunch Swap Mix-Up", page 5. Characters in this book: Ava, Owen. Setting: at school at lunchtime. Illustrate exactly what this page says: ""Hey, I think we have each other's lunch," said Owen." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-007-p06.png   (쪽 글: Ava took a small bite of the rice. It was a bit spicy.)
+Picture-book page illustration for "The Lunch Swap Mix-Up", page 6. Characters in this book: Ava, Owen. Setting: at school at lunchtime. Illustrate exactly what this page says: "Ava took a small bite of the rice. It was a bit spicy." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-007-p07.png   (쪽 글: "Wow, this is good!" she said.)
+Picture-book page illustration for "The Lunch Swap Mix-Up", page 7. Characters in this book: Ava, Owen. Setting: at school at lunchtime. Illustrate exactly what this page says: ""Wow, this is good!" she said." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-007-p08.png   (쪽 글: Owen took a bite of the sandwich. "This is good, too!")
+Picture-book page illustration for "The Lunch Swap Mix-Up", page 8. Characters in this book: Ava, Owen. Setting: at school at lunchtime. Illustrate exactly what this page says: "Owen took a bite of the sandwich. "This is good, too!"" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-007-p09.png   (쪽 글: They both laughed.)
+Picture-book page illustration for "The Lunch Swap Mix-Up", page 9. Characters in this book: Ava, Owen. Setting: at school at lunchtime. Illustrate exactly what this page says: "They both laughed." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-007-p10.png   (쪽 글: From then on, Ava and Owen swapped lunch every Friday.)
+Picture-book page illustration for "The Lunch Swap Mix-Up", page 10. Characters in this book: Ava, Owen. Setting: at school at lunchtime. Illustrate exactly what this page says: "From then on, Ava and Owen swapped lunch every Friday." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

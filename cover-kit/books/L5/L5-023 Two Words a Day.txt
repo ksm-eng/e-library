@@ -1,0 +1,51 @@
+Two Words a Day (L5-023) 그림 요청문 · 표지 1장 + 내지 14장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-023.png
+Story: "Two Words a Day". Main characters: Min-jun, Ella, Ms. Gray. Setting: at school. Show this moment from the beginning of the story: Min-jun was new and did not know much English, so he was alone. Match these details from the first page: "Min-jun was the new boy in Ms. Gray's class. He was from Korea." Do not show the ending. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-023-p01.png   (쪽 글: Min-jun was the new boy in Ms. Gray's class. He was from Korea.)
+Picture-book page illustration for "Two Words a Day", page 1. Characters in this book: Min-jun, Ella, Ms. Gray. Setting: at school. Illustrate exactly what this page says: "Min-jun was the new boy in Ms. Gray's class. He was from Korea." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-023-p02.png   (쪽 글: He did not know much English, so he was very quiet.)
+Picture-book page illustration for "Two Words a Day", page 2. Characters in this book: Min-jun, Ella, Ms. Gray. Setting: at school. Illustrate exactly what this page says: "He did not know much English, so he was very quiet." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-023-p03.png   (쪽 글: At recess, he sat alone on a bench.)
+Picture-book page illustration for "Two Words a Day", page 3. Characters in this book: Min-jun, Ella, Ms. Gray. Setting: at school. Illustrate exactly what this page says: "At recess, he sat alone on a bench." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-023-p04.png   (쪽 글: Ella sat down next to him. She wanted to be his friend.)
+Picture-book page illustration for "Two Words a Day", page 4. Characters in this book: Min-jun, Ella, Ms. Gray. Setting: at school. Illustrate exactly what this page says: "Ella sat down next to him. She wanted to be his friend." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-023-p05.png   (쪽 글: She pointed at the slide. "Slide," she said slowly.)
+Picture-book page illustration for "Two Words a Day", page 5. Characters in this book: Min-jun, Ella, Ms. Gray. Setting: at school. Illustrate exactly what this page says: "She pointed at the slide. "Slide," she said slowly." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-023-p06.png   (쪽 글: "Slide," said Min-jun. Then she pointed at the sky. "Sky.")
+Picture-book page illustration for "Two Words a Day", page 6. Characters in this book: Min-jun, Ella, Ms. Gray. Setting: at school. Illustrate exactly what this page says: ""Slide," said Min-jun. Then she pointed at the sky. "Sky."" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-023-p07.png   (쪽 글: "Two words a day," said Ella with a smile.)
+Picture-book page illustration for "Two Words a Day", page 7. Characters in this book: Min-jun, Ella, Ms. Gray. Setting: at school. Illustrate exactly what this page says: ""Two words a day," said Ella with a smile." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-023-p08.png   (쪽 글: Min-jun smiled back. He pointed at the sky.)
+Picture-book page illustration for "Two Words a Day", page 8. Characters in this book: Min-jun, Ella, Ms. Gray. Setting: at school. Illustrate exactly what this page says: "Min-jun smiled back. He pointed at the sky." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-023-p09.png   (쪽 글: "Haneul," he said. That is "sky" in Korean.)
+Picture-book page illustration for "Two Words a Day", page 9. Characters in this book: Min-jun, Ella, Ms. Gray. Setting: at school. Illustrate exactly what this page says: ""Haneul," he said. That is "sky" in Korean." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-023-p10.png   (쪽 글: Ella tried to say it. "Ha-nool!" They both laughed.)
+Picture-book page illustration for "Two Words a Day", page 10. Characters in this book: Min-jun, Ella, Ms. Gray. Setting: at school. Illustrate exactly what this page says: "Ella tried to say it. "Ha-nool!" They both laughed." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-023-p11.png   (쪽 글: Every day, Ella taught Min-jun two English words.)
+Picture-book page illustration for "Two Words a Day", page 11. Characters in this book: Min-jun, Ella, Ms. Gray. Setting: at school. Illustrate exactly what this page says: "Every day, Ella taught Min-jun two English words." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-023-p12.png   (쪽 글: And every day, Min-jun taught Ella two Korean words.)
+Picture-book page illustration for "Two Words a Day", page 12. Characters in this book: Min-jun, Ella, Ms. Gray. Setting: at school. Illustrate exactly what this page says: "And every day, Min-jun taught Ella two Korean words." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-023-p13.png   (쪽 글: By spring, they had learned lots of words.)
+Picture-book page illustration for "Two Words a Day", page 13. Characters in this book: Min-jun, Ella, Ms. Gray. Setting: at school. Illustrate exactly what this page says: "By spring, they had learned lots of words." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L5-023-p14.png   (쪽 글: But the best word they learned was the same in both languages: friend. Chingu!)
+Picture-book page illustration for "Two Words a Day", page 14. Characters in this book: Min-jun, Ella, Ms. Gray. Setting: at school. Illustrate exactly what this page says: "But the best word they learned was the same in both languages: friend. Chingu!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
