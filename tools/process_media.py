@@ -14,6 +14,9 @@ can sway it gently: pages/<name>.fg.webp (character on a transparent canvas),
 pages/<name>.bg.webp (picture with the character painted out) and its pivot point
 in pages/motion.json. Pictures where no clear character is found get no motion.
 Use --no-motion <name> (e.g. L1-000-p03) to remove the motion layers of a page.
+A roughly square cover (title drawn in the picture) is kept whole on a blurred 2:3 backdrop
+and listed in covers/titled.json, so the app does not put the title over it again.
+Files may also sit in subfolders of upload/ (e.g. upload/covers/).
 Rebuilds covers/index.json and pages/index.json. Converted originals are removed;
 files it cannot match or convert stay in upload/ and are listed.
 """
@@ -37,6 +40,24 @@ def save_img(src: Path, dst: Path, size) -> None:
         im = ImageOps.exif_transpose(im).convert("RGB")
         im = ImageOps.fit(im, size, Image.LANCZOS, centering=(0.5, 0.45 if size[1] > size[0] else 0.5))
         im.save(dst, "WEBP", quality=78, method=6)
+
+
+def save_cover(src: Path, dst: Path) -> bool:
+    """Cover 480x720. A roughly square picture (one with its own title drawn in) is kept whole:
+    it sits in the middle, and a blurred copy of it fills the space above and below.
+    Returns True for such a titled square cover, so the app does not draw the title again."""
+    from PIL import ImageFilter
+    with Image.open(src) as im:
+        im = ImageOps.exif_transpose(im).convert("RGB")
+    if im.width < im.height * 0.85:
+        save_img(src, dst, (480, 720))
+        return False
+    bg = ImageOps.fit(im, (480, 720), Image.LANCZOS).filter(ImageFilter.GaussianBlur(18))
+    bg = Image.blend(bg, Image.new("RGB", bg.size, "white"), 0.25)
+    fg = ImageOps.fit(im, (480, round(480 * im.height / im.width)) if im.width >= im.height else (480, 480), Image.LANCZOS)
+    bg.paste(fg, (0, (720 - fg.height) // 2))
+    bg.save(dst, "WEBP", quality=80, method=6)
+    return True
 
 
 _SESSION = None
@@ -140,7 +161,9 @@ def main(site: Path) -> None:
         motion.pop(off, None)
         for suf in (".fg.webp", ".bg.webp"):
             (pg / f"{off}{suf}").unlink(missing_ok=True)
-    for f in sorted(up.glob("*")) if up.exists() else []:
+    tfile = cov / "titled.json"
+    titled = set(json.loads(tfile.read_text())) if tfile.exists() else set()
+    for f in sorted(p for p in up.rglob("*") if p.is_file()) if up.exists() else []:
         ext = f.suffix.lower()
         if ext not in IMG | VID:
             continue
@@ -161,7 +184,10 @@ def main(site: Path) -> None:
                     skipped.append(f.name)
                     continue
                 name = f"{m.group(1).upper()}-{m.group(2)}"
-                save_img(f, cov / f"{name}.webp", (480, 720))
+                if save_cover(f, cov / f"{name}.webp"):
+                    titled.add(name)
+                else:
+                    titled.discard(name)
         except Exception as x:  # noqa: BLE001 - report and keep the original
             skipped.append(f"{f.name} ({type(x).__name__})")
             continue
@@ -170,6 +196,7 @@ def main(site: Path) -> None:
     covers = sorted(p.stem for p in cov.glob("*.webp"))
     pages = sorted(p.name for p in pg.iterdir() if p.suffix in {".webp", ".mp4"})
     (cov / "index.json").write_text(json.dumps(covers), encoding="utf-8")
+    tfile.write_text(json.dumps(sorted(t for t in titled if t in covers)), encoding="utf-8")
     (pg / "index.json").write_text(json.dumps(pages), encoding="utf-8")
     motion = {k: v for k, v in motion.items() if (pg / f"{k}.fg.webp").exists()}
     mfile.write_text(json.dumps(motion, sort_keys=True), encoding="utf-8")

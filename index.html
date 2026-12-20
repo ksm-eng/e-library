@@ -2097,7 +2097,8 @@ function coverPick(n) {
     scene: pageScene(new Set([...tw, ...bw])),
   };
 }
-var COV = new Set();
+var COV = new Set(),
+  COVT = new Set();
 (function covInit() {
   try {
     if (location.protocol === `file:`) return;
@@ -2105,6 +2106,12 @@ var COV = new Set();
       .then((r) => (r.ok ? r.json() : []))
       .then((a) => {
         Array.isArray(a) && a.length && ((COV = new Set(a.map(String))), setTimeout(() => { try { P(); } catch {} }, 0));
+      })
+      .catch(() => {});
+    fetch(`covers/titled.json`, { cache: `no-cache` })
+      .then((r) => (r.ok ? r.json() : []))
+      .then((a) => {
+        Array.isArray(a) && a.length && ((COVT = new Set(a.map(String))), setTimeout(() => { try { P(); } catch {} }, 0));
       })
       .catch(() => {});
   } catch {}
@@ -2155,6 +2162,7 @@ function pageMedia(book, idx, color, still) {
       : pagePic(book, idx, color);
 }
 function coverImg(n, i) {
+  COVT.has(String(n.id)) && (i = !1);
   let l = n.title || ``,
     L = l.length,
     u = L <= 10 ? 27 : L <= 16 ? 23 : L <= 24 ? 19 : L <= 34 ? 16 : 14;

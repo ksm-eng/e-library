@@ -33,6 +33,9 @@
    `git filter-repo --force --invert-paths --path-regex '^(upload/)?[^/]*[Ll][1-9][-_ ]?[0-9]{3}[^/]*\.([Pp][Nn][Gg]|[Jj][Pp][Ee]?[Gg]|[Mm][Oo][Vv]|[Mm][Pp]4|[Mm]4[Vv]|[Ww][Ee][Bb][MmPp])$'`
    를 실행한 뒤 `git push --force origin main`.
 
+표지는 세로 2:3이 기본이에요. 제목이 그려진 정사각형 표지도 받아요. 이런 표지는 자르지 않고 가운데에 두고, 위아래는 같은 그림을 흐리게 채워요. 그리고 `covers/titled.json`에 적어서 앱이 제목을 한 번 더 쓰지 않게 해요.
+`upload/covers/`처럼 `upload` 안의 하위 폴더에 올려도 처리돼요.
+
 그림이나 영상이 없는 책과 쪽은 앱이 그린 그림을 그대로 보여 줘요.
 영상이 있는 쪽은 그 쪽을 펼쳤을 때 소리 없이 반복 재생돼요. 퀴즈에서는 그림으로 보여 줘요.
 
