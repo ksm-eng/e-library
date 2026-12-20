@@ -1,0 +1,101 @@
+Submarines: Ships That Dive  (L7-031)
+============================================================
+Level 7 · DRA 34 · nonfiction · Machines & Tools · 571 words · 19 pages
+학습 초점: 설명문 : 중심 생각과 뒷받침 내용 · 원인과 결과 · 숫자·연도 읽기
+
+[줄거리]
+잠수함은 물 위에 떠 있다가 물속 깊이 잠수할 수 있는 배예요. 밸러스트 탱크에 물을 채우면 무거워져 가라앉고, 공기를 넣으면 가벼워져 떠올라요. 잠망경과 음파 탐지기로 바깥을 살피고, 과학자들은 작은 잠수정을 타고 깊은 바다를 탐험해요.
+
+[본문]
+(1) A ship floats on top of the water. A submarine can float too, but it can also do something amazing. It can dive deep under the waves, travel for weeks, and then come back up again. How does a giant metal ship sink on purpose and then rise again?
+
+(2) The secret is in special tanks called ballast tanks. A submarine has these tanks between its inner hull and its outer hull. The hull is the body of the ship.
+
+(3) When a submarine is floating on the surface, the ballast tanks are full of air. Air is much lighter than water. So the submarine floats, like a beach ball in a pool.
+
+(4) To dive, the crew opens valves on the tanks. Seawater rushes in and pushes the air out. Now the submarine is heavier. It begins to sink below the waves.
+
+(5) To come back up, the crew blows squeezed air into the ballast tanks. The air pushes the water out. The submarine becomes lighter, and it rises to the surface.
+
+(6) A submarine can also stay at one depth, not sinking and not rising. The crew carefully adds or removes a little water until the submarine is just right. Short wings called diving planes help steer it up and down, like the fins of a fish. A propeller at the back pushes it forward.
+
+(7) Deep underwater, the ocean is very dark. Water also presses hard on everything. The deeper you go, the harder it presses. So submarines have very thick, strong hulls made of steel or titanium.
+
+(8) How can a submarine see? Close to the surface, the crew can raise a long tube called a periscope.
+
+(9) It has mirrors inside. It pokes up above the water. So the crew can look around while the submarine stays hidden.
+
+(10) Deeper down, the crew uses sonar. Sonar sends out pulses of sound. The sound bounces off the sea floor, rocks, whales, or other ships.
+
+(11) Then it comes back as an echo. Computers turn the echoes into a picture. It is the same trick that bats and dolphins use!
+
+(12) People have dreamed of underwater boats for hundreds of years. In 1620, a Dutch inventor named Cornelis Drebbel built a wooden boat covered in leather. Rowers moved it with oars under the River Thames in London.
+
+(13) In 1776, a one-person submarine called the Turtle was built in America. It looked like a big wooden egg. The pilot turned a hand crank to move it.
+
+(14) Modern submarines are much bigger. Some navy submarines are longer than a soccer field. They carry more than one hundred sailors and can stay underwater for months.
+
+(15) They make their own fresh water from seawater. They make oxygen for the crew to breathe.
+
+(16) Not all submarines are for the navy. Scientists use small submarines called submersibles to explore the deep ocean. One of the most famous is named Alvin.
+
+(17) Since 1964, Alvin has made thousands of dives. Scientists inside Alvin found strange worms, crabs, and fish. They live near hot springs on the sea floor, where no sunlight ever reaches.
+
+(18) In 1960, two men rode a special submarine called the Trieste to the deepest place in the ocean. It is called the Challenger Deep, and it is almost eleven kilometers down. The trip down took almost five hours.
+
+(19) There is still so much of the ocean that no one has seen. Maybe someday you will climb into a submarine, close the hatch, and dive down to explore it.
+
+[낱말]
+- submarine: 잠수함
+- purpose: 목적
+- ballast: 밸러스트(무게 조절용)
+- hull: 선체
+- surface: 수면
+- crew: 승무원
+- valves: 밸브
+- depth: 깊이
+- periscope: 잠망경
+- sonar: 음파 탐지기
+- navy: 해군
+- submersibles: 소형 잠수정
+
+[퀴즈]
+1. (O/X) A submarine fills its ballast tanks with sand to dive.  → 정답 X
+2. (O/X) Sonar uses echoes to make a picture.  → 정답 O
+3. (어법) It ( ___ ) like a big wooden egg.
+   ① looked / ② look  → 정답 looked
+4. (어법) The trip down took almost five ( ___ ).
+   ① hour / ② hours  → 정답 hours
+5. (내용 이해) What do ballast tanks hold when a submarine floats?
+   ① sand / ② air / ③ fuel  → 정답 air
+6. (내용 이해) Why do submarines need very thick hulls?
+   ① Deep water presses very hard on everything. / ② They hit rocks all the time. / ③ They need to keep fish out.  → 정답 Deep water presses very hard on everything.
+7. (내용 이해) What did scientists in Alvin discover?
+   ① a sunken city / ② a new kind of whale in a river / ③ animals living near hot springs on the dark sea floor  → 정답 animals living near hot springs on the dark sea floor
+8. (영어로 답하기) Q. How does a submarine dive?
+   A. ( 1 ) fills the ballast tanks, and the submarine becomes ( 2 ).
+   (1) Sand / Seawater / Oil  → 정답 Seawater
+   (2) lighter / faster / heavier  → 정답 heavier
+9. (영어로 답하기) Q. How does a submarine come back up?
+   A. Air ( 1 ) the water out of the tanks, and the submarine ( 2 ).
+   (1) pulls / keeps / pushes  → 정답 pushes
+   (2) rises / sinks / stops  → 정답 rises
+10. (영어로 답하기) Q. How does sonar work?
+   A. It sends out pulses of ( 1 ) and listens for the ( 2 ).
+   (1) sound / light / heat  → 정답 sound
+   (2) whale / echo / wind  → 정답 echo
+
+[생각해 보기]
+- 잠수함이 가라앉았다가 떠오르는 원리를 다른 물건으로 실험해 볼 수 있을까요?
+- 깊은 바다를 탐험할 수 있다면 무엇을 찾아보고 싶나요?
+
+[독후 활동 예시 답]
+- submarines
+- submarines can float, dive deep and come back up
+- how can a heavy metal ship sink and rise on purpose?
+- ballast tanks fill with water to sink and with air to rise
+- Submarines: Ships That Dive
+- a submarine uses ballast tanks to dive and rise
+- thick hulls, periscopes and sonar help it work deep underwater
+- submarines today help navies and scientists explore the deep sea
+- there is still much of the ocean waiting to be explored
