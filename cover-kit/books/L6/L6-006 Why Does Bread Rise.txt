@@ -1,0 +1,33 @@
+Why Does Bread Rise? (L6-006) 그림 요청문 · 표지 1장 + 내지 8장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L6-006.png
+Nonfiction book: "Why Does Bread Rise?". Topic: yeast and bread. Show an inviting scene that explains: Bread rises because of tiny living yeast. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L6-006-p01.png   (쪽 글: Have you ever watched bread dough grow? A small, flat lump of dough can puff up to twice its size. The secret is a tiny living thing called yeast.)
+Picture-book page illustration for "Why Does Bread Rise?", page 1. Topic: yeast and bread. Illustrate exactly what this page says: "Have you ever watched bread dough grow? A small, flat lump of dough can puff up to twice its size. The secret is a tiny living thing called yeast." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L6-006-p02.png   (쪽 글: Yeast is a kind of fungus, like a mushroom. But it is so small that you need a microscope to see just one. A spoonful of dried yeast holds billions of them!)
+Picture-book page illustration for "Why Does Bread Rise?", page 2. Topic: yeast and bread. Illustrate exactly what this page says: "Yeast is a kind of fungus, like a mushroom. But it is so small that you need a microscope to see just one. A spoonful of dried yeast holds billions of them!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L6-006-p03.png   (쪽 글: When a baker mixes yeast with flour, water and a little sugar, the yeast wakes up. It starts eating the sugar.)
+Picture-book page illustration for "Why Does Bread Rise?", page 3. Topic: yeast and bread. Illustrate exactly what this page says: "When a baker mixes yeast with flour, water and a little sugar, the yeast wakes up. It starts eating the sugar." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L6-006-p04.png   (쪽 글: As the yeast eats, it gives off a gas. The gas makes tiny bubbles in the dough. The bubbles get trapped, and the dough rises like a balloon.)
+Picture-book page illustration for "Why Does Bread Rise?", page 4. Topic: yeast and bread. Illustrate exactly what this page says: "As the yeast eats, it gives off a gas. The gas makes tiny bubbles in the dough. The bubbles get trapped, and the dough rises like a balloon." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L6-006-p05.png   (쪽 글: Bakers knead the dough by pushing and folding it. Kneading makes the dough stretchy, so it can hold the bubbles.)
+Picture-book page illustration for "Why Does Bread Rise?", page 5. Topic: yeast and bread. Illustrate exactly what this page says: "Bakers knead the dough by pushing and folding it. Kneading makes the dough stretchy, so it can hold the bubbles." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L6-006-p06.png   (쪽 글: When the bread goes into a hot oven, the bubbles grow even bigger. The heat makes the dough firm, and the yeast stops working.)
+Picture-book page illustration for "Why Does Bread Rise?", page 6. Topic: yeast and bread. Illustrate exactly what this page says: "When the bread goes into a hot oven, the bubbles grow even bigger. The heat makes the dough firm, and the yeast stops working." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L6-006-p07.png   (쪽 글: If you look at a slice of bread, you can see lots of little holes. Those holes were once bubbles made by yeast!)
+Picture-book page illustration for "Why Does Bread Rise?", page 7. Topic: yeast and bread. Illustrate exactly what this page says: "If you look at a slice of bread, you can see lots of little holes. Those holes were once bubbles made by yeast!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L6-006-p08.png   (쪽 글: Not all bread uses yeast. Flatbreads like tortillas stay flat because they have no yeast inside.)
+Picture-book page illustration for "Why Does Bread Rise?", page 8. Topic: yeast and bread. Illustrate exactly what this page says: "Not all bread uses yeast. Flatbreads like tortillas stay flat because they have no yeast inside." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
