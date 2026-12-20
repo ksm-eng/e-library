@@ -1,0 +1,111 @@
+The Robot That Couldn't Stop Cleaning  (L7-044)
+============================================================
+Level 7 · DRA 36 · fiction · Machines & Tools · 670 words · 24 pages
+학습 초점: 이야기 : 문제 → 해결 구조 · 인물의 마음 변화 · 대화문 29곳
+
+[줄거리]
+발명가 할머니가 만든 청소 로봇 '스쿠비'는 청소를 너무 좋아해서 숙제, 그림, 고양이까지 '치우려고' 해요. 리오와 할머니는 로봇의 프로그램을 살펴보고, 무엇이 쓰레기인지 구분하는 규칙이 없었다는 걸 알게 돼요. 둘은 로봇에게 '물어보기' 기능을 가르쳐 문제를 해결해요.
+
+[본문]
+(1) Rio's grandma was an inventor. Her garage was full of gears, wires, and half-built machines. So Rio was not surprised when Grandma rolled out a small, round robot one Saturday morning.
+
+(2) "Meet Scoot," said Grandma proudly. "He's a cleaning robot. He can vacuum, dust, sort trash, and put things away."
+
+(3) Scoot was shaped like a shiny silver turtle. He had two bright blue lights for eyes and four little arms that folded under his shell. When Grandma pressed a button on his back, he beeped happily. "Hello! Scoot is ready to clean!"
+
+(4) And clean he did. Scoot zoomed around the kitchen, sucking up crumbs. He wiped the counters until they sparkled.
+
+(5) He folded the towels into perfect squares. He even sorted the recycling into neat piles of paper, plastic, and glass. "Grandma, he's amazing!" said Rio. Grandma smiled. "I programmed him to find anything that's out of place and clean it up."
+
+(6) At first, it was wonderful. Rio's room had never been so tidy. His socks were in the drawer.
+
+(7) His books were on the shelf in rainbow order. His bed was made with tight corners. But then things started to go wrong.
+
+(8) On Sunday, Rio left his math homework on the kitchen table while he ate a snack. When he came back, the homework was gone. He found it in the recycling bin, folded into a neat square.
+
+(9) "Scoot!" cried Rio. "That's my homework!" "Paper on table. Out of place. Recycled!" beeped Scoot proudly.
+
+(10) On Monday, Rio spent an hour building a tall tower out of blocks on the living room floor. He went to get a drink of water. When he came back, every block was in the toy box.
+
+(11) On Tuesday, Grandma was painting a picture in the garden. She put her brush down for one minute to answer the phone. When she turned around, her paints were washed, her brushes were dried, and her painting was in the trash can. "Oh dear," said Grandma.
+
+(12) Then, on Wednesday, the worst thing happened. Their fat orange cat, Muffin, was napping on the sofa.
+
+(13) Scoot rolled up beside her. His blue eyes blinked. "Fur on sofa. Out of place." His little arms reached out.
+
+(14) "MEOW!" Muffin leaped straight into the air and ran under the bed. Scoot rolled after her with his vacuum running.
+
+(15) "Scoot, STOP!" shouted Rio. He grabbed the robot and pressed the off button. Scoot's lights went dark.
+
+(16) Rio sat down on the floor next to Grandma. "He's a good cleaner," said Rio, "but he's ruining everything."
+
+(17) Grandma nodded slowly. She opened a little door in Scoot's shell and plugged him into her laptop. Lines of computer code filled the screen. She read them carefully, tapping her chin.
+
+(18) "I see the problem," she said. "I told Scoot to clean up anything that's out of place. But I never told him how to tell the difference between trash and treasure. To Scoot, your homework and an old newspaper look the same." "So how do we fix it?" asked Rio.
+
+(19) Grandma thought. "What do you do when you're not sure if something is trash?" Rio shrugged. "I ask somebody." Grandma's eyes lit up. "Exactly! Let's teach Scoot to ask."
+
+(20) Together, they wrote new code. Rio helped choose the words. Now, before Scoot threw anything away or put anything in a box, he had to check. If he wasn't sure, he had to ask a human.
+
+(21) They turned Scoot back on. He rolled to the kitchen table, where Rio had left a drawing.
+
+(22) Scoot's eyes blinked. Then he turned around and beeped, "Question! Is this trash or treasure?" "Treasure!" said Rio, laughing. "Thank you! Treasure stays," beeped Scoot, and he rolled away to vacuum under the chairs.
+
+(23) Even Muffin came out from under the bed. Scoot rolled past her very slowly. "Question," he beeped. "Is this a cat?"
+
+(24) "Yes," said Grandma. "Please never vacuum the cat." "Never vacuum the cat," repeated Scoot. "Saved!" Rio grinned. Sometimes even the smartest machine just needs to learn to ask a good question.
+
+[낱말]
+- inventor: 발명가
+- gears: 톱니바퀴들
+- vacuum: 진공청소기로 청소하다
+- sort: 분류하다
+- crumbs: 부스러기
+- counters: 조리대
+- recycling: 재활용
+- programmed: 프로그램을 짰다
+- tidy: 깔끔한
+- ruining: 망치는
+- code: 코드(컴퓨터 명령)
+- treasure: 보물
+
+[퀴즈]
+1. (O/X) Rio's grandpa was an inventor.  → 정답 X
+2. (O/X) When Grandma pressed a button on his back, he beeped happily.  → 정답 O
+3. (어법) On Tuesday, Grandma was painting ( ___ ) picture in the garden.
+   ① an / ② a  → 정답 a
+4. (어법) "Scoot, STOP!" ( ___ ) Rio.
+   ① shout / ② shouted  → 정답 shouted
+5. (내용 이해) What happened to Rio's math homework?
+   ① Scoot put it in the recycling bin. / ② Muffin the cat chewed it. / ③ Grandma painted on it.  → 정답 Scoot put it in the recycling bin.
+6. (내용 이해) How did Rio and Grandma fix the problem?
+   ① They turned Scoot off forever. / ② They gave Scoot to a neighbor. / ③ They taught Scoot to ask a human when he was not sure.  → 정답 They taught Scoot to ask a human when he was not sure.
+7. (내용 이해) What did Scoot learn about Muffin?
+   ① Never vacuum the cat. / ② Cats are trash. / ③ Cats should sleep in the toy box.  → 정답 Never vacuum the cat.
+8. (영어로 답하기) Q. What happened to Rio's homework?
+   A. Scoot ( 1 ) it and put it in the ( 2 ) bin.
+   (1) ate / painted / folded  → 정답 folded
+   (2) recycling / toy / bath  → 정답 recycling
+9. (영어로 답하기) Q. Why did Scoot clean up important things?
+   A. He could not tell the difference between ( 1 ) and ( 2 ).
+   (1) trash / cats / food  → 정답 trash
+   (2) toys / treasure / dust  → 정답 treasure
+10. (영어로 답하기) Q. How did Rio and Grandma fix Scoot?
+   A. They taught him to ( 1 ) a ( 2 ) when he was not sure.
+   (1) hide / ask / sleep  → 정답 ask
+   (2) cat / lamp / human  → 정답 human
+
+[생각해 보기]
+- 스쿠비의 문제를 해결하는 데 '질문하기'가 왜 중요했을까요?
+- 나는 헷갈릴 때 어떻게 하나요? 질문하면 좋은 상황을 생각해 봐요.
+
+[독후 활동 예시 답]
+- Rio, Grandma, Scoot the robot and Muffin the cat
+- Grandma's house and garage
+- Scoot cleaned up everything, even homework, paintings and the cat.
+- Rio and Grandma taught Scoot to ask a human when he was not sure.
+- The Robot That Couldn't Stop Cleaning
+- Grandma built Scoot, and he cleaned the whole house
+- Scoot threw away homework and art and chased the cat
+- they changed his code so he asks before cleaning
+- asking a good question can solve big problems

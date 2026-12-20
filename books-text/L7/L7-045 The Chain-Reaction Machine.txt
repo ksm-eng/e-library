@@ -1,0 +1,111 @@
+The Chain-Reaction Machine  (L7-045)
+============================================================
+Level 7 · DRA 36 · fiction · Machines & Tools · 684 words · 24 pages
+학습 초점: 이야기 : 문제 → 해결 구조 · 인물의 마음 변화 · 대화문 20곳
+
+[줄거리]
+과학 발표회에서 노아와 친구들은 구슬이 굴러가 도미노를 넘어뜨리고, 그 힘이 이어져 마지막에 깃발이 올라가는 '연쇄 반응 기계'를 만들기로 해요. 계속 실패하지만, 한 단계씩 시험하고 고치는 법을 배우며 마침내 성공해요.
+
+[본문]
+(1) Ms. Diaz's third-grade class was getting ready for Science Night. Every team had to build something that showed a science idea.
+
+(2) "Let's build a chain-reaction machine!" said Noah. He had seen one in a video. A marble rolled down a ramp and knocked over a line of dominoes.
+
+(3) The dominoes pushed a toy car. The car bumped a cup, and so on, until at the very end, a flag popped up. "Each step makes the next step happen," Noah explained to his teammates, Priya and Sam. "Energy passes along, like in a relay race."
+
+(4) "Cool," said Sam. "Let's make it really long." "And let's end with something fun," said Priya. "Like a bell that rings!"
+
+(5) They drew a plan on a big sheet of paper. Step one: a marble rolls down a ramp made of paper towel tubes. Step two: the marble knocks over twenty dominoes. Step three: the last domino tips a spoon, which flips a little ball into a cup.
+
+(6) Step four: the cup is tied to a string. The cup's weight pulls the string, which lifts a flag. Step five: the flag hits a bell. Ding! "Easy," said Sam.
+
+(7) It was not easy. On Monday, they built the whole thing on a long table in the classroom. They taped the tubes together, set up the dominoes, and balanced the spoon on a pencil. Then Noah let go of the marble.
+
+(8) The marble rolled down the tubes, flew right off the end, and bounced across the floor. Nothing else happened. "Hmm," said Priya.
+
+(9) On Tuesday, they added a little wall of cardboard at the bottom of the ramp. This time the marble hit the first domino. The dominoes clicked down one after another, click-click-click, until the tenth domino. It just stopped.
+
+(10) "The dominoes are too far apart there," said Priya, measuring with a ruler. They moved them closer.
+
+(11) On Wednesday, the dominoes all fell, and the last one hit the spoon. But the spoon only wobbled. The ball didn't fly into the cup.
+
+(12) Sam groaned. "This is never going to work! Science Night is on Friday!"
+
+(13) Ms. Diaz came over. "Engineers have this problem all the time," she said. "When a big machine doesn't work, they don't test the whole thing again and again. They test one step at a time. Find the step that's broken and fix just that."
+
+(14) So the team tried something new. They tested the spoon by itself. Noah tapped the handle with his finger.
+
+(15) The ball barely moved. He tapped harder. Still not enough.
+
+(16) "The domino isn't heavy enough to push the spoon hard," said Priya. "What if a heavier thing falls on the spoon?"
+
+(17) Sam had an idea. He put a thick book standing up at the end of the domino line. When the last domino hit the book, the book fell down onto the spoon handle with a thump. The ball shot up into the air and landed right in the cup!
+
+(18) "YES!" they all shouted. Next, they tested the cup and string by themselves. The ball's weight wasn't enough to pull the string and lift the flag. So they put three marbles in the cup instead of one ball. That worked!
+
+(19) On Thursday, they tested the flag and the bell. The flag swung up but missed the bell by a few centimeters. Noah moved the bell closer. Ding!
+
+(20) Finally, they set up the whole machine again. Their hands were shaking a little. "Three, two, one," said Noah, and he let the marble go.
+
+(21) The marble rolled down the tubes and hit the wall. The dominoes fell, click-click-click, all the way to the end.
+
+(22) The book thumped onto the spoon. The ball flew into the cup. The cup pulled the string, and the flag swung up. Ding! The whole class cheered.
+
+(23) On Science Night, the machine worked three times out of four. When it failed, the team found the problem, fixed it, and tried again. A parent asked Priya, "How did you make it work?"
+
+(24) Priya smiled. "We failed a lot," she said. "But every time, we fixed one step. That's how engineers do it."
+
+[낱말]
+- cheered: 환호했다
+- marble: 구슬
+- ramp: 경사로
+- dominoes: 도미노들
+- energy: 에너지
+- relay: 이어달리기
+- balanced: 균형을 잡았다
+- measuring: 재는
+- engineers: 기술자들, 공학자들
+- wobbled: 흔들렸다
+- barely: 겨우
+- centimeters: 센티미터
+
+[퀴즈]
+1. (O/X) Ms. Diaz's third-grade class was getting ready for Science Day.  → 정답 X
+2. (O/X) They drew a plan on a big sheet of paper.  → 정답 O
+3. (어법) "Let's build ( ___ ) chain-reaction machine!" said Noah.
+   ① an / ② a  → 정답 a
+4. (어법) Step four: the cup ( ___ ) tied to a string.
+   ① are / ② is  → 정답 is
+5. (내용 이해) What happens in a chain-reaction machine?
+   ① Each step makes the next step happen. / ② All the steps happen at once. / ③ A person moves each part by hand.  → 정답 Each step makes the next step happen.
+6. (내용 이해) What advice did Ms. Diaz give?
+   ① Start over with a new idea. / ② Make the machine shorter. / ③ Test one step at a time and fix the broken one.  → 정답 Test one step at a time and fix the broken one.
+7. (내용 이해) What did Priya say about how they made it work?
+   ① They got it right the first time. / ② They failed a lot but fixed one step each time. / ③ Ms. Diaz built it for them.  → 정답 They failed a lot but fixed one step each time.
+8. (영어로 답하기) Q. What happens in a chain-reaction machine?
+   A. Each ( 1 ) makes the ( 2 ) step happen.
+   (1) step / person / color  → 정답 step
+   (2) first / next / last  → 정답 next
+9. (영어로 답하기) Q. What advice did Ms. Diaz give the team?
+   A. Test ( 1 ) step at a time and fix the step that is ( 2 ).
+   (1) every / one / no  → 정답 one
+   (2) working / finished / broken  → 정답 broken
+10. (영어로 답하기) Q. How did they make the spoon flip the ball?
+   A. A heavy ( 1 ) fell onto the spoon ( 2 ).
+   (1) marble / flag / book  → 정답 book
+   (2) handle / bell / cup  → 정답 handle
+
+[생각해 보기]
+- 한 단계씩 시험하는 방법은 다른 문제를 풀 때 어떻게 도움이 될까요?
+- 나만의 연쇄 반응 기계를 만든다면 어떤 단계들을 넣고 싶나요?
+
+[독후 활동 예시 답]
+- Noah, Priya, Sam and Ms. Diaz
+- Ms. Diaz's classroom and Science Night
+- The team's chain-reaction machine kept failing.
+- They tested one step at a time and fixed each broken step.
+- The Chain-Reaction Machine
+- the team planned a five-step machine for Science Night
+- it failed again and again until they tested each step
+- the machine rang the bell, and they learned how engineers work
+- failing and fixing one step at a time leads to success

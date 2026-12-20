@@ -1,0 +1,89 @@
+How a Vending Machine Knows Your Coin  (L7-002)
+============================================================
+Level 7 · DRA 34 · nonfiction · Machines & Tools · 444 words · 13 pages
+학습 초점: 설명문 : 중심 생각과 뒷받침 내용
+
+[줄거리]
+자판기는 동전의 크기, 무게, 그리고 금속의 성질을 재빨리 검사해 진짜 동전인지 알아내요. 자석과 센서가 가짜 동전을 걸러 내고, 버튼을 누르면 나선형 코일이 돌면서 과자가 떨어져요.
+
+[본문]
+(1) You drop a coin into a vending machine and press a button. Clunk! A snack falls down. It seems simple. But in less than a second, the machine has done a lot of checking.
+
+(2) It has asked: Is this a real coin? Which coin is it? Is it enough money?
+
+(3) First, the coin rolls down a narrow path called a chute. The chute is just the right size for real coins. If a coin is too big, it won't fit in the slot. If it is too small or too thin, it falls through a gap and drops into the return tray.
+
+(4) Next, the machine checks the weight. Some coins look alike but weigh different amounts. Little sensors feel how heavy the coin is as it rolls.
+
+(5) Then comes the cleverest test. Real coins are made from a special mix of metals. Each kind of coin has its own mix. The coin rolls past a magnet or an electric coil.
+
+(6) The metal in the coin changes the magnet's field in a tiny way. Sensors measure this change. A fake coin made of a different metal will give the wrong signal.
+
+(7) Some machines also use a light beam. The coin passes between a light and a sensor. The machine measures the coin's shadow to check its size exactly.
+
+(8) If the coin passes every test, a little gate opens. The coin drops into a box for that kind of coin. The machine's computer adds up how much money you have put in. If the coin fails a test, the gate stays shut, and the coin rolls back to you.
+
+(9) Now you press a button. Inside the machine, each row of snacks sits in a long metal spring called a coil. When you press the button, a motor turns the coil around one time. The coil pushes the snack forward until it tips over the edge and falls.
+
+(10) Sometimes a snack gets stuck halfway. Newer machines have a light sensor at the bottom. If no snack falls through the beam, the machine turns the coil again.
+
+(11) What if you paid too much? The machine also keeps tubes of coins for change. It figures out which coins to give back and drops them into the tray.
+
+(12) Today, many vending machines also take cards and phones. Some can even send a message to the company when they are running low on snacks.
+
+(13) Japan has more than four million vending machines. They sell drinks, noodles, umbrellas, and even fresh eggs! Some can heat drinks in winter and cool them in summer. So the next time you buy a snack, remember: a lot of smart checking happened in just one second.
+
+[낱말]
+- vending: 자동 판매
+- chute: 비탈 통로
+- slot: 구멍, 투입구
+- gap: 틈
+- tray: 쟁반, 받침
+- sensors: 센서들
+- magnet: 자석
+- signal: 신호
+- beam: 빛줄기
+- coil: 코일, 감은 철사
+- tips: 기울어지다
+- change: 거스름돈
+
+[퀴즈]
+1. (O/X) The chute is just the right size for real coins.  → 정답 O
+2. (O/X) If a coin is too small, it won't fit in the slot.  → 정답 X
+3. (어법) Real coins are made from ( ___ ) special mix of metals.
+   ① a / ② an  → 정답 a
+4. (어법) Some can even send a message to the company when they ( ___ ) running low on snacks.
+   ① are / ② is  → 정답 are
+5. (내용 이해) How does the machine check what metal a coin is made of?
+   ① The coin changes a magnet's field, and sensors measure the change. / ② It tastes the coin. / ③ It reads the picture on the coin.  → 정답 The coin changes a magnet's field, and sensors measure the change.
+6. (내용 이해) How does a snack come out?
+   ① A robot arm grabs it. / ② A door drops open. / ③ A motor turns a coil that pushes the snack forward.  → 정답 A motor turns a coil that pushes the snack forward.
+7. (내용 이해) Which country has more than four million vending machines?
+   ① Japan / ② Mexico / ③ Canada  → 정답 Japan
+8. (영어로 답하기) Q. What happens if a coin is too small?
+   A. It falls through a ( 1 ) and drops into the return ( 2 ).
+   (1) door / box / gap  → 정답 gap
+   (2) tray / snack / chute  → 정답 tray
+9. (영어로 답하기) Q. How does the machine check the coin's metal?
+   A. The coin rolls past a ( 1 ), and sensors measure a tiny ( 2 ).
+   (1) magnet / mirror / spring  → 정답 magnet
+   (2) sound / change / price  → 정답 change
+10. (영어로 답하기) Q. How does the snack come out?
+   A. A ( 1 ) turns the coil, and the snack ( 2 ).
+   (1) person / motor / magnet  → 정답 motor
+   (2) melts / stays / falls  → 정답 falls
+
+[생각해 보기]
+- 자판기가 하는 여러 검사 중에서 가장 똑똑하다고 생각하는 것은 무엇인가요?
+- 새로운 자판기를 발명한다면 무엇을 파는 자판기를 만들고 싶나요?
+
+[독후 활동 예시 답]
+- vending machines
+- a vending machine checks every coin in less than a second
+- how does a machine know if a coin is real?
+- it tests size, weight and metal, and then turns a coil to drop the snack
+- How a Vending Machine Knows Your Coin
+- the coin must fit the chute and slot
+- magnets, sensors and light beams test the coin
+- a coil pushes the snack out, and the machine gives change
+- simple-looking machines can be very smart

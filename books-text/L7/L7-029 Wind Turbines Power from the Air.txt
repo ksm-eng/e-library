@@ -1,0 +1,101 @@
+Wind Turbines: Power from the Air  (L7-029)
+============================================================
+Level 7 · DRA 34 · nonfiction · Machines & Tools · 565 words · 19 pages
+학습 초점: 설명문 : 중심 생각과 뒷받침 내용 · 원인과 결과
+
+[줄거리]
+풍력 발전기는 바람의 힘으로 전기를 만드는 기계예요. 바람이 커다란 날개를 돌리면 안쪽의 발전기가 회전하며 전기를 만들어요. 바람은 다 쓰지 않아도 다시 불어오는 깨끗한 에너지라서, 바다 위와 언덕 위에 풍력 발전소가 늘고 있어요.
+
+[본문]
+(1) On a windy hill or far out at sea, you may see giant white towers. Each one has three long blades turning slowly in the sky. These are wind turbines. They take the power of moving air and turn it into electricity.
+
+(2) People have used wind power for a very long time. Long ago, sailors used cloth sails to catch the wind. The wind pushed their boats across the water.
+
+(3) Later, people built windmills. The wind turned the windmill's sails. The turning sails moved big stones that ground wheat into flour. Other windmills pumped water out of the ground for farms.
+
+(4) A wind turbine is a modern windmill. But instead of grinding wheat, it makes electricity.
+
+(5) A wind turbine has three main parts: the tower, the blades, and the box at the top. The tower is tall because wind blows harder and steadier high above the ground. Some towers are taller than a thirty-story building!
+
+(6) The blades are long and shaped a bit like airplane wings. One side is curved more than the other. When wind blows across a blade, it pushes and pulls the blade.
+
+(7) The blades start to spin. The blades of the biggest turbines are longer than a football field is wide.
+
+(8) The blades are connected to a shaft inside the box at the top. The shaft spins slowly, but a set of gears makes another shaft spin much faster. That fast shaft is connected to a machine called a generator.
+
+(9) Inside the generator, there are magnets and coils of copper wire. When the magnets spin past the wire, they make electricity flow. The electricity travels down cables inside the tower. Then it goes through power lines to homes, schools, and factories.
+
+(10) Wind turbines are smart. A wind vane on top measures which way the wind is blowing. A motor turns the top of the turbine so the blades always face the wind.
+
+(11) If the wind is too strong, the turbine turns its blades sideways and stops. So it won't be damaged.
+
+(12) Why are people building more wind turbines? Most of our electricity has been made by burning coal, oil, and gas. Burning these fuels makes air pollution.
+
+(13) It also adds gases to the air that make the Earth warmer. And one day, these fuels will run out.
+
+(14) Wind is different. It does not make smoke or pollution. And it will never run out. As long as the sun warms the Earth, the wind will keep blowing.
+
+(15) That is why wind is called renewable energy.
+
+(16) Wind power does have some problems. The wind does not blow all the time. So we also need other kinds of power for calm days. Some people think wind turbines are noisy or that they spoil the view.
+
+(17) And birds and bats sometimes fly into the blades. Engineers are working on solutions, like painting one blade black so birds can see it more easily. Engineers also stop the blades when many birds fly by.
+
+(18) Many countries are now building wind farms out in the ocean. The wind blows harder and more steadily there. The turbines are far from people's homes. Korea has wind farms on Jeju Island and off its west coast.
+
+(19) One big wind turbine can make enough electricity for thousands of homes. The next time you feel a breeze on your face, think about it. That moving air could be lighting up a house somewhere.
+
+[낱말]
+- turbines: 터빈(발전기)
+- blades: 날개
+- electricity: 전기
+- windmills: 풍차들
+- steadier: 더 꾸준한
+- shaft: 축
+- generator: 발전기
+- magnets: 자석들
+- copper: 구리
+- vane: 풍향계
+- pollution: 오염
+- renewable: 재생 가능한
+
+[퀴즈]
+1. (O/X) Each one has four long blades turning slowly in the sky.  → 정답 X
+2. (O/X) The turning sails moved big stones that ground wheat into flour.  → 정답 O
+3. (어법) The blades are connected to ( ___ ) shaft inside the box at the top.
+   ① a / ② an  → 정답 a
+4. (어법) Engineers also stop the blades when many ( ___ ) fly by.
+   ① birds / ② bird  → 정답 birds
+5. (내용 이해) What does a wind turbine do?
+   ① It cools the air like a fan. / ② It grinds wheat into flour. / ③ It turns the power of moving air into electricity.  → 정답 It turns the power of moving air into electricity.
+6. (내용 이해) What is inside the generator?
+   ① water and sand / ② magnets and coils of copper wire / ③ gas and fire  → 정답 magnets and coils of copper wire
+7. (내용 이해) What is one problem with wind power?
+   ① The wind does not blow all the time. / ② It makes a lot of smoke. / ③ It uses up all the air.  → 정답 The wind does not blow all the time.
+8. (영어로 답하기) Q. Why are wind turbine towers so tall?
+   A. The wind blows ( 1 ) and steadier ( 2 ) above the ground.
+   (1) softer / colder / harder  → 정답 harder
+   (2) high / low / deep  → 정답 high
+9. (영어로 답하기) Q. How does the generator make electricity?
+   A. ( 1 ) spin past coils of copper ( 2 ).
+   (1) Magnets / Rocks / Lights  → 정답 Magnets
+   (2) paper / wire / glass  → 정답 wire
+10. (영어로 답하기) Q. Why is wind called renewable energy?
+   A. The wind will never ( 1 ), and it makes no ( 2 ).
+   (1) blow / run out / change  → 정답 run out
+   (2) noise / sense / pollution  → 정답 pollution
+
+[생각해 보기]
+- 풍력 발전의 좋은 점과 어려운 점을 정리해 볼까요?
+- 우리 동네에 풍력 발전기를 세운다면 어디가 좋을까요? 왜 그렇게 생각하나요?
+
+[독후 활동 예시 답]
+- wind turbines
+- wind turbines turn moving air into electricity
+- we need clean power that does not pollute or run out
+- turbines use spinning blades, gears and generators to make electricity
+- Wind Turbines: Power from the Air
+- people have used wind power for thousands of years
+- the blades spin a shaft and a generator that makes electricity
+- wind is clean and renewable, and more wind farms are being built
+- clean energy can help protect our planet

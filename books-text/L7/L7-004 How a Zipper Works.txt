@@ -1,0 +1,91 @@
+How a Zipper Works  (L7-004)
+============================================================
+Level 7 · DRA 34 · nonfiction · Machines & Tools · 448 words · 14 pages
+학습 초점: 설명문 : 중심 생각과 뒷받침 내용 · 원인과 결과 · 숫자·연도 읽기
+
+[줄거리]
+지퍼는 작은 이빨 두 줄과 슬라이더로 이루어진 간단하지만 똑똑한 기계예요. 슬라이더가 Y자 통로로 이빨을 맞물리게 하거나 떼어 내요. 오랜 시간 여러 사람이 고쳐 만든 지퍼는 옷, 가방, 텐트, 우주복에까지 쓰여요.
+
+[본문]
+(1) Zip! You probably use a zipper every day. It's on your jacket, your backpack, and maybe your pencil case. A zipper is so easy to use that we hardly think about it. But a zipper is actually a clever little machine.
+
+(2) A zipper has three main parts. First, there are two strips of cloth called tapes. Second, each tape has a row of tiny bumps called teeth.
+
+(3) The teeth are made of metal or plastic. Third, there is the slider. That's the part you pull up and down. The little handle you hold is called the pull tab.
+
+(4) Look closely at a zipper tooth. Each tooth has a small bump on top and a small hollow underneath. The bump of one tooth fits into the hollow of the tooth next to it, like a tiny cup holding a ball.
+
+(5) Here is the clever part. The teeth on the two sides are not lined up across from each other. They are staggered. That means each tooth on the left side sits between two teeth on the right side.
+
+(6) Now look inside the slider. It is shaped like the letter Y. At the top of the Y, there are two openings, one for each row of teeth. At the bottom, there is just one opening.
+
+(7) When you pull the slider up, the two rows of teeth enter the top of the Y. The walls inside the slider push them together at an angle.
+
+(8) Each tooth slips into the hollow of the tooth on the other side. Click, click, click! The teeth lock together into one strong row. That is how a zipper closes.
+
+(9) When you pull the slider down, a little wedge inside the slider pushes the teeth apart. They unhook one by one, and the zipper opens.
+
+(10) Zippers were not invented all at once. In 1851, a man named Elias Howe got a patent for a clothing fastener, but he never sold it. In 1893, Whitcomb Judson made a hook-and-eye fastener for shoes, but it often popped open.
+
+(11) Finally, in 1913, an engineer named Gideon Sundback designed the zipper we use today, with its rows of teeth.
+
+(12) At first, zippers were used mostly for boots and tobacco pouches. The name zipper came from a rubber company that sold boots with these new fasteners. The company liked the zip sound they made. Later, zippers moved onto pants, jackets, and dresses.
+
+(13) Today, zippers are everywhere: on sleeping bags, tents, suitcases, and even space suits! Some special zippers can keep out water and air.
+
+(14) Next time a zipper gets stuck, don't yank it. Gently pull the slider back down a little, then slowly pull it up again. Remember, there is a tiny machine at work.
+
+[낱말]
+- zipper: 지퍼
+- strips: 길쭉한 조각들
+- cloth: 천
+- slider: 슬라이더(지퍼 손잡이 부분)
+- hollow: 움푹한 곳
+- staggered: 엇갈리게 배열된
+- openings: 구멍, 입구
+- angle: 각도
+- wedge: 쐐기
+- patent: 특허
+- fastener: 잠금 장치
+- engineer: 기술자
+
+[퀴즈]
+1. (O/X) You probably use a zipper every day.  → 정답 O
+2. (O/X) A zipper has four main parts.  → 정답 X
+3. (어법) The teeth on the two ( ___ ) are not lined up across from each other.
+   ① sides / ② side  → 정답 sides
+4. (어법) Finally, in 1913, an engineer named Gideon Sundback ( ___ ) the zipper we use today, with its rows of teeth.
+   ① design / ② designed  → 정답 designed
+5. (내용 이해) How do the zipper teeth fit together?
+   ① They are glued together. / ② They are tied with string. / ③ The bump of one tooth fits into the hollow of the next.  → 정답 The bump of one tooth fits into the hollow of the next.
+6. (내용 이해) Who designed the zipper we use today?
+   ① Elias Howe / ② Gideon Sundback / ③ a boot company  → 정답 Gideon Sundback
+7. (내용 이해) What should you do if a zipper gets stuck?
+   ① Yank it as hard as you can. / ② Cut it off with scissors. / ③ Pull the slider back down a little, then slowly up again.  → 정답 Pull the slider back down a little, then slowly up again.
+8. (영어로 답하기) Q. How do the teeth of a zipper fit together?
+   A. The ( 1 ) of one tooth fits into the ( 2 ) of the next tooth.
+   (1) hole / bump / edge  → 정답 bump
+   (2) handle / tape / hollow  → 정답 hollow
+9. (영어로 답하기) Q. What happens when you pull the slider up?
+   A. The slider pushes the two rows of ( 1 ) together, and they ( 2 ).
+   (1) tapes / buttons / teeth  → 정답 teeth
+   (2) lock / melt / fall  → 정답 lock
+10. (영어로 답하기) Q. Who designed the zipper we use today?
+   A. An ( 1 ) named Gideon Sundback designed it in ( 2 ).
+   (1) engineer / farmer / baker  → 정답 engineer
+   (2) 1851 / 1913 / 1893  → 정답 1913
+
+[생각해 보기]
+- 지퍼처럼 우리가 매일 쓰는 물건 중에 똑똑한 기계는 무엇이 있을까요?
+- 지퍼가 없다면 옷과 가방을 어떻게 여닫을 수 있을까요?
+
+[독후 활동 예시 답]
+- zippers
+- a zipper is a clever little machine with teeth and a slider
+- how do two rows of teeth lock and unlock so easily?
+- the Y-shaped slider pushes the teeth together or a wedge pushes them apart
+- How a Zipper Works
+- a zipper has tapes, teeth and a slider
+- the slider locks the staggered teeth together and pulls them apart
+- the zipper took many inventors, and today it is used everywhere
+- simple machines can be very clever

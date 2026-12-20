@@ -4,7 +4,7 @@ import json, os, re, sys, zipfile
 src, out = sys.argv[1], sys.argv[2]
 SAFE = re.compile(r'[\\/:*?"<>|]')
 TYPE = {'word': '옳은 단어 고르기', 'ox': 'O/X', 'chunk': '빈칸 채우기', 'gram': '어법',
-        'comprehension': '내용 이해', 'vocabulary': '어휘'}
+        'comprehension': '내용 이해', 'vocabulary': '어휘', 'answer': '영어로 답하기'}
 total = 0
 for L in range(1, 8):
     path = os.path.join(src, f'level-{L}.json')
@@ -33,7 +33,13 @@ for L in range(1, 8):
             o.append('[퀴즈]')
             for i, q in enumerate(qs, 1):
                 t = TYPE.get(q.get('type'), q.get('type', ''))
-                if q.get('type') == 'ox':
+                if q.get('type') == 'answer':
+                    o.append(f"{i}. ({t}) Q. {q['question']}")
+                    sent = q['parts'][0] + ''.join(f"( {j+1} ){q['parts'][j+1]}" for j in range(len(q['blanks'])))
+                    o.append(f"   A. {sent}")
+                    for j, bl in enumerate(q['blanks']):
+                        o.append(f"   ({j+1}) " + ' / '.join(bl) + f"  → 정답 {q['key'][j]}")
+                elif q.get('type') == 'ox':
                     o.append(f"{i}. ({t}) {q['s']}  → 정답 {q['options'][q['answer']]}")
                 else:
                     opts = ' / '.join(f"{'①②③④⑤'[k]} {x}" for k, x in enumerate(q['options']))
