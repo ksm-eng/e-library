@@ -1,0 +1,54 @@
+The Dog and His Reflection (L5-009) 그림 요청문 · 표지 1장 + 내지 15장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-009.png
+Story: "The Dog and His Reflection". Main characters: a dog. Setting: a narrow bridge over a stream. Show this moment from the beginning of the story: The dog wanted the bone of the dog he saw in the water. Match these details from the first page: "A dog was trotting home with a big, juicy bone in his mouth." Do not show the ending. Book cover image in this style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-009-p01.png   (쪽 글: A dog was trotting home with a big, juicy bone in his mouth.)
+Picture-book page illustration for "The Dog and His Reflection", page 1. Characters in this book: a dog. Setting: a narrow bridge over a stream. Illustrate exactly what this page says: "A dog was trotting home with a big, juicy bone in his mouth." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-009-p02.png   (쪽 글: He was very proud of it. "This is the best bone in town," he thought.)
+Picture-book page illustration for "The Dog and His Reflection", page 2. Characters in this book: a dog. Setting: a narrow bridge over a stream. Illustrate exactly what this page says: "He was very proud of it. "This is the best bone in town," he thought." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-009-p03.png   (쪽 글: On the way, he had to cross a narrow bridge over a stream.)
+Picture-book page illustration for "The Dog and His Reflection", page 3. Characters in this book: a dog. Setting: a narrow bridge over a stream. Illustrate exactly what this page says: "On the way, he had to cross a narrow bridge over a stream." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-009-p04.png   (쪽 글: He looked down into the clear water.)
+Picture-book page illustration for "The Dog and His Reflection", page 4. Characters in this book: a dog. Setting: a narrow bridge over a stream. Illustrate exactly what this page says: "He looked down into the clear water." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-009-p05.png   (쪽 글: There he saw another dog with a bone in its mouth.)
+Picture-book page illustration for "The Dog and His Reflection", page 5. Characters in this book: a dog. Setting: a narrow bridge over a stream. Illustrate exactly what this page says: "There he saw another dog with a bone in its mouth." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-009-p06.png   (쪽 글: That bone looked even bigger than his own!)
+Picture-book page illustration for "The Dog and His Reflection", page 6. Characters in this book: a dog. Setting: a narrow bridge over a stream. Illustrate exactly what this page says: "That bone looked even bigger than his own!" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-009-p07.png   (쪽 글: The dog did not know he was looking at his own reflection.)
+Picture-book page illustration for "The Dog and His Reflection", page 7. Characters in this book: a dog. Setting: a narrow bridge over a stream. Illustrate exactly what this page says: "The dog did not know he was looking at his own reflection." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-009-p08.png   (쪽 글: "I want that bone, too," he thought greedily.)
+Picture-book page illustration for "The Dog and His Reflection", page 8. Characters in this book: a dog. Setting: a narrow bridge over a stream. Illustrate exactly what this page says: ""I want that bone, too," he thought greedily." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-009-p09.png   (쪽 글: He growled at the dog in the water. The dog in the water growled back.)
+Picture-book page illustration for "The Dog and His Reflection", page 9. Characters in this book: a dog. Setting: a narrow bridge over a stream. Illustrate exactly what this page says: "He growled at the dog in the water. The dog in the water growled back." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-009-p10.png   (쪽 글: So he opened his mouth wide to bark and scare the other dog away.)
+Picture-book page illustration for "The Dog and His Reflection", page 10. Characters in this book: a dog. Setting: a narrow bridge over a stream. Illustrate exactly what this page says: "So he opened his mouth wide to bark and scare the other dog away." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-009-p11.png   (쪽 글: WOOF! Splash!)
+Picture-book page illustration for "The Dog and His Reflection", page 11. Characters in this book: a dog. Setting: a narrow bridge over a stream. Illustrate exactly what this page says: "WOOF! Splash!" Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-009-p12.png   (쪽 글: His bone fell into the stream and sank to the bottom.)
+Picture-book page illustration for "The Dog and His Reflection", page 12. Characters in this book: a dog. Setting: a narrow bridge over a stream. Illustrate exactly what this page says: "His bone fell into the stream and sank to the bottom." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-009-p13.png   (쪽 글: The other dog's bone was gone, too.)
+Picture-book page illustration for "The Dog and His Reflection", page 13. Characters in this book: a dog. Setting: a narrow bridge over a stream. Illustrate exactly what this page says: "The other dog's bone was gone, too." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L5-009-p14.png   (쪽 글: The dog walked home slowly with nothing at all.)
+Picture-book page illustration for "The Dog and His Reflection", page 14. Characters in this book: a dog. Setting: a narrow bridge over a stream. Illustrate exactly what this page says: "The dog walked home slowly with nothing at all." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L5-009-p15.png   (쪽 글: If you are greedy, you may lose what you already have.)
+Picture-book page illustration for "The Dog and His Reflection", page 15. Characters in this book: a dog. Setting: a narrow bridge over a stream. Illustrate exactly what this page says: "If you are greedy, you may lose what you already have." Style: vintage fairy-tale storybook style with fine ink lines and muted watercolor. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

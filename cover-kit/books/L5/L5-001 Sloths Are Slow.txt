@@ -1,0 +1,45 @@
+Sloths Are Slow (L5-001) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-001.png
+Nonfiction book: "Sloths Are Slow". Topic: sloths. Show an inviting scene that explains: Sloths hang upside down in rain forest trees. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-001-p01.png   (쪽 글: Meet the sloth, one of the slowest animals on Earth.)
+Picture-book page illustration for "Sloths Are Slow", page 1. Topic: sloths. Illustrate exactly what this page says: "Meet the sloth, one of the slowest animals on Earth." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-001-p02.png   (쪽 글: Sloths live in the rain forests of Central and South America.)
+Picture-book page illustration for "Sloths Are Slow", page 2. Topic: sloths. Illustrate exactly what this page says: "Sloths live in the rain forests of Central and South America." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-001-p03.png   (쪽 글: They spend almost their whole lives hanging upside down in trees.)
+Picture-book page illustration for "Sloths Are Slow", page 3. Topic: sloths. Illustrate exactly what this page says: "They spend almost their whole lives hanging upside down in trees." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-001-p04.png   (쪽 글: Their long, curved claws work like hooks on the branches.)
+Picture-book page illustration for "Sloths Are Slow", page 4. Topic: sloths. Illustrate exactly what this page says: "Their long, curved claws work like hooks on the branches." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-001-p05.png   (쪽 글: A sloth moves so slowly that green algae can grow on its fur!)
+Picture-book page illustration for "Sloths Are Slow", page 5. Topic: sloths. Illustrate exactly what this page says: "A sloth moves so slowly that green algae can grow on its fur!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-001-p06.png   (쪽 글: Sloths sleep for about fifteen hours every day.)
+Picture-book page illustration for "Sloths Are Slow", page 6. Topic: sloths. Illustrate exactly what this page says: "Sloths sleep for about fifteen hours every day." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-001-p07.png   (쪽 글: They eat leaves, which do not give them much energy.)
+Picture-book page illustration for "Sloths Are Slow", page 7. Topic: sloths. Illustrate exactly what this page says: "They eat leaves, which do not give them much energy." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-001-p08.png   (쪽 글: A sloth climbs down from its tree only about once a week.)
+Picture-book page illustration for "Sloths Are Slow", page 8. Topic: sloths. Illustrate exactly what this page says: "A sloth climbs down from its tree only about once a week." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-001-p09.png   (쪽 글: Why? To go to the bathroom!)
+Picture-book page illustration for "Sloths Are Slow", page 9. Topic: sloths. Illustrate exactly what this page says: "Why? To go to the bathroom!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-001-p10.png   (쪽 글: On the ground, sloths are clumsy and slow.)
+Picture-book page illustration for "Sloths Are Slow", page 10. Topic: sloths. Illustrate exactly what this page says: "On the ground, sloths are clumsy and slow." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-001-p11.png   (쪽 글: But in the water, they are surprisingly good swimmers.)
+Picture-book page illustration for "Sloths Are Slow", page 11. Topic: sloths. Illustrate exactly what this page says: "But in the water, they are surprisingly good swimmers." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-001-p12.png   (쪽 글: Slow and steady is the sloth's way of life.)
+Picture-book page illustration for "Sloths Are Slow", page 12. Topic: sloths. Illustrate exactly what this page says: "Slow and steady is the sloth's way of life." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

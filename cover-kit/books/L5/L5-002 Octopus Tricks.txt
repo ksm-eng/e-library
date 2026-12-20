@@ -1,0 +1,45 @@
+Octopus Tricks (L5-002) 그림 요청문 · 표지 1장 + 내지 12장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-002.png
+Nonfiction book: "Octopus Tricks". Topic: octopuses. Show an inviting scene that explains: An octopus has eight arms, three hearts and blue blood. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-002-p01.png   (쪽 글: An octopus is one of the strangest animals in the sea.)
+Picture-book page illustration for "Octopus Tricks", page 1. Topic: octopuses. Illustrate exactly what this page says: "An octopus is one of the strangest animals in the sea." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-002-p02.png   (쪽 글: It has eight long arms covered with suckers.)
+Picture-book page illustration for "Octopus Tricks", page 2. Topic: octopuses. Illustrate exactly what this page says: "It has eight long arms covered with suckers." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-002-p03.png   (쪽 글: It has three hearts, and its blood is blue!)
+Picture-book page illustration for "Octopus Tricks", page 3. Topic: octopuses. Illustrate exactly what this page says: "It has three hearts, and its blood is blue!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-002-p04.png   (쪽 글: An octopus has no bones at all.)
+Picture-book page illustration for "Octopus Tricks", page 4. Topic: octopuses. Illustrate exactly what this page says: "An octopus has no bones at all." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-002-p05.png   (쪽 글: Because of this, it can squeeze through a hole as small as a coin.)
+Picture-book page illustration for "Octopus Tricks", page 5. Topic: octopuses. Illustrate exactly what this page says: "Because of this, it can squeeze through a hole as small as a coin." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-002-p06.png   (쪽 글: An octopus is a master of hiding.)
+Picture-book page illustration for "Octopus Tricks", page 6. Topic: octopuses. Illustrate exactly what this page says: "An octopus is a master of hiding." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-002-p07.png   (쪽 글: It can change the color of its skin in less than one second.)
+Picture-book page illustration for "Octopus Tricks", page 7. Topic: octopuses. Illustrate exactly what this page says: "It can change the color of its skin in less than one second." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-002-p08.png   (쪽 글: If a shark comes near, an octopus has another trick.)
+Picture-book page illustration for "Octopus Tricks", page 8. Topic: octopuses. Illustrate exactly what this page says: "If a shark comes near, an octopus has another trick." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-002-p09.png   (쪽 글: It shoots out a cloud of dark ink and zooms away.)
+Picture-book page illustration for "Octopus Tricks", page 9. Topic: octopuses. Illustrate exactly what this page says: "It shoots out a cloud of dark ink and zooms away." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-002-p10.png   (쪽 글: Octopuses are also very smart.)
+Picture-book page illustration for "Octopus Tricks", page 10. Topic: octopuses. Illustrate exactly what this page says: "Octopuses are also very smart." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-002-p11.png   (쪽 글: In aquariums, some have learned to open jars to get a snack inside.)
+Picture-book page illustration for "Octopus Tricks", page 11. Topic: octopuses. Illustrate exactly what this page says: "In aquariums, some have learned to open jars to get a snack inside." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-002-p12.png   (쪽 글: Eight arms, three hearts, blue blood and a clever brain. What an amazing animal!)
+Picture-book page illustration for "Octopus Tricks", page 12. Topic: octopuses. Illustrate exactly what this page says: "Eight arms, three hearts, blue blood and a clever brain. What an amazing animal!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

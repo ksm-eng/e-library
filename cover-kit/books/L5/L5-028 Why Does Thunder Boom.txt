@@ -1,0 +1,57 @@
+Why Does Thunder Boom? (L5-028) 그림 요청문 · 표지 1장 + 내지 16장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-028.png
+Nonfiction book: "Why Does Thunder Boom?". Topic: thunder and lightning. Show an inviting scene that explains: Ice and water bumping in a storm cloud make electricity and lightning. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-028-p01.png   (쪽 글: Flash! A bright line cracks across the dark sky. Then, a few seconds later, BOOM!)
+Picture-book page illustration for "Why Does Thunder Boom?", page 1. Topic: thunder and lightning. Illustrate exactly what this page says: "Flash! A bright line cracks across the dark sky. Then, a few seconds later, BOOM!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-028-p02.png   (쪽 글: Thunder can be loud and scary. But what makes that giant sound?)
+Picture-book page illustration for "Why Does Thunder Boom?", page 2. Topic: thunder and lightning. Illustrate exactly what this page says: "Thunder can be loud and scary. But what makes that giant sound?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-028-p03.png   (쪽 글: It all starts inside a big, dark storm cloud.)
+Picture-book page illustration for "Why Does Thunder Boom?", page 3. Topic: thunder and lightning. Illustrate exactly what this page says: "It all starts inside a big, dark storm cloud." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-028-p04.png   (쪽 글: Inside the cloud, tiny pieces of ice and drops of water bump into each other again and again.)
+Picture-book page illustration for "Why Does Thunder Boom?", page 4. Topic: thunder and lightning. Illustrate exactly what this page says: "Inside the cloud, tiny pieces of ice and drops of water bump into each other again and again." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-028-p05.png   (쪽 글: All that bumping builds up electricity, like when you rub a balloon on your hair.)
+Picture-book page illustration for "Why Does Thunder Boom?", page 5. Topic: thunder and lightning. Illustrate exactly what this page says: "All that bumping builds up electricity, like when you rub a balloon on your hair." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-028-p06.png   (쪽 글: When there is too much electricity, it jumps out in a giant spark. That spark is lightning.)
+Picture-book page illustration for "Why Does Thunder Boom?", page 6. Topic: thunder and lightning. Illustrate exactly what this page says: "When there is too much electricity, it jumps out in a giant spark. That spark is lightning." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-028-p07.png   (쪽 글: Lightning is very, very hot. It is hotter than the surface of the sun!)
+Picture-book page illustration for "Why Does Thunder Boom?", page 7. Topic: thunder and lightning. Illustrate exactly what this page says: "Lightning is very, very hot. It is hotter than the surface of the sun!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-028-p08.png   (쪽 글: It heats the air around it in less than one second.)
+Picture-book page illustration for "Why Does Thunder Boom?", page 8. Topic: thunder and lightning. Illustrate exactly what this page says: "It heats the air around it in less than one second." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-028-p09.png   (쪽 글: The hot air spreads out so fast that it pushes on the air around it.)
+Picture-book page illustration for "Why Does Thunder Boom?", page 9. Topic: thunder and lightning. Illustrate exactly what this page says: "The hot air spreads out so fast that it pushes on the air around it." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-028-p10.png   (쪽 글: That push makes a huge sound wave, and we hear it as thunder.)
+Picture-book page illustration for "Why Does Thunder Boom?", page 10. Topic: thunder and lightning. Illustrate exactly what this page says: "That push makes a huge sound wave, and we hear it as thunder." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-028-p11.png   (쪽 글: You always see lightning before you hear thunder.)
+Picture-book page illustration for "Why Does Thunder Boom?", page 11. Topic: thunder and lightning. Illustrate exactly what this page says: "You always see lightning before you hear thunder." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-028-p12.png   (쪽 글: That is because light travels much faster than sound.)
+Picture-book page illustration for "Why Does Thunder Boom?", page 12. Topic: thunder and lightning. Illustrate exactly what this page says: "That is because light travels much faster than sound." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-028-p13.png   (쪽 글: You can use this to tell how far away a storm is.)
+Picture-book page illustration for "Why Does Thunder Boom?", page 13. Topic: thunder and lightning. Illustrate exactly what this page says: "You can use this to tell how far away a storm is." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L5-028-p14.png   (쪽 글: When you see a flash, count the seconds until you hear the boom.)
+Picture-book page illustration for "Why Does Thunder Boom?", page 14. Topic: thunder and lightning. Illustrate exactly what this page says: "When you see a flash, count the seconds until you hear the boom." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L5-028-p15.png   (쪽 글: If you count to three, the storm is about one kilometer away.)
+Picture-book page illustration for "Why Does Thunder Boom?", page 15. Topic: thunder and lightning. Illustrate exactly what this page says: "If you count to three, the storm is about one kilometer away." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L5-028-p16.png   (쪽 글: If you hear thunder, go inside. Lightning can strike far from the storm.)
+Picture-book page illustration for "Why Does Thunder Boom?", page 16. Topic: thunder and lightning. Illustrate exactly what this page says: "If you hear thunder, go inside. Lightning can strike far from the storm." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.

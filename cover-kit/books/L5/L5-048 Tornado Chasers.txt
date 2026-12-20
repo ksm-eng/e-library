@@ -1,0 +1,81 @@
+Tornado Chasers (L5-048) 그림 요청문 · 표지 1장 + 내지 24장
+
+순서: 표지 → 1쪽부터 차례대로. 한 대화에서 이어서 만드세요.
+
+[처음 한 번 붙여 넣을 글]
+이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
+
+[표지] 파일 이름: L5-048.png
+Nonfiction book: "Tornado Chasers". Topic: tornadoes and storm chasers. Show an inviting scene that explains: A tornado is a powerful spinning column of air. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[1쪽] 파일 이름: L5-048-p01.png   (쪽 글: A tornado is one of the strongest storms on Earth.)
+Picture-book page illustration for "Tornado Chasers", page 1. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "A tornado is one of the strongest storms on Earth." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[2쪽] 파일 이름: L5-048-p02.png   (쪽 글: It is a spinning column of air. It reaches from a storm cloud all the way down to the ground.)
+Picture-book page illustration for "Tornado Chasers", page 2. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "It is a spinning column of air. It reaches from a storm cloud all the way down to the ground." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[3쪽] 파일 이름: L5-048-p03.png   (쪽 글: The wind in a strong tornado can blow faster than a race car.)
+Picture-book page illustration for "Tornado Chasers", page 3. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "The wind in a strong tornado can blow faster than a race car." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[4쪽] 파일 이름: L5-048-p04.png   (쪽 글: It can lift cars, rip roofs off houses and snap trees like sticks.)
+Picture-book page illustration for "Tornado Chasers", page 4. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "It can lift cars, rip roofs off houses and snap trees like sticks." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[5쪽] 파일 이름: L5-048-p05.png   (쪽 글: Most tornadoes happen in one part of the United States. People call it Tornado Alley.)
+Picture-book page illustration for "Tornado Chasers", page 5. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "Most tornadoes happen in one part of the United States. People call it Tornado Alley." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[6쪽] 파일 이름: L5-048-p06.png   (쪽 글: There, warm, wet air from the south crashes into cool, dry air from the north.)
+Picture-book page illustration for "Tornado Chasers", page 6. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "There, warm, wet air from the south crashes into cool, dry air from the north." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[7쪽] 파일 이름: L5-048-p07.png   (쪽 글: When the two kinds of air meet, they can make huge thunderstorms.)
+Picture-book page illustration for "Tornado Chasers", page 7. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "When the two kinds of air meet, they can make huge thunderstorms." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[8쪽] 파일 이름: L5-048-p08.png   (쪽 글: Inside the storm, the winds begin to twist and turn like a giant top.)
+Picture-book page illustration for "Tornado Chasers", page 8. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "Inside the storm, the winds begin to twist and turn like a giant top." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[9쪽] 파일 이름: L5-048-p09.png   (쪽 글: Sometimes, a cloud shaped like a funnel drops down. When it touches the ground, it is a tornado.)
+Picture-book page illustration for "Tornado Chasers", page 9. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "Sometimes, a cloud shaped like a funnel drops down. When it touches the ground, it is a tornado." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[10쪽] 파일 이름: L5-048-p10.png   (쪽 글: Most people run away from tornadoes. But some scientists drive right toward them!)
+Picture-book page illustration for "Tornado Chasers", page 10. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "Most people run away from tornadoes. But some scientists drive right toward them!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[11쪽] 파일 이름: L5-048-p11.png   (쪽 글: These scientists are called storm chasers.)
+Picture-book page illustration for "Tornado Chasers", page 11. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "These scientists are called storm chasers." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[12쪽] 파일 이름: L5-048-p12.png   (쪽 글: They drive special trucks with radar on top. Strong metal plates cover the windows.)
+Picture-book page illustration for "Tornado Chasers", page 12. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "They drive special trucks with radar on top. Strong metal plates cover the windows." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[13쪽] 파일 이름: L5-048-p13.png   (쪽 글: Some put small sensors on the road in front of a tornado.)
+Picture-book page illustration for "Tornado Chasers", page 13. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "Some put small sensors on the road in front of a tornado." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[14쪽] 파일 이름: L5-048-p14.png   (쪽 글: The sensors measure how fast the wind blows and how much the air pressure drops.)
+Picture-book page illustration for "Tornado Chasers", page 14. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "The sensors measure how fast the wind blows and how much the air pressure drops." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[15쪽] 파일 이름: L5-048-p15.png   (쪽 글: Other chasers fly drones into the clouds to take pictures.)
+Picture-book page illustration for "Tornado Chasers", page 15. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "Other chasers fly drones into the clouds to take pictures." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[16쪽] 파일 이름: L5-048-p16.png   (쪽 글: Chasing storms is very risky, so chasers must be trained and careful.)
+Picture-book page illustration for "Tornado Chasers", page 16. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "Chasing storms is very risky, so chasers must be trained and careful." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[17쪽] 파일 이름: L5-048-p17.png   (쪽 글: They always keep a safe distance and know which road to take to get away.)
+Picture-book page illustration for "Tornado Chasers", page 17. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "They always keep a safe distance and know which road to take to get away." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[18쪽] 파일 이름: L5-048-p18.png   (쪽 글: Why do they do it? They want to learn how tornadoes form, so they can warn people sooner.)
+Picture-book page illustration for "Tornado Chasers", page 18. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "Why do they do it? They want to learn how tornadoes form, so they can warn people sooner." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[19쪽] 파일 이름: L5-048-p19.png   (쪽 글: Long ago, people often had just a few seconds of warning before a tornado hit.)
+Picture-book page illustration for "Tornado Chasers", page 19. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "Long ago, people often had just a few seconds of warning before a tornado hit." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[20쪽] 파일 이름: L5-048-p20.png   (쪽 글: Now, thanks to these scientists, warnings often come many minutes before.)
+Picture-book page illustration for "Tornado Chasers", page 20. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "Now, thanks to these scientists, warnings often come many minutes before." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[21쪽] 파일 이름: L5-048-p21.png   (쪽 글: Those extra minutes give families time to get to a basement or a safe room.)
+Picture-book page illustration for "Tornado Chasers", page 21. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "Those extra minutes give families time to get to a basement or a safe room." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[22쪽] 파일 이름: L5-048-p22.png   (쪽 글: If you ever hear a tornado warning, go to the lowest floor of a strong building.)
+Picture-book page illustration for "Tornado Chasers", page 22. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "If you ever hear a tornado warning, go to the lowest floor of a strong building." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[23쪽] 파일 이름: L5-048-p23.png   (쪽 글: Stay away from windows, and cover your head with your arms or a pillow.)
+Picture-book page illustration for "Tornado Chasers", page 23. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "Stay away from windows, and cover your head with your arms or a pillow." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+
+[24쪽] 파일 이름: L5-048-p24.png   (쪽 글: Tornadoes are scary. But if you know what to do, you can stay safe.)
+Picture-book page illustration for "Tornado Chasers", page 24. Topic: tornadoes and storm chasers. Illustrate exactly what this page says: "Tornadoes are scary. But if you know what to do, you can stay safe." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
