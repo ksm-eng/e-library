@@ -6,7 +6,7 @@ Rice Around the World (L3-086) 그림 요청문 · 표지 1장 + 내지 19장
 이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
 
 [표지] 파일 이름: L3-086.png
-Nonfiction book: "Rice Around the World". Topic: rice around the world. Show an inviting scene that explains: Rice grows in wet fields called paddies. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+Nonfiction book: "Rice Around the World". Topic: rice around the world. Show an inviting scene that explains: Rice grows in wet fields called paddies. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Square 1:1 image. Write the book title "Rice Around the World" in big, bold, colorful, easy-to-read letters across the top of the picture, spelled exactly like that. Keep the main characters and the scene below the title, and keep everything well inside the edges. Apart from the title, do not include any other text, letters, numbers, logos or signatures.
 
 [1쪽] 파일 이름: L3-086-p01.png   (쪽 글: Rice is a tiny grain, but it feeds more than half of the people in the world!)
 Picture-book page illustration for "Rice Around the World", page 1. Topic: rice around the world. Illustrate exactly what this page says: "Rice is a tiny grain, but it feeds more than half of the people in the world!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
@@ -64,4 +64,3 @@ Picture-book page illustration for "Rice Around the World", page 18. Topic: rice
 
 [19쪽] 파일 이름: L3-086-p19.png   (쪽 글: What is your favorite way to eat rice?)
 Picture-book page illustration for "Rice Around the World", page 19. Topic: rice around the world. Illustrate exactly what this page says: "What is your favorite way to eat rice?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
-

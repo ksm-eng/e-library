@@ -6,7 +6,7 @@ Spiders (L2-040) 그림 요청문 · 표지 1장 + 내지 8장
 이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
 
 [표지] 파일 이름: L2-040.png
-Nonfiction book: "Spiders". Topic: spiders. Show an inviting scene that explains: Spiders have eight legs, so they are not insects. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+Nonfiction book: "Spiders". Topic: spiders. Show an inviting scene that explains: Spiders have eight legs, so they are not insects. Book cover image in this style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Square 1:1 image. Write the book title "Spiders" in big, bold, colorful, easy-to-read letters across the top of the picture, spelled exactly like that. Keep the main characters and the scene below the title, and keep everything well inside the edges. Apart from the title, do not include any other text, letters, numbers, logos or signatures. Keep it simple and clear for children aged 6 to 8.
 
 [1쪽] 파일 이름: L2-040-p01.png   (쪽 글: A spider is not an insect.)
 Picture-book page illustration for "Spiders", page 1. Topic: spiders. Illustrate exactly what this page says: "A spider is not an insect." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
@@ -31,4 +31,3 @@ Picture-book page illustration for "Spiders", page 7. Topic: spiders. Illustrate
 
 [8쪽] 파일 이름: L2-040-p08.png   (쪽 글: Spiders help us. They eat flies and other pests.)
 Picture-book page illustration for "Spiders", page 8. Topic: spiders. Illustrate exactly what this page says: "Spiders help us. They eat flies and other pests." Style: detailed nature-journal watercolor with realistic fur, feathers and natural habitats. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
-

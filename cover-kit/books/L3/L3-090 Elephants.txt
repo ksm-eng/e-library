@@ -6,7 +6,7 @@ Elephants (L3-090) 그림 요청문 · 표지 1장 + 내지 20장
 이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
 
 [표지] 파일 이름: L3-090.png
-Nonfiction book: "Elephants". Topic: elephants. Show an inviting scene that explains: Elephants use their trunks to smell, eat and drink. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+Nonfiction book: "Elephants". Topic: elephants. Show an inviting scene that explains: Elephants use their trunks to smell, eat and drink. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Square 1:1 image. Write the book title "Elephants" in big, bold, colorful, easy-to-read letters across the top of the picture, spelled exactly like that. Keep the main characters and the scene below the title, and keep everything well inside the edges. Apart from the title, do not include any other text, letters, numbers, logos or signatures.
 
 [1쪽] 파일 이름: L3-090-p01.png   (쪽 글: Elephants are the biggest animals that live on land.)
 Picture-book page illustration for "Elephants", page 1. Topic: elephants. Illustrate exactly what this page says: "Elephants are the biggest animals that live on land." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
@@ -67,4 +67,3 @@ Picture-book page illustration for "Elephants", page 19. Topic: elephants. Illus
 
 [20쪽] 파일 이름: L3-090-p20.png   (쪽 글: We must protect these gentle giants so they can live safely.)
 Picture-book page illustration for "Elephants", page 20. Topic: elephants. Illustrate exactly what this page says: "We must protect these gentle giants so they can live safely." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
-

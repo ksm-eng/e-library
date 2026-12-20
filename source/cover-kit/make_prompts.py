@@ -19,6 +19,7 @@ TH = {
 }
 PHOTO = ('실사 사진풍', 'photorealistic image that looks like a high-quality nature or documentary photograph')
 NOTEXT = "Do not include any text, letters, words, numbers, logos or signatures anywhere in the image."
+TITLEONLY = "Apart from the title, do not include any other text, letters, numbers, logos or signatures."
 MOTION = ("Animate this picture with only small, gentle movements that fit the scene, for example blinking, breathing, "
           "a tail or leaves swaying, water rippling or clouds drifting. Keep the camera completely still and keep every "
           "character, color and object exactly the same as the picture. 5 to 8 seconds, looping smoothly. No text. No sound.")
@@ -45,7 +46,7 @@ for L in range(1, 8):
         else:
             scene = f"Nonfiction book: \"{b['title']}\". Topic: {clean(a[0])}. Show an inviting scene that explains: {clean(a[1])}.{bio}"
         cov.append([b['id'] + '.png', L, i + 1, b['title'], f"{tk} ({b.get('topic')})", '이야기책' if fic else '정보책', sn,
-                    f"{scene} Book cover image in this style: {st}. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. {NOTEXT}{simple}"])
+                    f"{scene} Book cover image in this style: {st}. Square 1:1 image. Write the book title \"{b['title']}\" in big, bold, colorful, easy-to-read letters across the top of the picture, spelled exactly like that. Keep the main characters and the scene below the title, and keep everything well inside the edges. {TITLEONLY}{simple}"])
         for n, txt in enumerate(b['pages'], 1):
             who = f" Characters in this book: {clean(a[0])}. Setting: {clean(a[1])}." if fic else f" Topic: {clean(a[0])}.{bio}"
             p = (f"Picture-book page illustration for \"{b['title']}\", page {n}.{who} "

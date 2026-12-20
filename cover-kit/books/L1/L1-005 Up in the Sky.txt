@@ -6,7 +6,7 @@ Up in the Sky (L1-005) 그림 요청문 · 표지 1장 + 내지 7장
 이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
 
 [표지] 파일 이름: L1-005.png
-Nonfiction book: "Up in the Sky". Topic: things up in the sky. Show an inviting scene that explains: A bird and a kite can be up in the sky. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+Nonfiction book: "Up in the Sky". Topic: things up in the sky. Show an inviting scene that explains: A bird and a kite can be up in the sky. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Square 1:1 image. Write the book title "Up in the Sky" in big, bold, colorful, easy-to-read letters across the top of the picture, spelled exactly like that. Keep the main characters and the scene below the title, and keep everything well inside the edges. Apart from the title, do not include any other text, letters, numbers, logos or signatures. Keep it simple and clear for children aged 6 to 8.
 
 [1쪽] 파일 이름: L1-005-p01.png   (쪽 글: The bird is up.)
 Picture-book page illustration for "Up in the Sky", page 1. Topic: things up in the sky. Illustrate exactly what this page says: "The bird is up." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
@@ -28,4 +28,3 @@ Picture-book page illustration for "Up in the Sky", page 6. Topic: things up in 
 
 [7쪽] 파일 이름: L1-005-p07.png   (쪽 글: I go up to bed!)
 Picture-book page illustration for "Up in the Sky", page 7. Topic: things up in the sky. Illustrate exactly what this page says: "I go up to bed!" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
-

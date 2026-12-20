@@ -2162,7 +2162,8 @@ function pageMedia(book, idx, color, still) {
       : pagePic(book, idx, color);
 }
 function coverImg(n, i) {
-  COVT.has(String(n.id)) && (i = !1);
+  if (COVT.has(String(n.id)))
+    return `<svg viewBox="0 0 200 200" role="img" aria-label="${e(n.title || ``)} 표지" style="display:block;width:100%;height:auto"><rect width="200" height="200" fill="#e8edf3"/><image href="covers/${e(n.id)}.webp" x="0" y="0" width="200" height="200" preserveAspectRatio="xMidYMid slice"/><rect x="0.5" y="0.5" width="199" height="199" fill="none" stroke="#0000001a"/></svg>`;
   let l = n.title || ``,
     L = l.length,
     u = L <= 10 ? 27 : L <= 16 ? 23 : L <= 24 ? 19 : L <= 34 ? 16 : 14;
@@ -2207,7 +2208,7 @@ function s(n, r, i = !0) {
       art += one(g[1], x2, BIG_IC.has(g[1]) ? 1.5 : 1.15, base - 4) + one(g[0], x1, BIG_IC.has(g[0]) ? 2 : 1.85, base + 4);
     }
   }
-  return `<svg viewBox="0 0 200 270" role="img" aria-label="${e(l)} 표지" style="display:block;width:100%;height:auto"><rect width="200" height="270" style="fill:${sky}"/><svg x="0" y="${top}" width="200" height="${270 - top}" viewBox="60 ${sc === `in` ? 20 : 30} 200 150" preserveAspectRatio="xMidYMax slice">${bg}</svg>${art}${i ? `<foreignObject x="10" y="6" width="180" height="84"><div xmlns="http://www.w3.org/1999/xhtml" style="height:84px;display:flex;align-items:center;justify-content:center;text-align:center;color:${ink};font:400 ${u}px/1.12 Jua,Andika,sans-serif;overflow:hidden;word-break:break-word;text-shadow:0 2px 0 ${sc === `night` ? `#0006` : `#fff9`}">${e(l)}</div></foreignObject>` : ``}<rect x="0.5" y="0.5" width="199" height="269" fill="none" stroke="#0000001a"/></svg>`;
+  return `<svg viewBox="-35 0 270 270" role="img" aria-label="${e(l)} 표지" style="display:block;width:100%;height:auto"><rect x="-35" width="270" height="270" style="fill:${sky}"/><svg x="-35" y="${top}" width="270" height="${270 - top}" viewBox="60 ${sc === `in` ? 20 : 30} 200 150" preserveAspectRatio="xMidYMax slice">${bg}</svg>${art}${i ? `<foreignObject x="-20" y="6" width="240" height="84"><div xmlns="http://www.w3.org/1999/xhtml" style="height:84px;display:flex;align-items:center;justify-content:center;text-align:center;color:${ink};font:400 ${Math.round(u * 1.2)}px/1.12 Jua,Andika,sans-serif;overflow:hidden;word-break:break-word;text-shadow:0 2px 0 ${sc === `night` ? `#0006` : `#fff9`}">${e(l)}</div></foreignObject>` : ``}<rect x="-34.5" y="0.5" width="269" height="269" fill="none" stroke="#0000001a"/></svg>`;
 }
 function c(e) {
   return `<svg viewBox="0 0 200 270" aria-hidden="true" style="display:block;width:100%;height:auto"><rect width="200" height="270" style="fill:color-mix(in srgb,${e} 18%,#fff)"/>${[0, 1, 2, 3, 4].map((t) => `<rect x="${34 + t * 27}" y="${70 + (t % 3) * 14}" width="22" height="${170 - (t % 3) * 14}" rx="3" fill="${e}" opacity="${1 - t * 0.13}"/>`).join(``)}<rect y="240" width="200" height="30" fill="${e}"/></svg>`;

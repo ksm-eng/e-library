@@ -6,7 +6,7 @@ Jade's Lost Keys (L3-043) 그림 요청문 · 표지 1장 + 내지 15장
 이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
 
 [표지] 파일 이름: L3-043.png
-Story: "Jade's Lost Keys". Main characters: Jade, Mom. Setting: at home. Show this moment from the beginning of the story: Mom could not find her keys and would be late. Match these details from the first page: ""Where are my keys?" Mom cried." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+Story: "Jade's Lost Keys". Main characters: Jade, Mom. Setting: at home. Show this moment from the beginning of the story: Mom could not find her keys and would be late. Match these details from the first page: ""Where are my keys?" Mom cried." Do not show the ending. Book cover image in this style: cozy colored-pencil drawing with soft textures and gentle everyday details. Square 1:1 image. Write the book title "Jade's Lost Keys" in big, bold, colorful, easy-to-read letters across the top of the picture, spelled exactly like that. Keep the main characters and the scene below the title, and keep everything well inside the edges. Apart from the title, do not include any other text, letters, numbers, logos or signatures.
 
 [1쪽] 파일 이름: L3-043-p01.png   (쪽 글: "Where are my keys?" Mom cried.)
 Picture-book page illustration for "Jade's Lost Keys", page 1. Characters in this book: Jade, Mom. Setting: at home. Illustrate exactly what this page says: ""Where are my keys?" Mom cried." Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
@@ -52,4 +52,3 @@ Picture-book page illustration for "Jade's Lost Keys", page 14. Characters in th
 
 [15쪽] 파일 이름: L3-043-p15.png   (쪽 글: "You are the best detective in town!")
 Picture-book page illustration for "Jade's Lost Keys", page 15. Characters in this book: Jade, Mom. Setting: at home. Illustrate exactly what this page says: ""You are the best detective in town!"" Style: cozy colored-pencil drawing with soft textures and gentle everyday details. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
-

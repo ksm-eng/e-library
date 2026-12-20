@@ -6,7 +6,7 @@ Why We Need Water (L3-072) 그림 요청문 · 표지 1장 + 내지 15장
 이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
 
 [표지] 파일 이름: L3-072.png
-Nonfiction book: "Why We Need Water". Topic: why we need water. Show an inviting scene that explains: More than half of your body is water. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+Nonfiction book: "Why We Need Water". Topic: why we need water. Show an inviting scene that explains: More than half of your body is water. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Square 1:1 image. Write the book title "Why We Need Water" in big, bold, colorful, easy-to-read letters across the top of the picture, spelled exactly like that. Keep the main characters and the scene below the title, and keep everything well inside the edges. Apart from the title, do not include any other text, letters, numbers, logos or signatures.
 
 [1쪽] 파일 이름: L3-072-p01.png   (쪽 글: Did you know that more than half of your body is water?)
 Picture-book page illustration for "Why We Need Water", page 1. Topic: why we need water. Illustrate exactly what this page says: "Did you know that more than half of your body is water?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
@@ -52,4 +52,3 @@ Picture-book page illustration for "Why We Need Water", page 14. Topic: why we n
 
 [15쪽] 파일 이름: L3-072-p15.png   (쪽 글: Keep a water bottle close by, and take a sip often!)
 Picture-book page illustration for "Why We Need Water", page 15. Topic: why we need water. Illustrate exactly what this page says: "Keep a water bottle close by, and take a sip often!" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
-

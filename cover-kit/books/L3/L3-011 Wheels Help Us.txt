@@ -6,7 +6,7 @@ Wheels Help Us (L3-011) 그림 요청문 · 표지 1장 + 내지 10장
 이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
 
 [표지] 파일 이름: L3-011.png
-Nonfiction book: "Wheels Help Us". Topic: wheels. Show an inviting scene that explains: A wheel is round, so it can roll. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
+Nonfiction book: "Wheels Help Us". Topic: wheels. Show an inviting scene that explains: A wheel is round, so it can roll. Book cover image in this style: photorealistic image that looks like a high-quality nature or documentary photograph. Square 1:1 image. Write the book title "Wheels Help Us" in big, bold, colorful, easy-to-read letters across the top of the picture, spelled exactly like that. Keep the main characters and the scene below the title, and keep everything well inside the edges. Apart from the title, do not include any other text, letters, numbers, logos or signatures.
 
 [1쪽] 파일 이름: L3-011-p01.png   (쪽 글: A wheel is round, so it can roll.)
 Picture-book page illustration for "Wheels Help Us", page 1. Topic: wheels. Illustrate exactly what this page says: "A wheel is round, so it can roll." Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
@@ -37,4 +37,3 @@ Picture-book page illustration for "Wheels Help Us", page 9. Topic: wheels. Illu
 
 [10쪽] 파일 이름: L3-011-p10.png   (쪽 글: Look around. How many wheels can you find today?)
 Picture-book page illustration for "Wheels Help Us", page 10. Topic: wheels. Illustrate exactly what this page says: "Look around. How many wheels can you find today?" Style: photorealistic image that looks like a high-quality nature or documentary photograph. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image.
-

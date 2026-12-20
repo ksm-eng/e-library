@@ -3,7 +3,7 @@
 Usage: python3 process_media.py <site folder>
 
 Names (case does not matter, extra words are fine):
-  L1-000.png                -> cover   covers/L1-000.webp      (480x720, 2:3)
+  L1-000.png                -> cover   covers/L1-000.webp      (480x480 square; 480x720 if tall)
   L1-000-p01.png / .jpg     -> page 1  pages/L1-000-p01.webp   (960x540, 16:9)
   L1-000-p01.mp4 / .mov     -> page 1  pages/L1-000-p01.mp4    (960x540, silent, max 8 s)
                                        + pages/L1-000-p01.webp poster if none exists
@@ -14,8 +14,8 @@ can sway it gently: pages/<name>.fg.webp (character on a transparent canvas),
 pages/<name>.bg.webp (picture with the character painted out) and its pivot point
 in pages/motion.json. Pictures where no clear character is found get no motion.
 Use --no-motion <name> (e.g. L1-000-p03) to remove the motion layers of a page.
-A roughly square cover (title drawn in the picture) is kept whole on a blurred 2:3 backdrop
-and listed in covers/titled.json, so the app does not put the title over it again.
+A roughly square cover (title drawn in the picture) becomes 480x480 and is listed in
+covers/titled.json: the app shows it square and does not put the title over it again.
 Files may also sit in subfolders of upload/ (e.g. upload/covers/).
 Rebuilds covers/index.json and pages/index.json. Converted originals are removed;
 files it cannot match or convert stay in upload/ and are listed.
@@ -43,20 +43,14 @@ def save_img(src: Path, dst: Path, size) -> None:
 
 
 def save_cover(src: Path, dst: Path) -> bool:
-    """Cover 480x720. A roughly square picture (one with its own title drawn in) is kept whole:
-    it sits in the middle, and a blurred copy of it fills the space above and below.
-    Returns True for such a titled square cover, so the app does not draw the title again."""
-    from PIL import ImageFilter
+    """Cover. A roughly square picture (the usual cover, title drawn in) becomes 480x480, whole.
+    A tall picture becomes 480x720 (2:3) as before. Returns True for a square cover."""
     with Image.open(src) as im:
-        im = ImageOps.exif_transpose(im).convert("RGB")
-    if im.width < im.height * 0.85:
+        w, h = im.size
+    if w < h * 0.85:
         save_img(src, dst, (480, 720))
         return False
-    bg = ImageOps.fit(im, (480, 720), Image.LANCZOS).filter(ImageFilter.GaussianBlur(18))
-    bg = Image.blend(bg, Image.new("RGB", bg.size, "white"), 0.25)
-    fg = ImageOps.fit(im, (480, round(480 * im.height / im.width)) if im.width >= im.height else (480, 480), Image.LANCZOS)
-    bg.paste(fg, (0, (720 - fg.height) // 2))
-    bg.save(dst, "WEBP", quality=80, method=6)
+    save_img(src, dst, (480, 480))
     return True
 
 

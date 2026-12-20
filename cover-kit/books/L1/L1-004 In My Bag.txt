@@ -6,7 +6,7 @@ In My Bag (L1-004) 그림 요청문 · 표지 1장 + 내지 7장
 이제부터 그림책 한 권의 표지와 쪽 그림을 차례로 만들 거예요. 모든 그림에서 주인공의 모습과 색을 똑같이 유지해 주세요. 그림에 글자는 넣지 마세요.
 
 [표지] 파일 이름: L1-004.png
-Nonfiction book: "In My Bag". Topic: things in my school bag. Show an inviting scene that explains: My book and my pencil are in my bag. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Vertical 2:3 portrait image. Keep the top 30% of the picture as a simple, calm background (sky, wall or plain color) with no important details, because the book title will be placed there. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
+Nonfiction book: "In My Bag". Topic: things in my school bag. Show an inviting scene that explains: My book and my pencil are in my bag. Book cover image in this style: bright gouache painting with cheerful colors and lively, expressive kids. Square 1:1 image. Write the book title "In My Bag" in big, bold, colorful, easy-to-read letters across the top of the picture, spelled exactly like that. Keep the main characters and the scene below the title, and keep everything well inside the edges. Apart from the title, do not include any other text, letters, numbers, logos or signatures. Keep it simple and clear for children aged 6 to 8.
 
 [1쪽] 파일 이름: L1-004-p01.png   (쪽 글: Here is my book.)
 Picture-book page illustration for "In My Bag", page 1. Topic: things in my school bag. Illustrate exactly what this page says: "Here is my book." Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
@@ -28,4 +28,3 @@ Picture-book page illustration for "In My Bag", page 6. Topic: things in my scho
 
 [7쪽] 파일 이름: L1-004-p07.png   (쪽 글: Here is my bag!)
 Picture-book page illustration for "In My Bag", page 7. Topic: things in my school bag. Illustrate exactly what this page says: "Here is my bag!" Style: bright gouache painting with cheerful colors and lively, expressive kids. Keep the same character designs and colors as the cover and the other pages of this book. Wide 16:9 landscape image. Do not include any text, letters, words, numbers, logos or signatures anywhere in the image. Keep it simple and clear for children aged 6 to 8.
-
